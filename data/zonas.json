@@ -10336,6 +10336,11 @@
         "url": "https://www.montillamoriles.es/territorio/uva-poxz/",
         "fecha": "2026-12-08",
         "que": "variedad principal: pedro ximénez (Consejo Regulador)"
+      },
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas, leído con navegador"
       }
     ],
     "expediente_ue": "PDO-ES-A1479",
@@ -10346,6 +10351,10 @@
       "bodegas_no_embotelladoras": 5,
       "bodegas_embotelladoras": 45,
       "bodegas_inscritas": 50
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de las DD.OO. Montilla-Moriles y Vinagre de Montilla-Moriles",
+      "web": "https://www.montillamoriles.es/"
     }
   },
   {
@@ -15120,6 +15129,11 @@
         "url": "https://www.doterraalta.com/els-vins-de-la-terra-alta/",
         "fecha": "2026-12-08",
         "que": "variedades recomendadas: las cinco suman el 75 % de la viña plantada (Consejo Regulador)"
+      },
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo (septiembre de 2026)"
       }
     ],
     "expediente_ue": "PDO-ES-A1556",
@@ -15130,6 +15144,10 @@
       "bodegas_no_embotelladoras": 8,
       "bodegas_embotelladoras": 54,
       "bodegas_inscritas": 62
+    },
+    "consejo_regulador": {
+      "nombre": "Consell Regulador de la DO Terra Alta",
+      "web": "https://www.doterraalta.com/"
     }
   },
   {
@@ -16032,6 +16050,16 @@
         "url": "https://utielrequena.org/nuestra-do/variedades/",
         "fecha": "2026-12-08",
         "que": "variedad principal: bobal, autóctona y mayoritaria (Consejo Regulador)"
+      },
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas"
+      },
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas sin certificar"
       }
     ],
     "expediente_ue": "PDO-ES-A0874",
@@ -16042,6 +16070,10 @@
       "bodegas_no_embotelladoras": 60,
       "bodegas_embotelladoras": 58,
       "bodegas_inscritas": 118
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOP Utiel-Requena",
+      "web": "https://utielrequena.org/"
     }
   },
   {

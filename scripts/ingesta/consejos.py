@@ -1284,6 +1284,94 @@ def montsant(ruta):
     print(f"  no cargadas: {len(fuera)} {fuera}")
 
 
+k_min = lambda t: re.sub(r"[^a-z0-9]", "", __import__("unicodedata").normalize("NFD", t.lower()).encode("ascii", "ignore").decode())
+MUNICIPIOS_UTIEL = ("Caudete de las Fuentes", "Camporrobles", "Fuenterrobles", "Requena", "Siete Aguas", "Sinarcas", "Utiel", "Venta del Moro", "Villargordo del Cabriel")
+
+
+def utiel_requena(carpeta):
+    """Listados en PDF del Consejo pasados a texto: ur-emb.txt (embotelladoras certificadas) y ur-otr.txt (inscritas sin certificar)."""
+    FUENTES = (("ur-emb.txt", "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf", "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)", True),
+               ("ur-otr.txt", "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf", "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)", False))
+    bodegas, fuera, vistos = [], [], set()
+    for fichero, url, que, certificada in FUENTES:
+        L = [re.sub(r"\s+", " ", l).strip() for l in (Path(carpeta) / fichero).read_text(encoding="utf-8").splitlines()]
+        L = [l for l in L if l and not re.fullmatch(r"\d+|\d\d\.\d\d\.\d{4}", l)]
+        for i, l in enumerate(L):
+            if not l.startswith("Dirección:") or i == 0:
+                continue
+            ini = i
+            while ini > 0 and not re.match(r"^(Teléfono|Email|Web|Certificado|Dirección)", L[ini - 1]) and not re.search(r"ningún alcance$|y crianza\.$", L[ini - 1]) and i - ini < 4:
+                ini -= 1
+            titulo = " ".join(L[ini:i])
+            j = i + 1
+            direccion = l[len("Dirección:"):].strip()
+            while j < len(L) and not re.match(r"^(Teléfono|Email|Web|Alcances|Certificado|Dirección)", L[j]) and not L[j].isupper():
+                direccion += " " + L[j]; j += 1
+            bloque = L[i:i + 9]
+            fin = next((n for n, x in enumerate(bloque[1:], 1) if x.startswith("Dirección:")), len(bloque))
+            sitio = next((x[4:].strip() for x in bloque[:fin] if x.startswith("Web:")), None)
+            grupos = re.findall(r"\(([^()]+)\)", titulo)
+            legal = re.sub(r"\s*[;,]?\s*\([^()]*\)", "", titulo).strip(" ;,")
+            comercial = grupos[0] if len(grupos) == 1 else None  # con varios nombres comerciales se usa la razón social
+            es_sociedad = bool(re.search(r"\b(S\.?\s?L\.?U?|S\.?\s?A\.?T?|S\.?\s?C\.?V?|COOP\.?\s?V?|C\.?B)\b\.?", legal))
+            nombre = comercial or legal
+            if not comercial and not es_sociedad and (_nombre_completo(capital(legal)) or _persona(capital(legal))):
+                fuera.append(legal); continue
+            lugares = re.findall(r"([^,;:(]+?)\s*\((\d{5})\)", direccion)
+            municipio, cp = (lugares[0][0].strip(), lugares[0][1]) if lugares else (None, None)
+            municipio = next((x for x in MUNICIPIOS_UTIEL if municipio and k_min(x) == k_min(municipio)), None)
+            calle = re.sub(r"^Bodega:\s*", "", direccion.split(";")[0])
+            calle = re.sub(r",?\s*[^,]+\(\d{5}\).*$", "", calle).strip(" ,") if municipio else None
+            b = _ficha_simple("utiel-requena", nombre, municipio, "Valencia", url, calle=calle if es_sociedad else None, cp=cp, sitio=web(sitio) if sitio else None, ccaa="Comunitat Valenciana", que=que, publica=es_sociedad)
+            if comercial and es_sociedad:
+                b["razon_social"] = capital(legal)
+            if b["id"] in vistos:
+                continue
+            vistos.add(b["id"]); bodegas.append(b)
+    guardar("comunitat-valenciana.json", bodegas, "utiel-requena")
+    print(f"  no cargadas por ser persona física sin nombre comercial: {len(fuera)}")
+
+
+def terra_alta(ruta):
+    """Nombres de bodega del catálogo de vinos del Consejo (PDF pasado a texto con pdftotext -layout). El catálogo no da municipio."""
+    URL = "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf"
+    QUE = "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+    nombres = [l.strip() for l in Path(ruta).read_text(encoding="utf-8").splitlines()
+               if re.match(r"^ {0,12}[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 '’&.\-·,]{3,}$", l.rstrip()) and not re.search(r"CELLER +MARCA|CONDICIONS", l) and l.strip() != "CELLER"]
+    destino = RAIZ / "data/bodegas/cataluna.json"
+    todas = [b for b in json.loads(destino.read_text(encoding="utf-8")) if b["zonas"] != ["terra-alta"]]
+    for b in todas:
+        if "terra-alta" in b["zonas"]:
+            b["zonas"].remove("terra-alta"); b["fuentes"] = [f for f in b["fuentes"] if f["url"] != URL]
+    por_nombre = {k_min(re.sub(r"\b(celler|cellers|vins)\b", "", b["nombre"], flags=re.I)): b for b in todas}
+    nuevas = sumadas = 0
+    for n in dict.fromkeys(nombres):
+        titulo = re.sub(r"\bD'", "d'", capital(n)).replace(" De ", " de ").replace(" Del ", " del ")
+        previa = por_nombre.get(k_min(re.sub(r"\b(celler|cellers|vins)\b", "", titulo, flags=re.I)))
+        if previa:
+            previa["zonas"].append("terra-alta"); previa["fuentes"].append({"url": URL, "fecha": FECHA, "que": QUE}); sumadas += 1; continue
+        if _nombre_completo(titulo):
+            continue
+        todas.append(_ficha_simple("terra-alta", titulo, None, "Tarragona", URL, ccaa="Cataluña", que=QUE)); nuevas += 1
+    destino.write_text(json.dumps(todas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"terra-alta: {nuevas} bodegas nuevas y {sumadas} ya cargadas en otra zona a las que se añade Terra Alta")
+
+
+def montilla_moriles(ruta):
+    """Texto «Nombre|Municipio|Provincia» leído con el navegador en montillamoriles.es/bodegas/ (tres páginas que solo se pintan con JavaScript).
+    Al transcribir se dejaron fuera 4 personas físicas («Apellidos, Nombre»), 3 entradas que son solo una inicial o dos apellidos y 1 fabricante de vinagres;
+    se corrigieron tildes evidentes y el nombre oficial de dos municipios (Doña Mencía, Fuente de Piedra, Montalbán de Córdoba)."""
+    URL = "https://www.montillamoriles.es/bodegas/"
+    bodegas = []
+    for l in Path(ruta).read_text(encoding="utf-8").splitlines():
+        if l.count("|") != 2:
+            continue
+        titulo, municipio, provincia = (x.strip() for x in l.split("|"))
+        bodegas.append(_ficha_simple("montilla-moriles", titulo, municipio, provincia, URL, ccaa="Andalucía",
+                                     que="directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"))
+    guardar("andalucia.json", bodegas, "montilla-moriles")
+
+
 if __name__ == "__main__":
     {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
-     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes, "priorat": priorat, "emporda": emporda, "jerez": jerez, "montsant": montsant}[sys.argv[1]](sys.argv[2])
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes, "priorat": priorat, "emporda": emporda, "jerez": jerez, "montsant": montsant, "utiel-requena": utiel_requena, "terra-alta": terra_alta, "montilla-moriles": montilla_moriles}[sys.argv[1]](sys.argv[2])
