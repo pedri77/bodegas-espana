@@ -620,8 +620,8 @@ EXP_RIBERA = {
 }
 PROV_RIBERA = ("Burgos", "Valladolid", "Soria", "Segovia")
 NO_BODEGA = re.compile(r"^(prueba\d*|my updated title|consejo regulador.*)$", re.I)
-NOMBRE_PILA = r"^(asunci[oó]n|david|mercedes|alejandro|carlos|jes[uú]s|jorge|jos[eé]|juan|mar[ií]a|rafael|ra[uú]l|antonio|francisco|manuel|pedro|luis|miguel|[aá]ngel|javier|fernando|pablo|ana|carmen)\b"
-SOCIEDAD_O_BODEGA = r"\b(S\.?\s?L\.?U?|S\.?\s?A\.?U?|S\.?\s?C\.?L?|S\.?\s?COOP|SDAD|COOP|C\.?B|S\.?A\.?T|SLL)\b\.?|bodega|viñ|vin[oí]|pago|dominio|hacienda|finca|cepa|wine|lagar|celler|cava"
+NOMBRE_PILA = r"^(basilio|silvia|diego|dionisio|alberto|ver[oó]nica|adela|asunci[oó]n|david|mercedes|alejandro|carlos|jes[uú]s|jorge|jos[eé]|juan|mar[ií]a|rafael|ra[uú]l|antonio|francisco|manuel|pedro|luis|miguel|[aá]ngel|javier|fernando|pablo|ana|carmen)\b"
+SOCIEDAD_O_BODEGA = r"\b(S\.?\s?L\.?U?|S\.?\s?A\.?U?|S\.?\s?C\.?L?|S\.?\s?COOP|SDAD|COOP|C\.?B|S\.?A\.?T|SLL)\b\.?|bodega|viñ|vin[oí]|pago|dominio|hacienda|finca|cepa|wine|lagar|celler|cava|viticultor"
 
 
 def capital(t):
@@ -846,6 +846,73 @@ def rueda_fichas(carpeta):
     print(f"Rueda: {hechas} bodegas completadas; con marcas: {sum(1 for b in R if 'marcas' in b)}, con dirección: {sum(1 for b in R if 'direccion' in b)}; fichas sin bodega en el listado: {len(sin)}")
 
 
+# ---------------------------------------------------------------- Bierzo
+def bierzo(carpeta):
+    """carpeta/f/<n>.html (fichas de crdobierzo.es/es/bodegas-y-vinos/<slug>/<n>/) y carpeta/mapa.txt («n ruta» por línea)."""
+    carpeta = Path(carpeta)
+    rutas = dict(l.split(" ", 1) for l in (carpeta / "mapa.txt").read_text().splitlines() if " " in l)
+    bodegas, fuera = [], []
+    for f in sorted(glob.glob(str(carpeta / "f" / "*.html"))):
+        t = Path(f).read_text(encoding="utf-8", errors="ignore")
+        L = texto_plano(t)
+        j = next((k for k, x in enumerate(L) if x.startswith("Búsqueda de bodegas")), None)
+        if j is None:
+            fuera.append("ficha vacía"); continue
+        i = max(k for k in range(j) if L[k] == "Certificación") + 1
+        titulo, B = L[i], L[i + 1:j]
+        if not re.search(SOCIEDAD_O_BODEGA, titulo, flags=re.I) and re.search(NOMBRE_PILA, titulo, flags=re.I):
+            fuera.append("titular persona física"); continue
+        nombre, razon = nombre_y_razon(capital(titulo))
+        k = next((n for n, l in enumerate(B) if re.match(r"^\d{5} \S", l)), None)
+        cp, municipio = (B[k][:5], B[k][6:].strip()) if k is not None else (None, None)
+        calle = B[k - 1] if k else None
+        sitio = next((web(B[n + 1]) for n, l in enumerate(B[:-1]) if l == "Web:"), None)
+        b = {"id": f"{slug(municipio or 'bierzo')}-{slug(nombre)}", "nombre": nombre}
+        if razon:
+            b["razon_social"] = razon
+        b["zonas"] = ["bierzo"]
+        if calle and municipio and ES_SOCIEDAD(razon, nombre):
+            b["direccion"] = f"{calle}, {cp} {municipio}"
+        if municipio:
+            b["municipio"] = municipio
+        b.update(provincia="León", ccaa="Castilla y León")
+        if sitio:
+            b["web"] = sitio
+        b.update(detalle="basico", verificado=True, fuentes=[{"url": "https://www.crdobierzo.es/" + rutas[Path(f).stem].strip(), "fecha": FECHA, "que": "ficha de bodega del Consejo Regulador"}])
+        bodegas.append(b)
+    guardar("castilla-y-leon.json", bodegas, "bierzo")
+    import collections
+    print(f"  no cargadas: {dict(collections.Counter(fuera))}; con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}")
+
+
+# ---------------------------------------------------------------- Arlanza
+PALENCIA_ARLANZA = ("Torquemada", "Palenzuela", "Herreras Valdecañas")
+
+
+def arlanza(ruta):
+    """Página «Listado de bodegas» del Consejo Regulador: una línea «Nombre (Municipio)» por bodega."""
+    URL = "https://arlanza.org/bodegas-y-productores/"
+    L = texto_plano(Path(ruta).read_text(encoding="utf-8", errors="ignore"))
+    L = L[L.index("Bodegas & Productores") + 1:] if "Bodegas & Productores" in L else L
+    bodegas, fuera = [], 0
+    for l in L:
+        m = re.fullmatch(r"(.+?)\s*\(([^()]+)\)", l)
+        if not m:
+            continue
+        titulo, municipio = m.group(1).replace(". S.L.", ", S.L."), m.group(2).strip()
+        if not re.search(SOCIEDAD_O_BODEGA, titulo, flags=re.I) and re.search(NOMBRE_PILA, titulo, flags=re.I):
+            fuera += 1; continue
+        nombre, razon = nombre_y_razon(titulo)
+        b = {"id": f"{slug(municipio)}-{slug(nombre)}", "nombre": nombre}
+        if razon:
+            b["razon_social"] = razon
+        b.update(zonas=["arlanza"], municipio=municipio, provincia="Palencia" if municipio in PALENCIA_ARLANZA else "Burgos", ccaa="Castilla y León",
+                 detalle="basico", verificado=True, fuentes=[{"url": URL, "fecha": FECHA, "que": "listado de bodegas del Consejo Regulador"}])
+        bodegas.append(b)
+    guardar("castilla-y-leon.json", bodegas, "arlanza")
+    print(f"  titulares persona física no cargados: {fuera}")
+
+
 if __name__ == "__main__":
     {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
-     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas}[sys.argv[1]](sys.argv[2])
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza}[sys.argv[1]](sys.argv[2])

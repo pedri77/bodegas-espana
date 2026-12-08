@@ -15826,5 +15826,1804 @@
         "que": "listado de bodegas del Consejo Regulador"
       }
     ]
+  },
+  {
+    "id": "fuentesnuevas-bodega-don-pedrones",
+    "nombre": "Bodega Don Pedrones",
+    "razon_social": "Bodega Don Pedrones, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Flora, 5, 24411 Fuentesnuevas",
+    "municipio": "Fuentesnuevas",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.donpedrones.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-don-pedrones-sl/100/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-bodega-y-vinedos-hija-de-anibal",
+    "nombre": "Bodega y Viñedos Hija de Aníbal",
+    "razon_social": "Bodega y Viñedos Hija de Aníbal, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ La Estación, 6, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.anibaldeotero.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-y-vinedos-hija-de-anbal-sl/101/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-antergum-seda",
+    "nombre": "Antergum Seda",
+    "razon_social": "Antergum Seda, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ La Estación, 6, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/antergum-seda-sl/102/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "toral-de-merayo-michelini-i-mufatto",
+    "nombre": "Michelini I Mufatto",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "Toral de Merayo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/michelini-i-mufatto/106/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillos-del-sil-13-vinas",
+    "nombre": "13 Viñas",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "Cubillos del Sil",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/13-vinas/108/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "puente-boeza-ponferrada-bodega-y-vinedos-heredad-moran-lopez",
+    "nombre": "Bodega y Viñedos Heredad Morán & López",
+    "razon_social": "Bodega y Viñedos Heredad Morán & López, S.COOP.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Camino Escaril, 35, 24401 Puente Boeza - Ponferrada",
+    "municipio": "Puente Boeza - Ponferrada",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.heredadmoranlopez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-y-vinedos-heredad-morn-lpez-scoop/109/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sancedo-del-bierzo-bodegas-cepall",
+    "nombre": "Bodegas Cepall",
+    "razon_social": "Bodegas Cepall, C.B",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Real, 14, 24439 Sancedo del Bierzo",
+    "municipio": "Sancedo del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegacepall.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-cepall-cb/110/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "toral-de-los-vados-bodega-la-serrana",
+    "nombre": "Bodega la Serrana",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "Toral de los Vados",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegalaserrana.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-la-serrana/111/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-cantarina-vinos-de-familia",
+    "nombre": "Cantariña Vinos de Familia",
+    "razon_social": "Cantariña Vinos de Familia, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Ribadeo, 35, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinoscantarina.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/cantarina-vinos-de-familia-sl/114/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-bodegas-mauro",
+    "nombre": "Bodegas Mauro",
+    "razon_social": "Bodegas Mauro, S.A",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Rua Nueva, 9, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasmauro.com/valeyo/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-mauro-sa/115/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "albares-de-la-ribera-valdecontina-vinedos-y-bodega",
+    "nombre": "Valdecontina Viñedos y Bodega",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "Albares de la Ribera",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.valdecontina.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/valdecontina-vinedos-y-bodega/116/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-olga-verde-vinadora",
+    "nombre": "Olga Verde Viñadora",
+    "razon_social": "Olga Verde Viñadora, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Avda. Calvo Sotelo, 6, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.olgaverde.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/olga-verde-vinadora-sl/117/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "toral-de-los-vados-alvarez-de-toledo-selection-wines",
+    "nombre": "Álvarez de Toledo Selection Wines",
+    "razon_social": "Álvarez de Toledo Selection Wines, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Río Selmo, 10, 24560 Toral de los Vados",
+    "municipio": "Toral de los Vados",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/lvarez-de-toledo-selection-wines-sl/118/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-bodegas-y-vinedos-cesar-marquez",
+    "nombre": "Bodegas y Viñedos César Márquez",
+    "razon_social": "Bodegas y Viñedos César Márquez, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ GENERAL FRANCO VI, 34, 24530 VALTUILLE DE ABAJO",
+    "municipio": "VALTUILLE DE ABAJO",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-csar-mrquez-sl/119/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "parandones-arturo-garcia-vinedos-y-bodegas",
+    "nombre": "Arturo García Viñedos y Bodegas",
+    "razon_social": "Arturo García Viñedos y Bodegas, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ La Escuela, 3, 24516 Parandones",
+    "municipio": "Parandones",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasarturo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/arturo-garca-vinedos-y-bodegas-sl/12/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "toral-de-los-vados-vinos-de-arganza",
+    "nombre": "Vinos de Arganza",
+    "razon_social": "Vinos de Arganza, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ RÍO ANCARES, 2, 24560 TORAL DE LOS VADOS",
+    "municipio": "TORAL DE LOS VADOS",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://vinosdearganza.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinos-de-arganza-sl/120/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "puente-de-domingo-florez-pago-de-los-abuelos",
+    "nombre": "Pago de los Abuelos",
+    "razon_social": "Pago de los Abuelos, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Avenida de Ourense, 10, 24380 Puente de Domingo Flórez",
+    "municipio": "Puente de Domingo Flórez",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.pagodelosabuelos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/pago-de-los-abuelos-sl/121/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-dominio-de-la-bienvenida",
+    "nombre": "Dominio de la Bienvenida",
+    "razon_social": "Dominio de la Bienvenida, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ San Pelayo, s/n, 24530 Valtuille de Abajo",
+    "municipio": "Valtuille de Abajo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/dominio-de-la-bienvenida-sl/122/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-andres-de-montejos-ponferrada-aurelio-feo-viticultor",
+    "nombre": "Aurelio Feo Viticultor",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "San Andrés de Montejos / Ponferrada",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegafeo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/aurelio-feo-viticultor/13/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "parandones-bodegas-silva-broco",
+    "nombre": "Bodegas Silva Broco",
+    "razon_social": "Bodegas Silva Broco, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. de Villafranca, 4, 24516 Parandones",
+    "municipio": "Parandones",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.silvabroco.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-silva-broco-sl/14/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villadecanes-bodegas-bernardo-alvarez",
+    "nombre": "Bodegas Bernardo Álvarez",
+    "razon_social": "Bodegas Bernardo Álvarez, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ San Pedro, 75, 24530 Villadecanes",
+    "municipio": "Villadecanes",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasbernardoalvarez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-bernardo-lvarez-sl/15/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "parandones-bodega-hijos-de-lisardo-garcia",
+    "nombre": "Bodega Hijos de Lisardo García",
+    "razon_social": "Bodega Hijos de Lisardo García, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. Parandones-Horta, 32, 24516 Parandones",
+    "municipio": "Parandones",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-hijos-de-lisardo-garca-sl/19/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ponferrada-bodega-y-vinedos-akilia",
+    "nombre": "Bodega y Viñedos Akilia",
+    "razon_social": "Bodega y Viñedos Akilia, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. LE-142, KM. 54,7-Polígono La Barca. Módulo A. Nave 2, 24401 Ponferrada",
+    "municipio": "Ponferrada",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.akiliawines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-y-vinedos-akilia-sl/21/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-bodegas-y-vinedos-castroventosa",
+    "nombre": "Bodegas y Viñedos Castroventosa",
+    "razon_social": "Bodegas y Viñedos Castroventosa, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Finca El Barredo, S/N, 24530 Valtuille de Abajo",
+    "municipio": "Valtuille de Abajo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.castroventosa.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-castroventosa-sl/24/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sorribas-vinedos-y-bodega-comendador",
+    "nombre": "Viñedos y Bodega Comendador",
+    "razon_social": "Viñedos y Bodega Comendador, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. Toral de los Vados, 34, 24550 Sorribas",
+    "municipio": "Sorribas",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinedos-y-bodega-comendador-sl/25/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "quilos-bodegas-y-vinedos-gancedo",
+    "nombre": "Bodegas y Viñedos Gancedo",
+    "razon_social": "Bodegas y Viñedos Gancedo, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Vistalegre S/N, 24548 Quilós",
+    "municipio": "Quilós",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasgancedo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-gancedo-sl/26/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-andres-de-montejos-bodegas-y-vinedos-merayo",
+    "nombre": "Bodegas y Viñedos Merayo",
+    "razon_social": "Bodegas y Viñedos Merayo, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. de la Espina, S/N, KM. 3,5, 24491 San Andrés de Montejos",
+    "municipio": "San Andrés de Montejos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasmerayo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-merayo-sl/28/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-bodegas-y-vinedos-raul-perez",
+    "nombre": "Bodegas y Viñedos Raúl Pérez",
+    "razon_social": "Bodegas y Viñedos Raúl Pérez, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Paraje Airola. Polígono 38. Parcela 784, 24530 Valtuille de Abajo",
+    "municipio": "Valtuille de Abajo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-ral-prez-sl/29/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "carracedelo-bodega-del-abad",
+    "nombre": "Bodega del Abad",
+    "razon_social": "Bodega del Abad, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. N-VI, KM. 396, 24549 Carracedelo",
+    "municipio": "Carracedelo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegadelabad.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-del-abad-sl/31/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-bodegas-adria",
+    "nombre": "Bodegas Adriá",
+    "razon_social": "Bodegas Adriá, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. Antigua Madrid-Coruña, KM. 407, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasadria.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-adri-sl/32/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-bodegas-estefania",
+    "nombre": "Bodegas Estefanía",
+    "razon_social": "Bodegas Estefanía, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ El Bierzo, 13, 24530 Valtuille de Abajo",
+    "municipio": "Valtuille de Abajo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.tilenus.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-estefana-sl/33/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pieros-cacabelos-bodegas-godelia",
+    "nombre": "Bodegas Godelia",
+    "razon_social": "Bodegas Godelia, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Antigua Ctra. N-VI, KM. 403,5, 24547 Pieros - Cacabelos",
+    "municipio": "Pieros - Cacabelos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.godelia.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-godelia-sl/34/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "carracedelo-casar-de-burbia",
+    "nombre": "Casar de Burbia",
+    "razon_social": "Casar de Burbia, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Travesía de la Constitución, S/N, 24549 Carracedelo",
+    "municipio": "Carracedelo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.casardeburbia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/casar-de-burbia-sl/38/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "toral-de-los-vados-demencia-de-autor",
+    "nombre": "Demencia de Autor",
+    "razon_social": "Demencia de Autor, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Pol. Industrial del Bierzo, Nave 12 B - C/Río Sil, S/N, 24560 Toral de los Vados",
+    "municipio": "Toral de los Vados",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.demenciawine.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/demencia-de-autor-sl/43/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "corullon-descendientes-de-j-palacios",
+    "nombre": "Descendientes de J. Palacios",
+    "razon_social": "Descendientes de J. Palacios, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Chao Do Pando, 1, 24514 Corullón",
+    "municipio": "Corullón",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/descendientes-de-j-palacios-sl/44/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "molinaseca-maria-zamarreno",
+    "nombre": "María Zamarreño",
+    "razon_social": "María Zamarreño, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Camino Las Salgueiras, S/N, 24413 Molinaseca",
+    "municipio": "Molinaseca",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/mara-zamarreno-sl/46/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "molinaseca-encima-wines",
+    "nombre": "Encima Wines",
+    "razon_social": "Encima Wines, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Era, 35, 24413 Molinaseca",
+    "municipio": "Molinaseca",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.encimawines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/encima-wines-sl/48/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villadecanes-juan-jose-martinez-yebra",
+    "nombre": "Juan José Martínez Yebra",
+    "razon_social": "Juan José Martínez Yebra, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ San Pedro, 96, 24530 Villadecanes",
+    "municipio": "Villadecanes",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegamartinezyebra.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/juan-jos-martnez-yebra-sl/56/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cacabelos-losada-vinos-de-finca",
+    "nombre": "Losada Vinos de Finca",
+    "razon_social": "Losada Vinos de Finca, S.A.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. a Villafranca LE-713, KM. 12, 24540 Cacabelos",
+    "municipio": "Cacabelos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.losadavinosdefinca.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/losada-vinos-de-finca-sa/58/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-bodegas-y-vinedos-luna-beberide",
+    "nombre": "Bodegas y Viñedos Luna Beberide",
+    "razon_social": "Bodegas y Viñedos Luna Beberide, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Camino de Santiago. Finca Valdetruchas. Polígono 20 Parcela 49, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.lunabeberide.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-luna-beberide-sl/59/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "parandones-bodega-luzdivina-amigo",
+    "nombre": "Bodega Luzdivina Amigo",
+    "razon_social": "Bodega Luzdivina Amigo, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. Villafranca, 10, 24516 Parandones",
+    "municipio": "Parandones",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegaluz.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-luzdivina-amigo-sl/60/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-bodegas-y-vinedos-mas-asturias",
+    "nombre": "Bodegas y Viñedos Más Asturias",
+    "razon_social": "Bodegas y Viñedos Más Asturias, S.L.U",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Antigua Nacional VI, 1, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.masasturias.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-ms-asturias-slu/61/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "carracedo-del-monasterio-bodegas-y-vinedos-mengoba",
+    "nombre": "Bodegas y Viñedos Mengoba",
+    "razon_social": "Bodegas y Viñedos Mengoba, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Avda. del Parque, 7, 24544 Carracedo del Monasterio",
+    "municipio": "Carracedo del Monasterio",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.mengoba.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-mengoba-sl/62/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-perez-carames",
+    "nombre": "Pérez Caramés",
+    "razon_social": "Pérez Caramés, S.A.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Peña Picón, S/N, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/prez-carams-sa/65/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "canedo-prada-a-tope",
+    "nombre": "Prada A Tope",
+    "razon_social": "Prada A Tope, S.A.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ La Iglesia, S/N, 24546 Canedo",
+    "municipio": "Canedo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.pradaatope.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/prada-a-tope-sa/66/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "campo-ponferrada-bodega-real-meruelo",
+    "nombre": "Bodega Real Meruelo",
+    "razon_social": "Bodega Real Meruelo, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ La Iglesia, 60, 24414 Campo - Ponferrada",
+    "municipio": "Campo - Ponferrada",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-real-meruelo-sl/67/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cacabelos-bodegas-y-vinedos-arribes-cua",
+    "nombre": "Bodegas y Viñedos Arribes-Cua",
+    "razon_social": "Bodegas y Viñedos Arribes-Cua, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Finca Robledo, S/N APDO. 83, 24540 Cacabelos",
+    "municipio": "Cacabelos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.ribasdelcua.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-y-vinedos-arribes-cua-sl/68/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-clemente-cacabelos-soto-del-vicario",
+    "nombre": "Soto del Vicario",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "San Clemente - Cacabelos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.pagodelvicario.com/sotodelvicario",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/soto-del-vicario/70/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-tenoira-gayoso",
+    "nombre": "Tenoira Gayoso",
+    "razon_social": "Tenoira Gayoso, S.A.T.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Urbanización El Guindaledo, 15 A, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.tenoira.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/tenoira-gayoso-sat/71/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-bembibre-vinedos-y-bodegas-dominio-de-tares",
+    "nombre": "Viñedos y Bodegas Dominio de Tares",
+    "razon_social": "Viñedos y Bodegas Dominio de Tares, S.A.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Los Barredos, 4 (P.I.B.A), 24318 San Román de Bembibre",
+    "municipio": "San Román de Bembibre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.dominiodetares.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinedos-y-bodegas-dominio-de-tares-sa/73/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "arganza-vinedos-y-bodegas-pittacum",
+    "nombre": "Viñedos y Bodegas Pittacum",
+    "razon_social": "Viñedos y Bodegas Pittacum, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ La Iglesia, 11, 24546 Arganza",
+    "municipio": "Arganza",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.pittacum.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinedos-y-bodegas-pittacum-sl/74/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vinales-bembibre-bodegas-vinas-de-vinales",
+    "nombre": "Bodegas Viñas de Viñales",
+    "razon_social": "Bodegas Viñas de Viñales, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Jaén, 4, 24319 Viñales - Bembibre",
+    "municipio": "Viñales - Bembibre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasvinasdevinales.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-vinas-de-vinales-sl/76/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "camponaraya-vinas-del-bierzo",
+    "nombre": "Viñas del Bierzo",
+    "razon_social": "Viñas del Bierzo, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. Ponferrada-Cacabelos, S/N, 24410 Camponaraya",
+    "municipio": "Camponaraya",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.granbierzo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinas-del-bierzo-sl/77/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cacabelos-vinos-del-bierzo-s-coop-vinos-guerra",
+    "nombre": "Vinos del Bierzo, S. Coop. - Vinos Guerra",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "Cacabelos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasguerra.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinos-del-bierzo-s-coop-vinos-guerra/79/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-vinos-valtuille",
+    "nombre": "Vinos Valtuille",
+    "razon_social": "Vinos Valtuille, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Promadelo, 8, 24530 Valtuille de Abajo",
+    "municipio": "Valtuille de Abajo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinosvaltuille.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/vinos-valtuille-sl/80/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valtuille-de-abajo-estevez-bodegas-y-vinedos",
+    "nombre": "Estévez Bodegas y Viñedos",
+    "razon_social": "Estévez Bodegas y Viñedos, S.L",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Las Flores, 35, 24530 Valtuille de Abajo",
+    "municipio": "Valtuille de Abajo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://estevezbodegas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/estvez-bodegas-y-vinedos-sl/88/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cacabelos-bodega-cuatro-pasos",
+    "nombre": "Bodega Cuatro Pasos",
+    "zonas": [
+      "bierzo"
+    ],
+    "municipio": "Cacabelos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.cuatropasos.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodega-cuatro-pasos/92/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ponferrada-bodegas-emilio-moro",
+    "nombre": "Bodegas Emilio Moro",
+    "razon_social": "Bodegas Emilio Moro, S.L.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "Ctra. de Molinaseca, Km.2, 24401 Ponferrada",
+    "municipio": "Ponferrada",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.emiliomoro.com/el-bierzo",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/bodegas-emilio-moro-sl/93/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-del-bierzo-madai",
+    "nombre": "Madai",
+    "razon_social": "Madai, S.C.",
+    "zonas": [
+      "bierzo"
+    ],
+    "direccion": "C/ Rúa Nueva, 31 Bajo, 24500 Villafranca del Bierzo",
+    "municipio": "Villafranca del Bierzo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasmadai.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/madai-sc/98/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "covarrubias-bodega-covarrubias-ameotur",
+    "nombre": "Bodega Covarrubias - Ameotur",
+    "razon_social": "Bodega Covarrubias - Ameotur, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Covarrubias",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castrillo-de-solarana-monte-aman",
+    "nombre": "Monte Amán",
+    "razon_social": "Monte Amán S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Castrillo de Solarana",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-bodegas-sierra",
+    "nombre": "Bodegas Sierra",
+    "razon_social": "Bodegas Sierra S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-palacio-de-lerma",
+    "nombre": "Palacio de Lerma",
+    "razon_social": "Palacio de Lerma S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-bodegas-lerma",
+    "nombre": "Bodegas Lerma",
+    "razon_social": "Bodegas Lerma S.A.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-copaboca-arlanza",
+    "nombre": "Copaboca Arlanza",
+    "razon_social": "Copaboca Arlanza, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-bodegas-arlese",
+    "nombre": "Bodegas Arlese",
+    "razon_social": "Bodegas Arlese, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mahamud-buezo-vendimias-seleccionadas-y-vinos-de-guarda",
+    "nombre": "Buezo Vendimias Seleccionadas y Vinos de Guarda",
+    "razon_social": "Buezo Vendimias Seleccionadas y Vinos de Guarda, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Mahamud",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torquemada-senorio-de-valdesneros",
+    "nombre": "Señorío de Valdesneros",
+    "razon_social": "Señorío de Valdesneros, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Torquemada",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villahoz-araus-ballesteros",
+    "nombre": "Araus Ballesteros",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villahoz",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torquemada-bodega-esteban-araujo",
+    "nombre": "Bodega Esteban - Araujo",
+    "razon_social": "Bodega Esteban - Araujo S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Torquemada",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "lerma-sabinares-y-vinas",
+    "nombre": "Sabinares y Viñas",
+    "razon_social": "Sabinares y Viñas, C.B.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Lerma",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ruyales-del-agua-atancaba-de-inversiones",
+    "nombre": "Atancaba de Inversiones",
+    "razon_social": "Atancaba de Inversiones, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Ruyales del Agua",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "palenzuela-pagos-de-negredo",
+    "nombre": "Pagos de Negredo",
+    "razon_social": "Pagos de Negredo, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Palenzuela",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "avellanosa-de-muno-bodegas-carrillo-de-albornoz",
+    "nombre": "Bodegas Carrillo de Albornoz",
+    "razon_social": "Bodegas Carrillo de Albornoz, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Avellanosa de Muñó",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "quintanilla-tordueles-bodegas-gotas-del-rocio",
+    "nombre": "Bodegas Gotas del Rocío",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Quintanilla - Tordueles",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santo-domingo-de-silos-alma-silense",
+    "nombre": "Alma Silense",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Santo Domingo de Silos",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "quintanilla-tordueles-agrobauto-sdad-cooperativa",
+    "nombre": "Agrobauto Sdad. Cooperativa",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Quintanilla Tordueles",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cilleruelo-de-abajo-vina-y-tia",
+    "nombre": "Viña y Tía",
+    "razon_social": "Viña y Tía S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Cilleruelo de Abajo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castrillo-solarana-alonso-angulo",
+    "nombre": "Alonso Angulo",
+    "razon_social": "Alonso Angulo, S.C.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Castrillo Solarana",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "covarrubias-vinos-sinceros",
+    "nombre": "Vinos Sinceros",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Covarrubias",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santo-domingo-de-silos-bodegas-septien",
+    "nombre": "Bodegas Septien",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Santo Domingo de Silos",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "covarrubias-ortegaz",
+    "nombre": "Ortegaz",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Covarrubias",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-melequin",
+    "nombre": "Melequín",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santa-ines-bodegas-decorus",
+    "nombre": "Bodegas Decorus",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Santa Inés",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "lerma-vinedos-de-altura",
+    "nombre": "Viñedos de Altura",
+    "razon_social": "Viñedos de Altura, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Lerma",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "burgos-ronda-de-la-carcel-4-lerma-09340",
+    "nombre": "Ronda de la Cárcel 4, Lerma - 09340",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Burgos",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
   }
 ]

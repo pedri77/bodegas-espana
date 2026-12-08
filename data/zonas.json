@@ -1267,6 +1267,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0613",
@@ -1277,6 +1282,11 @@
       "bodegas_no_embotelladoras": 3,
       "bodegas_embotelladoras": 14,
       "bodegas_inscritas": 17
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Arlanza",
+      "web": "https://arlanza.org/",
+      "municipio": "Lerma"
     }
   },
   {
@@ -1895,6 +1905,11 @@
         "url": "https://www.crdobierzo.es/es/descargar-documento/dossier-prensa-2021/210/",
         "fecha": "2026-12-08",
         "que": "variedades principales: mencía y godello (dosier de prensa del Consejo Regulador, 2021)"
+      },
+      {
+        "url": "https://www.crdobierzo.es/es/bodegas-y-vinos/buscador-resultado/",
+        "fecha": "2026-12-08",
+        "que": "buscador de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0615",
@@ -1905,6 +1920,11 @@
       "bodegas_no_embotelladoras": 5,
       "bodegas_embotelladoras": 67,
       "bodegas_inscritas": 72
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Bierzo",
+      "web": "https://www.crdobierzo.es/",
+      "municipio": "Cacabelos"
     }
   },
   {
