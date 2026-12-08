@@ -1088,6 +1088,9 @@ def jumilla(carpeta):
         if _persona(titulo) or n is None:
             fuera += 1; continue
         provincia = re.search(r"\((Murcia|Albacete)\)", L[n]).group(1)
+        if len(municipio) > 40:  # la ficha no trae el municipio y la línea siguiente es la descripción: se toma el de la línea postal
+            municipio = capital(re.fullmatch(r"\d{5} (.+) \((Murcia|Albacete)\)", L[n]).group(1))
+        municipio = {"Fuenteálamo": "Fuente-Álamo"}.get(municipio, municipio)
         sitio = next((web(x) for x in L[n + 1:n + 6] if x.startswith(("http", "www."))), None)
         fin = L.index("NUESTROS VINOS") if "NUESTROS VINOS" in L else len(L)
         visita = None  # las etiquetas «Enoturismo» y «Tienda online» salen en todas las fichas: no distinguen a la bodega
