@@ -59,7 +59,7 @@ export const TIPOS = {
 };
 export const CRIANZAS = {
   joven: 'Joven', roble: 'Roble', crianza: 'Crianza', reserva: 'Reserva',
-  'gran-reserva': 'Gran Reserva', otra: 'Otra crianza', 'sin-dato': 'Crianza sin dato',
+  'gran-reserva': 'Gran Reserva', 'sin-mencion': 'Sin mención de crianza', otra: 'Otra crianza', 'sin-dato': 'Crianza sin dato',
 };
 export const GUIAS = { parker: 'Parker', penin: 'Peñín' };
 export const DETALLES = { basico: 'Ficha básica', medio: 'Ficha media', completo: 'Ficha completa' };
