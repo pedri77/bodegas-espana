@@ -91,7 +91,9 @@ Pasos 1 a 4 del plan hechos: repositorio, registro oficial, DO Uclés y diseño 
 - Zonas: las 149 del registro del MAPA (106 DOP y 43 IGP, actualizado a 2 de julio de 2026), más 10 subzonas curadas a mano.
 - Variedades: 192, con sinónimos por comunidad y su relación con cada zona (documento del MAPA de 9 de julio de 2026).
 - Cifras oficiales en 100 de las 106 DOP (campaña 2023/2024): suman 4.362 bodegas inscritas, que es el objetivo de cobertura. Las 6 DOP restantes no traen datos en el informe.
-- Bodegas: 1.704 con ficha y 1.131 vinos. Rioja aporta 983 vinos de 154 bodegas, con tipo, mención de crianza y uvas, del directorio del Consejo Regulador (que muestra como máximo 1.000).
+- Bodegas: 1.790 con ficha y 1.277 vinos. Bierzo (59 de 72, de las fichas del Consejo) y Arlanza (27, del listado del Consejo) son las últimas zonas cargadas.
+- Vinos: Ribeiro aporta 146 tipos de vino certificados de 52 bodegas (categorías, no marcas). Rueda tiene marcas en 69 bodegas y dirección en 52, de las fichas del Consejo.
+- Detalle de Rioja: Rioja aporta 983 vinos de 154 bodegas, con tipo, mención de crianza y uvas, del directorio del Consejo Regulador (que muestra como máximo 1.000).
 - Uvas principales en 29 de las 149 zonas, cada una con su fuente. Uclés completa (4, con 16 vinos, enlaces de compra y experiencias) y Vinos de Madrid completa (45, en ficha básica: dirección, web y marcas, del listado oficial del Consejo Regulador).
 - Subzona Arganda: 11 de sus 22 bodegas tienen experiencias (fuente: Madrid Enoturismo) y Vinícola de Arganda tiene sus 8 vinos con uvas, barrica, premios y tienda.
 - Rueda: 74 bodegas del listado del Consejo, con visitas y tienda propia cuando las declara. Monterrei: 23 de las 30 inscritas (las otras 7 son titulares personas físicas y no se cargan). Ribera del Guadiana: 21 bodegas certificadas con 124 vinos (tipo y crianza; faltan las uvas). Se recargan con `scripts/ingesta/consejos.py`.

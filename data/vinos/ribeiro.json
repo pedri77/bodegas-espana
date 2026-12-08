@@ -1,0 +1,2922 @@
+[
+  {
+    "id": "beade-senorio-de-beade--ribeiro-castes-branco",
+    "bodega": "beade-senorio-de-beade",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-senorio-de-beade--ribeiro-branco",
+    "bodega": "beade-senorio-de-beade",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-senorio-de-beade--ribeiro-castes-tinto",
+    "bodega": "beade-senorio-de-beade",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-senorio-de-beade--ribeiro-tinto",
+    "bodega": "beade-senorio-de-beade",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-senorio-de-beade--ribeiro-barrica-tinto",
+    "bodega": "beade-senorio-de-beade",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-adega-manuel-rojo--ribeiro-castes-branco",
+    "bodega": "arnoia-adega-manuel-rojo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-adega-manuel-rojo--ribeiro-castes-tinto",
+    "bodega": "arnoia-adega-manuel-rojo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-adega-sameiras--ribeiro-castes-branco",
+    "bodega": "ribadavia-adega-sameiras",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-adega-sameiras--ribeiro-castes-tinto",
+    "bodega": "ribadavia-adega-sameiras",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-adegas-celme--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-adegas-celme",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-adegas-celme--ribeiro-castes-tinto",
+    "bodega": "castrelo-de-mino-adegas-celme",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-adegas-celme--ribeiro-tostado-branco",
+    "bodega": "castrelo-de-mino-adegas-celme",
+    "nombre": "Ribeiro Tostado Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-quinta-do-avelino--ribeiro-castes-branco",
+    "bodega": "cenlle-quinta-do-avelino",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-quinta-do-avelino--ribeiro-castes-tinto",
+    "bodega": "cenlle-quinta-do-avelino",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adegas-pazo-do-mar--ribeiro-castes-branco",
+    "bodega": "toen-adegas-pazo-do-mar",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adegas-pazo-do-mar--ribeiro-branco",
+    "bodega": "toen-adegas-pazo-do-mar",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adegas-pazo-do-mar--ribeiro-castes-tinto",
+    "bodega": "toen-adegas-pazo-do-mar",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adegas-pazo-do-mar--ribeiro-tinto",
+    "bodega": "toen-adegas-pazo-do-mar",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-cunas-davia--ribeiro-castes-branco",
+    "bodega": "cenlle-cunas-davia",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-cunas-davia--ribeiro-barrica-branco",
+    "bodega": "cenlle-cunas-davia",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-cunas-davia--ribeiro-castes-tinto",
+    "bodega": "cenlle-cunas-davia",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-cunas-davia--ribeiro-barrica-tinto",
+    "bodega": "cenlle-cunas-davia",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "o-carballino-ameijeiras-vazquez-maria-teresa--ribeiro-castes-branco",
+    "bodega": "o-carballino-ameijeiras-vazquez-maria-teresa",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-granxa-d-outeiro--ribeiro-castes-branco",
+    "bodega": "ribadavia-granxa-d-outeiro",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-arco-da-vella-a-adega-de-eladio--ribeiro-castes-branco",
+    "bodega": "beade-arco-da-vella-a-adega-de-eladio",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-arco-da-vella-a-adega-de-eladio--ribeiro-castes-tinto",
+    "bodega": "beade-arco-da-vella-a-adega-de-eladio",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-bodega-alanis--ribeiro-castes-branco",
+    "bodega": "cenlle-bodega-alanis",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-bodega-alanis--ribeiro-branco",
+    "bodega": "cenlle-bodega-alanis",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-bodega-alanis--ribeiro-castes-tinto",
+    "bodega": "cenlle-bodega-alanis",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-d-vagar-adegas--ribeiro-castes-branco",
+    "bodega": "leiro-d-vagar-adegas",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-d-vagar-adegas--ribeiro-barrica-branco",
+    "bodega": "leiro-d-vagar-adegas",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-d-vagar-adegas--ribeiro-barrica-tinto",
+    "bodega": "leiro-d-vagar-adegas",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-bodegas-campante-grupo-reboreda--ribeiro-castes-branco",
+    "bodega": "toen-bodegas-campante-grupo-reboreda",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-bodegas-campante-grupo-reboreda--ribeiro-branco",
+    "bodega": "toen-bodegas-campante-grupo-reboreda",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-bodegas-campante-grupo-reboreda--ribeiro-barrica-branco",
+    "bodega": "toen-bodegas-campante-grupo-reboreda",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-bodegas-campante-grupo-reboreda--ribeiro-castes-tinto",
+    "bodega": "toen-bodegas-campante-grupo-reboreda",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-bodegas-campante-grupo-reboreda--ribeiro-tinto",
+    "bodega": "toen-bodegas-campante-grupo-reboreda",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-bodegas-campante-grupo-reboreda--ribeiro-tostado-branco",
+    "bodega": "toen-bodegas-campante-grupo-reboreda",
+    "nombre": "Ribeiro Tostado Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-casal-de-arman--ribeiro-castes-branco",
+    "bodega": "ribadavia-casal-de-arman",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-casal-de-arman--ribeiro-barrica-branco",
+    "bodega": "ribadavia-casal-de-arman",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-casal-de-arman--ribeiro-castes-tinto",
+    "bodega": "ribadavia-casal-de-arman",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-casal-de-arman--ribeiro-barrica-tinto",
+    "bodega": "ribadavia-casal-de-arman",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-cunqueiro--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-bodegas-cunqueiro",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-cunqueiro--ribeiro-branco",
+    "bodega": "castrelo-de-mino-bodegas-cunqueiro",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-cunqueiro--ribeiro-castes-tinto",
+    "bodega": "castrelo-de-mino-bodegas-cunqueiro",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-cunqueiro--ribeiro-tinto",
+    "bodega": "castrelo-de-mino-bodegas-cunqueiro",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-bodegas-el-paraguas--ribeiro-castes-branco",
+    "bodega": "cenlle-bodegas-el-paraguas",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-bodegas-el-paraguas--ribeiro-barrica-branco",
+    "bodega": "cenlle-bodegas-el-paraguas",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-gomez-sanmartin--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-bodegas-gomez-sanmartin",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-gomez-sanmartin--ribeiro-branco",
+    "bodega": "castrelo-de-mino-bodegas-gomez-sanmartin",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-gomez-sanmartin--ribeiro-castes-tinto",
+    "bodega": "castrelo-de-mino-bodegas-gomez-sanmartin",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-gomez-sanmartin--ribeiro-tinto",
+    "bodega": "castrelo-de-mino-bodegas-gomez-sanmartin",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-a-vilerma--ribeiro-castes-branco",
+    "bodega": "leiro-a-vilerma",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-a-vilerma--ribeiro-castes-tinto",
+    "bodega": "leiro-a-vilerma",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-loeda--ribeiro-castes-branco",
+    "bodega": "ribadavia-bodegas-loeda",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-loeda--ribeiro-branco",
+    "bodega": "ribadavia-bodegas-loeda",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-loeda--ribeiro-tinto",
+    "bodega": "ribadavia-bodegas-loeda",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-nairoa--ribeiro-castes-branco",
+    "bodega": "arnoia-nairoa",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-nairoa--ribeiro-branco",
+    "bodega": "arnoia-nairoa",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-nairoa--ribeiro-castes-tinto",
+    "bodega": "arnoia-nairoa",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-nairoa--ribeiro-tinto",
+    "bodega": "arnoia-nairoa",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-bodegas-nogueiredo--ribeiro-castes-branco",
+    "bodega": "arnoia-bodegas-nogueiredo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-bodegas-o-ventosela--ribeiro-castes-branco",
+    "bodega": "leiro-bodegas-o-ventosela",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-bodegas-o-ventosela--ribeiro-branco",
+    "bodega": "leiro-bodegas-o-ventosela",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-bodegas-o-ventosela--ribeiro-castes-tinto",
+    "bodega": "leiro-bodegas-o-ventosela",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-bodegas-o-ventosela--ribeiro-tinto",
+    "bodega": "leiro-bodegas-o-ventosela",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-bodegas-o-ventosela--ribeiro-barrica-tinto",
+    "bodega": "leiro-bodegas-o-ventosela",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-pena--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-bodegas-pena",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-pena--ribeiro-tinto",
+    "bodega": "castrelo-de-mino-bodegas-pena",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-uceira--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-bodegas-uceira",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-uceira--ribeiro-branco",
+    "bodega": "castrelo-de-mino-bodegas-uceira",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-uceira--ribeiro-tinto",
+    "bodega": "castrelo-de-mino-bodegas-uceira",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-val-de-souto--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-bodegas-val-de-souto",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-val-de-souto--ribeiro-castes-tinto",
+    "bodega": "castrelo-de-mino-bodegas-val-de-souto",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-villanueva--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-bodegas-villanueva",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-villanueva--ribeiro-branco",
+    "bodega": "castrelo-de-mino-bodegas-villanueva",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-villanueva--ribeiro-castes-tinto",
+    "bodega": "castrelo-de-mino-bodegas-villanueva",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-bodegas-villanueva--ribeiro-tinto",
+    "bodega": "castrelo-de-mino-bodegas-villanueva",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-cesar-manuel-garcia-alvarez--ribeiro-castes-branco",
+    "bodega": "ribadavia-cesar-manuel-garcia-alvarez",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-cesar-manuel-garcia-alvarez--ribeiro-branco",
+    "bodega": "ribadavia-cesar-manuel-garcia-alvarez",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-cesar-manuel-garcia-alvarez--ribeiro-tinto",
+    "bodega": "ribadavia-cesar-manuel-garcia-alvarez",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-gandarela--ribeiro-castes-branco",
+    "bodega": "toen-adega-gandarela",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-gandarela--ribeiro-branco",
+    "bodega": "toen-adega-gandarela",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-gandarela--ribeiro-barrica-branco",
+    "bodega": "toen-adega-gandarela",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-gandarela--ribeiro-castes-tinto",
+    "bodega": "toen-adega-gandarela",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-gandarela--ribeiro-tinto",
+    "bodega": "toen-adega-gandarela",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-docampo--ribeiro-castes-branco",
+    "bodega": "ribadavia-bodegas-docampo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-docampo--ribeiro-branco",
+    "bodega": "ribadavia-bodegas-docampo",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-docampo--ribeiro-castes-tinto",
+    "bodega": "ribadavia-bodegas-docampo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-bodegas-docampo--ribeiro-tinto",
+    "bodega": "ribadavia-bodegas-docampo",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-dominio-de-razamonde--ribeiro-castes-branco",
+    "bodega": "cenlle-dominio-de-razamonde",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-dominio-de-razamonde--ribeiro-castes-tinto",
+    "bodega": "cenlle-dominio-de-razamonde",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-dominio-do-bibei--ribeiro-castes-branco",
+    "bodega": "leiro-dominio-do-bibei",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-eduardo-pena--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-eduardo-pena",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-eduardo-pena--ribeiro-castes-tinto",
+    "bodega": "castrelo-de-mino-eduardo-pena",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-adegas-maleiga--ribeiro-castes-branco",
+    "bodega": "beade-adegas-maleiga",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-adegas-maleiga--ribeiro-castes-tinto",
+    "bodega": "beade-adegas-maleiga",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-heredeiros-de-avelino-lorenzo--ribeiro-castes-branco",
+    "bodega": "leiro-heredeiros-de-avelino-lorenzo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-heredeiros-de-avelino-lorenzo--ribeiro-castes-tinto",
+    "bodega": "leiro-heredeiros-de-avelino-lorenzo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-agas-do-tempo--ribeiro-castes-branco",
+    "bodega": "ribadavia-agas-do-tempo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-agas-do-tempo--ribeiro-castes-tinto",
+    "bodega": "ribadavia-agas-do-tempo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-iria-otero-mazoy--ribeiro-castes-branco",
+    "bodega": "leiro-iria-otero-mazoy",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-iria-otero-mazoy--ribeiro-castes-tinto",
+    "bodega": "leiro-iria-otero-mazoy",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-ivan-vazquez-pateiro--ribeiro-castes-branco",
+    "bodega": "beade-ivan-vazquez-pateiro",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-ivan-vazquez-pateiro--ribeiro-barrica-branco",
+    "bodega": "beade-ivan-vazquez-pateiro",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-ivan-vazquez-pateiro--ribeiro-barrica-tinto",
+    "bodega": "beade-ivan-vazquez-pateiro",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-lagar-do-merens--ribeiro-castes-branco",
+    "bodega": "arnoia-lagar-do-merens",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-lagar-do-merens--ribeiro-branco",
+    "bodega": "arnoia-lagar-do-merens",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-lagar-do-merens--ribeiro-castes-tinto",
+    "bodega": "arnoia-lagar-do-merens",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "arnoia-lagar-do-merens--ribeiro-tinto",
+    "bodega": "arnoia-lagar-do-merens",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-pazo-de-vieite--ribeiro-castes-branco",
+    "bodega": "leiro-pazo-de-vieite",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-pazo-de-vieite--ribeiro-barrica-branco",
+    "bodega": "leiro-pazo-de-vieite",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-pazo-de-vieite--ribeiro-castes-tinto",
+    "bodega": "leiro-pazo-de-vieite",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-pazo-de-vieite--ribeiro-tinto",
+    "bodega": "leiro-pazo-de-vieite",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-pazo-de-vieite--ribeiro-barrica-tinto",
+    "bodega": "leiro-pazo-de-vieite",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-pazo-lalon--ribeiro-castes-branco",
+    "bodega": "leiro-pazo-lalon",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "boboras-pazo-tizon--ribeiro-castes-branco",
+    "bodega": "boboras-pazo-tizon",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "boboras-pazo-tizon--ribeiro-barrica-branco",
+    "bodega": "boboras-pazo-tizon",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "boboras-pazo-tizon--ribeiro-tinto",
+    "bodega": "boboras-pazo-tizon",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-ramon-do-casar--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-ramon-do-casar",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-ramon-do-casar--ribeiro-barrica-branco",
+    "bodega": "castrelo-de-mino-ramon-do-casar",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "cenlle-secretos-de-familia--ribeiro-tostado-branco",
+    "bodega": "cenlle-secretos-de-familia",
+    "nombre": "Ribeiro Tostado Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-sotelo-barroso-manuel--ribeiro-branco",
+    "bodega": "ribadavia-sotelo-barroso-manuel",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-sotelo-barroso-manuel--ribeiro-tinto",
+    "bodega": "ribadavia-sotelo-barroso-manuel",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-do-demo--ribeiro-castes-branco",
+    "bodega": "toen-adega-do-demo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-do-demo--ribeiro-barrica-branco",
+    "bodega": "toen-adega-do-demo",
+    "nombre": "Ribeiro Barrica Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-do-demo--ribeiro-castes-tinto",
+    "bodega": "toen-adega-do-demo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "toen-adega-do-demo--ribeiro-barrica-tinto",
+    "bodega": "toen-adega-do-demo",
+    "nombre": "Ribeiro Barrica Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-terras-do-castelo--ribeiro-castes-branco",
+    "bodega": "beade-terras-do-castelo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-terras-do-castelo--ribeiro-branco",
+    "bodega": "beade-terras-do-castelo",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-terras-do-castelo--ribeiro-castes-tinto",
+    "bodega": "beade-terras-do-castelo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "beade-terras-do-castelo--ribeiro-tinto",
+    "bodega": "beade-terras-do-castelo",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-vina-costeira--ribeiro-castes-branco",
+    "bodega": "ribadavia-vina-costeira",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-vina-costeira--ribeiro-branco",
+    "bodega": "ribadavia-vina-costeira",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-vina-costeira--ribeiro-tinto",
+    "bodega": "ribadavia-vina-costeira",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-vina-costeira--ribeiro-tostado-branco",
+    "bodega": "ribadavia-vina-costeira",
+    "nombre": "Ribeiro Tostado Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-vina-costeira--ribeiro-branco-escumoso",
+    "bodega": "ribadavia-vina-costeira",
+    "nombre": "Ribeiro Branco Escumoso",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "o-carballino-eduardo-bravo--ribeiro-castes-branco",
+    "bodega": "o-carballino-eduardo-bravo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "o-carballino-eduardo-bravo--ribeiro-castes-tinto",
+    "bodega": "o-carballino-eduardo-bravo",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-vina-mein-emilio-rojo--ribeiro-castes-branco",
+    "bodega": "leiro-vina-mein-emilio-rojo",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "leiro-vina-mein-emilio-rojo--ribeiro-tinto",
+    "bodega": "leiro-vina-mein-emilio-rojo",
+    "nombre": "Ribeiro Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-la-chica-de-ayer--ribeiro-castes-branco",
+    "bodega": "ribadavia-la-chica-de-ayer",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribadavia-la-chica-de-ayer--ribeiro-castes-tinto",
+    "bodega": "ribadavia-la-chica-de-ayer",
+    "nombre": "Ribeiro Castes Tinto",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "ribeiro-bodega-sanclodio--ribeiro-castes-branco",
+    "bodega": "ribeiro-bodega-sanclodio",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-vinos-antonio-montero--ribeiro-castes-branco",
+    "bodega": "castrelo-de-mino-vinos-antonio-montero",
+    "nombre": "Ribeiro Castes Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  },
+  {
+    "id": "castrelo-de-mino-vinos-antonio-montero--ribeiro-branco",
+    "bodega": "castrelo-de-mino-vinos-antonio-montero",
+    "nombre": "Ribeiro Branco",
+    "zona": "ribeiro",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/wp-content/uploads/2026/12/20261203_Adegas-con-produto-certificado.pdf",
+        "fecha": "2026-12-08",
+        "que": "tipo de vino certificado por el Consello Regulador; es una categoría, no una marca"
+      }
+    ]
+  }
+]
