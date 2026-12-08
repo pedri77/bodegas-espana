@@ -14,6 +14,7 @@ const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
   </head>
   <body>
     <div class="contenedor">
@@ -34,5 +35,14 @@ const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de 
         <p><a href={REPO}>Código y datos en GitHub</a> · <a href={`${REPO}/issues/new/choose`}>Corregir un dato</a></p>
       </footer>
     </div>
+    <script is:inline>
+      // Los gráficos (.anima) se animan al entrar en pantalla. Sin JavaScript o con «reducir movimiento» se ven completos desde el principio.
+      (function () {
+        var g = document.querySelectorAll('.anima');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { g.forEach(function (e) { e.classList.add('en-vista'); }); return; }
+        var o = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('en-vista'); o.unobserve(e.target); } }); }, { threshold: 0.25 });
+        g.forEach(function (e) { o.observe(e); });
+      })();
+    </script>
   </body>
 </html>

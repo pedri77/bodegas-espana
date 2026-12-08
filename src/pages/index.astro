@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
-import { zonas, variedades, bodegas, vinos, zonasPrincipales, subzonasDe, bodegasDeZona, FIGURAS, numero, url } from '../lib/datos.js';
+import GraficoDonut from '../components/GraficoDonut.astro';
+import GraficoBarras from '../components/GraficoBarras.astro';
+import { zonas, variedades, bodegas, vinos, zonasPrincipales, subzonasDe, bodegasDeZona, FIGURAS, TIPOS, numero, url } from '../lib/datos.js';
 import { comunidades, fronteras, recuadroCanarias, viewBox } from '../lib/mapa.js';
 
 const porCcaa = new Map(comunidades.filter((c) => c.interactiva).map((c) => [c.nombre, { zonas: 0, inscritas: 0, fichas: 0 }]));
@@ -20,6 +22,17 @@ const interactivas = comunidades.filter((c) => c.interactiva);
 const inscritasTotal = zonasPrincipales.reduce((s, z) => s + (z.cifras?.bodegas_inscritas ?? 0), 0);
 const lista = [...porCcaa.entries()].sort((a, b) => a[0].localeCompare(b[0], 'es'));
 const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.some((z) => z.figura === f));
+// --- España en cifras ---
+const PALETA = ['#c2415f', '#ebd27a', '#9fd8d0', '#f7b7ae', '#d08a3c', '#c9a0dc', '#6f8f5a', '#5a3d4c'];
+const contar = (lista, clave) => [...lista.reduce((m, x) => { for (const k of [].concat(clave(x) ?? [])) m.set(k, (m.get(k) ?? 0) + 1); return m; }, new Map())].sort((a, b) => b[1] - a[1]);
+const conResto = (pares, n) => (pares.length > n ? [...pares.slice(0, n), ['Resto', pares.slice(n).reduce((s, p) => s + p[1], 0)]] : pares);
+const porFigura = contar(zonasPrincipales, (z) => z.figura).map(([f, n], i) => ({ rotulo: FIGURAS[f], valor: n, color: PALETA[i] }));
+const porComunidad = conResto(contar(bodegas, (b) => b.ccaa), 6).map(([c, n], i) => ({ rotulo: c, valor: n, color: PALETA[i === 6 ? 7 : i] }));
+const porTipo = contar(vinos, (v) => v.tipo).map(([t, n]) => ({ rotulo: TIPOS[t], valor: n, color: `var(--${t})` }));
+const cobertura = [{ rotulo: 'Con ficha', valor: Math.min(bodegas.length, inscritasTotal), color: '#ebd27a' }, { rotulo: 'Por cargar', valor: Math.max(0, inscritasTotal - bodegas.length), color: '#5a3d4c' }];
+const zonasTop = zonasPrincipales.map((z) => ({ rotulo: z.nombre.split(' / ')[0], valor: bodegasDeZona(z.id).length, href: url(`/zonas/${z.id}/`) })).sort((a, b) => b.valor - a.valor).slice(0, 10);
+const uvasTop = variedades.map((v) => ({ rotulo: v.nombre, valor: zonasPrincipales.filter((z) => (z.variedades ?? []).some((u) => u.variedad === v.id)).length, color: v.color === 'tinta' ? 'var(--tinto)' : 'var(--blanco)', href: url(`/variedades/${v.id}/`) })).sort((a, b) => b.valor - a.valor).slice(0, 10);
+const uvasColor = contar(variedades, (v) => v.color).map(([c, n]) => ({ rotulo: c === 'tinta' ? 'Tintas' : 'Blancas', valor: n, color: c === 'tinta' ? 'var(--tinto)' : 'var(--blanco)' }));
 ---
 <Base>
   <section class="hero portada">
@@ -63,6 +76,26 @@ const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.
       <p class="mono mapa-info" id="mapa-info" data-reposo="Bodegas con ficha por comunidad · toca una para ver sus zonas">Bodegas con ficha por comunidad · toca una para ver sus zonas</p>
       <figcaption class="mono">Geometría: IGN, vía es-atlas</figcaption>
     </figure>
+  </section>
+
+  <section class="bloque" id="cifras">
+    <div class="cabecera-bloque">
+      <h2>España en cifras</h2>
+      <p class="mono">Lo que hay cargado hoy en esta web</p>
+    </div>
+    <div class="graficos">
+      <GraficoDonut titulo="Bodegas con ficha" partes={cobertura} centro={`${Math.round((bodegas.length / inscritasTotal) * 100)} %`} sub="de las inscritas" nota="Sobre las bodegas inscritas en DOP que publica el MAPA" />
+      <GraficoDonut titulo="Zonas por figura de calidad" partes={porFigura} centro={zonasPrincipales.length} sub="zonas" />
+      <GraficoDonut titulo="Bodegas con ficha por comunidad" partes={porComunidad} centro={numero(bodegas.length)} sub="bodegas" />
+    </div>
+    <div class="graficos">
+      <GraficoBarras titulo="Las 10 zonas con más bodegas con ficha" filas={zonasTop} />
+      <GraficoBarras titulo="Las 10 uvas autorizadas en más zonas" filas={uvasTop} />
+    </div>
+    <div class="graficos">
+      <GraficoDonut titulo="Vinos cargados por tipo" partes={porTipo} centro={numero(vinos.length)} sub="vinos" nota="Refleja los vinos cargados, no la producción de España" />
+      <GraficoDonut titulo="Variedades por color" partes={uvasColor} centro={variedades.length} sub="uvas" />
+    </div>
   </section>
 
   <section class="bloque" id="zonas">

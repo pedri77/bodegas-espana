@@ -5,6 +5,7 @@ import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import MapaPuntos from '../../components/MapaPuntos.astro';
 import GraficoBarras from '../../components/GraficoBarras.astro';
+import GraficoDonut from '../../components/GraficoDonut.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
 import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, crianzaDe, lugarDe, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
 export function getStaticPaths() {
@@ -86,13 +87,15 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
     </div>
   </section>
 
-  {(bodegas.length >= 5 || vinos.length >= 3) && (
+  {(bodegas.length >= 5 || vinos.length >= 3 || usos.length >= 4) && (
     <section class="bloque">
       <h2>De un vistazo</h2>
       <div class="graficos">
         <MapaPuntos bodegas={bodegas} rotulo={z.nombre.split(' / ')[0]} />
         {municipios.length >= 3 && <GraficoBarras titulo="Bodegas con ficha por municipio" filas={municipios} nota={porMunicipio.length > 6 ? `Los 6 primeros de ${porMunicipio.length} municipios` : null} />}
-        {vinos.length >= 3 && <GraficoBarras titulo="Vinos cargados por tipo" filas={porTipo} />}
+        {vinos.length >= 3 && <GraficoDonut titulo="Vinos cargados por tipo" partes={porTipo} centro={vinos.length} sub="vinos" />}
+        {inscritas > 0 && <GraficoDonut titulo="Bodegas con ficha" partes={[{ rotulo: 'Con ficha', valor: Math.min(bodegas.length, inscritas), color: '#ebd27a' }, { rotulo: 'Por cargar', valor: Math.max(0, inscritas - bodegas.length), color: '#5a3d4c' }]} centro={`${pct} %`} sub="de las inscritas" />}
+        {usos.length >= 4 && <GraficoDonut titulo="Uvas autorizadas por color" partes={[{ rotulo: 'Tintas', valor: tintas.length, color: 'var(--tinto)' }, { rotulo: 'Blancas', valor: blancas.length, color: 'var(--blanco)' }]} centro={usos.length} sub="uvas" />}
       </div>
     </section>
   )}
