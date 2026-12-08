@@ -4792,5 +4792,81 @@
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
       }
     ]
+  },
+  {
+    "id": "alcubillas-bodega-alcubillas",
+    "nombre": "Bodega Alcubillas",
+    "zonas": [
+      "valdepenas"
+    ],
+    "municipio": "Alcubillas",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodega-alcubillas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-bodega-los-llanos",
+    "nombre": "Bodega los Llanos",
+    "zonas": [
+      "valdepenas"
+    ],
+    "municipio": "Valdepeñas",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodega-los-llanos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-bodegas-juan-antonio-megia-e-hijos",
+    "nombre": "Bodegas Juan Antonio Megia e Hijos",
+    "zonas": [
+      "valdepenas"
+    ],
+    "municipio": "Valdepeñas",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas-juan-antonio-megia-e-hijos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-felix-solis-avantis",
+    "nombre": "Felix Solis Avantis",
+    "zonas": [
+      "valdepenas"
+    ],
+    "municipio": "Valdepeñas",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/felix-solis-avantis/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      }
+    ]
   }
 ]

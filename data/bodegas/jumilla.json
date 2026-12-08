@@ -1,0 +1,662 @@
+[
+  {
+    "id": "ontur-bodega-antonio-garcia-molina",
+    "nombre": "Bodega Antonio García Molina",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Ontur",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://maticesgourmet.es/es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodega-antonio-garcia-molina/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodega-el-lagar-de-las-puntillas",
+    "nombre": "Bodega El Lagar de las Puntillas",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://ellagardelaspuntillas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodega-el-lagar-de-las-puntillas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-alceno",
+    "nombre": "Bodegas Alceño",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://alceno.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-alceno/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-arloren",
+    "nombre": "Bodegas Arloren",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://arloren.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-arloren/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "bodega-asensio-carcelen-elaboracion-crianza-y-embotellado-de-vinos-ecologicos-con-dop-jumilla-bodegas-asensio-carcelen",
+    "nombre": "Bodegas Asensio Carcelén",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Bodega Asensio Carcelén: elaboración, crianza y embotellado de vinos ecológicos con DOP Jumilla.",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.amazon.es/s",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-asensio-carcelen/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "situada-en-tierras-de-inmemorial-tradicion-vitivinicola-bodegas-bleda-es-una-empresa-familiar-cuyos-origenes-se-remontan-a-1902-cuando-la-familia-bleda-levanta-en-la-localidad-de-jumilla-un-prospero-negocio-de-vinos-y-aceites-de-oliva-aunque-no-es-hasta-1915-cuando-se-sientan-las-bases-de-la-actual-empresa-bodegas-bleda",
+    "nombre": "Bodegas Bleda",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Situada en tierras de inmemorial tradición vitivinícola, Bodegas Bleda es una empresa familiar cuyos orígenes se remontan a 1902, cuando la familia Bleda levanta en la localidad de Jumilla un próspero negocio de vinos y aceites de oliva, aunque no es hasta 1915 cuando se sientan las bases de la actual empresa.",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.bodegasbleda.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-bleda/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-bsi",
+    "nombre": "Bodegas BSI",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.bsi.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-bsi/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-carchelo",
+    "nombre": "Bodegas Carchelo",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://carchelo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-carchelo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-casa-castillo",
+    "nombre": "Bodegas Casa Castillo",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://casacastillo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-casa-castillo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fuentealamo-bodega-cerron",
+    "nombre": "Bodega Cerrón",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Fuenteálamo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://vinacerron.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-cerron/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-delampa",
+    "nombre": "Bodegas Delampa",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://delampa.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-delampa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "albatana-dobledeperez-microbodega",
+    "nombre": "DOBLEDEPEREZ Microbodega",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Albatana",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.dobledeperez.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-dp-dobledeperez/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-el-nido",
+    "nombre": "Bodegas El Nido",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://gilfamily.es/bodegas_el_nido",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-el-nido/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-juan-gil",
+    "nombre": "Bodegas Juan Gil",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://gilfamily.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-juan-gil/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-lo-nuevo",
+    "nombre": "Bodegas Lo Nuevo",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://piodelramo.com/vinos/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-lo-nuevo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-luzon",
+    "nombre": "Bodegas Luzón",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.bodegasluzon.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-luzon/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-olivares",
+    "nombre": "Bodegas Olivares",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegasolivares.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-olivares/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ontur-bodegas-pio-del-ramo",
+    "nombre": "Bodegas Pío del Ramo",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Ontur",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://piodelramo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-pio-del-ramo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-salzillo",
+    "nombre": "Bodegas Salzillo",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegassalzillo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-salzillo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fuente-alamo-bodegas-san-dionisio",
+    "nombre": "Bodegas San Dionisio",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Fuente-Álamo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegassandionisio.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-san-dionisio/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "montealegre-del-castillo-bodegas-santiago-apostol",
+    "nombre": "Bodegas Santiago Apóstol",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Montealegre del Castillo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegassantiagoapostol.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-santiago-apostol/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vinos-ecologicos-y-veganos-fruto-del-trabajo-en-equipo-un-entorno-unico-y-la-apuesta-por-las-variedades-autoctonas-bodega-sierra-norte",
+    "nombre": "Bodega Sierra Norte",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Vinos, ecológicos y veganos, fruto del trabajo en equipo, un entorno único y la apuesta por las variedades autóctonas.",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.bodegasierranorte.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-sierra-norte/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-silvano-garcia",
+    "nombre": "Bodegas Silvano García",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://silvanogarcia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-silvano-garcia/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "montealegre-del-castillo-bodegas-venta-de-las-cuevas",
+    "nombre": "Bodegas Venta de las Cuevas",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Montealegre del Castillo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegaventalascuevas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-venta-de-las-cuevas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-vina-elena",
+    "nombre": "Bodegas Viña Elena",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://vinaelena.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-vina-elena/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-bodegas-xenysel",
+    "nombre": "Bodegas Xenysel",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.xenysel.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/bodegas-xenysel/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tobarra-coop-ntra-sra-encarnacion",
+    "nombre": "Coop. Ntra. Sra. Encarnación",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Tobarra",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegaencarnacion.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/coop-ntra-sra-encarnacion/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "es-el-sueno-hecho-realidad-de-una-pareja-creativa-y-visionaria-que-con-pasion-y-dedicacion-construyo-un-proyecto-unico-desde-cero-su-objetivo-unir-calidad-personalidad-y-un-precio-justo-ego-bodegas",
+    "nombre": "Ego Bodegas",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Es el sueño hecho realidad de una pareja creativa y visionaria que, con pasión y dedicación, construyó un proyecto único desde cero. Su objetivo: unir calidad, personalidad y un precio justo.",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://egobodegas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/ego-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-esencia-wines-cellars",
+    "nombre": "Esencia Wines Cellars",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://esenciawines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/esencia-wines-cellars/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vinos-y-de-gran-prestigio-primera-bodega-de-europa-y-cuarta-del-mundo-desde-1890-el-esfuerzo-de-una-familia-j-garcia-carrion",
+    "nombre": "J. García Carrión",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Vinos y de gran prestigio. Primera bodega de Europa y cuarta del mundo. Desde 1890, el esfuerzo de una familia.",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://garciacarrion.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/j-garcia-carrion/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "montealegre-del-castillo-montealto-del-castillo",
+    "nombre": "Montealto del Castillo",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Montealegre del Castillo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://torrecastillo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/montealto-del-castillo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "jumilla-parajes-del-valle-bodegas-y-vinedos",
+    "nombre": "Parajes del Valle Bodegas y Viñedos",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://parajesdelvalle.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/parajes-del-valle-bodegas-y-vinedos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "hellin-ramon-izquierdo-vinedos-y-bodegas",
+    "nombre": "Ramón Izquierdo Viñedos y Bodegas",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Hellín",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.ramonizquierdovinos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/bodegas_cpt/ramon-izquierdo-vinedos-y-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  }
+]

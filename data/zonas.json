@@ -7860,6 +7860,11 @@
         "url": "https://jumilla.wine/variedades-uvas/",
         "fecha": "2026-12-08",
         "que": "variedad principal: monastrell, cerca del 70 % de las hectáreas (Consejo Regulador)"
+      },
+      {
+        "url": "https://jumilla.wine/nuestras-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0109",
@@ -7870,6 +7875,10 @@
       "bodegas_no_embotelladoras": 3,
       "bodegas_embotelladoras": 38,
       "bodegas_inscritas": 41
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOP Jumilla",
+      "web": "https://jumilla.wine/"
     }
   },
   {
@@ -10674,6 +10683,11 @@
         "url": "https://navarrawine.com/variedades-de-uva/",
         "fecha": "2026-12-08",
         "que": "variedades principales: garnacha, mayoritaria y emblemática, y tempranillo; juntas pasan del 50 % del viñedo (Consejo Regulador)"
+      },
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0127",
@@ -10684,6 +10698,10 @@
       "bodegas_no_embotelladoras": 5,
       "bodegas_embotelladoras": 78,
       "bodegas_inscritas": 83
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Navarra",
+      "web": "https://navarrawine.com/"
     }
   },
   {
@@ -14504,6 +14522,11 @@
         "url": "https://www.vinetur.com/es/pdf/107984/somontano-cierra-la-vendimia-con-mas-de-17-millones-de-kilos-de-uva.pdf",
         "fecha": "2026-12-08",
         "que": "variedades con más uva en la vendimia de 2026: chardonnay y cabernet sauvignon (prensa, con datos de la denominación; fuente secundaria)"
+      },
+      {
+        "url": "https://dosomontano.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0534",
@@ -14514,6 +14537,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 27,
       "bodegas_inscritas": 27
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Somontano",
+      "web": "https://dosomontano.com/"
     }
   },
   {
@@ -16273,6 +16300,11 @@
         "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_2005_876_546_547.pdf",
         "fecha": "2026-12-08",
         "que": "la mayor parte del viñedo es airén y cencibel (revista Agricultura, 2005; dato antiguo)"
+      },
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0051",
@@ -16283,6 +16315,10 @@
       "bodegas_no_embotelladoras": 1,
       "bodegas_embotelladoras": 11,
       "bodegas_inscritas": 12
+    },
+    "consejo_regulador": {
+      "nombre": "Asociación Interprofesional de la DO Valdepeñas",
+      "web": "https://dovaldepenas.es/"
     }
   },
   {

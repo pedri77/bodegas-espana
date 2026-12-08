@@ -14610,536 +14610,6 @@
     ]
   },
   {
-    "id": "covarrubias-bodega-covarrubias-ameotur",
-    "nombre": "Bodega Covarrubias - Ameotur",
-    "razon_social": "Bodega Covarrubias - Ameotur, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Covarrubias",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "castrillo-de-solarana-monte-aman",
-    "nombre": "Monte Amán",
-    "razon_social": "Monte Amán S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Castrillo de Solarana",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villalmanzo-bodegas-sierra",
-    "nombre": "Bodegas Sierra",
-    "razon_social": "Bodegas Sierra S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villalmanzo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villalmanzo-palacio-de-lerma",
-    "nombre": "Palacio de Lerma",
-    "razon_social": "Palacio de Lerma S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villalmanzo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villalmanzo-bodegas-lerma",
-    "nombre": "Bodegas Lerma",
-    "razon_social": "Bodegas Lerma S.A.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villalmanzo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villalmanzo-copaboca-arlanza",
-    "nombre": "Copaboca Arlanza",
-    "razon_social": "Copaboca Arlanza, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villalmanzo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villalmanzo-bodegas-arlese",
-    "nombre": "Bodegas Arlese",
-    "razon_social": "Bodegas Arlese, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villalmanzo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "mahamud-buezo-vendimias-seleccionadas-y-vinos-de-guarda",
-    "nombre": "Buezo Vendimias Seleccionadas y Vinos de Guarda",
-    "razon_social": "Buezo Vendimias Seleccionadas y Vinos de Guarda, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Mahamud",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "torquemada-senorio-de-valdesneros",
-    "nombre": "Señorío de Valdesneros",
-    "razon_social": "Señorío de Valdesneros, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Torquemada",
-    "provincia": "Palencia",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villahoz-araus-ballesteros",
-    "nombre": "Araus Ballesteros",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villahoz",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "torquemada-bodega-esteban-araujo",
-    "nombre": "Bodega Esteban - Araujo",
-    "razon_social": "Bodega Esteban - Araujo S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Torquemada",
-    "provincia": "Palencia",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "lerma-sabinares-y-vinas",
-    "nombre": "Sabinares y Viñas",
-    "razon_social": "Sabinares y Viñas, C.B.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Lerma",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "ruyales-del-agua-atancaba-de-inversiones",
-    "nombre": "Atancaba de Inversiones",
-    "razon_social": "Atancaba de Inversiones, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Ruyales del Agua",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "palenzuela-pagos-de-negredo",
-    "nombre": "Pagos de Negredo",
-    "razon_social": "Pagos de Negredo, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Palenzuela",
-    "provincia": "Palencia",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "avellanosa-de-muno-bodegas-carrillo-de-albornoz",
-    "nombre": "Bodegas Carrillo de Albornoz",
-    "razon_social": "Bodegas Carrillo de Albornoz, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Avellanosa de Muñó",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "quintanilla-tordueles-bodegas-gotas-del-rocio",
-    "nombre": "Bodegas Gotas del Rocío",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Quintanilla - Tordueles",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "santo-domingo-de-silos-alma-silense",
-    "nombre": "Alma Silense",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Santo Domingo de Silos",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "quintanilla-tordueles-agrobauto-sdad-cooperativa",
-    "nombre": "Agrobauto Sdad. Cooperativa",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Quintanilla Tordueles",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "cilleruelo-de-abajo-vina-y-tia",
-    "nombre": "Viña y Tía",
-    "razon_social": "Viña y Tía S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Cilleruelo de Abajo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "castrillo-solarana-alonso-angulo",
-    "nombre": "Alonso Angulo",
-    "razon_social": "Alonso Angulo, S.C.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Castrillo Solarana",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "covarrubias-vinos-sinceros",
-    "nombre": "Vinos Sinceros",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Covarrubias",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "santo-domingo-de-silos-bodegas-septien",
-    "nombre": "Bodegas Septien",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Santo Domingo de Silos",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "covarrubias-ortegaz",
-    "nombre": "Ortegaz",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Covarrubias",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villalmanzo-melequin",
-    "nombre": "Melequín",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Villalmanzo",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "santa-ines-bodegas-decorus",
-    "nombre": "Bodegas Decorus",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Santa Inés",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "lerma-vinedos-de-altura",
-    "nombre": "Viñedos de Altura",
-    "razon_social": "Viñedos de Altura, S.L.",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Lerma",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "burgos-ronda-de-la-carcel-4-lerma-09340",
-    "nombre": "Ronda de la Cárcel 4, Lerma - 09340",
-    "zonas": [
-      "arlanza"
-    ],
-    "municipio": "Burgos",
-    "provincia": "Burgos",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://arlanza.org/bodegas-y-productores/",
-        "fecha": "2026-12-08",
-        "que": "listado de bodegas del Consejo Regulador"
-      }
-    ]
-  },
-  {
     "id": "fuentesnuevas-bodega-don-pedrones",
     "nombre": "Bodega Don Pedrones",
     "razon_social": "Bodega Don Pedrones, S.L.",
@@ -19726,6 +19196,517 @@
         "url": "https://do-cigales.es/bodegas/vina-buena/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "covarrubias-bodega-covarrubias",
+    "nombre": "Bodega Covarrubias",
+    "razon_social": "Ameotur, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Covarrubias",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castrillo-de-solarana-monte-aman",
+    "nombre": "Monte Amán",
+    "razon_social": "Monte Amán S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Castrillo de Solarana",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-bodegas-sierra",
+    "nombre": "Bodegas Sierra",
+    "razon_social": "Bodegas Sierra S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-palacio-de-lerma",
+    "nombre": "Palacio de Lerma",
+    "razon_social": "Palacio de Lerma S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-bodegas-lerma",
+    "nombre": "Bodegas Lerma",
+    "razon_social": "Bodegas Lerma S.A.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-copaboca-arlanza",
+    "nombre": "Copaboca Arlanza",
+    "razon_social": "Copaboca Arlanza, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-bodegas-arlese",
+    "nombre": "Bodegas Arlese",
+    "razon_social": "Bodegas Arlese, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mahamud-buezo-vendimias-seleccionadas-y-vinos-de-guarda",
+    "nombre": "Buezo Vendimias Seleccionadas y Vinos de Guarda",
+    "razon_social": "Buezo Vendimias Seleccionadas y Vinos de Guarda, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Mahamud",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torquemada-senorio-de-valdesneros",
+    "nombre": "Señorío de Valdesneros",
+    "razon_social": "Señorío de Valdesneros, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Torquemada",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torquemada-bodega-esteban-araujo",
+    "nombre": "Bodega Esteban - Araujo",
+    "razon_social": "Bodega Esteban - Araujo S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Torquemada",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "lerma-sabinares-y-vinas",
+    "nombre": "Sabinares y Viñas",
+    "razon_social": "Sabinares y Viñas, C.B.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Lerma",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ruyales-del-agua-atancaba-de-inversiones",
+    "nombre": "Atancaba de Inversiones",
+    "razon_social": "Atancaba de Inversiones, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Ruyales del Agua",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "palenzuela-pagos-de-negredo",
+    "nombre": "Pagos de Negredo",
+    "razon_social": "Pagos de Negredo, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Palenzuela",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "avellanosa-de-muno-bodegas-carrillo-de-albornoz",
+    "nombre": "Bodegas Carrillo de Albornoz",
+    "razon_social": "Bodegas Carrillo de Albornoz, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Avellanosa de Muñó",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "quintanilla-tordueles-bodegas-gotas-del-rocio",
+    "nombre": "Bodegas Gotas del Rocío",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Quintanilla - Tordueles",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santo-domingo-de-silos-alma-silense",
+    "nombre": "Alma Silense",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Santo Domingo de Silos",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "quintanilla-tordueles-agrobauto-sdad-cooperativa",
+    "nombre": "Agrobauto Sdad. Cooperativa",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Quintanilla Tordueles",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cilleruelo-de-abajo-vina-y-tia",
+    "nombre": "Viña y Tía",
+    "razon_social": "Viña y Tía S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Cilleruelo de Abajo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castrillo-solarana-alonso-angulo",
+    "nombre": "Alonso Angulo",
+    "razon_social": "Alonso Angulo, S.C.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Castrillo Solarana",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "covarrubias-vinos-sinceros",
+    "nombre": "Vinos Sinceros",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Covarrubias",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santo-domingo-de-silos-bodegas-septien",
+    "nombre": "Bodegas Septien",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Santo Domingo de Silos",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "covarrubias-ortegaz",
+    "nombre": "Ortegaz",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Covarrubias",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalmanzo-melequin",
+    "nombre": "Melequín",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Villalmanzo",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santa-ines-bodegas-decorus",
+    "nombre": "Bodegas Decorus",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Santa Inés",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "lerma-vinedos-de-altura",
+    "nombre": "Viñedos de Altura",
+    "razon_social": "Viñedos de Altura, S.L.",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Lerma",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "burgos-ronda-de-la-carcel-4-lerma-09340",
+    "nombre": "Ronda de la Cárcel 4, Lerma - 09340",
+    "zonas": [
+      "arlanza"
+    ],
+    "municipio": "Burgos",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://arlanza.org/bodegas-y-productores/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
       }
     ]
   }
