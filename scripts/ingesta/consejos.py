@@ -396,6 +396,13 @@ def ribeira_sacra(carpeta):
     """carpeta/listas/<subzona>.html (páginas de subzona) y carpeta/f/<subzona>-<n>.html (fichas)."""
     carpeta = Path(carpeta)
     bodegas, sin, cuenta = [], [], {}
+    # listado descargable del Consello (bodegas_csv.php): coordenadas, web y marcas
+    oficial, URL_CSV = {}, "https://ribeirasacra.org/bodegas_csv.php?idioma=es"
+    if (carpeta / "oficial.csv").exists():
+        import csv, io
+        for r in csv.reader(io.StringIO((carpeta / "oficial.csv").read_text(encoding="utf-8", errors="ignore")), delimiter=";"):
+            if len(r) >= 13 and r[1].startswith("Subzona"):
+                oficial[re.sub(r"\s+", " ", r[0]).strip()] = r
     for clave, sub in SUB_SACRA.items():
         lista = (carpeta / "listas" / f"{clave}.html").read_text(encoding="utf-8", errors="ignore")
         L = texto_plano(lista)
@@ -448,14 +455,30 @@ def ribeira_sacra(carpeta):
                 b["web"] = sitio
             if "Admite visitas" in F:
                 b["visitas"] = True
-            if marcas_de.get(titulo):
-                b["marcas"] = marcas_de[titulo]
+            marcas = list(marcas_de.get(titulo) or [])
+            o = oficial.get(re.sub(r"\s+", " ", titulo).strip())
+            if o:
+                for m in re.split(r"\s*,+\s*", o[11]):
+                    if m.strip() and slug(m) not in [slug(x) for x in marcas]:
+                        marcas.append(m.strip())
+                if "web" not in b and web(o[8]):
+                    b["web"] = web(o[8])
+                try:
+                    lat, lon = float(o[3]), float(o[4])
+                    if ES_SOCIEDAD(razon, nombre) and 41.8 < lat < 43.2 and -8.3 < lon < -6.7:
+                        b["coordenadas"] = [round(lon, 5), round(lat, 5)]
+                except ValueError:
+                    pass
+            if marcas:
+                b["marcas"] = marcas
             b.update(detalle="basico", verificado=True, fuentes=[{"url": "https://ribeirasacra.org/" + url, "fecha": FECHA, "que": f"ficha de bodega del Consello Regulador; subzona {sub}"}])
+            if o:
+                b["fuentes"].append({"url": URL_CSV, "fecha": FECHA, "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"})
             bodegas.append(b)
             cuenta[sub] = cuenta.get(sub, 0) + 1
     guardar("galicia.json", bodegas, "ribeira-sacra")
     print(f"  no cargadas: {len(sin)}; por subzona: {cuenta}")
-    print(f"  con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, con marcas: {sum(1 for b in bodegas if 'marcas' in b)}, visitables: {sum(1 for b in bodegas if b.get('visitas'))}")
+    print(f"  con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, con marcas: {sum(1 for b in bodegas if 'marcas' in b)}, con coordenadas: {sum(1 for b in bodegas if 'coordenadas' in b)}, visitables: {sum(1 for b in bodegas if b.get('visitas'))}")
     for b in bodegas:
         if "razon_social" not in b:
             print("   sin forma jurídica:", b["nombre"])
@@ -467,7 +490,7 @@ MUNICIPIOS_TORO = ("Argujillo", "La Bóveda de Toro", "Morales de Toro", "El Peg
 
 
 def toro(ruta):
-    """CSV transcrito del listado del Consejo Regulador (su web no admite acceso automático)."""
+    """CSV obtenido con otro asistente de IA, que cita la página del Consejo Regulador. La página es de acceso restringido: sin comprobar."""
     import csv
     bodegas = []
     for r in csv.DictReader(open(ruta, encoding="utf-8")):
@@ -479,7 +502,7 @@ def toro(ruta):
             b["razon_social"] = r["razon_social"].strip()
         b.update(zonas=["toro"], municipio=municipio, provincia="Valladolid" if municipio in VALLADOLID_TORO else "Zamora", ccaa="Castilla y León",
                  detalle="basico", verificado=False,
-                 fuentes=[{"url": r["url_fuente"], "fecha": r["fecha_consulta"], "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"}])
+                 fuentes=[{"url": r["url_fuente"], "fecha": r["fecha_consulta"], "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"}])
         bodegas.append(b)
     guardar("castilla-y-leon.json", bodegas, "toro")
 

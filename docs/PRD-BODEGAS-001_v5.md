@@ -20,7 +20,7 @@
 | Meses de barrica por vino | Campo `barrica_meses`; la mención de crianza solo se rellena si la declara la bodega |
 | Rueda (74), Monterrei (23) y Ribera del Guadiana (21, con 124 vinos) desde las webs de sus Consejos | 167 bodegas con ficha, un 3,8 % de las 4.362 |
 | Rías Baixas (133), Ribeiro (88) y Valdeorras (35), con las cinco subzonas de Rías Baixas | 423 bodegas con ficha, un 9,7 % de las 4.362 |
-| Ribeira Sacra (59, con sus cinco subzonas) y Toro (63, transcrito a mano y sin verificar) | 545 bodegas con ficha, un 12,5 % de las 4.362 |
+| Ribeira Sacra (59, con sus cinco subzonas) y Toro (63, de un asistente de IA y sin verificar) | 545 bodegas con ficha, un 12,5 % de las 4.362 |
 | El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
 | Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
