@@ -2,8 +2,8 @@
 
 Web pública y estática con las zonas vinícolas de España, sus bodegas y sus vinos. Datos abiertos, con fuente en cada registro.
 
-- Documento de producto: [`docs/PRD-BODEGAS-001_v3.md`](docs/PRD-BODEGAS-001_v3.md)
-- Esquema de datos: [`schema/bodegas.schema.v3.json`](schema/bodegas.schema.v3.json)
+- Documento de producto: [`docs/PRD-BODEGAS-001_v4.md`](docs/PRD-BODEGAS-001_v4.md)
+- Esquema de datos: [`schema/bodegas.schema.v4.json`](schema/bodegas.schema.v4.json)
 
 ## Puesta en marcha
 
@@ -30,11 +30,12 @@ Si el repositorio se llama de otra forma o usas dominio propio, cambia `site` y 
 ```
 data/
   meta.json                  licencia y atribución
+  tiendas.json               tiendas y configuración de afiliación
   zonas.json                 zonas y subzonas
   variedades.json            uvas y sinónimos
   bodegas/<ccaa>.json        bodegas por comunidad
   vinos/<zona>.json          vinos por zona (sin-zona.json para los que no tienen)
-schema/bodegas.schema.v3.json
+schema/bodegas.schema.v4.json
 scripts/validar-datos.mjs
 src/lib/datos.js             carga e índices
 src/pages/                   index, zonas, variedades, bodegas, calidad, datos
@@ -46,7 +47,9 @@ src/pages/                   index, zonas, variedades, bodegas, calidad, datos
 1. Edita o crea el JSON correspondiente en `data/`.
 2. Todo registro lleva `fuentes` (URL y fecha). Sin fuente, `verificado: false`.
 3. Una puntuación de Parker o Peñín necesita añada y URL pública.
-4. `npm run validar` antes de abrir el pull request.
+4. Un enlace de compra se guarda limpio, sin código de afiliado, y su tienda debe existir en `data/tiendas.json`.
+5. Una experiencia de bodega necesita al menos una fuente.
+6. `npm run validar` antes de abrir el pull request.
 
 ## Actualizar zonas y variedades desde el MAPA
 
@@ -71,6 +74,16 @@ python3 scripts/ingesta/mapa_cifras.py dops.txt --campana 2023/2024
 
 El script fusiona sin pisar lo curado a mano: respeta las uvas marcadas como `principal`, las subzonas y las fuentes existentes. Revisa el diff y los avisos antes de hacer commit.
 
+## Afiliación
+
+Ninguna tienda tiene afiliación activa. Para activarla, en `data/tiendas.json`:
+
+```json
+"afiliacion": { "activa": true, "red": "<red>", "parametro": "<parametro>", "valor": "<tu-codigo>" }
+```
+
+Todos los enlaces de esa tienda pasan a llevar el parámetro, la etiqueta "afiliado" y `rel="sponsored nofollow"`.
+
 ## Estado
 
 Pasos 1 a 4 del plan hechos: repositorio, registro oficial, DO Uclés y diseño de las fichas de zona y bodega.
@@ -78,7 +91,7 @@ Pasos 1 a 4 del plan hechos: repositorio, registro oficial, DO Uclés y diseño 
 - Zonas: las 149 del registro del MAPA (106 DOP y 43 IGP, actualizado a 2 de julio de 2026), más 10 subzonas curadas a mano.
 - Variedades: 192, con sinónimos por comunidad y su relación con cada zona (documento del MAPA de 9 de julio de 2026).
 - Cifras oficiales en 100 de las 106 DOP (campaña 2023/2024): suman 4.362 bodegas inscritas, que es el objetivo de cobertura. Las 6 DOP restantes no traen datos en el informe.
-- Bodegas: las cuatro de la DO Uclés confirmadas por varias fuentes (Fontana, Soledad, Finca La Estacada y La Estación), con listas parciales de vinos.
+- Bodegas: las cuatro de la DO Uclés (Fontana, Soledad, Finca La Estacada y La Estación), con 16 vinos en listas parciales, enlaces de compra y experiencias con fuente.
 
 Límites conocidos de los datos:
 
@@ -88,7 +101,7 @@ Límites conocidos de los datos:
 
 - Portada: mapa de comunidades autónomas que filtra las zonas, filtro por figura de calidad y buscador de zonas, uvas (con sinónimos), bodegas y vinos.
 
-Decisiones de la portada, recogidas en el PRD v3:
+Decisiones de la portada, recogidas en el PRD:
 
 - El mapa es un SVG generado en el build con las comunidades autónomas, no MapLibre con el polígono de cada zona. La cartografía de zonas del MAPA solo se descarga a mano (tiene captcha): https://www.mapa.gob.es/es/cartografia-y-sig/ide/descargas/alimentacion/vinos. Con ese fichero en `data/geo/` se puede pasar al mapa por zonas.
 - El buscador es propio (`/buscar.json` más un script en la portada), no Pagefind. Con unas 350 entradas basta; conviene revisarlo cuando haya miles de bodegas.

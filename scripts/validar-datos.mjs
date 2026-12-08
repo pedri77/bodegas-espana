@@ -1,4 +1,4 @@
-// Valida todos los ficheros de data/ contra schema/bodegas.schema.v3.json
+// Valida todos los ficheros de data/ contra schema/bodegas.schema.v4.json
 // y comprueba la integridad de referencias entre entidades.
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -16,6 +16,7 @@ const leerCarpeta = (carpeta) =>
 
 const datos = {
   meta: leer('data/meta.json'),
+  tiendas: leer('data/tiendas.json'),
   zonas: leer('data/zonas.json'),
   variedades: leer('data/variedades.json'),
   bodegas: leerCarpeta('data/bodegas'),
@@ -26,7 +27,7 @@ const errores = [];
 
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 addFormats(ajv);
-const validar = ajv.compile(leer('schema/bodegas.schema.v3.json'));
+const validar = ajv.compile(leer('schema/bodegas.schema.v4.json'));
 if (!validar(datos)) {
   for (const e of validar.errors) errores.push(`esquema ${e.instancePath || '/'}: ${e.message}`);
 }
@@ -39,6 +40,7 @@ const duplicados = (lista, nombre) => {
     vistos.add(x.id);
   }
 };
+duplicados(datos.tiendas, 'tiendas');
 duplicados(datos.zonas, 'zonas');
 duplicados(datos.variedades, 'variedades');
 duplicados(datos.bodegas, 'bodegas');
@@ -47,6 +49,7 @@ duplicados(datos.vinos, 'vinos');
 const zonas = ids(datos.zonas);
 const variedades = ids(datos.variedades);
 const bodegas = ids(datos.bodegas);
+const tiendas = ids(datos.tiendas);
 
 for (const z of datos.zonas) {
   if (z.zona_padre && !zonas.has(z.zona_padre)) errores.push(`zona ${z.id}: zona_padre "${z.zona_padre}" no existe`);
@@ -65,12 +68,15 @@ for (const v of datos.vinos) {
   if (v.zona && !zonas.has(v.zona)) errores.push(`vino ${v.id}: zona "${v.zona}" no existe`);
   if (v.figura === 'sin-ig' && v.zona) errores.push(`vino ${v.id}: figura sin-ig con zona asignada`);
   if (v.figura !== 'sin-ig' && !v.zona) errores.push(`vino ${v.id}: figura ${v.figura} sin zona`);
+  for (const c of v.compra ?? []) {
+    if (!tiendas.has(c.tienda)) errores.push(`vino ${v.id}: tienda "${c.tienda}" no existe`);
+  }
   for (const x of v.variedades ?? []) {
     if (!variedades.has(x.variedad)) errores.push(`vino ${v.id}: variedad "${x.variedad}" no existe`);
   }
 }
 
-const resumen = `${datos.zonas.length} zonas, ${datos.variedades.length} variedades, ${datos.bodegas.length} bodegas, ${datos.vinos.length} vinos`;
+const resumen = `${datos.tiendas.length} tiendas, ${datos.zonas.length} zonas, ${datos.variedades.length} variedades, ${datos.bodegas.length} bodegas, ${datos.vinos.length} vinos`;
 if (errores.length) {
   console.error(`Datos NO válidos (${resumen}):`);
   for (const e of errores) console.error(' - ' + e);

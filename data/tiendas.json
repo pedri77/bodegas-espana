@@ -1,0 +1,38 @@
+[
+  {
+    "id": "el-corte-ingles",
+    "nombre": "El Corte Inglés",
+    "web": "https://www.elcorteingles.es/",
+    "tipo": "gran-superficie",
+    "afiliacion": {
+      "activa": false
+    }
+  },
+  {
+    "id": "en-copa-de-balon",
+    "nombre": "En Copa de Balón",
+    "web": "https://www.encopadebalon.com/",
+    "tipo": "tienda",
+    "afiliacion": {
+      "activa": false
+    }
+  },
+  {
+    "id": "vinos-cutanda",
+    "nombre": "Vinos Cutanda",
+    "web": "https://www.vinoscutanda.com/",
+    "tipo": "tienda",
+    "afiliacion": {
+      "activa": false
+    }
+  },
+  {
+    "id": "bodega-soledad",
+    "nombre": "Tienda de Bodega Soledad",
+    "web": "https://www.bodegasoledad.com/",
+    "tipo": "bodega",
+    "afiliacion": {
+      "activa": false
+    }
+  }
+]

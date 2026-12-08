@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
-import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
+import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, enlaceCompra, hayAfiliacion, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
 export function getStaticPaths() {
   return bodegas.map((b) => ({ params: { id: b.id }, props: { b } }));
 }
@@ -48,6 +48,23 @@ const esquema = {
   </section>
 
   <section class="bloque">
+    <h2>Experiencias</h2>
+    {(b.experiencias ?? []).length === 0 ? <p class="aviso">No hay experiencias cargadas para esta bodega. Si ofrece visitas, catas o restaurante, puedes avisar con "Corregir esta ficha".</p> : (
+      <ul class="rejilla experiencias">
+        {b.experiencias.map((e) => (
+          <li class="tarjeta">
+            <strong>{EXPERIENCIAS[e.tipo]}</strong>
+            {e.detalle && <span>{e.detalle}</span>}
+            {e.reserva_url && <a href={e.reserva_url} rel="noopener">Ir a la web</a>}
+            <span class="mono">Fuente: {e.fuentes.map((f, i) => <>{i > 0 && ', '}<a href={f.url}>{nombreFuente(f)}</a></>)}</span>
+          </li>
+        ))}
+      </ul>
+    )}
+    {(b.experiencias ?? []).length > 0 && <p class="suave">Confirma horarios, precios y reservas con la bodega: aquí solo se indica que la experiencia existe.</p>}
+  </section>
+
+  <section class="bloque">
     <div class="pila">
       <h2>Vinos</h2>
       {b.detalle !== 'completo' && vinos.length > 0 && <p class="suave">Lista parcial, no el catálogo completo. Las puntuaciones de Parker y Peñín aparecen por añada y con enlace a su fuente.</p>}
@@ -64,6 +81,7 @@ const esquema = {
               </header>
               <h3>{v.nombre}</h3>
               <p class="suave">{CRIANZAS[v.crianza]} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
+              {(v.premios ?? []).map((p) => <p class="premio"><a href={p.url}>{p.medalla ?? 'Premio'}</a> · {p.concurso} {p.anio}{p.anada && ` · añada ${p.anada}`}</p>)}
               <div class="slots">
                 {Object.entries(GUIAS).map(([clave, nombre]) => {
                   const notas = (v.puntuaciones ?? []).filter((p) => p.guia === clave);
@@ -75,9 +93,15 @@ const esquema = {
                   );
                 })}
               </div>
+              {(v.compra ?? []).length > 0 && (
+                <p class="compra"><span class="mono">Dónde comprar</span>
+                  {v.compra.map((c) => { const e = enlaceCompra(c); return <a href={e.href} rel={e.afiliado ? 'sponsored nofollow noopener' : 'noopener'}>{e.tienda}{c.anada && ` (${c.anada})`}{e.afiliado && ' · afiliado'}</a>; })}
+                </p>
+              )}
             </article>
           ))}
         </div>
+        {vinos.some((v) => (v.compra ?? []).length > 0) && <p class="suave">{hayAfiliacion ? 'Los enlaces marcados como "afiliado" dan una comisión a esta web si compras. No influyen en el orden ni en la información de los vinos.' : 'Enlaces a tiendas donde se encontró el vino. Esta web no cobra comisión por ellos. El precio y la disponibilidad los da cada tienda.'}</p>}
       </>
     )}
   </section>

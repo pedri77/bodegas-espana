@@ -120,3 +120,9 @@ th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--bor
 #estado-busqueda:empty { display: none; }
 .recuento.activa { fill: var(--fondo); stroke: none; font-weight: 700; }
 .portada .cifras { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* Experiencias y compra */
+.experiencias .tarjeta a { align-self: flex-start; }
+.experiencias .mono a { color: var(--texto-3); }
+.premio { font-size: 15px; color: var(--texto-2); }
+.compra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; font-size: 15px; padding-top: 10px; border-top: 1px solid var(--borde); }

@@ -37,6 +37,75 @@
         "url": "https://guiapenin.wine/en-finca-la-estacada",
         "fecha": "2026-12-08"
       }
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita a la bodega y a la nave de crianza",
+        "fuentes": [
+          {
+            "url": "https://www.vinetur.com/es/pdf/94466/fin-de-semana-de-relax-y-vino-en-finca-la-estacada.pdf",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata comentada al final de la visita",
+        "fuentes": [
+          {
+            "url": "https://www.vinetur.com/es/pdf/94466/fin-de-semana-de-relax-y-vino-en-finca-la-estacada.pdf",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "restaurante",
+        "fuentes": [
+          {
+            "url": "https://guiapenin.wine/winetourism-bodegas-finca-la-estacada",
+            "fecha": "2026-12-08"
+          },
+          {
+            "url": "https://www.vinetur.com/es/pdf/94466/fin-de-semana-de-relax-y-vino-en-finca-la-estacada.pdf",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "alojamiento",
+        "detalle": "Hotel con spa",
+        "fuentes": [
+          {
+            "url": "https://guiapenin.wine/winetourism-bodegas-finca-la-estacada",
+            "fecha": "2026-12-08"
+          },
+          {
+            "url": "https://www.vinetur.com/es/pdf/94466/fin-de-semana-de-relax-y-vino-en-finca-la-estacada.pdf",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en la bodega y tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://guiapenin.wine/winetourism-bodegas-finca-la-estacada",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Espacio para eventos y actividades de grupo",
+        "fuentes": [
+          {
+            "url": "https://guiapenin.wine/winetourism-bodegas-finca-la-estacada",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
     ]
   },
   {
@@ -51,7 +120,7 @@
     "provincia": "Cuenca",
     "ccaa": "Castilla-La Mancha",
     "web": "https://www.bodegasfontana.com/",
-    "detalle": "basico",
+    "detalle": "medio",
     "verificado": true,
     "fuentes": [
       {
@@ -80,7 +149,7 @@
     "provincia": "Cuenca",
     "ccaa": "Castilla-La Mancha",
     "fundacion": 1958,
-    "detalle": "basico",
+    "detalle": "medio",
     "verificado": true,
     "fuentes": [
       {
@@ -94,6 +163,24 @@
       {
         "url": "https://vinosdeucles.es/nosotros/",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinetur.com/es/pdf/108256/bodega-soledad-cierra-la-vendimia-mas-temprana-de-su-historia-tras-un-verano-de-calor-extremo.pdf",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "web": "https://www.bodegasoledad.com/",
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia, con envío a la Península",
+        "reserva_url": "https://www.bodegasoledad.com/",
+        "fuentes": [
+          {
+            "url": "https://www.vinetur.com/es/pdf/108256/bodega-soledad-cierra-la-vendimia-mas-temprana-de-su-historia-tras-un-verano-de-calor-extremo.pdf",
+            "fecha": "2026-12-08"
+          }
+        ]
       }
     ]
   },

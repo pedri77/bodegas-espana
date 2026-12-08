@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pedri77.github.io/bodegas-espana/schema/bodegas.schema.v3.json",
-  "title": "Bodegas de España · modelo de datos v3",
+  "$id": "https://pedri77.github.io/bodegas-espana/schema/bodegas.schema.v4.json",
+  "title": "Bodegas de España · modelo de datos v4",
   "type": "object",
   "properties": {
     "meta": {
@@ -25,6 +25,12 @@
         }
       },
       "additionalProperties": false
+    },
+    "tiendas": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tienda"
+      }
     },
     "zonas": {
       "type": "array",
@@ -410,6 +416,12 @@
         "fuentes": true,
         "direccion": {
           "type": "string"
+        },
+        "experiencias": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/experiencia"
+          }
         }
       },
       "unevaluatedProperties": false
@@ -510,6 +522,11 @@
               "url": {
                 "type": "string",
                 "format": "uri"
+              },
+              "anada": {
+                "type": "integer",
+                "minimum": 1900,
+                "maximum": 2100
               }
             },
             "additionalProperties": false
@@ -524,6 +541,12 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/puntuacion"
+          }
+        },
+        "compra": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/compra"
           }
         }
       },
@@ -576,6 +599,132 @@
         "url": {
           "type": "string",
           "format": "uri"
+        },
+        "fecha": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "additionalProperties": false
+    },
+    "tienda": {
+      "type": "object",
+      "required": [
+        "id",
+        "nombre",
+        "web",
+        "tipo",
+        "afiliacion"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "nombre": {
+          "type": "string"
+        },
+        "web": {
+          "type": "string",
+          "format": "uri"
+        },
+        "tipo": {
+          "enum": [
+            "bodega",
+            "tienda",
+            "gran-superficie"
+          ]
+        },
+        "afiliacion": {
+          "type": "object",
+          "required": [
+            "activa"
+          ],
+          "properties": {
+            "activa": {
+              "type": "boolean"
+            },
+            "red": {
+              "type": "string"
+            },
+            "parametro": {
+              "type": "string"
+            },
+            "valor": {
+              "type": "string"
+            }
+          },
+          "if": {
+            "properties": {
+              "activa": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "parametro",
+              "valor"
+            ]
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "experiencia": {
+      "type": "object",
+      "required": [
+        "tipo",
+        "fuentes"
+      ],
+      "properties": {
+        "tipo": {
+          "enum": [
+            "visita",
+            "cata",
+            "restaurante",
+            "alojamiento",
+            "tienda",
+            "eventos",
+            "otra"
+          ]
+        },
+        "detalle": {
+          "type": "string"
+        },
+        "reserva_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "fuentes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/fuente"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "compra": {
+      "type": "object",
+      "required": [
+        "tienda",
+        "url",
+        "fecha"
+      ],
+      "properties": {
+        "tienda": {
+          "$ref": "#/$defs/slug"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "anada": {
+          "type": "integer",
+          "minimum": 1900,
+          "maximum": 2100
         },
         "fecha": {
           "type": "string",
