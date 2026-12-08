@@ -1827,8 +1827,22 @@
       "Castilla y León"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "godello",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "mencia",
+        "rol": "principal",
+        "color": "tinta"
+      },
       {
         "variedad": "alarije",
         "rol": "autorizada",
@@ -1846,16 +1860,6 @@
       },
       {
         "variedad": "garnacha-tintorera",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
-        "variedad": "godello",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
-        "variedad": "mencia",
         "rol": "autorizada",
         "color": "tinta"
       },
@@ -1886,6 +1890,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.crdobierzo.es/es/descargar-documento/dossier-prensa-2021/210/",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: mencía y godello (dosier de prensa del Consejo Regulador, 2021)"
       }
     ],
     "expediente_ue": "PDO-ES-A0615",
@@ -3171,8 +3180,28 @@
       "Aragón"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "garnacha-tinta",
+        "rol": "principal",
+        "color": "tinta"
+      },
+      {
+        "variedad": "macabeo",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "mazuela",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Cariñena"
+      },
       {
         "variedad": "cabernet-sauvignon",
         "rol": "autorizada",
@@ -3192,21 +3221,6 @@
         "variedad": "garnacha-blanca",
         "rol": "autorizada",
         "color": "blanca"
-      },
-      {
-        "variedad": "garnacha-tinta",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
-        "variedad": "macabeo",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
-        "variedad": "mazuela",
-        "rol": "autorizada",
-        "color": "tinta"
       },
       {
         "variedad": "merlot",
@@ -3275,6 +3289,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://elvinodelaspiedras.es/?p=5645",
+        "fecha": "2026-12-08",
+        "que": "variedades más características: garnacha tinta, cariñena y macabeo (Consejo Regulador, 2020)"
       }
     ],
     "expediente_ue": "PDO-ES-A0043",
@@ -7582,8 +7601,16 @@
       "Andalucía"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "generoso",
+      "dulce"
+    ],
     "variedades": [
+      {
+        "variedad": "palomino-fino",
+        "rol": "principal",
+        "color": "blanca"
+      },
       {
         "variedad": "beba",
         "rol": "autorizada",
@@ -7596,11 +7623,6 @@
       },
       {
         "variedad": "palomino",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
-        "variedad": "palomino-fino",
         "rol": "autorizada",
         "color": "blanca"
       },
@@ -7636,6 +7658,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://sherry.wine/sherry-wine/production/viticulture",
+        "fecha": "2026-12-08",
+        "que": "variedad principal: palomino; el listado del MAPA distingue palomino y palomino fino, y se marca esta última (Consejo Regulador)"
       }
     ],
     "expediente_ue": "PDO-ES-A1483",
@@ -7659,8 +7686,17 @@
       "Castilla-La Mancha"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "monastrell",
+        "rol": "principal",
+        "color": "tinta"
+      },
       {
         "variedad": "airen",
         "rol": "autorizada",
@@ -7705,11 +7741,6 @@
         "variedad": "merseguera",
         "rol": "autorizada",
         "color": "blanca"
-      },
-      {
-        "variedad": "monastrell",
-        "rol": "autorizada",
-        "color": "tinta"
       },
       {
         "variedad": "moscatel-de-grano-menudo",
@@ -7768,6 +7799,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://jumilla.wine/variedades-uvas/",
+        "fecha": "2026-12-08",
+        "que": "variedad principal: monastrell, cerca del 70 % de las hectáreas (Consejo Regulador)"
       }
     ],
     "expediente_ue": "PDO-ES-A0109",
@@ -10456,8 +10492,22 @@
       "Navarra"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "garnacha-tinta",
+        "rol": "principal",
+        "color": "tinta"
+      },
+      {
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta"
+      },
       {
         "variedad": "alarije",
         "rol": "autorizada",
@@ -10480,11 +10530,6 @@
       },
       {
         "variedad": "garnacha-roja",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
-        "variedad": "garnacha-tinta",
         "rol": "autorizada",
         "color": "tinta"
       },
@@ -10532,11 +10577,6 @@
         "variedad": "syrah",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
       }
     ],
     "verificado": true,
@@ -10555,6 +10595,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://navarrawine.com/variedades-de-uva/",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: garnacha, mayoritaria y emblemática, y tempranillo; juntas pasan del 50 % del viñedo (Consejo Regulador)"
       }
     ],
     "expediente_ue": "PDO-ES-A0127",
@@ -10828,8 +10873,17 @@
       "Cataluña"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "blanco",
+      "tinto",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "xarello",
+        "rol": "principal",
+        "color": "blanca"
+      },
       {
         "variedad": "agudelo",
         "rol": "autorizada",
@@ -10966,11 +11020,6 @@
         "color": "blanca"
       },
       {
-        "variedad": "xarello",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
         "variedad": "xarello-rosado",
         "rol": "autorizada",
         "color": "tinta"
@@ -10992,6 +11041,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://dopenedes.cat/en/dopenedes/",
+        "fecha": "2026-12-08",
+        "que": "variedad más significativa: xarel·lo (Consejo Regulador)"
       }
     ],
     "expediente_ue": "PDO-ES-A1551",
@@ -11334,8 +11388,23 @@
       "Cataluña"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "garnacha-tinta",
+        "rol": "principal",
+        "color": "tinta"
+      },
+      {
+        "variedad": "mazuela",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Cariñena / Samsó"
+      },
       {
         "variedad": "agudelo",
         "rol": "autorizada",
@@ -11362,19 +11431,9 @@
         "color": "tinta"
       },
       {
-        "variedad": "garnacha-tinta",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
         "variedad": "macabeo",
         "rol": "autorizada",
         "color": "blanca"
-      },
-      {
-        "variedad": "mazuela",
-        "rol": "autorizada",
-        "color": "tinta"
       },
       {
         "variedad": "merlot",
@@ -11448,6 +11507,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.doqpriorat.org/es/variedades/",
+        "fecha": "2026-12-08",
+        "que": "variedades más destacadas: garnacha y cariñena (Consejo Regulador)"
       }
     ],
     "expediente_ue": "PDO-ES-A1560",
@@ -14263,20 +14327,24 @@
       "Aragón"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
       {
-        "variedad": "alcanon",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
         "variedad": "cabernet-sauvignon",
-        "rol": "autorizada",
+        "rol": "principal",
         "color": "tinta"
       },
       {
         "variedad": "chardonnay",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "alcanon",
         "rol": "autorizada",
         "color": "blanca"
       },
@@ -14357,6 +14425,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.vinetur.com/es/pdf/107984/somontano-cierra-la-vendimia-con-mas-de-17-millones-de-kilos-de-uva.pdf",
+        "fecha": "2026-12-08",
+        "que": "variedades con más uva en la vendimia de 2026: chardonnay y cabernet sauvignon (prensa, con datos de la denominación; fuente secundaria)"
       }
     ],
     "expediente_ue": "PDO-ES-A0534",
@@ -15590,17 +15663,21 @@
       "Comunitat Valenciana"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
+      {
+        "variedad": "bobal",
+        "rol": "principal",
+        "color": "tinta"
+      },
       {
         "variedad": "albarino",
         "rol": "autorizada",
         "color": "blanca"
-      },
-      {
-        "variedad": "bobal",
-        "rol": "autorizada",
-        "color": "tinta"
       },
       {
         "variedad": "cabernet-franc",
@@ -15739,6 +15816,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://utielrequena.org/nuestra-do/variedades/",
+        "fecha": "2026-12-08",
+        "que": "variedad principal: bobal, autóctona y mayoritaria (Consejo Regulador)"
       }
     ],
     "expediente_ue": "PDO-ES-A0874",
@@ -16016,12 +16098,22 @@
       "Castilla-La Mancha"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado"
+    ],
     "variedades": [
       {
         "variedad": "airen",
-        "rol": "autorizada",
+        "rol": "principal",
         "color": "blanca"
+      },
+      {
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Cencibel"
       },
       {
         "variedad": "cabernet-sauvignon",
@@ -16069,11 +16161,6 @@
         "color": "tinta"
       },
       {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
         "variedad": "verdejo",
         "rol": "autorizada",
         "color": "blanca"
@@ -16095,6 +16182,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_2005_876_546_547.pdf",
+        "fecha": "2026-12-08",
+        "que": "la mayor parte del viñedo es airén y cencibel (revista Agricultura, 2005; dato antiguo)"
       }
     ],
     "expediente_ue": "PDO-ES-A0051",
