@@ -327,7 +327,8 @@
     "nombre": "Blancher Capdevila Pujol",
     "razon_social": "Blancher Capdevila Pujol S.A",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "cataluna"
     ],
     "direccion": "Plaça Pont Roma, Edifici Blancher, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -364,6 +365,11 @@
         "url": "https://www.cava.wine/es/bodegas/blancher-capdevila-pujol-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -415,7 +421,8 @@
     "id": "solivella-bodega-sanstrave",
     "nombre": "Bodega Sanstravé",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "conca-de-barbera"
     ],
     "direccion": "C/ DE LA CONCA 10, 43412 Solivella",
     "municipio": "Solivella",
@@ -452,6 +459,11 @@
         "url": "https://www.cava.wine/es/bodegas/bodega-sanstrave/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -785,7 +797,8 @@
     "nombre": "Bodegas Trobat",
     "razon_social": "Bodegas Trobat S.A",
     "zonas": [
-      "cava"
+      "cava",
+      "cataluna"
     ],
     "direccion": "C/CASTELLO,10, 17780 Garriguella",
     "municipio": "Garriguella",
@@ -822,6 +835,11 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-trobat-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -1287,7 +1305,9 @@
     "nombre": "Castell d'Or",
     "zonas": [
       "cava",
-      "penedes"
+      "penedes",
+      "conca-de-barbera",
+      "tarragona"
     ],
     "direccion": "Ctra. de Santes Creus, 43814 Vila-rodona",
     "municipio": "Vila-rodona",
@@ -1329,6 +1349,16 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -1609,7 +1639,8 @@
     "id": "nulles-cava-magrinya-calaf",
     "nombre": "Cava Magrinyà Calaf",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "tarragona"
     ],
     "municipio": "Nulles",
     "provincia": "Tarragona",
@@ -1622,6 +1653,11 @@
         "url": "https://www.cava.wine/es/bodegas/cava-magrinya-calaf/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -2059,7 +2095,8 @@
     "id": "pira-celler-carles-andreu",
     "nombre": "Celler Carles Andreu",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "conca-de-barbera"
     ],
     "direccion": "c/ Sant Sebastià 19, 43423 Pira",
     "municipio": "Pira",
@@ -2086,6 +2123,11 @@
         "url": "https://www.cava.wine/es/bodegas/celler-carles-andreu/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -2093,7 +2135,8 @@
     "id": "artes-celler-cooperatiu-d-artes-artium",
     "nombre": "Celler Cooperatiu d'Artés (ARTIUM)",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "pla-de-bages"
     ],
     "direccion": "C/Rocafort,44, 08271 Artés",
     "municipio": "Artés",
@@ -2130,6 +2173,11 @@
         "url": "https://www.cava.wine/es/bodegas/celler-cooperatiu-dartes-artium/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2692,7 +2740,8 @@
     "razon_social": "Ferré i Catasús S.L.",
     "zonas": [
       "cava--comtats-de-barcelona",
-      "penedes"
+      "penedes",
+      "cataluna"
     ],
     "direccion": "Carretera Sant Sadurní km 8, 08792 La Granada",
     "municipio": "La Granada",
@@ -2734,6 +2783,11 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2938,7 +2992,8 @@
     "id": "sant-sadurni-d-anoia-freixenet",
     "nombre": "Freixenet",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "cataluna"
     ],
     "direccion": "C/ Joan Sala, 2, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -2975,6 +3030,11 @@
         "url": "https://www.cava.wine/es/bodegas/freixenet/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -3026,7 +3086,8 @@
     "id": "artes-gibert",
     "nombre": "Gibert",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "pla-de-bages"
     ],
     "direccion": "c/DOCTOR FERRER SOLERVICENS, Nº 10, 08271 Artés",
     "municipio": "Artés",
@@ -3052,6 +3113,11 @@
         "url": "https://www.cava.wine/es/bodegas/gibert/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -3374,7 +3440,8 @@
     "nombre": "Josep Masachs",
     "zonas": [
       "cava--comtats-de-barcelona",
-      "penedes"
+      "penedes",
+      "cataluna"
     ],
     "municipio": "Torrelles de Foix",
     "provincia": "Barcelona",
@@ -3392,6 +3459,11 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -4387,7 +4459,8 @@
     "id": "avinyonet-del-penedes-parxet",
     "nombre": "Parxet",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "cataluna"
     ],
     "direccion": "BV-2429, Km 23, 08793 Avinyonet del Penedès",
     "municipio": "Avinyonet del Penedès",
@@ -4414,6 +4487,11 @@
         "url": "https://www.cava.wine/es/bodegas/parxet/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -4745,7 +4823,8 @@
     "id": "torrelavit-segura-viudas",
     "nombre": "Segura Viudas",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "cataluna"
     ],
     "direccion": "Carretera de St. Sadurni d'Anoia a St. Pere de Riudebitlles, km 5, 08775 Torrelavit",
     "municipio": "Torrelavit",
@@ -4781,6 +4860,11 @@
         "url": "https://www.cava.wine/es/bodegas/segura-viudas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -5117,7 +5201,8 @@
     "id": "sarral-vins-i-caves-portell",
     "nombre": "Vins I Caves Portell",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "conca-de-barbera"
     ],
     "direccion": "AV. DE LA CONCA, 33, 43424 Sarral",
     "municipio": "Sarral",
@@ -5144,6 +5229,11 @@
         "url": "https://www.cava.wine/es/bodegas/vins-i-caves-portell/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -5151,7 +5241,8 @@
     "id": "montferri-vives-ambros",
     "nombre": "Vives Ambròs",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "tarragona"
     ],
     "direccion": "Major, 39, 43812 Montferri",
     "municipio": "Montferri",
@@ -5187,6 +5278,11 @@
         "url": "https://www.cava.wine/es/bodegas/vives-ambros/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   }

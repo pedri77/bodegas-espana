@@ -1,0 +1,18 @@
+---
+// Barras horizontales sencillas. filas: [{ rotulo, valor, color? }]
+const { titulo, filas, nota } = Astro.props;
+const maximo = Math.max(...filas.map((f) => f.valor), 1);
+---
+<figure class="grafico">
+  <figcaption class="mono">{titulo}</figcaption>
+  <ul>
+    {filas.map((f, i) => (
+      <li>
+        <span class="g-rotulo">{f.rotulo}</span>
+        <span class="g-pista"><span class="g-barra" style={`width:${Math.max(2, Math.round((f.valor / maximo) * 100))}%;--i:${i};${f.color ? `background:${f.color}` : ''}`}></span></span>
+        <span class="g-valor mono">{f.valor}</span>
+      </li>
+    ))}
+  </ul>
+  {nota && <p class="mono">{nota}</p>}
+</figure>

@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "zalla-virgen-de-lorea",
+    "nombre": "Virgen de Lorea",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Zalla",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://bodegasvirgendelorea.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "galdakao-berez-galanta",
+    "nombre": "Berez Galanta",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Galdakao",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://txakoligalanta.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "morga-talleri-berria",
+    "nombre": "Talleri Berria",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Morga",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://bodegatalleri.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gordexola-ulibarri",
+    "nombre": "Ulibarri",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Gordexola",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "markina-xemein-axpe",
+    "nombre": "Axpe",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Markina-Xemein",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://axpesagardotegia.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "laukiz-basobe",
+    "nombre": "Basobe",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Laukiz",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "muxika-lapazaran",
+    "nombre": "Lapazaran",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Muxika",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://lapazaran.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "lezama-garkalde",
+    "nombre": "Garkalde",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Lezama",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "durango-bikandi",
+    "nombre": "Bikandi",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Durango",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://bikanditxakolina.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "busturia-amunategi",
+    "nombre": "Amunategi",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Busturia",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://amunategi.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "mendexa-talai-azpia",
+    "nombre": "Talai-Azpia",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Mendexa",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bakio-abio-txakolina",
+    "nombre": "Abio Txakolina",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Bakio",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gatika-butroi",
+    "nombre": "Butroi",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Gatika",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://butroi.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "lezama-eguzkialde",
+    "nombre": "Eguzkialde",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Lezama",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gernika-lumo-itsasmendi",
+    "nombre": "Itsasmendi",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Gernika-Lumo",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://bodegasitsasmendi.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "ibarrangelu-hasi-berriak",
+    "nombre": "Hasi Berriak",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Ibarrangelu",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://hasiberriakwines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "orozko-lvre-wines",
+    "nombre": "Lvre Wines",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Orozko",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://lurewines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gamiz-fika-uriarte",
+    "nombre": "Uriarte",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Gamiz-Fika",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bakio-doniene-gorrondona",
+    "nombre": "Doniene Gorrondona",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Bakio",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://donienegorrondona.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "larrabetzu-gorka-izagirre",
+    "nombre": "Gorka Izagirre",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Larrabetzu",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://gorkaizagirre.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "orduna-llarena",
+    "nombre": "Llarena",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Orduña",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "orduna-gure-ahaleginak",
+    "nombre": "Gure Ahaleginak",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Orduña",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://gureahaleginak.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "artea-ugabe",
+    "nombre": "Ugabe",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Artea",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "lezama-magalarte-lezama",
+    "nombre": "Magalarte Lezama",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Lezama",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://magalartelezamatxakolina.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bakio-zabala",
+    "nombre": "Zabala",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Bakio",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://zabalatxakolina.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "zaratamo-uriondo",
+    "nombre": "Uriondo",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Zaratamo",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "zamudio-magalarte-zamudio",
+    "nombre": "Magalarte Zamudio",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Zamudio",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://bodegamagalartezamudio.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "zalla-txa-txabarri",
+    "nombre": "Txa Txabarri",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Zalla",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://txatxabarri.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "amorebieta-etxano-etxerriaga",
+    "nombre": "Etxerriaga",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Amorebieta-Etxano",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://etxerriaga.eus/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "lezama-erdikoetxe",
+    "nombre": "Erdikoetxe",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Lezama",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "muxika-berroja",
+    "nombre": "Berroja",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Muxika",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://bodegaberroja.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "lezama-basalbeiti",
+    "nombre": "Basalbeiti",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Lezama",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "arratzu-urdaibai",
+    "nombre": "Urdaibai",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Arratzu",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://urdaibaitxakolina.eus/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "durango-txakoli-arritxola",
+    "nombre": "Txakoli Arritxola",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Durango",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://txakoliarritxola.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "galdames-bodegas-de-galdames",
+    "nombre": "Bodegas de Galdames",
+    "zonas": [
+      "bizkaiko-txakolina"
+    ],
+    "municipio": "Galdames",
+    "provincia": "Bizkaia",
+    "ccaa": "País Vasco",
+    "web": "https://vinasulibarria.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://bizkaikotxakolina.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "getaria-agerre",
+    "nombre": "Agerre",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zestoa-aitaren",
+    "nombre": "Aitaren",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zestoa",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-aizpurua",
+    "nombre": "Aizpurua",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-akarregi-txiki",
+    "nombre": "Akarregi-Txiki",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "oiartzun-aldako",
+    "nombre": "Aldako",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Oiartzun",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-ameztoi",
+    "nombre": "Ameztoi",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "aia-arbela",
+    "nombre": "Arbela",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Aia",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zarautz-arregi",
+    "nombre": "Arregi",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zarautz",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zarautz-basa-lore",
+    "nombre": "Basa-Lore",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zarautz",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "olaberria-bengoetxe",
+    "nombre": "Bengoetxe",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Olaberria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "orio-blai",
+    "nombre": "Blai",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Orio",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "deba-erlete-goikoa",
+    "nombre": "Erlete Goikoa",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Deba",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-gaintza",
+    "nombre": "Gaintza",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-ganeta",
+    "nombre": "Gañeta",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "deba-gorosti",
+    "nombre": "Gorosti",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Deba",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "amasa-villabona-hika",
+    "nombre": "Hika",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Amasa-Villabona",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "hondarribia-hiruzta",
+    "nombre": "Hiruzta",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Hondarribia",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "alkiza-inazio-urruzola",
+    "nombre": "Inazio Urruzola",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Alkiza",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-izar-leku",
+    "nombre": "Izar Leku",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "aia-k5",
+    "nombre": "K5",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Aia",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "orio-katxina",
+    "nombre": "Katxiña",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Orio",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zarautz-makatzak-wild-wines",
+    "nombre": "Makatzak Wild Wines",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zarautz",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zarautz-mokoroa",
+    "nombre": "Mokoroa",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zarautz",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "onati-murgialdai",
+    "nombre": "Murgialdai",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Oñati",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zarautz-rezabal",
+    "nombre": "Rezabal",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zarautz",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mutriku-sagarmina",
+    "nombre": "Sagarmiña",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Mutriku",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "zarautz-talai-berri",
+    "nombre": "Talai-Berri",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Zarautz",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-txomin-etxaniz",
+    "nombre": "Txomin Etxaniz",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "getaria-ulacia",
+    "nombre": "Ulacia",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Getaria",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "beizama-urkizahar",
+    "nombre": "Urkizahar",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Beizama",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "aia-zudugarai",
+    "nombre": "Zudugarai",
+    "zonas": [
+      "getariako-txakolina"
+    ],
+    "municipio": "Aia",
+    "provincia": "Gipuzkoa",
+    "ccaa": "País Vasco",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.getariakotxakolina.eus/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "laudio-llodio-beldio-txakolina",
+    "nombre": "Beldio Txakolina",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "municipio": "Laudio/Llodio",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://www.beldui.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Beldio Txakolina S.L."
+  },
+  {
+    "id": "amurrio-tantaka-wines",
+    "nombre": "Tantaka Wines",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "municipio": "Amurrio",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://www.tantaka.eus/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "arabako-txakolina-artomana-txakolina",
+    "nombre": "Artomaña Txakolina",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://artomanatxakolina.eus/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Artomaña Txakolina S.L."
+  },
+  {
+    "id": "okondo-astobiza",
+    "nombre": "Astobiza",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "municipio": "Okondo",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://www.astobiza.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "amurrio-bat-gara",
+    "nombre": "Bat Gara",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "municipio": "Amurrio",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://batgara.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ayala-aiara-txikubin",
+    "nombre": "Txikubin",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "municipio": "Ayala/Aiara",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://txakolitxikubin.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "laudio-llodio-garate",
+    "nombre": "Garate",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "municipio": "Laudio/Llodio",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://txakoligarate.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "arabako-txakolina-bodegas-arzabro",
+    "nombre": "Bodegas Arzabro",
+    "zonas": [
+      "arabako-txakolina"
+    ],
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "web": "https://www.arzabrotxakolina.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://txakolidealava.eus/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  }
+]

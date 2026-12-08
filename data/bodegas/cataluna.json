@@ -22,7 +22,8 @@
     "id": "sant-pau-d-ordal-albet-i-noya",
     "nombre": "Albet i Noya",
     "zonas": [
-      "penedes"
+      "penedes",
+      "cataluna"
     ],
     "municipio": "Sant Pau d'Ordal",
     "provincia": "Barcelona",
@@ -34,6 +35,11 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -783,7 +789,8 @@
     "id": "pacs-del-penedes-familia-torres",
     "nombre": "Família Torres",
     "zonas": [
-      "penedes"
+      "penedes",
+      "conca-de-barbera"
     ],
     "municipio": "Pacs del Penedès",
     "provincia": "Barcelona",
@@ -795,6 +802,11 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -1410,7 +1422,8 @@
     "id": "vilafranca-del-penedes-pinord",
     "nombre": "Pinord",
     "zonas": [
-      "penedes"
+      "penedes",
+      "cataluna"
     ],
     "municipio": "Vilafranca del Penedès",
     "provincia": "Barcelona",
@@ -1422,6 +1435,11 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -1676,7 +1694,8 @@
     "id": "sant-sadurni-d-anoia-torrens-moliner",
     "nombre": "Torrens Moliner",
     "zonas": [
-      "penedes"
+      "penedes",
+      "cataluna"
     ],
     "municipio": "Sant Sadurní d'Anoia",
     "provincia": "Barcelona",
@@ -1688,6 +1707,11 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2251,7 +2275,8 @@
     "nombre": "Oliveda",
     "razon_social": "Oliveda, S.A.",
     "zonas": [
-      "emporda"
+      "emporda",
+      "cataluna"
     ],
     "direccion": "La Roca, 3, 17750 Capmany",
     "municipio": "Capmany",
@@ -2278,6 +2303,11 @@
         "url": "https://www.doemporda.cat/ca/els-cellers/l/65-oliveda-sa.html",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2307,7 +2337,8 @@
     "id": "capmany-pere-guardiola",
     "nombre": "Pere Guardiola",
     "zonas": [
-      "emporda"
+      "emporda",
+      "cataluna"
     ],
     "direccion": "Ctra. GI-602, km 2,9, 17750 Capmany",
     "municipio": "Capmany",
@@ -2334,6 +2365,11 @@
         "url": "https://www.doemporda.cat/ca/els-cellers/l/67-pere-guardiola.html",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2909,7 +2945,8 @@
     "id": "vilajuiga-espelt-viticultors",
     "nombre": "Espelt Viticultors",
     "zonas": [
-      "emporda"
+      "emporda",
+      "cataluna"
     ],
     "direccion": "Mas Espelt, 17493 Vilajuïga",
     "municipio": "Vilajuïga",
@@ -2936,6 +2973,11 @@
         "url": "https://www.doemporda.cat/ca/els-cellers/l/92-espelt-viticultors.html",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -3646,7 +3688,8 @@
     "id": "bellmunt-del-priorat-castelo-de-pedregosa",
     "nombre": "Castelo de Pedregosa",
     "zonas": [
-      "priorat"
+      "priorat",
+      "cataluna"
     ],
     "municipio": "Bellmunt del Priorat",
     "provincia": "Tarragona",
@@ -3658,6 +3701,11 @@
         "url": "https://www.doqpriorat.org/es/bodegas/castelo-de-pedregosa-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -4969,7 +5017,8 @@
     "id": "el-molar-de-muller",
     "nombre": "De Muller",
     "zonas": [
-      "priorat"
+      "priorat",
+      "tarragona"
     ],
     "direccion": "Mas de les Puces, 43736 El Molar",
     "municipio": "El Molar",
@@ -4996,6 +5045,11 @@
         "url": "https://www.doqpriorat.org/es/bodegas/de-muller-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -6494,7 +6548,8 @@
     "id": "poboleda-cellers-unio",
     "nombre": "Cellers Unió",
     "zonas": [
-      "priorat"
+      "priorat",
+      "tarragona"
     ],
     "municipio": "Poboleda",
     "provincia": "Tarragona",
@@ -6507,6 +6562,11 @@
         "url": "https://www.doqpriorat.org/es/bodegas/unio-fruits-sccl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
   },
@@ -6863,7 +6923,8 @@
     "id": "capcanes-celler-de-capcanes",
     "nombre": "Celler de Capçanes",
     "zonas": [
-      "montsant"
+      "montsant",
+      "cataluna"
     ],
     "municipio": "Capçanes",
     "provincia": "Tarragona",
@@ -6875,6 +6936,11 @@
         "url": "https://www.domontsant.com/directori-de-cellers/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -6996,7 +7062,8 @@
     "id": "el-masroig-celler-masroig",
     "nombre": "Celler Masroig",
     "zonas": [
-      "montsant"
+      "montsant",
+      "cataluna"
     ],
     "municipio": "El Masroig",
     "provincia": "Tarragona",
@@ -7008,6 +7075,11 @@
         "url": "https://www.domontsant.com/directori-de-cellers/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -7559,7 +7631,8 @@
     "id": "terra-alta-agricola-de-corbera-d-ebre",
     "nombre": "Agricola de Corbera d'Ebre",
     "zonas": [
-      "terra-alta"
+      "terra-alta",
+      "cataluna"
     ],
     "provincia": "Tarragona",
     "ccaa": "Cataluña",
@@ -7570,6 +7643,11 @@
         "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
         "fecha": "2026-12-08",
         "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -7757,7 +7835,8 @@
     "id": "terra-alta-celler-cooperatiu-gandesa",
     "nombre": "Celler Cooperatiu Gandesa",
     "zonas": [
-      "terra-alta"
+      "terra-alta",
+      "cataluna"
     ],
     "provincia": "Tarragona",
     "ccaa": "Cataluña",
@@ -7768,6 +7847,11 @@
         "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
         "fecha": "2026-12-08",
         "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -7937,7 +8021,8 @@
     "id": "terra-alta-covilalba",
     "nombre": "Covilalba",
     "zonas": [
-      "terra-alta"
+      "terra-alta",
+      "cataluna"
     ],
     "provincia": "Tarragona",
     "ccaa": "Cataluña",
@@ -7948,6 +8033,11 @@
         "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
         "fecha": "2026-12-08",
         "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -8081,7 +8171,8 @@
     "id": "terra-alta-les-vinyes-del-convent",
     "nombre": "Les Vinyes del Convent",
     "zonas": [
-      "terra-alta"
+      "terra-alta",
+      "cataluna"
     ],
     "provincia": "Tarragona",
     "ccaa": "Cataluña",
@@ -8092,6 +8183,11 @@
         "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
         "fecha": "2026-12-08",
         "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -8099,7 +8195,8 @@
     "id": "terra-alta-bodegas-pedro-masana",
     "nombre": "Bodegas Pedro Masana",
     "zonas": [
-      "terra-alta"
+      "terra-alta",
+      "cataluna"
     ],
     "provincia": "Tarragona",
     "ccaa": "Cataluña",
@@ -8110,6 +8207,11 @@
         "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
         "fecha": "2026-12-08",
         "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -8279,7 +8381,8 @@
     "id": "terra-alta-viticultors-bateans",
     "nombre": "Viticultors Bateans",
     "zonas": [
-      "terra-alta"
+      "terra-alta",
+      "cataluna"
     ],
     "provincia": "Tarragona",
     "ccaa": "Cataluña",
@@ -8290,6 +8393,2315 @@
         "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
         "fecha": "2026-12-08",
         "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "vimbodi-i-poblet-abadia-de-poblet",
+    "nombre": "Abadia de Poblet",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Vimbodí i Poblet",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-agricola-de-barbera",
+    "nombre": "Agrícola de Barberà",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "solivella-agricola-de-la-conca-scccl",
+    "nombre": "Agrícola de la Conca SCCCL",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Solivella",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vimbodi-i-poblet-aymar-vitivinicoles",
+    "nombre": "Aymar Vitivinícoles",
+    "zonas": [
+      "conca-de-barbera",
+      "cataluna"
+    ],
+    "municipio": "Vimbodí i Poblet",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "horta-d-avinyo-bodegas-1898",
+    "nombre": "Bodegas 1898",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Horta d'Avinyó",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-vilosell-cara-nord-celler",
+    "nombre": "Cara Nord Celler",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "El Vilosell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-celler-clos-montblanc",
+    "nombre": "Celler Clos Montblanc",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-celler-costador-terroirs-mediterranis",
+    "nombre": "Celler Costador Terroirs Mediterranis",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vilanova-de-prades-celler-la-llena",
+    "nombre": "Celler La Llena",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Vilanova de Prades",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-celler-mas-de-la-creu",
+    "nombre": "Celler Mas de la Creu",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-celler-mas-de-la-pansa",
+    "nombre": "Celler Mas de la Pansa",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "montblanc-celler-mas-de-la-sabatera",
+    "nombre": "Celler Mas de la Sabatera",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Montblanc",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "montblanc-celler-mas-foraster",
+    "nombre": "Celler Mas Foraster",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Montblanc",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-celler-pla-de-la-maso",
+    "nombre": "Celler Pla de la Masó",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "l-espluga-de-francoli-celler-rende-masdeu",
+    "nombre": "Celler Rendé Masdéu",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "L'Espluga de Francolí",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "sarral-celler-rosa-ma-torres",
+    "nombre": "Celler Rosa Mª Torres",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Sarral",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vilanova-de-prades-celler-vega-aixala",
+    "nombre": "Celler Vega Aixalà",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Vilanova de Prades",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "montblanc-celler-vins-de-pedra",
+    "nombre": "Celler Vins de Pedra",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Montblanc",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "conca-de-barbera-cellers-domenys-i-seccio-de-credit",
+    "nombre": "Cellers Domenys i Secció de Crèdit",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "conca-de-barbera-cellers-roset",
+    "nombre": "Cellers Roset",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-gabor-celler",
+    "nombre": "Gabor Celler",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "blancafort-gerida-viticultors",
+    "nombre": "Gerida Viticultors",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Blancafort",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "conca-de-barbera-moli-dels-capellans",
+    "nombre": "Molí dels Capellans",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "barbera-de-la-conca-single-vineyards-collectors",
+    "nombre": "Single Vineyards Collectors",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Barberà de la Conca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "pira-succes-vinicola",
+    "nombre": "Succés Vinícola",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "municipio": "Pira",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "conca-de-barbera-vins-petxina",
+    "nombre": "Vins Petxina",
+    "zonas": [
+      "conca-de-barbera"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "puigdelfi-agricola-pallarades",
+    "nombre": "Agrícola Pallarades",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Puigdelfí",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "rasquera-biopaumera",
+    "nombre": "Biopaumerà",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Rasquera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vila-rodona-celler-cooperatiu-de-vila-rodona",
+    "nombre": "Celler Cooperatiu de Vila-Rodona",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Vila-rodona",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "riudoms-celler-mas-amfres",
+    "nombre": "Celler Mas Amfres",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Riudoms",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "masmolets-celler-mas-bella",
+    "nombre": "Celler Mas Bella",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Masmolets",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "l-albiol-celler-mas-d-en-baiget",
+    "nombre": "Celler Mas d'en Baiget",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "L'Albiol",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "constanti-celler-mas-dels-frares-urv",
+    "nombre": "Celler Mas dels Frares - URV",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Constantí",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "miravet-celler-pedrola",
+    "nombre": "Celler Pedrola",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Miravet",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "puigpelat-cellers-blanch",
+    "nombre": "Cellers Blanch",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Puigpelat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vilabella-cooperativa-sant-isidre-de-vilabella",
+    "nombre": "Cooperativa Sant Isidre de Vilabella",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Vilabella",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "rodonya-estol-verd-celler",
+    "nombre": "Estol Verd Celler",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Rodonyà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "benissanet-grup-fruiter-de-benissanet",
+    "nombre": "Grup Fruiter de Benissanet",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Benissanet",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cabra-del-camp-martin-vinum",
+    "nombre": "Martin Vinum",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Cabra del Camp",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "alforja-mas-del-boto",
+    "nombre": "Mas del Botó",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Alforja",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vinebre-moli-de-rue",
+    "nombre": "Molí de Rué",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Vinebre",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "brafim-padro-i-familia",
+    "nombre": "Padró i Familia",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Bràfim",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "nulles-vinicola-de-nulles",
+    "nombre": "Vinícola de Nulles",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Nulles",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "ginestar-vins-suner",
+    "nombre": "Vins Suñer",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Ginestar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "rodonya-vinya-janine",
+    "nombre": "Vinya Janine",
+    "zonas": [
+      "tarragona"
+    ],
+    "municipio": "Rodonyà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vila-seca-vinyes-del-terrer",
+    "nombre": "Vinyes del Terrer",
+    "zonas": [
+      "tarragona",
+      "cataluna"
+    ],
+    "municipio": "Vila-seca",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dotarragona.cat/cellers.php",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "cataluna-agropecuaria-i-sc-d-artesa-de-segre",
+    "nombre": "Agropecuària i SC d’Artesa de Segre",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agropecuària i SC d’Artesa de Segre, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-de-vallmoll",
+    "nombre": "Agrícola de Vallmoll",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola de Vallmoll, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-d-ulldemolins-sant-jaume",
+    "nombre": "Agrícola d’Ulldemolins Sant Jaume",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola d’Ulldemolins Sant Jaume, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-i-sc-de-sant-isidre-de-vilabella",
+    "nombre": "Agrícola i SC de Sant Isidre de Vilabella",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola i SC de Sant Isidre de Vilabella, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-i-sc-d-albinyana",
+    "nombre": "Agrícola i SC d’Albinyana",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola i SC d’Albinyana, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-i-seccio-de-credit-de-salomo",
+    "nombre": "Agrícola i Secció de Crèdit de Salomó",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola i Secció de Crèdit de Salomó, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-i-seccio-de-credit-la-ginesta",
+    "nombre": "Agrícola i Secció de Crèdit La Ginesta",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola i Secció de Crèdit La Ginesta, SCCL"
+  },
+  {
+    "id": "cataluna-agricola-sant-vicenc",
+    "nombre": "Agrícola Sant Vicenç",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola Sant Vicenç, SL"
+  },
+  {
+    "id": "cataluna-alta-alella",
+    "nombre": "Alta Alella",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Alta Alella, SL"
+  },
+  {
+    "id": "cataluna-amants-dels-vins-de-taller",
+    "nombre": "Amants dels Vins de Taller",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Amants dels Vins de Taller, SL"
+  },
+  {
+    "id": "cataluna-barcelona-mediterranean-wine",
+    "nombre": "Barcelona Mediterranean Wine",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Barcelona Mediterranean Wine, SL"
+  },
+  {
+    "id": "cataluna-bardinet-wines",
+    "nombre": "Bardinet Wines",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bardinet Wines, SAU"
+  },
+  {
+    "id": "cataluna-batevins",
+    "nombre": "Batevins",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Batevins, SL"
+  },
+  {
+    "id": "cataluna-bodegas-bellod",
+    "nombre": "Bodegas Bellod",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Bellod, SL"
+  },
+  {
+    "id": "cataluna-bodegas-costers-del-sio",
+    "nombre": "Bodegas Costers del Sió",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Costers del Sió, SL"
+  },
+  {
+    "id": "cataluna-bodegas-manzanos",
+    "nombre": "Bodegas Manzanos",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Manzanos, SL"
+  },
+  {
+    "id": "cataluna-bodegas-muviedro",
+    "nombre": "Bodegas Muviedro",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Muviedro, SA"
+  },
+  {
+    "id": "cataluna-bodegues-visendra",
+    "nombre": "Bodegues Visendra",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegues Visendra, SCP"
+  },
+  {
+    "id": "cataluna-can-dez-mas",
+    "nombre": "Can Dez Mas",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Can Dez Mas, SL"
+  },
+  {
+    "id": "cataluna-cavas-j-hill",
+    "nombre": "Cavas J. Hill",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cavas J. Hill, SL"
+  },
+  {
+    "id": "cataluna-celler-cal-costas",
+    "nombre": "Celler Cal Costas",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Celler Cal Costas, SL"
+  },
+  {
+    "id": "cataluna-celler-cooperatiu-de-moja",
+    "nombre": "Celler Cooperatiu de Moja",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Celler Cooperatiu de Moja, SCCL"
+  },
+  {
+    "id": "cataluna-celler-cooperatiu-i-sc-de-r-l-sant-miquel-de-batea",
+    "nombre": "Celler Cooperatiu i SC de R.L. Sant Miquel de Batea",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Celler Cooperatiu i SC de R.L. Sant Miquel de Batea, SCCL"
+  },
+  {
+    "id": "cataluna-celler-de-les-aus",
+    "nombre": "Celler de les Aus",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Celler de les Aus, SCP"
+  },
+  {
+    "id": "cataluna-celler-josep-pinol",
+    "nombre": "Celler Josep Piñol",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Celler Josep Piñol, SA"
+  },
+  {
+    "id": "cataluna-celler-serra",
+    "nombre": "Celler Serra",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Celler Serra, SL"
+  },
+  {
+    "id": "cataluna-cellers-mariol",
+    "nombre": "Cellers Mariol",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cellers Mariol, SL"
+  },
+  {
+    "id": "cataluna-cellers-most-dore",
+    "nombre": "Cellers Most Doré",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cellers Most Doré, S.L."
+  },
+  {
+    "id": "cataluna-cetro-bodegas",
+    "nombre": "Cetro Bodegas",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cetro Bodegas, SL"
+  },
+  {
+    "id": "cataluna-clos-tredos",
+    "nombre": "Clos Tredos",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Clos Tredos, SL"
+  },
+  {
+    "id": "cataluna-cooperativa-agricola-de-barbera",
+    "nombre": "Cooperativa Agrícola de Barberà",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooperativa Agrícola de Barberà, SCCL"
+  },
+  {
+    "id": "cataluna-cooperativa-agricola-de-l-argilaga",
+    "nombre": "Cooperativa Agrícola de l’Argilaga",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooperativa Agrícola de l’Argilaga, SCCL"
+  },
+  {
+    "id": "cataluna-cooperativa-agricola-i-ca-llorenc-del-penedes",
+    "nombre": "Cooperativa Agrícola i CA Llorenç del Penedès",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooperativa Agrícola i CA Llorenç del Penedès, SCCL"
+  },
+  {
+    "id": "cataluna-cooperativa-agricola-i-sc-terra-alta",
+    "nombre": "Cooperativa Agrícola i SC Terra Alta",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooperativa Agrícola i SC Terra Alta, SCCL"
+  },
+  {
+    "id": "cataluna-cooperativa-agricola-sant-jaume-de-benissanet",
+    "nombre": "Cooperativa Agrícola Sant Jaume de Benissanet",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooperativa Agrícola Sant Jaume de Benissanet, SCCL"
+  },
+  {
+    "id": "cataluna-cooperativa-agricola-sant-josep",
+    "nombre": "Cooperativa Agrícola Sant Josep",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooperativa Agrícola Sant Josep, SCCL"
+  },
+  {
+    "id": "cataluna-covica-emporda",
+    "nombre": "Covica Empordà",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Covica Empordà, SL"
+  },
+  {
+    "id": "cataluna-dalmau-hermanos-y-cia-suc",
+    "nombre": "Dalmau Hermanos y Cía. Suc.",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Dalmau Hermanos y Cía. Suc., SA"
+  },
+  {
+    "id": "cataluna-ecovitres",
+    "nombre": "Ecovitres",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Ecovitres, SL"
+  },
+  {
+    "id": "cataluna-eikon-estate",
+    "nombre": "Eikon Estate",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Eikon Estate, SL"
+  },
+  {
+    "id": "cataluna-el-mas-pujo",
+    "nombre": "El Mas Pujó",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "El Mas Pujó, SA"
+  },
+  {
+    "id": "cataluna-enric-nadal",
+    "nombre": "Enric Nadal",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Enric Nadal, SLU"
+  },
+  {
+    "id": "cataluna-fermi-bohigas",
+    "nombre": "Fermí Bohigas",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Fermí Bohigas, SA"
+  },
+  {
+    "id": "cataluna-garcia-carrion-1890",
+    "nombre": "Garcia Carrion 1890",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Garcia Carrion 1890, SL"
+  },
+  {
+    "id": "cataluna-global-vinicola",
+    "nombre": "Global Vinícola",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Global Vinícola, SL"
+  },
+  {
+    "id": "cataluna-gonzalez-byass",
+    "nombre": "Gonzalez Byass",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Gonzalez Byass, SA"
+  },
+  {
+    "id": "cataluna-la-vinicola-de-gandesa",
+    "nombre": "La Vinícola de Gandesa",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "La Vinícola de Gandesa, SL"
+  },
+  {
+    "id": "cataluna-maieutike-winery",
+    "nombre": "Maieutike Winery",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Maieutike Winery, SL"
+  },
+  {
+    "id": "cataluna-mas-fuertes-products",
+    "nombre": "Mas Fuertes Products",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Mas Fuertes Products, SL"
+  },
+  {
+    "id": "cataluna-mas-gil",
+    "nombre": "Mas Gil",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Mas Gil, SLU"
+  },
+  {
+    "id": "cataluna-mas-llunes-vinyes-i-cellers",
+    "nombre": "Mas Llunes, Vinyes i Cellers",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Mas Llunes, Vinyes i Cellers, SL"
+  },
+  {
+    "id": "cataluna-mas-olivares-pago-diana",
+    "nombre": "Mas Olivares & Pago Diana",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Mas Olivares & Pago Diana, SL"
+  },
+  {
+    "id": "cataluna-masia-can-mayol",
+    "nombre": "Masia Can Mayol",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Masia Can Mayol, SL"
+  },
+  {
+    "id": "cataluna-masia-puigmolto",
+    "nombre": "Masia Puigmolto",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Masia Puigmolto, SL"
+  },
+  {
+    "id": "cataluna-masia-vallformosa",
+    "nombre": "Masia Vallformosa",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Masia Vallformosa, SL"
+  },
+  {
+    "id": "cataluna-miguel-torres",
+    "nombre": "Miguel Torres",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Miguel Torres, SA"
+  },
+  {
+    "id": "cataluna-octer",
+    "nombre": "Octer",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Octer, SL"
+  },
+  {
+    "id": "cataluna-productes-frescos-de-lleida",
+    "nombre": "Productes Frescos de Lleida",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Productes Frescos de Lleida, SLU"
+  },
+  {
+    "id": "cataluna-terra-cellars",
+    "nombre": "Terra Cellars",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Terra Cellars, SLU"
+  },
+  {
+    "id": "cataluna-u-mes-u-fan-tres",
+    "nombre": "U mes u fan tres",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "U mes u fan tres, SL"
+  },
+  {
+    "id": "cataluna-vins-grau",
+    "nombre": "Vins Grau",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Vins Grau, SL"
+  },
+  {
+    "id": "cataluna-vins-pravi",
+    "nombre": "Vins Pravi",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Vins Pravi, SL"
+  },
+  {
+    "id": "cataluna-vinicola-de-sarral-i-seccio-de-credit",
+    "nombre": "Vinícola de Sarral i Secció de Crèdit",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Vinícola de Sarral i Secció de Crèdit, SCCL"
+  },
+  {
+    "id": "cataluna-vitimundo",
+    "nombre": "Vitimundo",
+    "zonas": [
+      "cataluna"
+    ],
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docat.cat/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Vitimundo, SL"
+  },
+  {
+    "id": "pla-de-bages-abadal",
+    "nombre": "Abadal",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-celler-macia",
+    "nombre": "Celler Macià",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Collbaix El Molí",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-entrebosc",
+    "nombre": "Entrebosc",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-exibis",
+    "nombre": "Exibis",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-fargas-fargas",
+    "nombre": "Fargas Fargas",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-grau-i-grau",
+    "nombre": "Grau i Grau",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Heretat Oller del Mas",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-les-acacies",
+    "nombre": "Les Acàcies",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-mond-obert",
+    "nombre": "Mond Obert",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-mes-que-paraules",
+    "nombre": "Més Que Paraules",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-sanmarti",
+    "nombre": "Sanmartí",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-sant-miquel-d-olo",
+    "nombre": "Sant Miquel d'Oló",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-solergibert",
+    "nombre": "Solergibert",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-vins-colltor",
+    "nombre": "Vins Colltor",
+    "zonas": [
+      "pla-de-bages"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/els-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   }

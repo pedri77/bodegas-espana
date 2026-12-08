@@ -1104,5 +1104,665 @@
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
       }
     ]
+  },
+  {
+    "id": "calatayud-bodegas-a-luis-pablo-uriol",
+    "nombre": "Bodegas A. Luis Pablo Uriol",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-agustin-cubero",
+    "nombre": "Bodegas Agustín Cubero",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-ateca",
+    "nombre": "Bodegas Ateca",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-augusta-bilbilis",
+    "nombre": "Bodegas Augusta Bílbilis",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-colas-viticultores",
+    "nombre": "Bodegas Colás Viticultores",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-esteban-castejon",
+    "nombre": "Bodegas Esteban Castejón",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-la-cerrada",
+    "nombre": "Bodegas La Cerrada",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-langa-hnos",
+    "nombre": "Bodegas Langa Hnos.",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-raices-ibericas",
+    "nombre": "Bodegas Raíces Ibéricas",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-san-alejandro",
+    "nombre": "Bodegas San Alejandro",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-san-gregorio",
+    "nombre": "Bodegas San Gregorio",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "calatayud-bodegas-virgen-de-la-sierra",
+    "nombre": "Bodegas Virgen de la Sierra",
+    "zonas": [
+      "calatayud"
+    ],
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.calatayudwine.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "borja-cooperativa-agricola-de-borja",
+    "nombre": "Cooperativa Agrícola de Borja",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Borja",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "bulbuente-bodegas-roman",
+    "nombre": "Bodegas Roman",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Bulbuente",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasroman.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Roman S.C."
+  },
+  {
+    "id": "borja-bodegas-alto-moncayo",
+    "nombre": "Bodegas Alto Moncayo",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Borja",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasaltomoncayo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Alto Moncayo S.A."
+  },
+  {
+    "id": "tabuenca-cooperativa-nuestra-senora-nino-perdido",
+    "nombre": "Cooperativa Nuestra Señora Niño Perdido",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Tabuenca",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "magallon-bodegas-ruberte",
+    "nombre": "Bodegas Ruberte",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Magallón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://gruporuberte.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Ruberte S.L."
+  },
+  {
+    "id": "fuendejalon-bodegas-aragonesas",
+    "nombre": "Bodegas Aragonesas",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Fuendejalón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasaragonesas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Aragonesas S.A."
+  },
+  {
+    "id": "vera-de-moncayo-pagos-del-moncayo",
+    "nombre": "Pagos del Moncayo",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Vera de Moncayo",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.pagosdelmoncayo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Pagos del Moncayo S.L."
+  },
+  {
+    "id": "magallon-cooperativa-santo-cristo",
+    "nombre": "Cooperativa Santo Cristo",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Magallón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "magallon-bodega-picos",
+    "nombre": "Bodega Picos",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Magallón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegapicos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Picos S.L."
+  },
+  {
+    "id": "ainzon-bodegas-ainzon",
+    "nombre": "Bodegas Ainzón",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Ainzón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasainzon.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "borja-bodegas-borsao",
+    "nombre": "Bodegas Borsao",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Borja",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasborsao.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Borsao S.A."
+  },
+  {
+    "id": "pozuelo-de-aragon-santa-ana-crianzas-y-vinedos",
+    "nombre": "Santa Ana Crianzas y Viñedos",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Pozuelo de Aragón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Santa Ana Crianzas y Viñedos S.Coop."
+  },
+  {
+    "id": "fuendejalon-cooperativa-san-juan-bautista",
+    "nombre": "Cooperativa San Juan Bautista",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Fuendejalón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.coopfuendejalon.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ainzon-bodegas-cabal",
+    "nombre": "Bodegas Cabal",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Ainzón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://bodegascabalarcega.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Cabal S.L."
+  },
+  {
+    "id": "tabuenca-bodega-palmeri-sicilia",
+    "nombre": "Bodega Palmeri Sicilia",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Tabuenca",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.palmerisicilia.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Palmeri Sicilia S.L."
+  },
+  {
+    "id": "borja-bodegas-morca",
+    "nombre": "Bodegas Morca",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Borja",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://gilfamily.es/bodegas_morca",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Morca SL"
+  },
+  {
+    "id": "pozuelo-de-aragon-cooper-cellars",
+    "nombre": "Cooper Cellars",
+    "zonas": [
+      "campo-de-borja"
+    ],
+    "municipio": "Pozuelo de Aragón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://vinosdelviento.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docampodeborja.com/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cooper Cellars SL"
+  },
+  {
+    "id": "somontano-meler",
+    "nombre": "Meler",
+    "zonas": [
+      "somontano"
+    ],
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-vinas-del-vero",
+    "nombre": "Viñas del Vero",
+    "zonas": [
+      "somontano"
+    ],
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-lalanne",
+    "nombre": "Lalanne",
+    "zonas": [
+      "somontano"
+    ],
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mezalocha-pago-ayles",
+    "nombre": "Pago Aylés",
+    "zonas": [
+      "ayles"
+    ],
+    "municipio": "Mezalocha",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/-/denominacion-origen-protegida-ayles",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Abrera S.A."
+  },
+  {
+    "id": "carinena-bodegas-solar-de-urbezo",
+    "nombre": "Bodegas Solar de Urbezo",
+    "zonas": [
+      "urbezo"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/-/denominacion-origen-protegida-urbezo",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Solar de Urbezo SL"
   }
 ]
