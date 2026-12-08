@@ -383,5 +383,106 @@ def rias_baixas(carpeta):
     print(f"  sin municipio reconocido: {sum(1 for b in bodegas if 'municipio' not in b)}")
 
 
+# ---------------------------------------------------------------- Ribeira Sacra
+SUB_SACRA = {"amandi": "Amandi", "chantada": "Chantada", "quiroga-bibei": "Quiroga-Bibei", "ribeiras-minho": "Ribeiras do Miño", "ribeiras-sil": "Ribeiras do Sil"}
+
+
+def texto_plano(t):
+    t = re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", "", t, flags=re.S)
+    return [x for x in (re.sub(r"[\s\xa0]+", " ", l).strip() for l in html.unescape(re.sub(r"<[^>]+>", "\n", t)).split("\n")) if x]
+
+
+def ribeira_sacra(carpeta):
+    """carpeta/listas/<subzona>.html (páginas de subzona) y carpeta/f/<subzona>-<n>.html (fichas)."""
+    carpeta = Path(carpeta)
+    bodegas, sin, cuenta = [], [], {}
+    for clave, sub in SUB_SACRA.items():
+        lista = (carpeta / "listas" / f"{clave}.html").read_text(encoding="utf-8", errors="ignore")
+        L = texto_plano(lista)
+        L = L[len(L) - L[::-1].index(f"Subzona de {sub}"):]
+        marcas_de, bloque = {}, []
+        for l in L:
+            if l.startswith("Ver m"):
+                if bloque:
+                    marcas_de[bloque[0]] = [m.strip(" ,") for m in bloque[2:] if m.strip(" ,")]
+                bloque = []
+            else:
+                bloque.append(l)
+        for n, titulo in dict(re.findall(r'directorio/es/\d+/(\d+)" title="\+ ([^"]+)"', lista)).items():
+            titulo = html.unescape(titulo).strip()
+            url = re.search(r'directorio/es/(\d+)/' + n + '"', lista).group(0).rstrip('"')
+            nombre, razon = nombre_y_razon(titulo)
+            if re.search(r"\bS\.R\.L\.?$", titulo):
+                nombre, razon = re.sub(r",?\s*S\.R\.L\.?$", "", titulo), titulo
+            sat = re.match(r"S\.A\.T\.\s+(.+?)(\s+\d+\s+XUGA)?$", titulo)
+            if sat:
+                nombre, razon = sat.group(1), titulo
+            # "Apellidos, Nombre" es el titular de un registro, no un nombre comercial: no se carga
+            if razon is None and ("," in titulo or not (re.search(PALABRA_BODEGA, nombre, flags=re.I) or len(nombre.split()) <= 2)):
+                sin.append(f"{sub}: titular persona física"); continue
+            f = carpeta / "f" / f"{clave}-{n}.html"
+            t = f.read_text(encoding="utf-8", errors="ignore")
+            F = texto_plano(t)
+            i = max(k for k, l in enumerate(F[:400]) if l == titulo) if titulo in F else None
+            lugar = next((l for l in (F[i + 1:i + 4] if i is not None else []) if re.fullmatch(r"[^()]+ \((Lugo|Ourense)\)", l)), None)
+            calle = next((l for l in (F[i + 1:i + 3] if i is not None else []) if "CP:" in l), None)
+            b = {"id": None, "nombre": nombre}
+            if razon:
+                b["razon_social"] = razon
+            b["zonas"] = [f"ribeira-sacra--{clave.replace('minho', 'mino')}"]
+            municipio = provincia = None
+            if lugar:
+                municipio, provincia = re.fullmatch(r"(.+) \((Lugo|Ourense)\)", lugar).groups()
+                municipio = {"A Teixiera": "A Teixeira"}.get(municipio, municipio)  # errata de la fuente
+            b["id"] = f"{slug(municipio or 'ribeira-sacra')}-{slug(nombre)}"
+            if calle and municipio and ES_SOCIEDAD(razon, nombre):
+                m = re.fullmatch(r"(.*?)\s*CP:\s*(\d{5})", calle)
+                if m:
+                    b["direccion"] = f"{m.group(1).strip(' ,')}, {m.group(2)} {municipio}"
+            if municipio:
+                b["municipio"] = municipio
+            b.update(provincia=provincia or "Lugo", ccaa="Galicia")
+            w = re.search(r'href="(https?://[^"]+)"[^>]*>\s*(?:<[^>]+>\s*)*Web', t)
+            sitio = web(w.group(1)) if w else None
+            if sitio and "ribeirasacra.org" not in sitio:
+                b["web"] = sitio
+            if "Admite visitas" in F:
+                b["visitas"] = True
+            if marcas_de.get(titulo):
+                b["marcas"] = marcas_de[titulo]
+            b.update(detalle="basico", verificado=True, fuentes=[{"url": "https://ribeirasacra.org/" + url, "fecha": FECHA, "que": f"ficha de bodega del Consello Regulador; subzona {sub}"}])
+            bodegas.append(b)
+            cuenta[sub] = cuenta.get(sub, 0) + 1
+    guardar("galicia.json", bodegas, "ribeira-sacra")
+    print(f"  no cargadas: {len(sin)}; por subzona: {cuenta}")
+    print(f"  con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, con marcas: {sum(1 for b in bodegas if 'marcas' in b)}, visitables: {sum(1 for b in bodegas if b.get('visitas'))}")
+    for b in bodegas:
+        if "razon_social" not in b:
+            print("   sin forma jurídica:", b["nombre"])
+
+
+# ---------------------------------------------------------------- Toro
+VALLADOLID_TORO = ("San Román de Hornija", "Villafranca de Duero", "Pedrosa del Rey")
+MUNICIPIOS_TORO = ("Argujillo", "La Bóveda de Toro", "Morales de Toro", "El Pego", "Peleagonzalo", "El Piñero", "San Miguel de la Ribera", "Sanzoles", "Toro", "Valdefinjas", "Venialbo", "Villanueva del Puente") + VALLADOLID_TORO
+
+
+def toro(ruta):
+    """CSV transcrito del listado del Consejo Regulador (su web no admite acceso automático)."""
+    import csv
+    bodegas = []
+    for r in csv.DictReader(open(ruta, encoding="utf-8")):
+        nombre, municipio = r["nombre_comercial"].strip(), r["municipio"].strip()
+        if not nombre or municipio not in MUNICIPIOS_TORO:
+            print("  descartada:", nombre, "|", municipio); continue
+        b = {"id": f"{slug(municipio)}-{slug(nombre)}", "nombre": nombre}
+        if re.search(r"\b(S\.?\s?L|S\.?\s?A|S\.\s?Coop|C\.?B)\b", r["razon_social"]):
+            b["razon_social"] = r["razon_social"].strip()
+        b.update(zonas=["toro"], municipio=municipio, provincia="Valladolid" if municipio in VALLADOLID_TORO else "Zamora", ccaa="Castilla y León",
+                 detalle="basico", verificado=False,
+                 fuentes=[{"url": r["url_fuente"], "fecha": r["fecha_consulta"], "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"}])
+        bodegas.append(b)
+    guardar("castilla-y-leon.json", bodegas, "toro")
+
+
 if __name__ == "__main__":
-    {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas}[sys.argv[1]](sys.argv[2])
+    {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro}[sys.argv[1]](sys.argv[2])

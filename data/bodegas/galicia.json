@@ -6683,5 +6683,1595 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
     ]
+  },
+  {
+    "id": "sober-a-man-de-prado",
+    "nombre": "A Man de Prado",
+    "razon_social": "A Man de Prado S.L.U.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Bolmente s/n, 27425 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/13",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-aborixe",
+    "nombre": "Aborixe",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/156",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-adega-algueira",
+    "nombre": "Adega Algueira",
+    "razon_social": "Adega Algueira S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Francos - Doade, 27424 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.algueira.com/",
+    "visitas": true,
+    "marcas": [
+      "Algueira",
+      "Algueira Amaral",
+      "Algueira Anadelia",
+      "Algueira Carravel",
+      "Algueira Castagaia",
+      "Algueira Cortezada",
+      "Algueira Escalada",
+      "Algueira Finca Cortezada",
+      "Algueira Fincas",
+      "Algueira Homenaje",
+      "Algueira Pizarra",
+      "Algueira Risco",
+      "Algueira Serradelo",
+      "Brandan",
+      "Carballo Gallego",
+      "Medialeva"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/14",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-adega-damm",
+    "nombre": "Adega Damm",
+    "razon_social": "Adega Damm S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Lg. Cortiñas, 24 - Amandi, 27423 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/142",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-adega-tear",
+    "nombre": "Adega Tear",
+    "razon_social": "Adega Tear S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Eirexa, 22 - Figueiroa, 27460 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.adegatear.com/",
+    "marcas": [
+      "Capador",
+      "Don Nilo",
+      "Emma",
+      "Tear",
+      "Tear Selección"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/43",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-adegas-guimaro",
+    "nombre": "Adegas Guimaro",
+    "razon_social": "Adegas Guimaro S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Sanmil, 43 - Santa Cruz de Brosmos, 27425 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Guimaro",
+      "Guimaro A Ponte",
+      "Guimaro Cepas Viejas",
+      "Guimaro Finca Capeliños",
+      "Guimaro Finca Meixemán",
+      "Guimaro Finca Pombeiras"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/40",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-alouvino",
+    "nombre": "Alouviño",
+    "razon_social": "Alouviño S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Lg. A Carqueixa - Proendos, 27460 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.alouvino.com/",
+    "marcas": [
+      "22º",
+      "Albarda",
+      "Serán",
+      "Ukiyo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/157",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-bodega-soutelo",
+    "nombre": "Bodega Soutelo",
+    "razon_social": "Bodega Soutelo S.L.U.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Lg Lamas de Arriba - Bulso, 27422 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.bodegasoutelo.es/",
+    "marcas": [
+      "Cardenal Rodrigo de Castro"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/19",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-bodegas-de-rectoral-de-amandi",
+    "nombre": "Bodegas de Rectoral de Amandi",
+    "razon_social": "Bodegas de Rectoral de Amandi S.A.U.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Amandi, 27423 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.bodegasgallegas.com/",
+    "visitas": true,
+    "marcas": [
+      "Rectoral de Amandi"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/20",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-bodegas-petron",
+    "nombre": "Bodegas Petrón",
+    "razon_social": "Bodegas Petrón S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Lugar de Francos - Doade, 27424 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Prómine",
+      "Prómine Barrica"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/18",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-d-fran",
+    "nombre": "D´Fran",
+    "razon_social": "D´Fran S.C.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Vilachá - Doade, 27424 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Camiño Novo",
+      "Essencia",
+      "Essencia Romana",
+      "Estrela"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/24",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-don-bernardino",
+    "nombre": "Don Bernardino",
+    "razon_social": "Don Bernardino S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Santa Cruz de Brosmos, 27425 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.donbernardino.com/",
+    "marcas": [
+      "Antergo",
+      "Don Bernardino",
+      "Don Pedro",
+      "El Otro DB",
+      "Lagoa & Borges",
+      "O Sono de Ly",
+      "Santo Graal",
+      "Tierra de Preguntas"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/23",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-marcelino-tierra-y-vinos",
+    "nombre": "Marcelino Tierra y Vinos",
+    "razon_social": "Marcelino Tierra y Vinos S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "A Carqueixa, 27460 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.dominiomarcelino.com/",
+    "marcas": [
+      "Marcelino I"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/113",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-regoa",
+    "nombre": "Régoa",
+    "razon_social": "Régoa C.B.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Pinol, 27460 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.regoa.es/",
+    "marcas": [
+      "Régoa",
+      "Régoa Iria",
+      "Régoa TN"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/35",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-rectoral-de-gundivos",
+    "nombre": "Rectoral de Gundivós",
+    "razon_social": "Rectoral de Gundivós S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Iglesia de Gundivós, 11, 27469 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Ámboa",
+      "Ímbrice",
+      "Adobe"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/133",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-regina-viarum",
+    "nombre": "Regina Viarum",
+    "razon_social": "Regina Viarum S.L.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "Doade, 27424 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.reginaviarum.es/",
+    "visitas": true,
+    "marcas": [
+      "Finca La Capitana",
+      "Heroico",
+      "Regina Expresión",
+      "Regina Viarum Ecológico",
+      "Regina Viarum Godello",
+      "Regina Viarum Mencia",
+      "Regina Viarum Rosae",
+      "Via Appia"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/34",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "sober-vinas-de-belesar",
+    "nombre": "Viñas de Belesar",
+    "razon_social": "Viñas de Belesar S.L.U.",
+    "zonas": [
+      "ribeira-sacra--amandi"
+    ],
+    "direccion": "O Barrio,13 - Figueroá, 27425 Sober",
+    "municipio": "Sober",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Camino Empedrado",
+      "Camino Empedrado 42º Norte",
+      "Historias Pasajeras",
+      "Viña Peón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/11/151",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      }
+    ]
+  },
+  {
+    "id": "chantada-adegas-e-vinedos-lareu",
+    "nombre": "Adegas e Viñedos Lareu",
+    "razon_social": "Adegas e Viñedos Lareu S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Fondo de Vila - Sabadelle, 27517 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.adegaslareu.com/",
+    "marcas": [
+      "Noa",
+      "Ouvenza",
+      "Sabatelius"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/47",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-adegas-e-vinedos-via-romana",
+    "nombre": "Adegas e Viñedos Vía Romana",
+    "razon_social": "Adegas e Viñedos Vía Romana S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "A Ermida - Belesar, 27500 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.viaromana.es/",
+    "visitas": true,
+    "marcas": [
+      "Vía Romana",
+      "Vía Romana VR",
+      "Via Romana do Camiño"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/48",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-albarduxe",
+    "nombre": "Albarduxe",
+    "razon_social": "Albarduxe S.C.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Viñas - Santiago de Arriba, 27515 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "18 Monasterios",
+      "Albarduxe",
+      "Alboroque",
+      "Massimo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/126",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-amedo",
+    "nombre": "Amedo",
+    "razon_social": "Amedo S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Tarrio - San Fiz s/n, 27500 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.adegasamedo.com/",
+    "marcas": [
+      "Amedo",
+      "As Glorias",
+      "Pero Bernal",
+      "Pero Bernal Selección"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/51",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-bodega-ribada",
+    "nombre": "Bodega Ribada",
+    "razon_social": "Bodega Ribada S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "San Fiz, 27500 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Ribada",
+      "Ribada Selección",
+      "Viña Ribada"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/58",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-bodegas-de-santa-maria-de-nogueira",
+    "nombre": "Bodegas de Santa María de Nogueira",
+    "razon_social": "Bodegas de Santa María de Nogueira S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Iglesia s/n - Nogueira, 27515 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Bacelo dos Condes",
+      "Besta Roxa",
+      "Boapeza",
+      "Camiño de Compostela",
+      "Fusco",
+      "Pazo de Outeiro Sensación",
+      "Ribeira de Pantón",
+      "Ribeira de Valboa",
+      "Veiga do Bacelo",
+      "Vila Daponte"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/56",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-cabo-do-mundo",
+    "nombre": "Cabo do Mundo",
+    "razon_social": "Cabo do Mundo S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Soto, 14 - Nogueira, 27515 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Cabo do Mundo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/57",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "ribeira-sacra-finca-y-bodega-a-figueira",
+    "nombre": "Finca y Bodega A Figueira",
+    "razon_social": "Finca y Bodega A Figueira S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Finca Figueira"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/152",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-grupo-peago",
+    "nombre": "Grupo Peago",
+    "razon_social": "Grupo Peago S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Sequeiras, 1 - Camporramiro, 27515 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.condadodesequeiras.com/",
+    "marcas": [
+      "Besos de Laura",
+      "Caricias de Sara",
+      "Condado de Sequeiras",
+      "Esperón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/60",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-pincelo",
+    "nombre": "Pincelo",
+    "razon_social": "Pincelo S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Pincelo, 27517 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.bodegapincelo.com/",
+    "marcas": [
+      "1985 El Origen",
+      "Momentum de Pincelo",
+      "Pincelo",
+      "Viña Portotide"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/64",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-rabelas-renovables",
+    "nombre": "Rabelas Renovables",
+    "razon_social": "Rabelas Renovables S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "San Fiz, 27516 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Cypressus",
+      "Os Cipreses"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/65",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "a-peroxa-spanish-wines-by-carlos-rodriguez",
+    "nombre": "Spanish Wines by Carlos Rodríguez",
+    "razon_social": "Spanish Wines by Carlos Rodríguez S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Lg. de Casundila nº 60 - San Xes, 32151 A Peroxa",
+    "municipio": "A Peroxa",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/136",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "chantada-teijeiro-lemos",
+    "nombre": "Teijeiro Lemos",
+    "razon_social": "Teijeiro Lemos S.L.",
+    "zonas": [
+      "ribeira-sacra--chantada"
+    ],
+    "direccion": "Pincelo - A Sariña, 27515 Chantada",
+    "municipio": "Chantada",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Diego de Lemos"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/12/67",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      }
+    ]
+  },
+  {
+    "id": "a-pobra-do-brollon-adegas-salvadur",
+    "nombre": "Adegas Salvadur",
+    "razon_social": "Adegas Salvadur S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Trasmonte s/n - Vilachá, 27413 A Pobra do Brollón",
+    "municipio": "A Pobra do Brollón",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/144",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "quiroga-atrium-vitis",
+    "nombre": "Atrium Vitis",
+    "razon_social": "Atrium Vitis S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Lugar de Toucedo, 5, 27320 Quiroga",
+    "municipio": "Quiroga",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://atriumvitis.blogspot.com.es/",
+    "marcas": [
+      "Argos",
+      "Atrium Vitis",
+      "Donas",
+      "Pacio de Donas",
+      "PdH Pazo de Hermo",
+      "Pena Furada",
+      "Quinta Toucedo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/70",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "quiroga-bodegas-castrocandaz",
+    "nombre": "Bodegas CastroCandaz",
+    "razon_social": "Bodegas CastroCandaz S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Bendollo s/n, 27329 Quiroga",
+    "municipio": "Quiroga",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/139",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "manzaneda-dominio-do-bibei",
+    "nombre": "Dominio do Bibei",
+    "razon_social": "Dominio do Bibei S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Langullo s/n, 32781 Manzaneda",
+    "municipio": "Manzaneda",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.dominiodobibei.com/",
+    "marcas": [
+      "Dominio do Bibei",
+      "Lacima",
+      "Lalama",
+      "Lapena",
+      "Lapola"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/72",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "quiroga-ed-v-2015",
+    "nombre": "ED V 2015",
+    "razon_social": "ED V 2015 SLU",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Margaride, 10 - Quintá de Lor, 27320 Quiroga",
+    "municipio": "Quiroga",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Don Cosme",
+      "Fusco"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/73",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "quiroga-fructuoso-hobbs",
+    "nombre": "Fructuoso-Hobbs",
+    "razon_social": "Fructuoso-Hobbs S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Plaza Cantón, 10 - Albaredos, 27390 Quiroga",
+    "municipio": "Quiroga",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Alvaredos-Hobbs"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/140",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "ribas-de-sil-pazo-de-la-cuesta",
+    "nombre": "Pazo de la Cuesta",
+    "razon_social": "Pazo de la Cuesta S.L.U.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Lg. Pazo de la Cuesta s/n - San Clodio, 27310 Ribas de Sil",
+    "municipio": "Ribas de Sil",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.pazodelacuesta.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/148",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "a-pobra-de-trives-pereimos-2007",
+    "nombre": "Pereimos 2007",
+    "razon_social": "Pereimos 2007 S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "A Corga s/n, Piñeiro, 32780 A Pobra de Trives",
+    "municipio": "A Pobra de Trives",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Corga",
+      "Erea"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/127",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "quiroga-terrazas-de-outeiro",
+    "nombre": "Terrazas de Outeiro",
+    "razon_social": "Terrazas de Outeiro S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Pq. Empresarial de Quiroga B2, 27320 Quiroga",
+    "municipio": "Quiroga",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/147",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "monforte-de-lemos-tolo-do-xisto",
+    "nombre": "Tolo do Xisto",
+    "razon_social": "Tolo do Xisto S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Lg. Rubín nº1, Rozabales, 27413 Monforte de Lemos",
+    "municipio": "Monforte de Lemos",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Xisto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/135",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "quiroga-val-de-quiroga",
+    "nombre": "Val de Quiroga",
+    "razon_social": "Val de Quiroga S.L.",
+    "zonas": [
+      "ribeira-sacra--quiroga-bibei"
+    ],
+    "direccion": "Carretera Nacional 120, Km 489 - As Medas, 27320 Quiroga",
+    "municipio": "Quiroga",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "visitas": true,
+    "marcas": [
+      "Torente",
+      "Val de Quiroga",
+      "Viña de Neira"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/13/78",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      }
+    ]
+  },
+  {
+    "id": "panton-adega-sainas",
+    "nombre": "Adega Saiñas",
+    "razon_social": "Adega Saiñas C.B.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "Espasantes, 27450 Pantón",
+    "municipio": "Pantón",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Javier Fernández",
+      "Saiñas"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/84",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "o-savinao-adegas-moure",
+    "nombre": "Adegas Moure",
+    "razon_social": "Adegas Moure S.A.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "Avda. Buebnso Aires,12 - Escairón, 27540 O Saviñao",
+    "municipio": "O Saviñao",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.adegasmoure.com/",
+    "visitas": true,
+    "marcas": [
+      "A Fuga",
+      "A Rosa do Viño",
+      "Abadía da Cova",
+      "Abadía da Cova (1124)",
+      "Cepa Vella",
+      "Cimbro",
+      "Moure Tradición"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/80",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "panton-alma-das-donas",
+    "nombre": "Alma das Donas",
+    "razon_social": "Alma das Donas S.L.U.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "Ribas de Sil nº 1 - Pombeiro, 27470 Pantón",
+    "municipio": "Pantón",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.almadasdonas.com/",
+    "marcas": [
+      "Alma3once",
+      "Almalarga",
+      "Almalola",
+      "Almamadre",
+      "Almanova"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/92",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "ribeira-sacra-bodega-losada-fernandez",
+    "nombre": "Bodega Losada Fernández",
+    "razon_social": "Bodega Losada Fernández S.L",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Don Ventura",
+      "Pena do Lobo",
+      "Viña Caneiro",
+      "Viña do Burato"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/81",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "panton-casa-moreiras",
+    "nombre": "Casa Moreiras",
+    "razon_social": "Casa Moreiras S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "San Martín de Siós, 27430 Pantón",
+    "municipio": "Pantón",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.casamoreiras.com/",
+    "visitas": true,
+    "marcas": [
+      "Adrás",
+      "Campaza",
+      "Casa Curro",
+      "Casa Moreiras",
+      "Casa Moreiras Selección",
+      "La Invitación de Pepa",
+      "La Propuesta de María",
+      "Ladeiras de Adras",
+      "Massimo",
+      "Ordalia"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/82",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "ribeira-sacra-fento-wines",
+    "nombre": "Fento Wines",
+    "razon_social": "Fento Wines S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/146",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "panton-finca-millara-bodegas-y-vinedos",
+    "nombre": "Finca Míllara Bodegas y Viñedos",
+    "razon_social": "Finca Míllara Bodegas y Viñedos S.R.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "Míllara - Ribeiras do Miño, 27439 Pantón",
+    "municipio": "Pantón",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Bancales de los Alcornoques",
+      "Beterna",
+      "Cuco de Finca Millara",
+      "Cuesta de los Olivos",
+      "El Nido del Cvco",
+      "Finca Millara",
+      "Jvlivs",
+      "Jvlivs de Finca Millara",
+      "Lagariza",
+      "Nido del Cuco",
+      "Ribera de los Naranjos"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/85",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "o-savinao-pilares-de-belesar",
+    "nombre": "Pilares de Belesar",
+    "razon_social": "Pilares de Belesar S.L.U.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "Belesar, 132 (Diomondi), 27548 O Saviñao",
+    "municipio": "O Saviñao",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Asolagados"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/128",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "o-savinao-virxen-dos-remedios",
+    "nombre": "Virxen dos Remedios",
+    "razon_social": "S.A.T. Virxen dos Remedios 837 XUGA",
+    "zonas": [
+      "ribeira-sacra--ribeiras-mino"
+    ],
+    "direccion": "Diomondi, 56, 27548 O Saviñao",
+    "municipio": "O Saviñao",
+    "provincia": "Lugo",
+    "ccaa": "Galicia",
+    "web": "https://www.virxendosremedios.es/",
+    "marcas": [
+      "Castro Candaz Boca do Demo",
+      "Castro Candaz Finca El Curvado",
+      "Castro Candaz Finca La Vertical",
+      "Catropuntos",
+      "Demo",
+      "Maga",
+      "Maga Ouro",
+      "Pazo de Bexán",
+      "Rutas do Destino",
+      "Viña Vella"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/14/97",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      }
+    ]
+  },
+  {
+    "id": "a-teixeira-adega-cachin",
+    "nombre": "Adega Cachín",
+    "razon_social": "Adega Cachín S.C.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Abeleda, 32764 A Teixeira",
+    "municipio": "A Teixeira",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "visitas": true,
+    "marcas": [
+      "Alodio",
+      "Do Pereira",
+      "Peza do Rei"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/99",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "nogueira-de-ramuin-adega-do-mollon",
+    "nombre": "Adega do Mollón",
+    "razon_social": "Adega do Mollón S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Casanova, Mollón, 32448 Nogueira de Ramuín",
+    "municipio": "Nogueira de Ramuín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.pombares.com/",
+    "marcas": [
+      "Pombares"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/100",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "castro-caldelas-adega-ponte-da-boga",
+    "nombre": "Adega Ponte da Boga",
+    "razon_social": "Adega Ponte da Boga S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Lugar do Couto - Sampaio, 32760 Castro Caldelas",
+    "municipio": "Castro Caldelas",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.pontedaboga.com/",
+    "visitas": true,
+    "marcas": [
+      "A Ponte da Boga",
+      "Bancales Olvidados",
+      "Capricho",
+      "Expresión Histórica",
+      "G Ponte da Boga",
+      "Licis",
+      "Mañana Mejora",
+      "P Ponte da Boga",
+      "Ponte da Boga",
+      "Porto de Lobos",
+      "Sartenes o Canciones",
+      "Sazón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/101",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "a-teixeira-adega-vella-xeracions",
+    "nombre": "Adega Vella Xeracións",
+    "razon_social": "Adega Vella Xeracións, S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Eirexa 14 - Abeleda, 32764 A Teixeira",
+    "municipio": "A Teixeira",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.adegavella.com/",
+    "visitas": true,
+    "marcas": [
+      "12 Adega Vella",
+      "1904 Adega Vella",
+      "Adega Vella",
+      "Baluce",
+      "Quitapesares Adega Vella",
+      "Tradición"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/107",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "a-teixeira-bodegas-costoya",
+    "nombre": "Bodegas Costoya",
+    "razon_social": "Bodegas Costoya S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Boga, 26 - Abeleda, 32764 A Teixeira",
+    "municipio": "A Teixeira",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.temera.com/",
+    "marcas": [
+      "A Cerca",
+      "Alodio 212",
+      "Alodio 343",
+      "Alodio 898",
+      "Alodio de Antonia",
+      "Alodio Terradentro",
+      "Fraga Fonda",
+      "Noite Pecha",
+      "Pena de Matacas",
+      "Pena de Xastre",
+      "Pena Furada",
+      "Terroirs by Alodio",
+      "Terroirs of Alodio",
+      "Terroirs of Spain",
+      "Themera"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/105",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "a-teixeira-envinate",
+    "nombre": "Envínate",
+    "razon_social": "Envínate S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Pedra do Sol, 32765 A Teixeira",
+    "municipio": "A Teixeira",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.envinate.es/",
+    "marcas": [
+      "Envinate",
+      "Lousas",
+      "Lousas Camiño Novo",
+      "Lousas Seoane"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/125",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "parada-de-sil-leirabella",
+    "nombre": "Leirabella",
+    "razon_social": "Leirabella S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Leirabella - Sacardebois, 32747 Parada de Sil",
+    "municipio": "Parada de Sil",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "marcas": [
+      "Bellaleira",
+      "Martín Lagarón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/108",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "a-teixeira-os-pacios",
+    "nombre": "Os Pacios",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "municipio": "A Teixeira",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/155",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
+  },
+  {
+    "id": "parada-de-sil-ronsel-do-sil",
+    "nombre": "Ronsel do Sil",
+    "razon_social": "Ronsel do Sil S.L.",
+    "zonas": [
+      "ribeira-sacra--ribeiras-sil"
+    ],
+    "direccion": "Sacardebois, 32740 Parada de Sil",
+    "municipio": "Parada de Sil",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "web": "https://www.ronseldosil.com/",
+    "marcas": [
+      "Alba Plena",
+      "Alpendre",
+      "Arpegio",
+      "Ourive",
+      "Portico da Gloria",
+      "Vel´uveyra"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ribeirasacra.org/directorio/es/15/109",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      }
+    ]
   }
 ]

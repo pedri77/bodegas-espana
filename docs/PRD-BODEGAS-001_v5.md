@@ -20,6 +20,7 @@
 | Meses de barrica por vino | Campo `barrica_meses`; la mención de crianza solo se rellena si la declara la bodega |
 | Rueda (74), Monterrei (23) y Ribera del Guadiana (21, con 124 vinos) desde las webs de sus Consejos | 167 bodegas con ficha, un 3,8 % de las 4.362 |
 | Rías Baixas (133), Ribeiro (88) y Valdeorras (35), con las cinco subzonas de Rías Baixas | 423 bodegas con ficha, un 9,7 % de las 4.362 |
+| Ribeira Sacra (59, con sus cinco subzonas) y Toro (63, transcrito a mano y sin verificar) | 545 bodegas con ficha, un 12,5 % de las 4.362 |
 | El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
 | Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
@@ -115,7 +116,7 @@ La revisión del prototipo detectó huecos de cobertura. Este apartado los convi
 
 ### 5.3 Bodegas
 
-- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 423 bodegas con ficha en 9 zonas (Uclés, Vinos de Madrid y Ribeiro completas; Rueda, Rías Baixas, Valdeorras, Monterrei y Ribera del Guadiana parciales).
+- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 545 bodegas con ficha en 11 zonas (Uclés, Vinos de Madrid, Ribeiro y Toro completas, esta última sin verificar; Rueda, Rías Baixas, Ribeira Sacra, Valdeorras, Monterrei y Ribera del Guadiana parciales).
 - **RC-08.** Entran todas las bodegas, también las que solo elaboran vino sin DO ni IGP. Llegan por OpenStreetMap, Wikidata o alta manual, y sus vinos llevan `figura: sin-ig`.
 - **RC-09.** Cada ficha declara su nivel de detalle (`basico`, `medio`, `completo`) y la web lo muestra, para que una ficha pobre se vea como pendiente y no como bodega menor.
 - **RC-10.** Caso de prueba: Finca La Estacada (Tarancón, DO Uclés) es la primera ficha completa. Después, las bodegas de Arganda del Rey (DO Vinos de Madrid).
@@ -388,7 +389,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 9,7 % (423 de 4.362) |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 12,5 % (545 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 
