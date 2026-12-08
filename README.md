@@ -92,6 +92,7 @@ Pasos 1 a 4 del plan hechos: repositorio, registro oficial, DO Uclés y diseño 
 - Variedades: 192, con sinónimos por comunidad y su relación con cada zona (documento del MAPA de 9 de julio de 2026).
 - Cifras oficiales en 100 de las 106 DOP (campaña 2023/2024): suman 4.362 bodegas inscritas, que es el objetivo de cobertura. Las 6 DOP restantes no traen datos en el informe.
 - Bodegas: 49 con ficha. Uclés completa (4, con 16 vinos, enlaces de compra y experiencias) y Vinos de Madrid completa (45, en ficha básica: dirección, web y marcas, del listado oficial del Consejo Regulador).
+- Subzona Arganda: 11 de sus 22 bodegas tienen experiencias (fuente: Madrid Enoturismo) y Vinícola de Arganda tiene sus 8 vinos con uvas, barrica, premios y tienda.
 - Las bodegas de Madrid se recargan con `scripts/ingesta/vinos_de_madrid.py` a partir de la memoria anual del Consejo.
 
 Límites conocidos de los datos:

@@ -16,6 +16,8 @@
 |---|---|
 | DO Vinos de Madrid cargada: 45 bodegas en sus cuatro subzonas, del listado oficial del Consejo Regulador | RC-10 cumplido; 49 bodegas con ficha |
 | Marcas comerciales por bodega | Campo `marcas`, esquema v5, buscables desde la portada |
+| Subzona Arganda en profundidad: experiencias de 11 de sus 22 bodegas y los 8 vinos de Vinícola de Arganda | Primer caso de zona con experiencias de una ruta del vino |
+| Meses de barrica por vino | Campo `barrica_meses`; la mención de crianza solo se rellena si la declara la bodega |
 | Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
 ### Cambios de v3 a v4
@@ -296,7 +298,8 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `zona` | slug o null | Zona o subzona de la etiqueta; null si no tiene |
 | `figura` | enum | `VP`, `DOCa`, `DO`, `VC`, `VT`, `sin-ig` |
 | `tipo` | enum | Igual que `tipos_vino` |
-| `crianza` | enum | `joven`, `roble`, `crianza`, `reserva`, `gran-reserva`, `otra`, `sin-dato` |
+| `crianza` | enum | `joven`, `roble`, `crianza`, `reserva`, `gran-reserva`, `otra`, `sin-dato`. Solo la mención que declara la bodega; no se deduce de los meses |
+| `barrica_meses` | entero | Meses en barrica, si la bodega los publica |
 | `variedades` | lista | `{variedad, porcentaje}` |
 | `ecologico` | booleano o null | |
 | `premios` | lista | `{concurso, anio, anada, medalla, url}` |

@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
-import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, enlaceCompra, hayAfiliacion, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
+import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, crianzaDe, faltaDe, enlaceCompra, hayAfiliacion, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
 export function getStaticPaths() {
   return bodegas.map((b) => ({ params: { id: b.id }, props: { b } }));
 }
@@ -48,7 +48,7 @@ const esquema = {
         <div role="img" aria-label={`Nivel de detalle: ${NIVEL[b.detalle]} de 3`}>
           {[1, 2, 3].map((n) => <span class={n <= NIVEL[b.detalle] ? 'lleno' : ''}></span>)}
         </div>
-        <p class="mono">{DETALLES[b.detalle]} · {FALTA[b.detalle]}</p>
+        <p class="mono">{DETALLES[b.detalle]} · {faltaDe(b)}</p>
       </div>
     </div>
     <MapaSituacion lon={b.coordenadas?.[0]} lat={b.coordenadas?.[1]} rotulo={b.municipio} />
@@ -87,7 +87,7 @@ const esquema = {
                 {!v.verificado && <span class="pildora dudosa">Sin verificar</span>}
               </header>
               <h3>{v.nombre}</h3>
-              <p class="suave">{CRIANZAS[v.crianza]} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
+              <p class="suave">{crianzaDe(v)} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
               {(v.premios ?? []).map((p) => <p class="premio"><a href={p.url}>{p.medalla ?? 'Premio'}</a> · {p.concurso} {p.anio}{p.anada && ` · añada ${p.anada}`}</p>)}
               <div class="slots">
                 {Object.entries(GUIAS).map(([clave, nombre]) => {

@@ -555,6 +555,11 @@
           "items": {
             "$ref": "#/$defs/compra"
           }
+        },
+        "barrica_meses": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 240
         }
       },
       "unevaluatedProperties": false

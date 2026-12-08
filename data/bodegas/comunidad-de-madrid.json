@@ -22,8 +22,60 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/el-regajal/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita a viñedos y bodega, con reserva previa",
+        "reserva_url": "https://madridenoturismo.org/bodega/el-regajal/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/el-regajal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Sala para catas organizadas",
+        "reserva_url": "https://madridenoturismo.org/bodega/el-regajal/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/el-regajal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda y enoteca",
+        "reserva_url": "https://madridenoturismo.org/bodega/el-regajal/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/el-regajal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Celebraciones de grupo y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/el-regajal/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/el-regajal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "arganda-del-rey-vinicola-de-arganda",
@@ -47,15 +99,72 @@
       "En tus manos",
       "En tu mirada"
     ],
-    "detalle": "basico",
+    "detalle": "medio",
     "verificado": true,
     "fuentes": [
       {
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
+      },
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "vinos"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Recorrido por los viñedos y visita a la bodega y la sala de crianza",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata maridada de tres vinos entre barricas",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en la bodega",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Celebraciones de grupo y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinicola-de-arganda/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "belmonte-de-tajo-bodega-ecologica-andres-morate",
@@ -129,8 +238,60 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita guiada con cueva centenaria y sala de barricas",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata con tapas de un restaurante de la zona",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda y enoteca",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Celebraciones de grupo y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "colmenar-de-oreja-bodegas-figueroa",
@@ -182,8 +343,60 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita a la bodega y a su cueva histórica excavada en la roca",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Degustación",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "otra",
+        "detalle": "Pisada de uva",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Celebraciones de grupo y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-peral/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "colmenar-de-oreja-bodegas-y-vinedos-pedro-garcia",
@@ -209,8 +422,61 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita guiada, con opción que incluye las cuevas centenarias",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata de dos o tres vinos, según la visita",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda y enoteca",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Celebraciones de grupo y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true,
+    "fundacion": 1931
   },
   {
     "id": "chinchon-bodega-cinco-leguas",
@@ -285,8 +551,49 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita guiada por la quinta generación de la familia",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Degustación",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Celebraciones de grupo y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "chinchon-bodegas-senorio-de-val-azul",
@@ -312,8 +619,71 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita guiada en español e inglés, con recorrido por los viñedos",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata junto al lago de la finca",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "otra",
+        "detalle": "Pisada de uva con aperitivo y cata",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Salón para reuniones y eventos",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "morata-de-tajuna-bodegas-licinia",
@@ -387,8 +757,38 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodegas-cuarto-lote/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita con cita previa, en un edificio del siglo XVIII",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-cuarto-lote/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-cuarto-lote/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata sensorial de tres vinos y un aceite con productos locales",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-cuarto-lote/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-cuarto-lote/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "tielmes-bodegas-tagonius",
@@ -467,8 +867,72 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita guiada, con cita previa",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Catas y cursos de cata con el enólogo",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "otra",
+        "detalle": "Museo del vino en La Casa Grande, un edificio del siglo XV",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "eventos",
+        "detalle": "Cócteles y catering en el museo, con cita previa",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en la bodega",
+        "reserva_url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true,
+    "fundacion": 1873
   },
   {
     "id": "valdilecha-cooperativa-del-campo-san-isidro",
@@ -519,8 +983,38 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/vinos-y-aceites-laguna/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visita guiada a un viñedo y a las instalaciones",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinos-y-aceites-laguna/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinos-y-aceites-laguna/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "cata",
+        "detalle": "Cata con aperitivo y aceite de oliva ecológico",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinos-y-aceites-laguna/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinos-y-aceites-laguna/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "villarejo-de-salvanes-recespana",
@@ -585,8 +1079,27 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://madridenoturismo.org/bodega/vinos-jeromin/",
+        "fecha": "2026-12-08",
+        "que": "experiencias"
       }
-    ]
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo con reserva previa",
+        "reserva_url": "https://madridenoturismo.org/bodega/vinos-jeromin/",
+        "fuentes": [
+          {
+            "url": "https://madridenoturismo.org/bodega/vinos-jeromin/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
   },
   {
     "id": "aldea-del-fresno-a-pie-de-tierra",

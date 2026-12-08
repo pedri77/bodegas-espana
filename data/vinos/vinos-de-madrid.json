@@ -1,0 +1,310 @@
+[
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--y-volaras",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "Y Volarás",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "barrica_meses": 12,
+    "premios": [
+      {
+        "concurso": "Premios VinEspaña, Concurso Nacional de Vinos",
+        "anio": 2022,
+        "medalla": "Medalla de oro",
+        "url": "https://vinicoladearganda.com/nuestros-vinos/"
+      },
+      {
+        "concurso": "Premios VinEspaña, Concurso Nacional de Vinos",
+        "anio": 2023,
+        "medalla": "Medalla de oro",
+        "url": "https://vinicoladearganda.com/nuestros-vinos/"
+      }
+    ],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--sin-razon",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "Sin Razón",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "barrica_meses": 18,
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--de-palabra",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "De Palabra",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "barrica_meses": 8,
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--siempre-contigo",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "Siempre Contigo",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--en-tus-labios",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "En tus labios",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--entre-silencios",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "Entre Silencios",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "malvar"
+      }
+    ],
+    "barrica_meses": 6,
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--en-tu-mirada",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "En tu mirada",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [
+      {
+        "variedad": "malvar"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda--en-tus-manos",
+    "bodega": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "En tus manos",
+    "zona": "vinos-de-madrid--arganda",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "joven",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinoaceite",
+        "url": "https://www.vinoaceite.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinicoladearganda.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "tipo, uvas y elaboración"
+      },
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "marca inscrita en la DO Vinos de Madrid"
+      }
+    ]
+  }
+]

@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
-import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
+import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, crianzaDe, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
 export function getStaticPaths() {
   return zonas.map((z) => ({ params: { id: z.id }, props: { z } }));
 }
@@ -108,7 +108,7 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
           <li class="vino-fila" data-tipo={v.tipo}>
             <span class="nombre"><span class={`punto ${v.tipo}`}></span><span><strong>{v.nombre}</strong>{!v.verificado && <span class="mono"> · sin verificar</span>}<small><a href={url(`/bodegas/${v.bodega}/`)}>{bodegaPorId.get(v.bodega)?.nombre}</a></small></span></span>
             <span class="meta">
-              {[TIPOS[v.tipo], CRIANZAS[v.crianza], (v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'].join(' · ')}
+              {[TIPOS[v.tipo], crianzaDe(v), (v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'].join(' · ')}
               {(v.puntuaciones ?? []).length === 0 ? ' · Sin puntuación publicada' : v.puntuaciones.map((p) => <> · <a href={p.url}>{GUIAS[p.guia]} {p.puntos} ({p.anada})</a></>)}
             </span>
           </li>
