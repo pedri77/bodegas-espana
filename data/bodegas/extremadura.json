@@ -16,8 +16,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-canalva/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -5.38799,
+      39.36971
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "corte-de-peleas-bodegas-la-corte",
@@ -36,8 +46,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-la-corte/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.65299,
+      38.7299
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aceuchal-bodegas-la-soledad",
@@ -56,8 +76,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-la-soledad/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.49027,
+      38.66362
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-del-maestre-bodegas-lopez-morenas",
@@ -77,8 +107,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-lopez-morenas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.43931,
+      38.55046
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-bodegas-oran",
@@ -103,8 +143,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-oran-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alange-bodegas-palacio-quemado",
@@ -124,8 +174,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-palacio-quemado/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.26479,
+      38.7244
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-bodegas-periane",
@@ -145,8 +205,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-periane/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "merida-bodegas-pozanco",
@@ -165,8 +235,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-pozanco/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.41313,
+      38.97482
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-bodegas-romale",
@@ -191,8 +271,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-romale/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "canamero-bodegas-ruiz-torres",
@@ -211,8 +301,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-ruiz-torres/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -5.38799,
+      39.36971
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "santa-marta-de-los-barros-bodegas-santa-marta",
@@ -250,8 +350,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-toribio/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.36484,
+      38.39445
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-bodegas-vinarroba",
@@ -270,8 +380,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-vinaroba/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villafranca-de-los-barros-cave-san-jose",
@@ -289,8 +409,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/cave-san-jose/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.33813,
+      38.58637
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oliva-de-merida-pago-los-balancines",
@@ -309,8 +439,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/pago-los-balancines/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.03921,
+      38.73105
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villalba-de-los-barros-soc-coop-montevirgen",
@@ -329,8 +469,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/soc-coop-montevirgen/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.54807,
+      38.62154
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
@@ -349,8 +499,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/soc-coop-olivareros-y-viticultores/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.24546,
+      38.57474
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-sociedad-cooperativa-vinaoliva",
@@ -369,8 +529,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/soc-coop-vinaoliva/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-albuera-valdeorite-bodegas",
@@ -389,8 +559,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/valdeorite-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.79871,
+      38.71131
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villafranca-de-los-barros-valdequemao-vides-vinos",
@@ -409,8 +589,18 @@
         "url": "https://riberadelguadiana.eu/bodegas/valdequemao-vides-vinos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.33813,
+      38.58637
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-viticultores-de-barros",
@@ -429,7 +619,17 @@
         "url": "https://riberadelguadiana.eu/bodegas/viticultores-de-barros/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

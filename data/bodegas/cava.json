@@ -40,8 +40,18 @@
         "url": "https://www.cava.wine/es/bodegas/adernats-vinicola-de-nulles/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.29136,
+      41.25359
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "llorenc-del-penedes-agricola-i-seccio-de-credit-de-llorenc-del-penedes-sccl",
@@ -60,8 +70,18 @@
         "url": "https://www.cava.wine/es/bodegas/agricola-i-seccio-de-credit-de-llorenc-del-penedessccl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.54582,
+      41.28582
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alella-art-laieta-d-alta-alella",
@@ -104,8 +124,18 @@
         "url": "https://www.cava.wine/es/bodegas/art-laieta-dalta-alella/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      2.29255,
+      41.49913
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "avinyonet-del-penedes-artcava",
@@ -148,8 +178,18 @@
         "url": "https://www.cava.wine/es/bodegas/artcava/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78228,
+      41.35274
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "avinyonet-del-penedes-avinyo",
@@ -182,8 +222,18 @@
         "url": "https://www.cava.wine/es/bodegas/avinyo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78228,
+      41.35274
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "santa-fe-del-penedes-baldus-jane-santacana",
@@ -226,8 +276,18 @@
         "url": "https://www.cava.wine/es/bodegas/baldus-jane-santacana/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72221,
+      41.39047
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-batllori",
@@ -270,8 +330,18 @@
         "url": "https://www.cava.wine/es/bodegas/batllori/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-bertha",
@@ -319,8 +389,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-blancher-capdevila-pujol",
@@ -370,8 +450,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-bodega-san-valero",
@@ -414,8 +504,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "solivella-bodega-sanstrave",
@@ -464,8 +564,18 @@
         "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.18504,
+      41.46455
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-pla-del-penedes-bodegas-capita-vidal",
@@ -514,8 +624,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72014,
+      41.4143
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-bodegas-dehesa-de-arriba-grupo-martinez-paiva",
@@ -558,8 +678,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-dehesa-de-arriba-grupo-martinez-paiva/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oyon-bodegas-faustino",
@@ -646,8 +776,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ainzon-bodegas-langa",
@@ -680,8 +820,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-langa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.53045,
+      41.77237
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ainzon-bodegas-monasterio-de-veruela",
@@ -723,8 +873,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-monasterio-de-veruela/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.53045,
+      41.77237
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilafranca-del-penedes-bodegas-pinord",
@@ -757,8 +917,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-pinord/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70036,
+      41.34725
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-torre-oria",
@@ -776,6 +946,11 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -790,7 +965,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "garriguella-bodegas-trobat",
@@ -840,8 +1020,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      3.06183,
+      42.34369
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-esteve-sesrovires-bodegues-ca-n-estella",
@@ -885,8 +1075,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegues-ca-nestella-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.87779,
+      41.48588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-bodegues-sumarroca",
@@ -929,8 +1129,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegues-sumarroca/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-la-marca-bolet-organic-wines-cavas",
@@ -973,8 +1183,18 @@
         "url": "https://www.cava.wine/es/bodegas/bolet-organic-wines-cavas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.60171,
+      41.33381
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-buti-masana",
@@ -1007,8 +1227,18 @@
         "url": "https://www.cava.wine/es/bodegas/buti-masana/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-quinti-de-mediona-can-sala",
@@ -1051,8 +1281,18 @@
         "url": "https://www.cava.wine/es/bodegas/can-sala/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.66606,
+      41.45387
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-canals-casanovas",
@@ -1094,8 +1334,18 @@
         "url": "https://www.cava.wine/es/bodegas/canals-casanovas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-canals-domingo",
@@ -1116,8 +1366,18 @@
         "url": "https://www.cava.wine/es/bodegas/canals-domingo-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-canals-munne",
@@ -1167,8 +1427,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-pla-del-penedes-canals-nadal",
@@ -1200,8 +1470,18 @@
         "url": "https://www.cava.wine/es/bodegas/canals-nadal/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72014,
+      41.4143
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-carol-valles",
@@ -1244,8 +1524,18 @@
         "url": "https://www.cava.wine/es/bodegas/carol-valles/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-casa-ravella",
@@ -1278,8 +1568,18 @@
         "url": "https://www.cava.wine/es/bodegas/casa-ravella/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-llorenc-d-hortons-castell-d-age",
@@ -1297,8 +1597,18 @@
         "url": "https://www.cava.wine/es/bodegas/castell-dage/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.83491,
+      41.47014
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vila-rodona-castell-d-or",
@@ -1359,8 +1669,18 @@
         "url": "https://dotarragona.cat/cellers.php",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.36842,
+      41.30857
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-castelo-de-pedregosa",
@@ -1403,8 +1723,18 @@
         "url": "https://www.cava.wine/es/bodegas/castelo-de-pedregosa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-cava-almirall",
@@ -1423,8 +1753,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-almirall/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-la-marca-cava-berdie",
@@ -1467,8 +1807,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-berdie/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.60171,
+      41.33381
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-cava-el-mas-ferrer",
@@ -1510,8 +1860,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-el-mas-ferrer/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-cava-esmel",
@@ -1544,8 +1904,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-esmel/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilafranca-del-penedes-cava-hotel-mastinell",
@@ -1588,8 +1958,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-hotel-mastinell/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70036,
+      41.34725
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "font-rubi-cava-josep-m-ferret-guasch",
@@ -1632,8 +2012,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-josep-m-ferret-guasch/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.64625,
+      41.42176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "nulles-cava-magrinya-calaf",
@@ -1658,8 +2048,18 @@
         "url": "https://dotarragona.cat/cellers.php",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.29136,
+      41.25359
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-granada-cava-miquel-pons",
@@ -1692,8 +2092,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-miquel-pons/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.71902,
+      41.37553
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "olerdola-cava-torreblanca-grimau",
@@ -1726,8 +2136,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-torreblanca-grimau/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72722,
+      41.31883
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-cava-varias",
@@ -1770,8 +2190,18 @@
         "url": "https://www.cava.wine/es/bodegas/cava-varias/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "olerdola-cavas-hill",
@@ -1804,8 +2234,18 @@
         "url": "https://www.cava.wine/es/bodegas/cavas-hill/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72722,
+      41.31883
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-cavas-marevia",
@@ -1839,8 +2279,18 @@
         "url": "https://www.cava.wine/es/bodegas/cavas-marevia-slu/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "odena-caves-bohigas",
@@ -1883,8 +2333,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-bohigas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.63218,
+      41.61922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torrelavit-caves-naveran",
@@ -1917,8 +2377,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-naveran/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72351,
+      41.44153
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilobi-del-penedes-caves-planas-albareda",
@@ -1937,8 +2407,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-planas-albareda/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.66805,
+      41.38468
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-marti-sarroca-caves-romagosa-torne",
@@ -1981,8 +2461,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.61924,
+      41.37533
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-caves-soler-jove",
@@ -2001,8 +2491,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-soler-jove/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-caves-ventura-soler",
@@ -2044,8 +2544,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-caves-vilarnau",
@@ -2088,8 +2598,18 @@
         "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pira-celler-carles-andreu",
@@ -2128,8 +2648,18 @@
         "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.19063,
+      41.42214
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "artes-celler-cooperatiu-d-artes-artium",
@@ -2178,8 +2708,18 @@
         "url": "https://dopladebages.com/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.95957,
+      41.79634
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-celler-eudald-massana",
@@ -2222,8 +2762,18 @@
         "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-quinti-de-mediona-celler-jordi-lluch-vinya-escude",
@@ -2266,8 +2816,18 @@
         "url": "https://www.cava.wine/es/bodegas/celler-jordi-lluch-vinya-escude/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.66606,
+      41.45387
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-pla-del-penedes-celler-parato",
@@ -2316,8 +2876,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72014,
+      41.4143
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-celler-vell-cava",
@@ -2359,8 +2929,18 @@
         "url": "https://www.cava.wine/es/bodegas/celler-vell-cava/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-pla-del-penedes-cellers-alsina-sl-alsina-sarda",
@@ -2378,8 +2958,18 @@
         "url": "https://www.cava.wine/es/bodegas/cellers-alsina-sl-alsina-sarda/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72014,
+      41.4143
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-chozas-carrascal",
@@ -2421,8 +3011,18 @@
         "url": "https://www.cava.wine/es/bodegas/chozas-carrascal/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-codorniu",
@@ -2465,8 +3065,18 @@
         "url": "https://www.cava.wine/es/bodegas/codorniu/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-conde-de-valicourt",
@@ -2485,8 +3095,18 @@
         "url": "https://www.cava.wine/es/bodegas/conde-de-valicourt/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-covides-sccl",
@@ -2529,8 +3149,18 @@
         "url": "https://www.cava.wine/es/bodegas/covides-sccl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "avinyonet-del-penedes-cusco-berga",
@@ -2572,8 +3202,18 @@
         "url": "https://www.cava.wine/es/bodegas/cusco-berga/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78228,
+      41.35274
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-jaume-dels-domenys-domenio-wines-by-cellers-domenys",
@@ -2616,8 +3256,18 @@
         "url": "https://www.cava.wine/es/bodegas/domenio-wines-by-cellers-domenys/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.55588,
+      41.30669
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-marti-sarroca-domingo-jove-marti",
@@ -2635,8 +3285,18 @@
         "url": "https://www.cava.wine/es/bodegas/domingo-jove-marti/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.61924,
+      41.37533
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-dominio-de-la-vega",
@@ -2678,8 +3338,18 @@
         "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-el-xamfra",
@@ -2697,8 +3367,18 @@
         "url": "https://www.cava.wine/es/bodegas/el-xamfra/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-escola-agraria-de-viticultura-i-enologia-merce-rossell-i-domenech",
@@ -2731,8 +3411,18 @@
         "url": "https://www.cava.wine/es/bodegas/escola-agraria-de-viticultura-i-enologia-merce-rossell-i-domenech/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-granada-ferre-i-catasus",
@@ -2788,8 +3478,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.71902,
+      41.37553
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-finca-san-blas",
@@ -2837,8 +3537,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aranda-de-duero-finca-torremilanos-bodegas-penalba-lopez",
@@ -2881,8 +3591,18 @@
         "url": "https://www.cava.wine/es/bodegas/finca-torremilanos-bodegas-penalba-lopez/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.6861,
+      41.69016
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "olerdola-finca-valldosera",
@@ -2916,8 +3636,18 @@
         "url": "https://www.cava.wine/es/bodegas/finca-valldosera-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72722,
+      41.31883
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-fonpinet",
@@ -2950,8 +3680,18 @@
         "url": "https://www.cava.wine/es/bodegas/fonpinet/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "capmany-freixa-rigau",
@@ -2985,8 +3725,18 @@
         "url": "https://www.cava.wine/es/bodegas/freixa-rigau-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      2.91066,
+      42.37035
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-freixenet",
@@ -3035,8 +3785,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bonastre-gatell-wines",
@@ -3079,8 +3839,18 @@
         "url": "https://www.cava.wine/es/bodegas/gatell-wines/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.43538,
+      41.22489
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "artes-gibert",
@@ -3118,8 +3888,18 @@
         "url": "https://dopladebages.com/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.95957,
+      41.79634
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "puigdalber-giro-del-gorner",
@@ -3168,8 +3948,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70484,
+      41.40249
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "santa-fe-del-penedes-giro-ribot",
@@ -3218,8 +4008,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72221,
+      41.39047
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-guilera",
@@ -3261,8 +4061,18 @@
         "url": "https://www.cava.wine/es/bodegas/guilera/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-vendrell-jane-ventura",
@@ -3300,8 +4110,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.52191,
+      41.20488
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-jaume-giro-i-giro",
@@ -3344,8 +4164,18 @@
         "url": "https://www.cava.wine/es/bodegas/jaume-giro-i-giro/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilanova-i-la-geltru-jaume-serra",
@@ -3393,8 +4223,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70626,
+      41.23648
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-la-marca-joan-sarda",
@@ -3432,8 +4272,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.60171,
+      41.33381
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torrelles-de-foix-josep-masachs",
@@ -3464,8 +4314,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.56851,
+      41.40956
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellet-i-la-gornal-lacrima-baccus",
@@ -3498,8 +4358,18 @@
         "url": "https://www.cava.wine/es/bodegas/lacrima-baccus/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.63365,
+      41.26703
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-llagrima-d-or",
@@ -3548,8 +4418,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-lopez-morenas",
@@ -3583,8 +4463,18 @@
         "url": "https://www.cava.wine/es/bodegas/lopez-morenas-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "font-rubi-ludens",
@@ -3617,8 +4507,18 @@
         "url": "https://www.cava.wine/es/bodegas/ludens-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.64625,
+      41.42176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mendavia-mainegra",
@@ -3650,8 +4550,18 @@
         "url": "https://www.cava.wine/es/bodegas/mainegra/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19632,
+      42.45287
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-maria-casanovas",
@@ -3669,8 +4579,18 @@
         "url": "https://www.cava.wine/es/bodegas/maria-casanovas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-maria-oliver-porti",
@@ -3688,8 +4608,18 @@
         "url": "https://www.cava.wine/es/bodegas/maria-oliver-porti/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-maria-rigol-ordi",
@@ -3708,8 +4638,18 @@
         "url": "https://www.cava.wine/es/bodegas/maria-rigol-ordi/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-marques-de-la-concordia-family-of-wines",
@@ -3728,8 +4668,18 @@
         "url": "https://www.cava.wine/es/bodegas/marques-de-la-concordia-family-of-wines/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-marti-sarroca-marti-grau-viticultors",
@@ -3778,8 +4728,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.61924,
+      41.37533
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "puigdalber-mas-codina",
@@ -3803,8 +4763,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70484,
+      41.40249
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilafranca-del-penedes-mascaro",
@@ -3843,8 +4813,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70036,
+      41.34725
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-granada-maset",
@@ -3877,8 +4857,18 @@
         "url": "https://www.cava.wine/es/bodegas/maset/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.71902,
+      41.37553
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-la-marca-masia-pere-rius",
@@ -3910,8 +4900,18 @@
         "url": "https://www.cava.wine/es/bodegas/masia-pere-rius/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.60171,
+      41.33381
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-masolive",
@@ -3932,8 +4932,18 @@
         "url": "https://www.cava.wine/es/bodegas/masolive-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-mata-i-coloma",
@@ -3959,8 +4969,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-mestres",
@@ -3993,8 +5013,18 @@
         "url": "https://www.cava.wine/es/bodegas/mestres/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torrelavit-moli-parellada",
@@ -4033,8 +5063,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72351,
+      41.44153
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-monastell",
@@ -4067,8 +5107,18 @@
         "url": "https://www.cava.wine/es/bodegas/monastell/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-la-marca-mont-marcal-vinicola",
@@ -4089,8 +5139,18 @@
         "url": "https://www.cava.wine/es/bodegas/mont-marcal-vinicola-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.60171,
+      41.33381
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "begues-montau-de-sadurni",
@@ -4139,8 +5199,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.90132,
+      41.31937
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-montesanco",
@@ -4183,8 +5253,18 @@
         "url": "https://www.cava.wine/es/bodegas/montesanco/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-montesquius",
@@ -4232,8 +5312,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "subirats-oliver-viticultors",
@@ -4272,8 +5362,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80585,
+      41.39731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-la-marca-oriol-rossell",
@@ -4305,8 +5405,18 @@
         "url": "https://www.cava.wine/es/bodegas/oriol-rossell/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.60171,
+      41.33381
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "piera-pages-entrena",
@@ -4354,8 +5464,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.75035,
+      41.5111
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-pago-de-tharsys",
@@ -4403,8 +5523,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pacs-del-penedes-pares-balta",
@@ -4452,8 +5582,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.66657,
+      41.36074
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "avinyonet-del-penedes-parxet",
@@ -4492,8 +5632,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78228,
+      41.35274
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-pere-ventura",
@@ -4531,8 +5681,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilafranca-del-penedes-perelada",
@@ -4551,8 +5711,18 @@
         "url": "https://www.cava.wine/es/bodegas/perelada/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70036,
+      41.34725
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barcelona-privat",
@@ -4570,8 +5740,18 @@
         "url": "https://www.cava.wine/es/bodegas/privat/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      2.1514,
+      41.40042
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castellvi-de-rosanes-ramon-canals-canals",
@@ -4615,8 +5795,18 @@
         "url": "https://www.cava.wine/es/bodegas/ramon-canals-canals-sa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.91624,
+      41.44782
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "masquefa-raventos-rosell",
@@ -4666,8 +5856,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.80915,
+      41.49887
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-rimarts-cava",
@@ -4686,8 +5886,18 @@
         "url": "https://www.cava.wine/es/bodegas/rimarts-cava/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-esteve-sesrovires-roger-goulart",
@@ -4720,8 +5930,18 @@
         "url": "https://www.cava.wine/es/bodegas/roger-goulart-sau/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.87779,
+      41.48588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-rosmas",
@@ -4753,8 +5973,18 @@
         "url": "https://www.cava.wine/es/bodegas/rosmas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alella-roura",
@@ -4772,8 +6002,18 @@
         "url": "https://www.cava.wine/es/bodegas/roura/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      2.29255,
+      41.49913
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-marti-sarroca-rovellats-cava",
@@ -4816,8 +6056,18 @@
         "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.61924,
+      41.37533
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torrelavit-segura-viudas",
@@ -4865,8 +6115,18 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72351,
+      41.44153
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-sola-raventos",
@@ -4908,8 +6168,18 @@
         "url": "https://www.cava.wine/es/bodegas/sola-raventos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "piera-torrens-moliner",
@@ -4942,8 +6212,18 @@
         "url": "https://www.cava.wine/es/bodegas/torrens-moliner-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.75035,
+      41.5111
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilafranca-del-penedes-torres-prunera",
@@ -4976,8 +6256,18 @@
         "url": "https://www.cava.wine/es/bodegas/torres-prunera/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.70036,
+      41.34725
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "font-rubi-u-mes-u",
@@ -5002,8 +6292,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.64625,
+      41.42176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilobi-del-penedes-vallformosa",
@@ -5042,8 +6342,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.66805,
+      41.38468
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almendralejo-via-de-la-plata",
@@ -5077,8 +6387,18 @@
         "url": "https://www.cava.wine/es/bodegas/via-de-la-plata-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.40923,
+      38.70874
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-sadurni-d-anoia-vins-el-cep",
@@ -5127,8 +6447,18 @@
         "url": "https://dopenedes.cat/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.78657,
+      41.43771
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torrelavit-vins-i-caves-joan-segura-pujadas",
@@ -5160,8 +6490,18 @@
         "url": "https://www.cava.wine/es/bodegas/vins-i-caves-joan-segura-pujadas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.72351,
+      41.44153
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "font-rubi-vins-i-caves-pere-olivella-galimany",
@@ -5194,8 +6534,18 @@
         "url": "https://www.cava.wine/es/bodegas/vins-i-caves-pere-olivella-galimany/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.64625,
+      41.42176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sarral-vins-i-caves-portell",
@@ -5234,8 +6584,18 @@
         "url": "https://www.doconcadebarbera.com/cellers-de-la-d-o-conca-de-barbera/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.27175,
+      41.45295
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montferri-vives-ambros",
@@ -5283,7 +6643,17 @@
         "url": "https://dotarragona.cat/cellers.php",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      1.38565,
+      41.26062
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

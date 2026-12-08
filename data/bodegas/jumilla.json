@@ -16,8 +16,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodega-antonio-garcia-molina/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.48885,
+      38.62202
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodega-el-lagar-de-las-puntillas",
@@ -36,8 +46,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodega-el-lagar-de-las-puntillas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-alceno",
@@ -56,8 +76,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-alceno/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-arloren",
@@ -76,8 +106,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-arloren/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-asensio-carcelen",
@@ -96,8 +136,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-asensio-carcelen/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-bleda",
@@ -116,8 +166,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-bleda/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-bsi",
@@ -136,8 +196,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-bsi/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-carchelo",
@@ -156,8 +226,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-carchelo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-casa-castillo",
@@ -176,8 +256,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-casa-castillo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-alamo-bodega-cerron",
@@ -196,8 +286,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-cerron/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.45836,
+      38.70819
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-delampa",
@@ -216,8 +316,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-delampa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "albatana-dobledeperez-microbodega",
@@ -236,8 +346,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-dp-dobledeperez/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.51518,
+      38.57644
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-el-nido",
@@ -256,8 +376,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-el-nido/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-juan-gil",
@@ -276,8 +406,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-juan-gil/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-lo-nuevo",
@@ -296,8 +436,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-lo-nuevo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-luzon",
@@ -316,8 +466,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-luzon/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-olivares",
@@ -336,8 +496,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-olivares/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ontur-bodegas-pio-del-ramo",
@@ -356,8 +526,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-pio-del-ramo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.48885,
+      38.62202
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-salzillo",
@@ -376,8 +556,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-salzillo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-alamo-bodegas-san-dionisio",
@@ -396,8 +586,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-san-dionisio/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.45836,
+      38.70819
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montealegre-del-castillo-bodegas-santiago-apostol",
@@ -416,8 +616,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-santiago-apostol/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30712,
+      38.76397
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodega-sierra-norte",
@@ -436,8 +646,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-sierra-norte/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-silvano-garcia",
@@ -456,8 +676,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-silvano-garcia/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montealegre-del-castillo-bodegas-venta-de-las-cuevas",
@@ -476,8 +706,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-venta-de-las-cuevas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30712,
+      38.76397
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-vina-elena",
@@ -496,8 +736,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-vina-elena/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-xenysel",
@@ -516,8 +766,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/bodegas-xenysel/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tobarra-coop-ntra-sra-encarnacion",
@@ -536,8 +796,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/coop-ntra-sra-encarnacion/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.6634,
+      38.61996
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-ego-bodegas",
@@ -556,8 +826,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/ego-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-esencia-wines-cellars",
@@ -576,8 +856,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/esencia-wines-cellars/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-j-garcia-carrion",
@@ -596,8 +886,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/j-garcia-carrion/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montealegre-del-castillo-montealto-del-castillo",
@@ -616,8 +916,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/montealto-del-castillo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30712,
+      38.76397
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-parajes-del-valle-bodegas-y-vinedos",
@@ -636,8 +946,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/parajes-del-valle-bodegas-y-vinedos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "hellin-ramon-izquierdo-vinedos-y-bodegas",
@@ -656,8 +976,18 @@
         "url": "https://jumilla.wine/bodegas_cpt/ramon-izquierdo-vinedos-y-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.67407,
+      38.46263
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-fermin-gilar",
@@ -675,9 +1005,19 @@
         "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Fermín Gilar SL"
+    "razon_social": "Bodegas Fermín Gilar SL",
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jumilla-bodegas-nido-de-cuco",
@@ -696,9 +1036,19 @@
         "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Nido de Cuco SL"
+    "razon_social": "Bodegas Nido de Cuco SL",
+    "coordenadas": [
+      -1.30973,
+      38.4692
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ontur-finca-monastasia",
@@ -716,9 +1066,19 @@
         "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Finca Monastasia SLU"
+    "razon_social": "Finca Monastasia SLU",
+    "coordenadas": [
+      -1.48885,
+      38.62202
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ontur-ontalba",
@@ -737,7 +1097,17 @@
         "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.48885,
+      38.62202
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

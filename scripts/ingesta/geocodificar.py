@@ -2,14 +2,16 @@
 
 Uso:
   python3 -I scripts/ingesta/geocodificar.py descargar <cache.json>   # consulta lo que falte (1 petición cada 1,1 s; se puede reanudar)
-  python3 -I scripts/ingesta/geocodificar.py aplicar <cache.json>     # escribe coordenadas y precisión en data/bodegas/*.json
+  node scripts/centros-municipios.mjs <municipios.json>               # centro de cada término municipal (IGN, sin red)
+  python3 -I scripts/ingesta/geocodificar.py aplicar <cache.json> <municipios.json>   # escribe coordenadas y precisión
 
 Reglas:
 - Solo se envía a Nominatim la dirección postal y el municipio ya publicados en la ficha; nunca nombres de personas.
-- «direccion»: Nominatim encontró la calle o el edificio. «municipio»: solo el centro de la localidad.
+- «direccion»: Nominatim encontró la calle o el edificio. «municipio»: centro del término municipal (IGN) o, si es un núcleo menor, de la localidad (Nominatim).
+- Nominatim limita el uso: si empieza a rechazar peticiones se para y se sigue otro día; la caché se conserva.
 - No se tocan las coordenadas que ya venían de la fuente de la bodega.
 """
-import glob, json, re, subprocess, sys, time, urllib.parse, datetime, math
+import glob, json, re, subprocess, sys, time, urllib.parse, datetime, math, unicodedata
 
 AGENTE = 'bodegas-espana/0.1 (https://github.com/pedri77/bodegas-espana)'
 BASE = 'https://nominatim.openstreetmap.org/search?'
@@ -98,31 +100,45 @@ def dentro(p):
     return p and ESPANA[0] <= p['lon'] <= ESPANA[2] and ESPANA[1] <= p['lat'] <= ESPANA[3]
 
 
-def aplicar(ruta):
+def norm(t):
+    t = ''.join(x for x in unicodedata.normalize('NFD', t) if unicodedata.category(x) != 'Mn').lower()
+    return re.sub(r'[^a-z0-9ñ]+', ' ', t).strip()
+
+
+def aplicar(ruta, ruta_municipios):
+    """ruta_municipios: salida de scripts/centros-municipios.mjs (centro de cada término municipal, geometría del IGN)."""
     cache = json.load(open(ruta, encoding='utf-8'))
-    cuenta = {'direccion': 0, 'municipio': 0, 'sin resultado': 0}
+    ign = json.load(open(ruta_municipios, encoding='utf-8'))
+    cuenta = {'direccion': 0, 'municipio (IGN)': 0, 'municipio (OSM)': 0, 'sin resultado': 0}
     for f, lista in bodegas():
         cambio = False
         for b in lista:
             if b.get('coordenadas'):
                 continue
+            prov = ign['provincias'].get(norm(b.get('provincia') or ''))
+            centro = ign['centros'].get(f"{norm(b['municipio'])}|{prov}") if b.get('municipio') and prov else None
             m = cache.get(clave_municipio(b)) if b.get('municipio') else None
             d = cache.get(clave_direccion(b)) if b.get('direccion') and b.get('municipio') else None
             m = m if dentro(m) else None
+            ref = centro or ([m['lon'], m['lat']] if m else None)
             # La calle solo vale si Nominatim reconoció algo más fino que la localidad y cae cerca de ella.
-            fina = dentro(d) and d['categoria'] not in SOLO_LOCALIDAD and (m is None or km((d['lon'], d['lat']), (m['lon'], m['lat'])) <= 20)
-            elegido, precision = (d, 'direccion') if fina else (m, 'municipio') if m else (None, None)
-            if not elegido:
+            fina = dentro(d) and d['categoria'] not in SOLO_LOCALIDAD and (ref is None or km((d['lon'], d['lat']), ref) <= 20)
+            if fina:
+                punto, precision, que, clave = [d['lon'], d['lat']], 'direccion', 'geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)', 'direccion'
+                url = 'https://nominatim.openstreetmap.org/'
+            elif centro:
+                punto, precision, que, clave = centro, 'municipio', 'centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)', 'municipio (IGN)'
+                url = 'https://github.com/martgnz/es-atlas'
+            elif m:
+                punto, precision, que, clave = [m['lon'], m['lat']], 'municipio', 'centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)', 'municipio (OSM)'
+                url = 'https://nominatim.openstreetmap.org/'
+            else:
                 cuenta['sin resultado'] += 1
                 continue
-            b['coordenadas'] = [elegido['lon'], elegido['lat']]
+            b['coordenadas'] = punto
             b['coordenadas_precision'] = precision
-            b.setdefault('fuentes', []).append({
-                'url': 'https://nominatim.openstreetmap.org/',
-                'fecha': HOY,
-                'que': 'coordenadas aproximadas: ' + ('geocodificación de la dirección publicada' if precision == 'direccion' else 'centro de la localidad, no la bodega') + ' (© colaboradores de OpenStreetMap)',
-            })
-            cuenta[precision] += 1
+            b.setdefault('fuentes', []).append({'url': url, 'fecha': HOY, 'que': 'coordenadas aproximadas: ' + que})
+            cuenta[clave] += 1
             cambio = True
         if cambio:
             json.dump(lista, open(f, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
@@ -131,4 +147,4 @@ def aplicar(ruta):
 
 
 if __name__ == '__main__':
-    {'descargar': descargar, 'aplicar': aplicar}[sys.argv[1]](sys.argv[2])
+    {'descargar': descargar, 'aplicar': aplicar}[sys.argv[1]](*sys.argv[2:])

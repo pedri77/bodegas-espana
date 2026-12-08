@@ -7182,6 +7182,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.dopvinosdegranada.es/bodegas",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas, con una página por bodega"
       }
     ],
     "expediente_ue": "PDO-ES-A1475",
@@ -7192,6 +7197,11 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 22,
       "bodegas_inscritas": 22
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la Denominación de Origen Protegida Granada",
+      "web": "https://www.dopvinosdegranada.es/",
+      "municipio": "Fuente Vaqueros"
     }
   },
   {
@@ -15374,6 +15384,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:0249fe88-d47a-45eb-b3ac-9e902068ce39/top_vitis.pdf",
         "fecha": "2026-12-08",
         "que": "variedades autorizadas"
+      },
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/Listado%20elaboradores%20Terras%20do%20Navia.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de operadores certificados (actualizado el 13/04/2026): cinco elaboradores, todos personas físicas, por lo que no se publican fichas"
       }
     ],
     "expediente_ue": "PGI-ES-02787"
@@ -16815,6 +16830,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas (PDF de 23.11.2026)"
       }
     ],
     "expediente_ue": "PDO-ES-A0872",
@@ -16825,6 +16845,10 @@
       "bodegas_no_embotelladoras": 4,
       "bodegas_embotelladoras": 48,
       "bodegas_inscritas": 52
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la Denominación de Origen Protegida Valencia",
+      "web": "https://vinovalencia.org/"
     }
   },
   {
