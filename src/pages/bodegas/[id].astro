@@ -34,7 +34,7 @@ const esquema = {
       <h1 class="h1-bodega">{b.nombre}</h1>
       {!b.verificado && <p class="aviso">Ficha sin verificar: algún dato no tiene fuente todavía.</p>}
       <dl class="datos">
-        <dt>Dónde</dt><dd>{b.direccion ?? b.municipio} ({b.provincia})</dd>
+        <dt>Dónde</dt><dd>{b.direccion ?? b.municipio}{!(b.direccion ?? '').includes(b.provincia) && ` (${b.provincia})`}</dd>
         {b.fundacion && <><dt>Fundación</dt><dd>{b.fundacion}</dd></>}
         {b.visitas != null && <><dt>Visitas</dt><dd>{b.visitas ? 'Sí' : 'No'}</dd></>}
         {b.razon_social && <><dt>Razón social</dt><dd>{b.razon_social}</dd></>}
