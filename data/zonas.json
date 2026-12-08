@@ -4418,8 +4418,25 @@
       "País Vasco"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
     "variedades": [
+      {
+        "variedad": "macabeo",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "parellada",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "xarello",
+        "rol": "principal",
+        "color": "blanca"
+      },
       {
         "variedad": "alarije",
         "rol": "autorizada",
@@ -4436,19 +4453,9 @@
         "color": "tinta"
       },
       {
-        "variedad": "macabeo",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
         "variedad": "monastrell",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "parellada",
-        "rol": "autorizada",
-        "color": "blanca"
       },
       {
         "variedad": "pinot-noir",
@@ -4459,11 +4466,6 @@
         "variedad": "trepat",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "xarello",
-        "rol": "autorizada",
-        "color": "blanca"
       }
     ],
     "verificado": true,
@@ -4487,6 +4489,11 @@
         "url": "https://www.cava.wine/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas"
+      },
+      {
+        "url": "https://www.cava.wine/es/origen/variedades-de-uva-autorizadas/",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: las tres más plantadas en la superficie inscrita"
       }
     ],
     "expediente_ue": "PDO-ES-A0735",
@@ -8045,12 +8052,23 @@
       "Castilla-La Mancha"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "blanco",
+      "tinto",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [
       {
         "variedad": "airen",
-        "rol": "autorizada",
+        "rol": "principal",
         "color": "blanca"
+      },
+      {
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Cencibel"
       },
       {
         "variedad": "albarino",
@@ -8173,11 +8191,6 @@
         "color": "tinta"
       },
       {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
         "variedad": "torrontes",
         "rol": "autorizada",
         "color": "blanca"
@@ -8214,6 +8227,11 @@
         "url": "https://lamanchawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listados de bodegas por provincia y registro (PDF)"
+      },
+      {
+        "url": "https://lamanchawines.com/uvas-2/",
+        "fecha": "2026-12-08",
+        "que": "variedades destacadas por el Consejo Regulador: airén y cencibel"
       }
     ],
     "expediente_ue": "PDO-ES-A0045",
@@ -12239,15 +12257,25 @@
       "Castilla y León"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "rosado",
+      "blanco"
+    ],
     "variedades": [
       {
-        "variedad": "alarije",
-        "rol": "autorizada",
+        "variedad": "albillo-mayor",
+        "rol": "principal",
         "color": "blanca"
       },
       {
-        "variedad": "albillo-mayor",
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Tinta del País / Tinto Fino"
+      },
+      {
+        "variedad": "alarije",
         "rol": "autorizada",
         "color": "blanca"
       },
@@ -12285,11 +12313,6 @@
         "variedad": "monastrell",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
       }
     ],
     "verificado": true,
@@ -12313,6 +12336,11 @@
         "url": "https://www.riberadelduero.es/bodegas/resultados",
         "fecha": "2026-12-08",
         "que": "listado de bodegas"
+      },
+      {
+        "url": "https://www.riberadelduero.es/la-do-ribera-del-duero/variedades-de-uva",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: tempranillo (tinta) y albillo mayor (blanca)"
       }
     ],
     "expediente_ue": "PDO-ES-A0626",
@@ -13194,8 +13222,24 @@
       "Navarra"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [
+      {
+        "variedad": "macabeo",
+        "rol": "principal",
+        "color": "blanca",
+        "nombre_local": "Viura"
+      },
+      {
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta"
+      },
       {
         "variedad": "alarije",
         "rol": "autorizada",
@@ -13222,11 +13266,6 @@
         "color": "tinta"
       },
       {
-        "variedad": "macabeo",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
         "variedad": "maturana-blanca",
         "rol": "autorizada",
         "color": "blanca"
@@ -13245,11 +13284,6 @@
         "variedad": "sauvignon-blanc",
         "rol": "autorizada",
         "color": "blanca"
-      },
-      {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
       },
       {
         "variedad": "tempranillo-blanco",
@@ -13288,6 +13322,11 @@
         "url": "https://riojawine.com/es/bodegas-rioja/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas"
+      },
+      {
+        "url": "https://riojawine.com/es/doca-rioja/variedades-de-uva/",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: tempranillo ocupa la mayor parte de la plantación y viura predomina entre las blancas"
       }
     ],
     "expediente_ue": "PDO-ES-A0117",
@@ -18154,7 +18193,12 @@
       "La Rioja",
       "Burgos"
     ],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
@@ -18177,7 +18221,12 @@
     "provincias": [
       "Álava"
     ],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
@@ -18202,7 +18251,12 @@
       "La Rioja",
       "Navarra"
     ],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
@@ -18223,7 +18277,9 @@
       "Cataluña"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
@@ -18247,7 +18303,9 @@
       "País Vasco"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
@@ -18268,7 +18326,9 @@
       "Extremadura"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
@@ -18289,7 +18349,9 @@
       "Comunitat Valenciana"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
     "variedades": [],
     "verificado": true,
     "fuentes": [
