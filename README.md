@@ -105,6 +105,8 @@ Pasos 1 a 4 del plan hechos: repositorio, registro oficial, DO Uclés y diseño 
 - Cava: 142 de 343 (las que tienen ficha pública), por zona. Cuatro ya tenían ficha por Rioja o Ribera del Guadiana y ahora figuran en las dos denominaciones.
 - Una bodega inscrita en dos denominaciones tiene una sola ficha con las dos zonas.
 - Sin cargar por ahora: los Vinos de la Tierra de Jaén.
+- Límites conocidos de los vinos (crianza sin deducir, porcentajes por añada, denominación asignada, fuentes contradictorias): ver «Criterios de carga de vinos y límites conocidos» en `docs/PRD-BODEGAS-001_v5.md`.
+- Bierzo: 53 de las 59 bodegas figuran en el listado de operadores certificados del Consejo; las otras 6 van como no verificadas.
 - Las bodegas de Madrid se recargan con `scripts/ingesta/vinos_de_madrid.py` a partir de la memoria anual del Consejo.
 
 Límites conocidos de los datos:

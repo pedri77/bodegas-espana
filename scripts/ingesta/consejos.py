@@ -880,6 +880,30 @@ def bierzo(carpeta):
             b["web"] = sitio
         b.update(detalle="basico", verificado=True, fuentes=[{"url": "https://www.crdobierzo.es/" + rutas[Path(f).stem].strip(), "fecha": FECHA, "que": "ficha de bodega del Consejo Regulador"}])
         bodegas.append(b)
+    # contraste con el listado de operadores certificados (PDF del Consejo pasado a texto): estar en el directorio no equivale a tener certificado vigente
+    cert = carpeta / "certificados.txt"
+    if cert.exists():
+        import unicodedata
+        URL_CERT = "https://www.crdobierzo.es/documentos/certificacion_clasificacion/files/LOC-04%20LISTADO%20DE%20OPERADORES%20CERTIFICADOS%2005_11_2026.pdf"
+        def llano(t):
+            t = unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()
+            t = re.sub(r"\b(s\. ?l\.? ?u?\.?|s\. ?a\.? ?u?\.?|s\. ?coop\.?|s\.a\.t\.?|c\.? ?b\.?)(?=\W|$)", "", t)
+            return re.sub(r"[^a-z0-9]", "", t)
+        def nucleo(t):
+            t = unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()
+            return llano(re.sub(r"^((bodegas?|vinedos|vinos|y|e)\s+)+|(\s+(vinedos|bodegas?|y|e))+$", "", t))
+        crudo = cert.read_text(encoding="utf-8")
+        T = llano(" ".join(re.split(r"\s{3,}", l.strip())[0] for l in crudo.splitlines() if l.strip() and not l.startswith(" " * 18)))
+        sin_cert = 0
+        for b in bodegas:
+            claves = [llano(b["nombre"]), nucleo(b["nombre"])] + ([llano(b["razon_social"])] if b.get("razon_social") else [])
+            if any(len(c) > 4 and c in T for c in claves):
+                b["fuentes"].append({"url": URL_CERT, "fecha": FECHA, "que": "figura en el listado de operadores certificados del Consejo Regulador (actualizado el 05/11/2026)"})
+            else:
+                b["verificado"] = False
+                b["fuentes"][0]["que"] += "; no se ha localizado en el listado de operadores certificados de 05/11/2026"
+                sin_cert += 1
+        print(f"  en el listado de operadores certificados: {len(bodegas) - sin_cert} de {len(bodegas)}; sin localizar: {[b['nombre'] for b in bodegas if not b['verificado']]}")
     guardar("castilla-y-leon.json", bodegas, "bierzo")
     import collections
     print(f"  no cargadas: {dict(collections.Counter(fuera))}; con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}")
