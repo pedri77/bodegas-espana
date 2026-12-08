@@ -870,7 +870,8 @@
     "nombre": "Ntra.Sra.de la Cabeza",
     "razon_social": "Ntra.Sra.de la Cabeza S.COOP.",
     "zonas": [
-      "la-mancha"
+      "la-mancha",
+      "manchuela"
     ],
     "municipio": "Pozoamargo",
     "provincia": "Cuenca",
@@ -892,6 +893,11 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2142,7 +2148,8 @@
     "nombre": "Grupo de Bodegas Vinartis",
     "razon_social": "Grupo de Bodegas Vinartis, S.A.",
     "zonas": [
-      "la-mancha"
+      "la-mancha",
+      "valdepenas"
     ],
     "municipio": "Valdepeñas",
     "provincia": "Ciudad Real",
@@ -2154,6 +2161,11 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -4866,6 +4878,1224 @@
         "url": "https://dovaldepenas.es/felix-solis-avantis/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-bodega-galan",
+    "nombre": "Bodega Galán",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-bodegas-aruspide",
+    "nombre": "Bodegas Arúspide",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-bodegas-juan-ramirez",
+    "nombre": "Bodegas Juan Ramírez",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-bodegas-real",
+    "nombre": "Bodegas Real",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-casa-de-la-vina",
+    "nombre": "Casa de la Viña",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-dionisos",
+    "nombre": "Dionisos",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-cruzares",
+    "nombre": "Cruzares",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-fernando-castro",
+    "nombre": "Fernando Castro",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-ntra-sra-del-rosario",
+    "nombre": "Ntra. Sra. del Rosario",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-invencible",
+    "nombre": "Invencible",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-mercantil-marin-perona",
+    "nombre": "Mercantil Marín Perona",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-miguel-calatayud",
+    "nombre": "Miguel Calatayud",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-navarro-lopez",
+    "nombre": "Navarro López",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-vina-albali-reservas",
+    "nombre": "Viña Albali Reservas",
+    "zonas": [
+      "valdepenas"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Viña Albali Reservas, S. A."
+  },
+  {
+    "id": "la-torre-de-esteban-hambran-alonso-cuesta",
+    "nombre": "Alonso Cuesta",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "La Torre de Esteban Hambrán",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://alonsocuesta.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "santa-cruz-del-retamar-arrayan",
+    "nombre": "Arrayán",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Santa Cruz del Retamar",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.arrayan.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "camarena-bodegas-y-vinedos-gonzalez",
+    "nombre": "Bodegas y Viñedos González",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Camarena",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.vinobispo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "camarena-canopy-consul",
+    "nombre": "Canopy-Consul",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Camarena",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegascanopy.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "fuensalida-condes-de-fuensalida",
+    "nombre": "Condes de Fuensalida",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Fuensalida",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://condesdefuensalida.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "la-torre-de-esteban-hambran-hibeu",
+    "nombre": "Hibeu",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "La Torre de Esteban Hambrán",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegashibeu.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valmojado-lopez-campos",
+    "nombre": "López Campos",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Valmojado",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.almavid.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mentrida-ntra-sra-natividad",
+    "nombre": "Ntra. Sra. Natividad",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Méntrida",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.cooperativamentrida.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "escalona-san-roque",
+    "nombre": "San Roque",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Escalona",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "valmojado-santo-domingo-de-guzman",
+    "nombre": "Santo Domingo de Guzmán",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Valmojado",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.santodomingodeguzman.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "arcicollar-tavera",
+    "nombre": "Tavera",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Arcicollar",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegastavera.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "camarena-uva-de-vida",
+    "nombre": "Uva de Vida",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Camarena",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.uvadevida.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "la-torre-de-esteban-hambran-vinicola-delgado",
+    "nombre": "Vinícola Delgado",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "La Torre de Esteban Hambrán",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "camarena-vinedos-de-camarena",
+    "nombre": "Viñedos de Camarena",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Camarena",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://vdecamarena.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mentrida-viticola-mentridana",
+    "nombre": "Vitícola Mentridana",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Méntrida",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "fuensalida-atalaque",
+    "nombre": "Atalaque",
+    "zonas": [
+      "mentrida"
+    ],
+    "municipio": "Fuensalida",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegasatalaque.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "madrigueras-agraria-san-isidro-de-madrigueras",
+    "nombre": "Agraria San Isidro de Madrigueras",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Madrigueras",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.sanisidromadrigueras.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "landete-altolandon-vinedos-y-bodega",
+    "nombre": "Altolandon Viñedos y Bodega",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Landete",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://altolandon.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "fuentealbilla-bodega-andres-iniesta",
+    "nombre": "Bodega Andrés Iniesta",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Fuentealbilla",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegainiesta.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-la-jara-bodega-finca-el-palacio",
+    "nombre": "Bodega Finca El Palacio",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villanueva de la Jara",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.fincaelpalacio.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "alcala-del-jucar-bodega-la-cepa-de-pelayo",
+    "nombre": "Bodega La Cepa de Pelayo",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Alcalá del Júcar",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegalacepadepelayo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "fuentealbilla-bodega-maricubas",
+    "nombre": "Bodega Maricubas",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Fuentealbilla",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://maricubas.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "alborea-bodega-pardo-tolosa",
+    "nombre": "Bodega Pardo Tolosa",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Alborea",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegapardotolosa.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-la-jara-bodega-y-vinedos-moratalla",
+    "nombre": "Bodega y Viñedos Moratalla",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villanueva de la Jara",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegas-moratalla.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "el-herrumblar-bodegas-antares",
+    "nombre": "Bodegas Antares",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "El Herrumblar",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegasantares.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mahora-bodegas-cantos",
+    "nombre": "Bodegas Cantos",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Mahora",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegacantos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-juan-nunez-bodegas-d-florentino-perez",
+    "nombre": "Bodegas D. Florentino Pérez",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Casas de Juan Núñez",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://donflorentino.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "casas-ibanez-bodegas-gonzalez-cabezas",
+    "nombre": "Bodegas González Cabezas",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Casas Ibáñez",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://gonzalezcabezas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "casas-ibanez-bodegas-ibanesas-de-exportacion",
+    "nombre": "Bodegas Ibañesas de Exportación",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Casas Ibáñez",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegasibanesas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "motilla-del-palancar-bodegas-roblealto",
+    "nombre": "Bodegas Roblealto",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Motilla del Palancar",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villamalea-bodegas-saac",
+    "nombre": "Bodegas SAAC",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villamalea",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegas-saac.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ledana-bodegas-sidl-1946",
+    "nombre": "Bodegas SIDL 1946",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Ledaña",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegasidl.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villarta-bodegas-villavid",
+    "nombre": "Bodegas Villavid",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villarta",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://villavid.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-la-jara-bodegas-y-vinedos-ponce",
+    "nombre": "Bodegas y Viñedos Ponce",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villanueva de la Jara",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegasponce.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villagarcia-del-llano-carril-cruzado",
+    "nombre": "Carril Cruzado",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villagarcía del Llano",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://carrilcruzado.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "castillejo-de-iniesta-castijorge",
+    "nombre": "Castijorge",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Castillejo de Iniesta",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.castijorge.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mahora-cien-y-pico-wine",
+    "nombre": "Cien y Pico Wine",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Mahora",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://cienypico.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "fuentealbilla-finca-el-molar",
+    "nombre": "Finca El Molar",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Fuentealbilla",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.fincaelmolar.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ledana-finca-sandoval",
+    "nombre": "Finca Sandoval",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Ledaña",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://fincasandoval.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villagarcia-del-llano-imperio",
+    "nombre": "Imperio",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villagarcía del Llano",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://bodegasvillagar.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "aliaguilla-la-aliaguillera",
+    "nombre": "La Aliaguillera",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Aliaguilla",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.aliaguillerabodega.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ledana-la-nina-de-cuenca-y-vinedos-propios",
+    "nombre": "La Niña de Cuenca y Viñedos Propios",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Ledaña",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://laninadecuenca.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "el-peral-ntra-sra-del-espino",
+    "nombre": "Ntra. Sra. del Espino",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "El Peral",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.delespinosc.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "villalpardo-san-antonio-de-padua",
+    "nombre": "San Antonio de Padua",
+    "zonas": [
+      "manchuela"
+    ],
+    "municipio": "Villalpardo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://manchuelawine.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "la-guardia-bodega-martue",
+    "nombre": "Bodega Martúe",
+    "zonas": [
+      "campo-de-la-guardia"
+    ],
+    "municipio": "La Guardia",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "malpica-de-tajo-bodega-marques-de-grinon",
+    "nombre": "Bodega Marqués de Griñón",
+    "zonas": [
+      "dominio-de-valdepusa"
+    ],
+    "municipio": "Malpica de Tajo",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "dehesa-del-carrizal-bodega-dehesa-del-carrizal",
+    "nombre": "Bodega Dehesa del Carrizal",
+    "zonas": [
+      "dehesa-del-carrizal"
+    ],
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "finca-elez-bodega-manuel-manzaneque",
+    "nombre": "Bodega Manuel Manzaneque",
+    "zonas": [
+      "finca-elez"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "guijoso-bodega-sanchez-muliterno",
+    "nombre": "Bodega Sánchez Muliterno",
+    "zonas": [
+      "guijoso"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   }

@@ -1,0 +1,534 @@
+[
+  {
+    "id": "lanzarote-bodegas-el-grifo",
+    "nombre": "Bodegas El Grifo",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas El Grifo S.A."
+  },
+  {
+    "id": "lanzarote-bodega-la-geria",
+    "nombre": "Bodega La Geria",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega La Geria S.L."
+  },
+  {
+    "id": "lanzarote-bodegas-reymar",
+    "nombre": "Bodegas Reymar",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Reymar S.L."
+  },
+  {
+    "id": "lanzarote-bodegas-vega-de-yuco",
+    "nombre": "Bodegas Vega de Yuco",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Vega de Yuco S.L."
+  },
+  {
+    "id": "lanzarote-bodegas-timanfaya",
+    "nombre": "Bodegas Timanfaya",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Timanfaya S.L."
+  },
+  {
+    "id": "lanzarote-german-jacinto-lopez-figueras",
+    "nombre": "Germán Jacinto López Figueras",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Germán Jacinto López Figueras S.L."
+  },
+  {
+    "id": "lanzarote-finca-fajardo",
+    "nombre": "Finca Fajardo",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Finca Fajardo S.L."
+  },
+  {
+    "id": "lanzarote-bodegas-los-bermejos",
+    "nombre": "Bodegas Los Bermejos",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Los Bermejos S.L."
+  },
+  {
+    "id": "lanzarote-b-t-l-lanzarote",
+    "nombre": "B.T.L. Lanzarote",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "B.T.L. Lanzarote S.L."
+  },
+  {
+    "id": "lanzarote-bodegas-guiguan",
+    "nombre": "Bodegas Guiguan",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Guiguan S.L."
+  },
+  {
+    "id": "lanzarote-bodegas-martinon",
+    "nombre": "Bodegas Martinón",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Martinón S.L."
+  },
+  {
+    "id": "lanzarote-malpais-de-maguez",
+    "nombre": "Malpaís de Máguez",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Malpaís de Máguez S.L.U."
+  },
+  {
+    "id": "lanzarote-bodega-vulcano-de-lanzarote",
+    "nombre": "Bodega Vulcano de Lanzarote",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Vulcano de Lanzarote S.L."
+  },
+  {
+    "id": "lanzarote-agricola-la-florida",
+    "nombre": "Agrícola La Florida",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrícola La Florida S.L."
+  },
+  {
+    "id": "lanzarote-lanzarote-natural",
+    "nombre": "Lanzarote natural",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Lanzarote natural S.L."
+  },
+  {
+    "id": "lanzarote-bodega-valle-de-malpaso",
+    "nombre": "Bodega Valle de Malpaso",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Valle de Malpaso S.L."
+  },
+  {
+    "id": "lanzarote-bodega-femes",
+    "nombre": "Bodega Femés",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Femés S.L."
+  },
+  {
+    "id": "lanzarote-bodega-titerok-akaet",
+    "nombre": "Bodega Titerok Akaet",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Titerok Akaet S.L."
+  },
+  {
+    "id": "lanzarote-producciones-arraez-bravo",
+    "nombre": "Producciones Arráez Bravo",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Producciones Arráez Bravo S.L."
+  },
+  {
+    "id": "lanzarote-bodega-erupcion",
+    "nombre": "Bodega Erupción",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Erupción S.L."
+  },
+  {
+    "id": "lanzarote-aleima-soluciones-integrales",
+    "nombre": "Aleima Soluciones Integrales",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Aleima Soluciones Integrales S.L."
+  },
+  {
+    "id": "lanzarote-david-fernandez-bodega",
+    "nombre": "David Fernández Bodega",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "David Fernández Bodega S.L."
+  },
+  {
+    "id": "lanzarote-volcan-del-sol",
+    "nombre": "Volcán del Sol",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Volcán del Sol S.L."
+  },
+  {
+    "id": "lanzarote-la-verea",
+    "nombre": "La Verea",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "La Verea S.L."
+  },
+  {
+    "id": "lanzarote-tierra-viva-asesoramiento-agricola-y-enologico",
+    "nombre": "Tierra Viva asesoramiento agrícola y enológico",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Tierra Viva asesoramiento agrícola y enológico S.L."
+  },
+  {
+    "id": "lanzarote-promociones-y-construcciones-f-rivera",
+    "nombre": "Promociones y Construcciones F. Rivera",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Promociones y Construcciones F. Rivera SL"
+  },
+  {
+    "id": "lanzarote-bodega-ignacio-romero",
+    "nombre": "Bodega Ignacio Romero",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Ignacio Romero S.L."
+  },
+  {
+    "id": "lanzarote-fiquinineo",
+    "nombre": "Fiquinineo",
+    "zonas": [
+      "lanzarote"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dolanzarote.com/visita/mapa-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Fiquinineo S.L."
+  }
+]

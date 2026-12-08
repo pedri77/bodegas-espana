@@ -1,0 +1,376 @@
+[
+  {
+    "id": "felanitx-armero-i-adrover-vinicultors",
+    "nombre": "Armero i Adrover Vinicultors",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Felanitx",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://armeroiadrover.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "llucmajor-bodegas-bordoy",
+    "nombre": "Bodegas Bordoy",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Llucmajor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.bodegasbordoy.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "llucmajor-bodegas-vi-rei",
+    "nombre": "Bodegas Vi Rei",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Llucmajor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://bodegasvirei.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "muro-butxet-viticultors",
+    "nombre": "Butxet viticultors",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Muro",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "petra-c-an-coleto",
+    "nombre": "C'an Coleto",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Petra",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://vinscancoleto.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "algaida-can-majoral",
+    "nombre": "Can Majoral",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Algaida",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://canmajoral.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "capdepera-cas-beato",
+    "nombre": "Cas Beato",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Capdepera",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "felanitx-es-fangar-vins",
+    "nombre": "Es Fangar Vins",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Felanitx",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.es-fangar.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "petra-miquel-oliver",
+    "nombre": "Miquel Oliver",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Petra",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.miqueloliver.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "manacor-vins-toni-gelabert",
+    "nombre": "Vins Toni Gelabert",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Manacor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://vinstonigelabert.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "manacor-vins-miquel-gelabert",
+    "nombre": "Vins Miquel Gelabert",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Manacor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://vinsmiquelgelabert.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doplaillevant.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "sant-lluis-binifadet",
+    "nombre": "Binifadet",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Sant Lluís",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.binifadet.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "es-mercadal-bodegas-menorquinas",
+    "nombre": "Bodegas Menorquinas",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Es Mercadal",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.bodegasmenorquinas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "isla-de-menorca-sa-forana",
+    "nombre": "Sa Forana",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.saforana.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ciutadella-de-menorca-binitord",
+    "nombre": "Binitord",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Ciutadella de Menorca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.binitord.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mao-vinya-sa-cudia",
+    "nombre": "Vinya Sa Cudia",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Maó",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "ciutadella-de-menorca-sa-marjaleta",
+    "nombre": "Sa Marjaleta",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Ciutadella de Menorca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "alaior-bodegas-torralbenc-vell",
+    "nombre": "Bodegas Torralbenc Vell",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Alaior",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "web": "https://www.bodegastorralbenc.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "mao-son-cremat",
+    "nombre": "Son Cremat",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Maó",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.caib.es/sites/promocio_alimentaria/f/500025#page=4",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  }
+]

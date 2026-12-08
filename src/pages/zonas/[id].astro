@@ -1,5 +1,6 @@
 ---
 import IconoVino from '../../components/IconoVino.astro';
+import { existsSync } from 'node:fs';
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import MapaPuntos from '../../components/MapaPuntos.astro';
@@ -10,6 +11,7 @@ export function getStaticPaths() {
   return zonas.map((z) => ({ params: { id: z.id }, props: { z } }));
 }
 const { z } = Astro.props;
+const hayImagen = existsSync(new URL(`../../../public/img/zonas/${z.id}.webp`, import.meta.url));
 const padre = z.zona_padre ? zonaPorId.get(z.zona_padre) : null;
 const subzonas = subzonasDe(z.id);
 const bodegas = bodegasDeZona(z.id);
@@ -45,6 +47,13 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
     </div>
     <MapaSituacion lon={z.centro?.[0]} lat={z.centro?.[1]} rotulo={z.nombre.split(' / ')[0]} />
   </section>
+
+  {hayImagen && (
+    <figure class="imagen-zona">
+      <img src={url(`/img/zonas/${z.id}.webp`)} alt="" width="1600" height="900" loading="lazy" decoding="async" />
+      <figcaption class="mono">Ilustración generada con IA; no es una fotografía del lugar</figcaption>
+    </figure>
+  )}
 
   {subzonas.length > 0 && (
     <section class="bloque">

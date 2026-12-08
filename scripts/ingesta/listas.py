@@ -43,9 +43,36 @@ ETIQUETAS = {
     "DOP Urbezo": ("urbezo", "aragon.json", "Aragón", "Zaragoza"),
     "DO Catalunya": ("cataluna", "cataluna.json", "Cataluña", None),
     "DO Pla de Bages": ("pla-de-bages", "cataluna.json", "Cataluña", "Barcelona"),
+    "DO Alicante": ("alicante", "comunitat-valenciana.json", "Comunitat Valenciana", "Alicante"),
+    "IGP Castelló": ("castello", "comunitat-valenciana.json", "Comunitat Valenciana", "Castellón"),
+    "DO Bullas": ("bullas", "region-de-murcia.json", "Región de Murcia", "Murcia"),
+    "DO Yecla": ("yecla", "region-de-murcia.json", "Región de Murcia", "Murcia"),
+    "DO Jumilla": ("jumilla", "jumilla.json", "Región de Murcia", "Murcia"),
+    "DO Valdepeñas": ("valdepenas", "castilla-la-mancha.json", "Castilla-La Mancha", "Ciudad Real"),
+    "DO Méntrida": ("mentrida", "castilla-la-mancha.json", "Castilla-La Mancha", "Toledo"),
+    "DO Manchuela": ("manchuela", "castilla-la-mancha.json", "Castilla-La Mancha", None),
+    "DOP Campo de la Guardia": ("campo-de-la-guardia", "castilla-la-mancha.json", "Castilla-La Mancha", "Toledo"),
+    "DOP Dominio de Valdepusa": ("dominio-de-valdepusa", "castilla-la-mancha.json", "Castilla-La Mancha", "Toledo"),
+    "DOP Dehesa del Carrizal": ("dehesa-del-carrizal", "castilla-la-mancha.json", "Castilla-La Mancha", "Ciudad Real"),
+    "DOP Finca Élez": ("finca-elez", "castilla-la-mancha.json", "Castilla-La Mancha", "Albacete"),
+    "DOP Guijoso": ("guijoso", "castilla-la-mancha.json", "Castilla-La Mancha", "Albacete"),
+    "DO Condado de Huelva": ("condado-de-huelva", "andalucia.json", "Andalucía", "Huelva"),
+    "DO Málaga": ("malaga", "andalucia.json", "Andalucía", "Málaga"),
+    "DO Sierras de Málaga": ("sierras-de-malaga", "andalucia.json", "Andalucía", "Málaga"),
+    "DOP Lebrija": ("lebrija", "andalucia.json", "Andalucía", "Sevilla"),
+    "DO Binissalem": ("binissalem", "illes-balears.json", "Illes Balears", "Illes Balears"),
+    "DO Pla i Llevant": ("pla-i-llevant", "illes-balears.json", "Illes Balears", "Illes Balears"),
+    "IGP Illa de Menorca": ("isla-de-menorca", "illes-balears.json", "Illes Balears", "Illes Balears"),
+    "DO Lanzarote": ("lanzarote", "canarias.json", "Canarias", "Las Palmas"),
 }
-# Empordà, Penedès, Priorat y Montsant no se toman de CSV: ya se cargan enteros del directorio de su Consejo (consejos.py).
-PROVINCIAS_CAT = ("Barcelona", "Girona", "Lleida", "Tarragona")
+# La comunidad sale de la provincia cuando la zona cruza una frontera autonómica (Jumilla, Méntrida)
+CCAA_DE = {"Albacete": "Castilla-La Mancha", "Cuenca": "Castilla-La Mancha", "Toledo": "Castilla-La Mancha", "Ciudad Real": "Castilla-La Mancha",
+           "Madrid": "Comunidad de Madrid", "Murcia": "Región de Murcia", "Valencia": "Comunitat Valenciana"}
+# Empordà, Penedès, Priorat, Montsant, Utiel-Requena, Vinos de Madrid, Ribera del Guadiana y Montilla-Moriles no se toman de CSV: ya se cargan enteros del directorio de su Consejo (consejos.py).
+# Zonas que ya tienen cargador propio: del CSV solo entran las bodegas que faltaban de verdad (revisadas a mano, porque el nombre varía)
+SOLO = {"DO Jumilla": {"Bodegas Fermín Gilar", "Bodegas Nido de Cuco", "Finca Monastasia", "Ontalba"}}
+# Filas que son la misma bodega que una ya cargada con otro nombre
+OMITE = {"DO Valdepeñas": {"Bodega Señorío de los Llanos", "Corcovo – J.A. Megía e Hijo", "Félix Solís"}}
 
 
 class Fichas:
@@ -114,7 +141,8 @@ def de_csv(dir_csv, dir_fuentes):
     MARCA = "CSV de candidatos contrastado con la fuente (listas.py)"
     filas = [r for f in sorted(glob.glob(str(Path(dir_csv) / "*.csv"))) for r in csv.DictReader(open(f, encoding="utf-8-sig"))]
     for etiqueta, (zona, fichero, ccaa, provincia) in ETIQUETAS.items():
-        propias = [r for r in filas if r["zona"] == etiqueta]
+        propias = [r for r in filas if r["zona"] == etiqueta and r["nombre_comercial"].strip() not in OMITE.get(etiqueta, ())
+                   and (etiqueta not in SOLO or r["nombre_comercial"].strip() in SOLO[etiqueta])]
         if not propias:
             continue
         F.quitar(zona, MARCA)
@@ -134,8 +162,8 @@ def de_csv(dir_csv, dir_fuentes):
             municipio = r["municipio"].strip() if r["municipio"].strip() and k(r["municipio"].split("/")[0]) in T else None
             prov = r["provincia"].strip() or provincia
             dominio = re.sub(r"^https?://(www\.)?", "", r["web"].strip().lower()).strip("/")
-            b = c._ficha_simple(zona, nombre, municipio, prov or "Barcelona", url, sitio=c.web(r["web"]) if dominio and dominio in crudo.lower() else None, ccaa=ccaa,
-                                que=f"directorio del Consejo Regulador; {MARCA}")
+            b = c._ficha_simple(zona, nombre, municipio, prov or "Barcelona", url, sitio=c.web(r["web"]) if dominio and dominio in crudo.lower() else None, ccaa=CCAA_DE.get(prov, ccaa),
+                                que=f"listado oficial de la zona; {MARCA}")
             if not prov:
                 del b["provincia"]  # la DO Catalunya abarca las cuatro provincias y su directorio no dice dónde está cada bodega
             if razon and "razon_social" not in b and k(sin_forma(razon)) in T and re.search(FORMA, razon, flags=re.I):

@@ -1106,7 +1106,8 @@
     "nombre": "A Pie de Tierra",
     "razon_social": "A Dos Manos Vignerons, C.B.",
     "zonas": [
-      "vinos-de-madrid--navalcarnero"
+      "vinos-de-madrid--navalcarnero",
+      "mentrida"
     ],
     "direccion": "Finca Navayuncosa, 28620 Aldea del Fresno",
     "municipio": "Aldea del Fresno",
@@ -1124,6 +1125,11 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
