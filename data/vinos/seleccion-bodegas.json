@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--emilio-moro",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Emilio Moro",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/emilio-moro/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--finca-resalso",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Finca Resalso",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/finca-resalso/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--emilio-moro-vendimia-seleccionada",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Emilio Moro Vendimia Seleccionada",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/vendimia/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--malleolus",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Malleolus",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/malleolus/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--malleolus-de-valderramiro",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Malleolus de Valderramiro",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/malleolus-valderramiro/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--malleolus-de-sanchomartin",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Malleolus de Sanchomartín",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/malleolus-sanchomartin/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--clon-de-la-familia",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Clon de la Familia",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/clon-de-la-familia/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--latertius",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Latertius",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/latertius/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--la-felisa",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "La Felisa",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/la-felisa/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "pesquera-de-duero-bodegas-emilio-moro--elalba-de-emilio-moro",
+    "bodega": "pesquera-de-duero-bodegas-emilio-moro",
+    "nombre": "Elalba de Emilio Moro",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "albillo-mayor"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/elalba-de-emilio-moro/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "ponferrada-bodegas-emilio-moro--polvorete",
+    "bodega": "ponferrada-bodegas-emilio-moro",
+    "nombre": "Polvorete",
+    "zona": "bierzo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "godello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/polvorete/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "ponferrada-bodegas-emilio-moro--el-zarzal",
+    "bodega": "ponferrada-bodegas-emilio-moro",
+    "nombre": "El Zarzal",
+    "zona": "bierzo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "godello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/el-zarzal/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "ponferrada-bodegas-emilio-moro--la-revelia",
+    "bodega": "ponferrada-bodegas-emilio-moro",
+    "nombre": "La Revelía",
+    "zona": "bierzo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "godello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/la-revelia/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "ponferrada-bodegas-emilio-moro--bestizo",
+    "bodega": "ponferrada-bodegas-emilio-moro",
+    "nombre": "Bestizo",
+    "zona": "bierzo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "mencia"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.emiliomoro.com/nuestros-vinos/bestizo/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y denominación"
+      }
+    ]
+  },
+  {
+    "id": "penafiel-pago-de-carraovejas--pago-de-carraovejas",
+    "bodega": "penafiel-pago-de-carraovejas",
+    "nombre": "Pago de Carraovejas",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo",
+        "porcentaje": 94
+      },
+      {
+        "variedad": "cabernet-sauvignon",
+        "porcentaje": 3
+      },
+      {
+        "variedad": "merlot",
+        "porcentaje": 3
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.pagodecarraovejas.com/vinos/pago-de-carraovejas-2023/",
+        "fecha": "2026-12-08",
+        "que": "ficha de la añada 2023 en la web de la bodega: variedades y porcentajes de esa añada"
+      }
+    ]
+  },
+  {
+    "id": "penafiel-pago-de-carraovejas--cuesta-de-las-liebres",
+    "bodega": "penafiel-pago-de-carraovejas",
+    "nombre": "Cuesta de las Liebres",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo",
+        "porcentaje": 100
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.pagodecarraovejas.com/vinos/cuesta-de-las-liebres-2021/",
+        "fecha": "2026-12-08",
+        "que": "ficha de la añada 2021 en la web de la bodega: variedad"
+      }
+    ]
+  },
+  {
+    "id": "penafiel-pago-de-carraovejas--el-anejon",
+    "bodega": "penafiel-pago-de-carraovejas",
+    "nombre": "El Anejón",
+    "zona": "ribera-del-duero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "tempranillo",
+        "porcentaje": 92
+      },
+      {
+        "variedad": "cabernet-sauvignon",
+        "porcentaje": 5
+      },
+      {
+        "variedad": "merlot",
+        "porcentaje": 3
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.pagodecarraovejas.com/vinos/el-anejon-2021/",
+        "fecha": "2026-12-08",
+        "que": "ficha de la añada 2021 en la web de la bodega: variedades y porcentajes de esa añada"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-marques-de-riscal--marques-de-riscal-verdejo",
+    "bodega": "rueda-bodegas-marques-de-riscal",
+    "nombre": "Marqués de Riscal Verdejo",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.marquesderiscal.com/marques-de-riscal-verdejo",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-marques-de-riscal--marques-de-riscal-sauvignon-blanc",
+    "bodega": "rueda-bodegas-marques-de-riscal",
+    "nombre": "Marqués de Riscal Sauvignon Blanc",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.marquesderiscal.com/marques-de-riscal-sauvignon-blanc",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-marques-de-riscal--marques-de-riscal-verdejo-sobre-lias-finas",
+    "bodega": "rueda-bodegas-marques-de-riscal",
+    "nombre": "Marqués de Riscal Verdejo Sobre Lías Finas",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.marquesderiscal.com/marques-de-riscal-verdejo-sobre-lias-finas",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-marques-de-riscal--marques-de-riscal-limousin",
+    "bodega": "rueda-bodegas-marques-de-riscal",
+    "nombre": "Marqués de Riscal Limousin",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.marquesderiscal.com/marques-de-riscal-limousin",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-marques-de-riscal--finca-montico",
+    "bodega": "rueda-bodegas-marques-de-riscal",
+    "nombre": "Finca Montico",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.marquesderiscal.com/finca-montico",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-jose-pariente--jose-pariente-verdejo",
+    "bodega": "la-seca-bodegas-jose-pariente",
+    "nombre": "José Pariente Verdejo",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://josepariente.com/producto/jose-pariente-verdejo/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-jose-pariente--jose-pariente-sauvignon-blanc",
+    "bodega": "la-seca-bodegas-jose-pariente",
+    "nombre": "José Pariente Sauvignon Blanc",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://josepariente.com/producto/jose-pariente-sauvignon-blanc/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-jose-pariente--jose-pariente-finca-las-comas",
+    "bodega": "la-seca-bodegas-jose-pariente",
+    "nombre": "José Pariente Finca Las Comas",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://josepariente.com/producto/jose-pariente-finca-las-comas/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-jose-pariente--jose-pariente-finca-la-medina",
+    "bodega": "la-seca-bodegas-jose-pariente",
+    "nombre": "José Pariente Finca La Medina",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://josepariente.com/producto/finca-la-medina/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-vendimia-nocturna-verdejo",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas Vendimia Nocturna Verdejo",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-verdejo/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-vendimia-nocturna-sauvignon-blanc",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas Vendimia Nocturna Sauvignon Blanc",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-sauvignon/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuarenta-vendimias-sauvignon-blanc",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuarenta Vendimias Sauvignon Blanc",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuarenta-vendimias-sauvignon/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-vinedos-centenarios",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas Viñedos Centenarios",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-vinedos-centenarios/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-fermentado-en-barrica",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas Fermentado en Barrica",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-fermentado-barrica/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda; 6 meses en barrica"
+      }
+    ],
+    "barrica_meses": 6
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-organic-verdejo",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas Organic Verdejo",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-organic-verdejo/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-longverdejo",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas Longverdejo",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-longverdejo/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--amador-diez",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Amador Diez",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/amador-diez-2020/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda; 7 meses en barrica"
+      }
+    ],
+    "barrica_meses": 7
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas--cuatro-rayas-1935",
+    "bodega": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Cuatro Rayas 1935",
+    "zona": "rueda",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cuatrorayas.es/cuatro-rayas-1935/",
+        "fecha": "2026-12-08",
+        "que": "ficha del vino en la web de la bodega: variedad y D.O. Rueda"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--cordon-negro",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Cordón Negro",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "xarello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/cordon-negro/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: variedades y D.O. Cava"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--carta-nevada",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Carta Nevada",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "macabeo",
+        "porcentaje": 33
+      },
+      {
+        "variedad": "xarello",
+        "porcentaje": 33
+      },
+      {
+        "variedad": "parellada",
+        "porcentaje": 33
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/carta-nevada/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: variedades y D.O. Cava; porcentajes tal como los da la ficha"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--reserva-real",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Reserva Real",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "xarello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/reserva-real/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: variedades y D.O. Cava"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--cuvee-d-s",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Cuvée D.S.",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "xarello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/cuvee-d-s/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: variedades y D.O. Cava"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--elyssia-gran-cuvee-brut",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Elyssia Gran Cuvée Brut",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "xarello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/gran-cuvee-brut/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: variedades y D.O. Cava"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--trepat",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Trepat",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "trepat"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/trepat/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: variedades y D.O. Cava"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--brut-nature",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Brut Nature",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/brut-nature/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: D.O. Cava; las variedades de la ficha no son coherentes y no se cargan"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet--brut-rose",
+    "bodega": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Brut Rosé",
+    "zona": "cava--comtats-de-barcelona",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://freixenet.com/es/es/producto/brut-rose/",
+        "fecha": "2026-12-08",
+        "que": "ficha del cava en la web de la bodega: D.O. Cava; las variedades de la ficha no son coherentes y no se cargan"
+      }
+    ]
+  },
+  {
+    "id": "cambados-bodegas-martin-codax--martin-codax",
+    "bodega": "cambados-bodegas-martin-codax",
+    "nombre": "Martín Códax",
+    "zona": "rias-baixas--val-do-salnes",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.martincodax.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "página de vinos de la bodega: albariño; la página no indica la denominación y se asigna la de la bodega"
+      }
+    ]
+  },
+  {
+    "id": "cambados-bodegas-martin-codax--martin-codax-lias",
+    "bodega": "cambados-bodegas-martin-codax",
+    "nombre": "Martín Códax Lías",
+    "zona": "rias-baixas--val-do-salnes",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.martincodax.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "página de vinos de la bodega: albariño; la página no indica la denominación y se asigna la de la bodega"
+      }
+    ]
+  },
+  {
+    "id": "cambados-bodegas-martin-codax--martin-codax-arousa",
+    "bodega": "cambados-bodegas-martin-codax",
+    "nombre": "Martín Códax Arousa",
+    "zona": "rias-baixas--val-do-salnes",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.martincodax.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "página de vinos de la bodega: albariño; la página no indica la denominación y se asigna la de la bodega"
+      }
+    ]
+  },
+  {
+    "id": "cambados-bodegas-martin-codax--martin-codax-o-barroso",
+    "bodega": "cambados-bodegas-martin-codax",
+    "nombre": "Martín Códax O Barroso",
+    "zona": "rias-baixas--val-do-salnes",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.martincodax.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "página de vinos de la bodega: albariño; la página no indica la denominación y se asigna la de la bodega"
+      }
+    ]
+  },
+  {
+    "id": "cambados-bodegas-martin-codax--martin-codax-finca-xieles",
+    "bodega": "cambados-bodegas-martin-codax",
+    "nombre": "Martín Códax Finca Xieles",
+    "zona": "rias-baixas--val-do-salnes",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.martincodax.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "página de vinos de la bodega: albariño; la página no indica la denominación y se asigna la de la bodega"
+      }
+    ]
+  },
+  {
+    "id": "cambados-bodegas-martin-codax--martin-codax-vindel",
+    "bodega": "cambados-bodegas-martin-codax",
+    "nombre": "Martín Códax Vindel",
+    "zona": "rias-baixas--val-do-salnes",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.martincodax.com/nuestros-vinos/",
+        "fecha": "2026-12-08",
+        "que": "página de vinos de la bodega: albariño; la página no indica la denominación y se asigna la de la bodega"
+      }
+    ]
+  }
+]
