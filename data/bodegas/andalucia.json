@@ -1500,7 +1500,9 @@
     "id": "fuente-de-piedra-bodegas-malaga-virgen",
     "nombre": "Bodegas Málaga Virgen",
     "zonas": [
-      "montilla-moriles"
+      "montilla-moriles",
+      "malaga",
+      "sierras-de-malaga"
     ],
     "municipio": "Fuente de Piedra",
     "provincia": "Málaga",
@@ -1512,6 +1514,16 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   },
@@ -2120,6 +2132,1110 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-agroalimentaria-virgen-del-rocio",
+    "nombre": "Agroalimentaria Virgen del Rocio",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-bodegas-contreras-ruiz",
+    "nombre": "Bodegas Contreras Ruiz",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Contreras Ruiz, S.L."
+  },
+  {
+    "id": "condado-de-huelva-bodegas-convento-de-moranina",
+    "nombre": "Bodegas Convento de Morañina",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Convento de Morañina SL"
+  },
+  {
+    "id": "condado-de-huelva-bodegas-diaz",
+    "nombre": "Bodegas Díaz",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Díaz, S.L."
+  },
+  {
+    "id": "condado-de-huelva-bodegas-infante",
+    "nombre": "Bodegas Infante",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Infante SL"
+  },
+  {
+    "id": "condado-de-huelva-bodegas-oliveros",
+    "nombre": "Bodegas Oliveros",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Oliveros SL"
+  },
+  {
+    "id": "condado-de-huelva-bodegas-sauci",
+    "nombre": "Bodegas Sauci",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Sauci SL"
+  },
+  {
+    "id": "condado-de-huelva-compania-manes-izquierdo",
+    "nombre": "Compañía Mañes Izquierdo",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Compañía Mañes Izquierdo SL"
+  },
+  {
+    "id": "condado-de-huelva-bodegas-vega-menacho",
+    "nombre": "Bodegas Vega Menacho",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Vega Menacho SL"
+  },
+  {
+    "id": "condado-de-huelva-marques-de-villalua",
+    "nombre": "Marques de Villalua",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Marques de Villalua SL"
+  },
+  {
+    "id": "condado-de-huelva-ntra-sra-del-socorro",
+    "nombre": "Ntra. Sra del Socorro",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-ntra-sra-de-los-remedios-s-coop-and",
+    "nombre": "Ntra.Sra de los Remedios, S.COOP. AND.",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-nuestra-sra-de-la-estrella",
+    "nombre": "Nuestra Sra de la Estrella",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-santa-agueda",
+    "nombre": "Santa Agueda",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-santa-maria-salome-s-coop-and",
+    "nombre": "Santa María Salomé, S. COOP. AND",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-vinicola-del-condado",
+    "nombre": "Vinicola del Condado",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-vitivinicola-manzanillera",
+    "nombre": "Vitivinícola Manzanillera",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "condado-de-huelva-embotelladores-manipuladores-y-comercializadores-3",
+    "nombre": "Embotelladores, Manipuladores y Comercializadores 3",
+    "zonas": [
+      "condado-de-huelva"
+    ],
+    "provincia": "Huelva",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-ch",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Embotelladores, Manipuladores y Comercializadores 3, SL"
+  },
+  {
+    "id": "malaga-agrichains",
+    "nombre": "Agrichains",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Agrichains S.L."
+  },
+  {
+    "id": "malaga-bodegas-bentomiz",
+    "nombre": "Bodegas Bentomiz",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Bentomiz SL"
+  },
+  {
+    "id": "malaga-bodegas-quitapenas",
+    "nombre": "Bodegas Quitapenas",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Quitapenas, S.L."
+  },
+  {
+    "id": "malaga-bodegas-y-vinedos-la-capuchina",
+    "nombre": "Bodegas y Viñedos La Capuchina",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas y Viñedos La Capuchina, S.C."
+  },
+  {
+    "id": "malaga-bodegas-manilva",
+    "nombre": "Bodegas Manilva",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Manilva S.L."
+  },
+  {
+    "id": "malaga-cezar-vinedos-y-bodega",
+    "nombre": "Cezar Viñedos y Bodega",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cezar Viñedos y Bodega, S.L."
+  },
+  {
+    "id": "malaga-compania-de-vinos-telmo-rodriguez",
+    "nombre": "Compañía de Vinos Telmo Rodriguez",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Compañía de Vinos Telmo Rodriguez, SL"
+  },
+  {
+    "id": "malaga-cortijo-la-fuente",
+    "nombre": "Cortijo La Fuente",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Cortijo La Fuente, S.C"
+  },
+  {
+    "id": "malaga-distribuidora-moclinejense-de-bebidas",
+    "nombre": "Distribuidora Moclinejense de Bebidas",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Distribuidora Moclinejense de Bebidas SL"
+  },
+  {
+    "id": "malaga-embrujo-del-sur",
+    "nombre": "Embrujo del Sur",
+    "zonas": [
+      "malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Embrujo del Sur, S.L"
+  },
+  {
+    "id": "malaga-jorge-ordonez-malaga",
+    "nombre": "Jorge Ordoñez Málaga",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Jorge Ordoñez Málaga SL"
+  },
+  {
+    "id": "malaga-ucopaxa-sca-2o",
+    "nombre": "UCOPAXA, SCA 2º",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "malaga-virgen-de-la-oliva",
+    "nombre": "Virgen de la Oliva",
+    "zonas": [
+      "malaga",
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "malaga-antigua-casa-de-la-guardia",
+    "nombre": "Antigua Casa de la Guardia",
+    "zonas": [
+      "malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-m",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "sierras-de-malaga-almijara",
+    "nombre": "Almijara",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Almijara S.L."
+  },
+  {
+    "id": "sierras-de-malaga-altos-de-antequera",
+    "nombre": "Altos de Antequera",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Altos de Antequera, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-badman-wines",
+    "nombre": "Badman Wines",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Badman Wines, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodega-castillo-de-ronda",
+    "nombre": "Bodega Castillo de Ronda",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Castillo de Ronda SL"
+  },
+  {
+    "id": "sierras-de-malaga-bodega-dona-felisa",
+    "nombre": "Bodega Doña Felisa",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Doña Felisa, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodega-moriche",
+    "nombre": "Bodega Moriche",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Moriche S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodegas-garcia-hidalgo",
+    "nombre": "Bodegas Garcia Hidalgo",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Garcia Hidalgo, SL"
+  },
+  {
+    "id": "sierras-de-malaga-bodega-vinedos-de-la-axarquia",
+    "nombre": "Bodega Viñedos de la Axarquia",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Viñedos de la Axarquia S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodegas-morosanto",
+    "nombre": "Bodegas Morosanto",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Morosanto, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodegas-viloria",
+    "nombre": "Bodegas Viloria",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Viloria SL"
+  },
+  {
+    "id": "sierras-de-malaga-coto-de-la-vina-san-jacinto",
+    "nombre": "Coto de la Viña San Jacinto",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Coto de la Viña San Jacinto, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-descalzos-viejos",
+    "nombre": "Descalzos Viejos",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Descalzos Viejos, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-hc-bodega-y-vinedos",
+    "nombre": "HC Bodega y Viñedos",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "HC Bodega y Viñedos S.L"
+  },
+  {
+    "id": "sierras-de-malaga-los-aguilares-de-ronda",
+    "nombre": "Los Aguilares de Ronda",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Los Aguilares de Ronda, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-lunares-de-ronda",
+    "nombre": "Lunares de Ronda",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Lunares de Ronda, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodegas-vetas",
+    "nombre": "Bodegas Vetas",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Vetas, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-nilva-enoturismo",
+    "nombre": "Nilva Enoturismo",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Nilva Enoturismo SL"
+  },
+  {
+    "id": "sierras-de-malaga-sesca-2016",
+    "nombre": "Sesca 2016",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "SESCA 2016, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-sedella-vinos",
+    "nombre": "Sedella Vinos",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Sedella Vinos, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-thalassa-taller-de-vino",
+    "nombre": "Thalassa Taller de Vino",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Thalassa Taller de Vino, S.L."
+  },
+  {
+    "id": "sierras-de-malaga-vineron",
+    "nombre": "Viñeron",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Viñeron S.L."
+  },
+  {
+    "id": "sierras-de-malaga-bodega-luis-y-ana",
+    "nombre": "Bodega Luis y Ana",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "sierras-de-malaga-bodegas-excelencia",
+    "nombre": "Bodegas Excelencia",
+    "zonas": [
+      "sierras-de-malaga"
+    ],
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.fccaa.es/productos-sm",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
   }

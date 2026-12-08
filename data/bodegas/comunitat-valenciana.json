@@ -1450,5 +1450,233 @@
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
       }
     ]
+  },
+  {
+    "id": "almedijar-alcovi",
+    "nombre": "Alcovi",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Almedíjar",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "les-useres-baron-d-alba",
+    "nombre": "Barón d’Alba",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Les Useres",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "cabanes-bellmunt-oliver-viticultors",
+    "nombre": "Bellmunt Oliver viticultors",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Cabanes",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "sant-mateu-besalduch-valls-bellmunt",
+    "nombre": "Besalduch, Valls & Bellmunt",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Sant Mateu",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "viver-cooperativa-de-viver",
+    "nombre": "Cooperativa de Viver",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Viver",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "les-useres-el-mollet-vino-y-cultura",
+    "nombre": "El Mollet, Vino y Cultura",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Les Useres",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "les-useres-flors",
+    "nombre": "Flors",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Les Useres",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "canet-lo-roig-la-canetana",
+    "nombre": "La Canetana",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Canet lo Roig",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "les-useres-les-useres",
+    "nombre": "Les Useres",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Les Useres",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Les Useres SAT"
+  },
+  {
+    "id": "canet-lo-roig-l-estanquer",
+    "nombre": "L’Estanquer",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Canet lo Roig",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "benlloc-mas-de-rander",
+    "nombre": "Mas de Rander",
+    "zonas": [
+      "castello"
+    ],
+    "municipio": "Benlloc",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "castello-vizuecos",
+    "nombre": "Vizuecos",
+    "zonas": [
+      "castello"
+    ],
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://igpcastello.com/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
   }
 ]

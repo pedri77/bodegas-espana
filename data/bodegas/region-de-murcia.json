@@ -1,0 +1,384 @@
+[
+  {
+    "id": "bullas-bodega-balcona",
+    "nombre": "Bodega Balcona",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Bullas",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegabalcona.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "bullas-bodega-carrascalejo",
+    "nombre": "Bodega Carrascalejo",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Bullas",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://carrascalejo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Carrascalejo SL"
+  },
+  {
+    "id": "bullas-bodega-monastrell",
+    "nombre": "Bodega Monastrell",
+    "zonas": [
+      "bullas"
+    ],
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegamonastrell.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Monastrell SL"
+  },
+  {
+    "id": "mula-bodega-paraisos-perdidos",
+    "nombre": "Bodega Paraísos Perdidos",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Mula",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegaparaisosperdidos.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "cehegin-bodega-pura-vina",
+    "nombre": "Bodega Pura Viña",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Cehegín",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://puravina.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega Pura Viña SL"
+  },
+  {
+    "id": "cehegin-bodegas-carreno",
+    "nombre": "Bodegas Carreño",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Cehegín",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegascarreno.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "marcas": [
+      "Begastri",
+      "Viña Azeniche",
+      "Marmallejo"
+    ]
+  },
+  {
+    "id": "lorca-bodegas-contreras",
+    "nombre": "Bodegas Contreras",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Lorca",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegas-contreras.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Contreras SL"
+  },
+  {
+    "id": "bullas-bodegas-del-rosario",
+    "nombre": "Bodegas del Rosario",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Bullas",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegasdelrosario.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "cehegin-bodegas-hydria",
+    "nombre": "Bodegas Hydria",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Cehegín",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegashydria.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "cehegin-bodegas-lavia",
+    "nombre": "Bodegas Lavia",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Cehegín",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://mgwinesgroup.com/bodegas-lavia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Lavia SL"
+  },
+  {
+    "id": "mula-bodegas-llano-monte",
+    "nombre": "Bodegas Llano&Monte",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Mula",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegasllanoymonte.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "caravaca-de-la-cruz-bodegas-saura",
+    "nombre": "Bodegas Saura",
+    "zonas": [
+      "bullas"
+    ],
+    "municipio": "Caravaca de la Cruz",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://bodegassaura.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdebullas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-antonio-candela",
+    "nombre": "Antonio Candela",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-barahonda",
+    "nombre": "Barahonda",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-castano",
+    "nombre": "Castaño",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-conde-de-montornes",
+    "nombre": "Conde de Montornés",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-evine",
+    "nombre": "Evine",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-la-purisima",
+    "nombre": "La Purísima",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "yecla-vinavista",
+    "nombre": "Viñavista",
+    "zonas": [
+      "yecla"
+    ],
+    "municipio": "Yecla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://yeclavino.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  }
+]

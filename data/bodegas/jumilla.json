@@ -658,5 +658,86 @@
         "que": "ficha de bodega del Consejo Regulador"
       }
     ]
+  },
+  {
+    "id": "jumilla-bodegas-fermin-gilar",
+    "nombre": "Bodegas Fermín Gilar",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Fermín Gilar SL"
+  },
+  {
+    "id": "jumilla-bodegas-nido-de-cuco",
+    "nombre": "Bodegas Nido de Cuco",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Jumilla",
+    "provincia": "Murcia",
+    "ccaa": "Región de Murcia",
+    "web": "https://www.bodegasnidodecuco.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodegas Nido de Cuco SL"
+  },
+  {
+    "id": "ontur-finca-monastasia",
+    "nombre": "Finca Monastasia",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Ontur",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Finca Monastasia SLU"
+  },
+  {
+    "id": "ontur-ontalba",
+    "nombre": "Ontalba",
+    "zonas": [
+      "jumilla"
+    ],
+    "municipio": "Ontur",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.ontalba.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://jumilla.wine/documentos/reglamentos/Bodegas_Certificadas_CRDOP_Jumilla.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
   }
 ]
