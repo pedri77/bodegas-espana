@@ -1,1223 +1,5 @@
 [
   {
-    "id": "toro-bodega-a-velasco-e-hijos",
-    "nombre": "Bodega A. Velasco e Hijos",
-    "razon_social": "A. Velasco e Hijos S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-bernard-magrez",
-    "nombre": "Bodega Bernard Magrez",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-bucrana",
-    "nombre": "Bodega Bucrana",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-campo-de-toro",
-    "nombre": "Bodega Campo de Toro",
-    "razon_social": "Bodega Campo de Toro, S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-caserio-de-duenas",
-    "nombre": "Bodega Caserío de Dueñas",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-cyan",
-    "nombre": "Bodega Cyan",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-bodega-dalmacio-gallego-gutierrez",
-    "nombre": "Bodega Dalmacio Gallego Gutiérrez",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-divina-proporcion",
-    "nombre": "Bodega Divina Proporción",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "sanzoles-bodega-la-presa",
-    "nombre": "Bodega La Presa",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Sanzoles",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-la-vina-del-abuelo",
-    "nombre": "Bodega La Viña del Abuelo",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-latarce",
-    "nombre": "Bodega Latarce",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "san-roman-de-hornija-bodega-legado-de-orniz",
-    "nombre": "Bodega Legado de Orniz",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "San Román de Hornija",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-liberalia-enologica",
-    "nombre": "Bodega Liberalia Enológica",
-    "razon_social": "Liberalia Enológica S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "valdefinjas-bodega-numanthia",
-    "nombre": "Bodega Numanthia",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Valdefinjas",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "venialbo-bodega-quadravia",
-    "nombre": "Bodega Quadravía",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Venialbo",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "venialbo-bodega-ramon-ramos-ii",
-    "nombre": "Bodega Ramón Ramos II",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Venialbo",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "san-roman-de-hornija-bodega-rejadorada",
-    "nombre": "Bodega Rejadorada",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "San Román de Hornija",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-sobreno",
-    "nombre": "Bodega Sobreño",
-    "razon_social": "Bodega Sobreño S.A.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "argujillo-bodega-valmartin",
-    "nombre": "Bodega Valmartin",
-    "razon_social": "Bodega Valmartin, S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Argujillo",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-vatan",
-    "nombre": "Bodega Vatán",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodega-vetus",
-    "nombre": "Bodega Vetus",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-bodega-vocarraje",
-    "nombre": "Bodega Vocarraje",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-bodegas-alonso-conde",
-    "nombre": "Bodegas Alonso Conde",
-    "razon_social": "Bodegas Alonso Conde S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-bigardo",
-    "nombre": "Bodegas Bigardo",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-campo-eliseo",
-    "nombre": "Bodegas Campo Eliseo",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-carodorum",
-    "nombre": "Bodegas Carodorum",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "el-pego-bodegas-coral-duero",
-    "nombre": "Bodegas Coral Duero",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "El Pego",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-covitoro",
-    "nombre": "Bodegas Covitoro",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-diez-gomez",
-    "nombre": "Bodegas Díez Gómez",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-dominio-del-bienamado",
-    "nombre": "Bodegas Dominio del Bienamado",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "san-roman-de-hornija-bodegas-ernesto-del-palacio",
-    "nombre": "Bodegas Ernesto del Palacio",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "San Román de Hornija",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-frontaura",
-    "nombre": "Bodegas Frontaura",
-    "razon_social": "Bodegas Frontaura S.L.U.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "san-roman-de-hornija-bodegas-iturria",
-    "nombre": "Bodegas Iturria",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "San Román de Hornija",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-bodegas-mazas",
-    "nombre": "Bodegas Mazas",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-monte-la-reina",
-    "nombre": "Bodegas Monte la Reina",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-piedra",
-    "nombre": "Bodegas Piedra",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-rodriguez-y-sanzo",
-    "nombre": "Bodegas Rodríguez y Sanzo",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-torreduero",
-    "nombre": "Bodegas Torreduero",
-    "razon_social": "Bodegas Torreduero S.A.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-valbusenda",
-    "nombre": "Bodegas Valbusenda",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-bodegas-vega-sauco",
-    "nombre": "Bodegas Vega Sauco",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-vinaguarena",
-    "nombre": "Bodegas Viñaguareña",
-    "razon_social": "Bodegas Viñaguareña S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-y-vinedos-la-guardesa-de-toro",
-    "nombre": "Bodegas y Viñedos La Guardesa de Toro",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-bodegas-y-vinedos-maires",
-    "nombre": "Bodegas y Viñedos Maires",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "san-roman-de-hornija-bodegas-y-vinedos-pintia",
-    "nombre": "Bodegas y Viñedos Pintia",
-    "razon_social": "Bodegas y Viñedos Pintia, S.A.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "San Román de Hornija",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "valdefinjas-campina",
-    "nombre": "Campiña",
-    "razon_social": "Campiña, S. Coop. CYL",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Valdefinjas",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "el-pego-cuatro-mil-cepas",
-    "nombre": "Cuatro Mil Cepas",
-    "razon_social": "Cuatro Mil Cepas S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "El Pego",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-dominio-del-bendito",
-    "nombre": "Dominio del Bendito",
-    "razon_social": "Dominio del Bendito, S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "san-roman-de-hornija-elias-mora",
-    "nombre": "Elías Mora",
-    "razon_social": "Elías Mora, S.L.U.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "San Román de Hornija",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-farina",
-    "nombre": "Fariña",
-    "razon_social": "Fariña S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-francisco-casas",
-    "nombre": "Francisco Casas",
-    "razon_social": "Francisco Casas S.A.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-frutos-villar-bodegas",
-    "nombre": "Frutos Villar Bodegas",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "el-pinero-galindo-san-millan-bodega-y-vinedos",
-    "nombre": "Galindo San Millán Bodega y Viñedos",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "El Piñero",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "pedrosa-del-rey-garcia-carrion-1890",
-    "nombre": "García Carrión 1890",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Pedrosa del Rey",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-gil-luna",
-    "nombre": "Gil Luna",
-    "razon_social": "Gil Luna, S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-moises-gran-vino",
-    "nombre": "Moisés Gran Vino",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "morales-de-toro-pagos-del-rey",
-    "nombre": "Pagos del Rey",
-    "razon_social": "Pagos del Rey S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Morales de Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-palacio-de-villachica",
-    "nombre": "Palacio de Villachica",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-quinta-de-la-quietud",
-    "nombre": "Quinta de la Quietud",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "pedrosa-del-rey-san-roman-bodegas-y-vinedos",
-    "nombre": "San Román Bodegas y Viñedos",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Pedrosa del Rey",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "villafranca-de-duero-seleccion-de-torres",
-    "nombre": "Selección de Torres",
-    "razon_social": "Selección de Torres S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Villafranca de Duero",
-    "provincia": "Valladolid",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "valdefinjas-teso-la-monja",
-    "nombre": "Teso La Monja",
-    "razon_social": "Teso La Monja, S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Valdefinjas",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "toro-valdigal",
-    "nombre": "Valdigal",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Toro",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
-    "id": "sanzoles-vina-zangarron",
-    "nombre": "Viña Zangarrón",
-    "razon_social": "Viña Zangarrón, S.L.",
-    "zonas": [
-      "toro"
-    ],
-    "municipio": "Sanzoles",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "detalle": "basico",
-    "verificado": false,
-    "fuentes": [
-      {
-        "url": "https://www.dotoro.com/bodegas-y-marcas/",
-        "fecha": "2026-12-08",
-        "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"
-      }
-    ]
-  },
-  {
     "id": "curiel-de-duero-41-norte",
     "nombre": "41 Norte",
     "razon_social": "41 Norte, S.L",
@@ -17888,6 +16670,3062 @@
         "url": "https://www.crdobierzo.es/documentos/certificacion_clasificacion/files/LOC-04%20LISTADO%20DE%20OPERADORES%20CERTIFICADOS%2005_11_2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de operadores certificados del Consejo Regulador (actualizado el 05/11/2026)"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-a-velasco-e-hijos",
+    "nombre": "Bodega A. Velasco e Hijos",
+    "razon_social": "A. Velasco e Hijos S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-bernard-magrez",
+    "nombre": "Bodega Bernard Magrez",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-bucrana",
+    "nombre": "Bodega Bucrana",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-campo-de-toro",
+    "nombre": "Bodega Campo de Toro",
+    "razon_social": "Bodega Campo de Toro, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-caserio-de-duenas",
+    "nombre": "Bodega Caserío de Dueñas",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-cyan",
+    "nombre": "Bodega Cyan",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-divina-proporcion",
+    "nombre": "Bodega Divina Proporción",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "sanzoles-bodega-la-presa",
+    "nombre": "Bodega La Presa",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Sanzoles",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-la-vina-del-abuelo",
+    "nombre": "Bodega La Viña del Abuelo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-latarce",
+    "nombre": "Bodega Latarce",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodega-legado-de-orniz",
+    "nombre": "Bodega Legado de Orniz",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-liberalia-enologica",
+    "nombre": "Bodega Liberalia Enológica",
+    "razon_social": "Liberalia Enológica S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "valdefinjas-bodega-numanthia",
+    "nombre": "Bodega Numanthia",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Valdefinjas",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "venialbo-bodega-quadravia",
+    "nombre": "Bodega Quadravía",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Venialbo",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "venialbo-bodega-ramon-ramos-ii",
+    "nombre": "Bodega Ramón Ramos II",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Venialbo",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodega-rejadorada",
+    "nombre": "Bodega Rejadorada",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-sobreno",
+    "nombre": "Bodega Sobreño",
+    "razon_social": "Bodega Sobreño S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "argujillo-bodega-valmartin",
+    "nombre": "Bodega Valmartin",
+    "razon_social": "Bodega Valmartin, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Argujillo",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-vatan",
+    "nombre": "Bodega Vatán",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-vetus",
+    "nombre": "Bodega Vetus",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodega-vocarraje",
+    "nombre": "Bodega Vocarraje",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodegas-alonso-conde",
+    "nombre": "Bodegas Alonso Conde",
+    "razon_social": "Bodegas Alonso Conde S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-bigardo",
+    "nombre": "Bodegas Bigardo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-campo-eliseo",
+    "nombre": "Bodegas Campo Eliseo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-carodorum",
+    "nombre": "Bodegas Carodorum",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "el-pego-bodegas-coral-duero",
+    "nombre": "Bodegas Coral Duero",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "El Pego",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-covitoro",
+    "nombre": "Bodegas Covitoro",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-diez-gomez",
+    "nombre": "Bodegas Díez Gómez",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-dominio-del-bienamado",
+    "nombre": "Bodegas Dominio del Bienamado",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodegas-ernesto-del-palacio",
+    "nombre": "Bodegas Ernesto del Palacio",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-frontaura",
+    "nombre": "Bodegas Frontaura",
+    "razon_social": "Bodegas Frontaura S.L.U.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodegas-iturria",
+    "nombre": "Bodegas Iturria",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodegas-mazas",
+    "nombre": "Bodegas Mazas",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-monte-la-reina",
+    "nombre": "Bodegas Monte la Reina",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-piedra",
+    "nombre": "Bodegas Piedra",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-rodriguez-y-sanzo",
+    "nombre": "Bodegas Rodríguez y Sanzo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-torreduero",
+    "nombre": "Bodegas Torreduero",
+    "razon_social": "Bodegas Torreduero S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-valbusenda",
+    "nombre": "Bodegas Valbusenda",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodegas-vega-sauco",
+    "nombre": "Bodegas Vega Sauco",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-vinaguarena",
+    "nombre": "Bodegas Viñaguareña",
+    "razon_social": "Bodegas Viñaguareña S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-y-vinedos-la-guardesa-de-toro",
+    "nombre": "Bodegas y Viñedos La Guardesa de Toro",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-y-vinedos-maires",
+    "nombre": "Bodegas y Viñedos Maires",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodegas-y-vinedos-pintia",
+    "nombre": "Bodegas y Viñedos Pintia",
+    "razon_social": "Bodegas y Viñedos Pintia, S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "valdefinjas-campina",
+    "nombre": "Campiña",
+    "razon_social": "Campiña, S. Coop. CYL",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Valdefinjas",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "el-pego-cuatro-mil-cepas",
+    "nombre": "Cuatro Mil Cepas",
+    "razon_social": "Cuatro Mil Cepas S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "El Pego",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-dominio-del-bendito",
+    "nombre": "Dominio del Bendito",
+    "razon_social": "Dominio del Bendito, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-elias-mora",
+    "nombre": "Elías Mora",
+    "razon_social": "Elías Mora, S.L.U.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-farina",
+    "nombre": "Fariña",
+    "razon_social": "Fariña S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-francisco-casas",
+    "nombre": "Francisco Casas",
+    "razon_social": "Francisco Casas S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-frutos-villar-bodegas",
+    "nombre": "Frutos Villar Bodegas",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "el-pinero-galindo-san-millan-bodega-y-vinedos",
+    "nombre": "Galindo San Millán Bodega y Viñedos",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "El Piñero",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "pedrosa-del-rey-garcia-carrion-1890",
+    "nombre": "García Carrión 1890",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Pedrosa del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-gil-luna",
+    "nombre": "Gil Luna",
+    "razon_social": "Gil Luna, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-moises-gran-vino",
+    "nombre": "Moisés Gran Vino",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-pagos-del-rey",
+    "nombre": "Pagos del Rey",
+    "razon_social": "Pagos del Rey S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-palacio-de-villachica",
+    "nombre": "Palacio de Villachica",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-quinta-de-la-quietud",
+    "nombre": "Quinta de la Quietud",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "pedrosa-del-rey-san-roman-bodegas-y-vinedos",
+    "nombre": "San Román Bodegas y Viñedos",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Pedrosa del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-duero-seleccion-de-torres",
+    "nombre": "Selección de Torres",
+    "razon_social": "Selección de Torres S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Villafranca de Duero",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "valdefinjas-teso-la-monja",
+    "nombre": "Teso La Monja",
+    "razon_social": "Teso La Monja, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Valdefinjas",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-valdigal",
+    "nombre": "Valdigal",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "sanzoles-vina-zangarron",
+    "nombre": "Viña Zangarrón",
+    "razon_social": "Viña Zangarrón, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Sanzoles",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "melgar-de-abajo-campo-redondo",
+    "nombre": "Campo Redondo",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Melgar de Abajo",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegacamporedondo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodega-campo-redondo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pajares-de-los-oteros-cooperativa-los-oteros",
+    "nombre": "Cooperativa Los Oteros",
+    "zonas": [
+      "leon"
+    ],
+    "direccion": "C/ La Bodega, 7, 24209 Pajares de los Oteros",
+    "municipio": "Pajares de los Oteros",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.prietopicudo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodega-cooperativa-los-oteros/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valdevimbre-abrego",
+    "nombre": "Ábrego",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valdevimbre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasabrego.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-abrego/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "roales-de-campos-belote",
+    "nombre": "Belote",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Roales de Campos",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasbelote.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-belote/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pajares-de-los-oteros-margon",
+    "nombre": "Margón",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Pajares de los Oteros",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasmargon.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-margon/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "grajal-de-campos-pincerna",
+    "nombre": "Pincerna",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Grajal de Campos",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-pincerna/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pobladura-de-los-oteros-pobladura",
+    "nombre": "Pobladura",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Pobladura de los Oteros",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegaspobladura.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-pobladura/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villacalbiel-vinalia",
+    "nombre": "Vinalia",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Villacalbiel",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinalialeon.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-vinalia/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villamanan-vitalis",
+    "nombre": "Vitalis",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Villamañán",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasvitalis.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-vitalis/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valdevimbre-raul-perez",
+    "nombre": "Raúl Pérez",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valdevimbre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "web": "https://www.raulperez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/bodegas-y-vinedos-raul-perez-s-l/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "navatalgordo-bodega-10-delirios",
+    "nombre": "Bodega 10 Delirios",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Navatalgordo",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/10-delirios-navatalgordo",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "navatalgordo-bodega-alma-rural",
+    "nombre": "Bodega Alma Rural",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Navatalgordo",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/alma-rural-navatalgordo",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-avila-arroyo-del-moro",
+    "nombre": "Arroyo del Moro",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Villanueva de Ávila",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/arroyo-del-moro-villanueva-de-avila",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "gavilanes-bodegas-ausin",
+    "nombre": "Bodegas Ausín",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Gavilanes",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/ausin-gavilanes",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "san-juan-de-la-nava-el-reventon",
+    "nombre": "El Reventón",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "San Juan de la Nava",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/bodegas-castellanas-villanueva-de-avila",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodegas-chato-ganan",
+    "nombre": "Bodegas Cható Gañán",
+    "zonas": [
+      "cebreros"
+    ],
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/chato-ganan-navahondilla",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-avila-comando-g",
+    "nombre": "Comando G",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Villanueva de Ávila",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/comando-g-villanueva-de-avila",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-daniel-ramos",
+    "nombre": "Bodega Daniel Ramos",
+    "zonas": [
+      "cebreros"
+    ],
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/daniel-ramos-el-tiemblo",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "navaluenga-domaine-dexaie",
+    "nombre": "Domaine Dexaie",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Navaluenga",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/domaine-dexaie-navaluenga",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodegas-don-juan-del-aguila",
+    "nombre": "Bodegas Don Juan del Águila",
+    "zonas": [
+      "cebreros"
+    ],
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/don-juan-del-aguila-el-barraco",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "san-esteban-del-valle-bodega-el-callejon",
+    "nombre": "Bodega El Callejón",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "San Esteban del Valle",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/el-callejon-san-esteban-del-valle",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "san-juan-de-la-nava-el-reventon-2",
+    "nombre": "El Reventón",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "San Juan de la Nava",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/el-reventon-san-juan-de-la-nava",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "navaluenga-bodega-garnacha-alto-alberche",
+    "nombre": "Bodega Garnacha Alto Alberche",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Navaluenga",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/garnacha-alto-alberche-navaluenga",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "lanzahita-bodega-huellas-del-tietar",
+    "nombre": "Bodega Huellas del Tiétar",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Lanzahíta",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/huellas-del-tietar-lanzahita",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-indiano-san-esteban-del-valle",
+    "nombre": "Indiano - San Esteban del Valle",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Cebreros",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/indiano-san-esteban-del-valle-cebreros",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-las-dehesillas",
+    "nombre": "Bodega Las Dehesillas",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Cebreros",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/las-dehesillas-cebreros",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-avila-bodega-las-pedreras",
+    "nombre": "Bodega Las Pedreras",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Villanueva de Ávila",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/las-pedreras-villanueva-de-avila",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-llano-las-navas",
+    "nombre": "Bodega Llano Las Navas",
+    "zonas": [
+      "cebreros"
+    ],
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/llano-las-navas-cebreros",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "navandrinal-bodega-nietos-de-senora-maria",
+    "nombre": "Bodega Nietos de Señora María",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Navandrinal",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/nietos-de-senyora-maria-navandrinal",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-pegaso-vinas-viejas",
+    "nombre": "Bodega Pegaso Viñas Viejas",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Cebreros",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/pegaso-vinas-viejas",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "burgohondo-bodega-rico-nuevo-viticultores",
+    "nombre": "Bodega Rico Nuevo Viticultores",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Burgohondo",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/rico-nuevo-viticultores",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-soto-manrique-vinas-y-bodega",
+    "nombre": "Bodega Soto Manrique Viñas y Bodega",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Cebreros",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/soto-manrique-cebreros",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-tierras-de-cebreros",
+    "nombre": "Bodega Tierras de Cebreros",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Cebreros",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/tierras-de-cebreros-cebreros",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-avila-bodega-vda-viticultores",
+    "nombre": "Bodega VDA Viticultores",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Villanueva de Ávila",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/vda-viticultores-villanueva-de-avila",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "cebreros-bodega-vinadores-de-gredos",
+    "nombre": "Bodega Viñadores de Gredos",
+    "zonas": [
+      "cebreros"
+    ],
+    "municipio": "Cebreros",
+    "provincia": "Ávila",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopcebreros.com/bodega/vinadores-de-gredos-cebreros",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
+      }
+    ]
+  },
+  {
+    "id": "perena-de-la-ribera-al-pie-del-abismo",
+    "nombre": "Al pie del Abismo",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Pereña de la Ribera",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Al pie del Abismo",
+      "Tinto crianza"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/al-pie-del-abismo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-bodega-frontio",
+    "nombre": "Bodega Frontio",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Corneo",
+      "Deldoma",
+      "Bébeme",
+      "Arbusto",
+      "Follaco",
+      "Rocoso",
+      "Puesta en Chus",
+      "Una Más",
+      "Rød"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodega-frontio/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fornillos-de-fermoselle-bodega-la-setera",
+    "nombre": "Bodega La Setera",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fornillos de Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "La Setera",
+      "Blanco",
+      "La Setera",
+      "Tinto Joven",
+      "La Setera",
+      "Tinto Crianza",
+      "La Setera",
+      "Selección Especial",
+      "La Setera Tinto Tinaja",
+      "Varietal Crianza"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodega-la-setera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-bodega-y-vinedos-bruneo",
+    "nombre": "Bodega y Viñedos Bruneo",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Bruneo",
+      "Bruñal",
+      "Bruneo",
+      "Juan García",
+      "Bruneo",
+      "Malvasía"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodega-y-vinedos-bruneo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "perena-de-la-ribera-bodegas-de-perena",
+    "nombre": "Bodegas de Pereña",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Pereña de la Ribera",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Abadengo",
+      "Gran Abadengo",
+      "Bruñal"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodegas-de-perena/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villarino-de-los-aires-bodegas-vina-romana",
+    "nombre": "Bodegas Viña Romana",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Villarino de los Aires",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Solar de la VICTORIA",
+      "Heredad del viejo IMPERIO",
+      "WINNER Premium",
+      "Heredad del viejo IMPERIO homenaje selección",
+      "BOTÓN Real",
+      "Pedidos en el teléfono principal,",
+      "por email o en la propia bodega."
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodegas-vina-romana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-bodega-cooperativa-virgen-de-la-bandera",
+    "nombre": "Bodega Cooperativa Virgen de La Bandera",
+    "zonas": [
+      "arribes"
+    ],
+    "direccion": "Avda. General Franco, 24, 49220 Fermoselle",
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Viña Borbón",
+      "Borbón Joven",
+      "Fincón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/cooperativa-virgen-de-la-bandera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villarino-de-los-aires-dominio-de-gallo",
+    "nombre": "Dominio de Gallo",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Villarino de los Aires",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "AÚN..."
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/dominio-de-gallo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-durius",
+    "nombre": "Durius",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Hacienda Zorita",
+      "Durius"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/durius/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "formariz-de-sayago-el-hato-y-el-garabato",
+    "nombre": "El Hato y El Garabato",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "/ Formariz de Sayago",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Sin Blanca",
+      "Buena Jera",
+      "Otro Cuento",
+      "La Xefa"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/el-hato-y-el-garabato/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-mansion-garrido",
+    "nombre": "Mansión GARRIDO",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Mansión Garrido",
+      "Tinto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/mansion-garrido/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-pardal-y-punto",
+    "nombre": "Pardal y Punto",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Salsipuedes",
+      "Sabaria y punto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/pardal-y-punto/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-pascual-fernandez-frontera-natural",
+    "nombre": "Pascual Fernández. Frontera Natural",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Siete Peldaños",
+      "Bruñal",
+      "Siete Peldaños",
+      "Doña Blanca (Puesta en Cruz)",
+      "Siete Peldaños",
+      "Malvasía",
+      "Siete Peldaños barrica",
+      "(Malvasía)"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/pascual-fernandez/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-pastrana",
+    "nombre": "Pastrana",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Paraje de los Bancales"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/pastrana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-zamora-quinta-de-mil",
+    "nombre": "Quinta de mil",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle. ( Zamora )",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Quinta de Mil",
+      "Malvasía",
+      "Quinta de Mil",
+      "Puesta en Cruz",
+      "Quinta de Mil",
+      "Juan García",
+      "Quinta de Mil",
+      "Bruñal",
+      "Quinta de Mil",
+      "Juan García Rosé"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/quinta-de-mil/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ahigal-de-los-aceiteros-quinta-las-velas",
+    "nombre": "Quinta las Velas",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Ahigal de los Aceiteros",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Quinta las Velas",
+      "Crianza Bruñal",
+      "Quinta las Velas",
+      "Crianza Tempranillo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/quinta-las-velas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-valperdiz",
+    "nombre": "Valperdiz",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Olvido",
+      "Tinto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/valperdiz/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mucientes-agricola-hermanos-gonzalez-lopez-s-l-vinos-mucy",
+    "nombre": "Agrícola Hermanos González López, S.L. - Vinos Mucy",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Mucientes",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://mucy.es/",
+    "marcas": [
+      "Mucy Rosado",
+      "Mucy tinto",
+      "Mucy tinto crianza",
+      "Alpairo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/agricola-hermanos-gonzalez-lopez/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-bodega-cooperativa-cigales",
+    "nombre": "Bodega Cooperativa Cigales",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "C. las Bodegas, s/n, 47270 Cigales",
+    "municipio": "Cigales",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegacigales.es/",
+    "marcas": [
+      "Torondos Rosado",
+      "Torondos Compromiso",
+      "Torondos Tinto Joven",
+      "Torondos Crianza",
+      "Torondos Reserva",
+      "Viña Torondos Rosados",
+      "Viña Torondos Tinto",
+      "Villullas Rosado",
+      "Bodega Cooperativa Cigales"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-cooperativa-cigales/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "corcos-bodegas-hijos-de-felix-salas",
+    "nombre": "Bodegas Hijos de Félix Salas",
+    "razon_social": "Bodegas Hijos de Félix Salas, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "C. Corrales, s/n, 47280 Corcos",
+    "municipio": "Corcos",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasfelixsalas.com/",
+    "marcas": [
+      "Viña Picota",
+      "Viña Perrote",
+      "Felix Salas Rosado",
+      "Felix Salas Tinto",
+      "Felix Salas Crianza",
+      "Felix Salas Reserva",
+      "Prelado de Armedilla"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-hijos-de-feliz-salas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mucientes-bodega-hijos-de-rufino-iglesias",
+    "nombre": "Bodega Hijos de Rufino Iglesias",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Mucientes",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://hijosderufinoiglesias.com/",
+    "marcas": [
+      "Carratraviesa",
+      "Rufino Iglesias",
+      "Millatos"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-hijos-de-rufino-iglesias/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-bodega-la-luz-de-cigales",
+    "nombre": "Bodega La Luz de Cigales",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Cigales",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://vinosdelaluz.com/",
+    "marcas": [
+      "Hiriart Rosado",
+      "Valcerracín Selección Limitada Rosado"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-hiriart-anterior/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fuensaldana-bodega-lagar-del-duque",
+    "nombre": "Bodega Lagar del Duque",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Fuensaldaña",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegalagardelduque.com/",
+    "marcas": [
+      "Lagar del Duque"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-lagar-del-duque/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-bodega-ovidio-garcia",
+    "nombre": "Bodega Ovidio García",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Cigales",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://ovidiogarcia.com/",
+    "marcas": [
+      "Ovidio García Pasión Rosado",
+      "Ovidio García Selección Roble",
+      "Ovidio García Esencia Crianza",
+      "Ovidio García De Autor Reserva",
+      "Ovidio García Rosé",
+      "Pinedo Meneses"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-ovidio-garcia/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-bodegas-thesaurus-2",
+    "nombre": "Bodegas Thesaurus",
+    "zonas": [
+      "cigales"
+    ],
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasthesaurus.com/",
+    "marcas": [
+      "Viña Goy",
+      "Domine",
+      "Fortaleza",
+      "Casa Castilla",
+      "Viña Carriedo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-thesaurus/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mucientes-bodega-traslanzas",
+    "nombre": "Bodega Traslanzas",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Mucientes",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://traslanzas.com/",
+    "marcas": [
+      "Traslanzas",
+      "Pinacho",
+      "Remolón",
+      "Tres Cuestas"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-traslanzas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillas-de-santa-marta-bodega-valdelosfrailes",
+    "nombre": "Bodega Valdelosfrailes",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Cubillas de Santa Marta",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://valdelosfrailes.es/",
+    "marcas": [
+      "Valdelosfrailes",
+      "Emina",
+      "Melior",
+      "Aldor",
+      "Carlos Moro",
+      "CM",
+      "Valdelosfrailes Prestigio",
+      "Granza",
+      "Cyan",
+      "BGV Marqués de la Alcarria"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodega-valdelosfrailes/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fuensaldana-bodegas-cesar-principe",
+    "nombre": "Bodegas César Príncipe",
+    "razon_social": "Bodegas César Príncipe, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "Calle Rda., 22, 47194 Fuensaldaña",
+    "municipio": "Fuensaldaña",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://cesarprincipe.es/",
+    "marcas": [
+      "Clarete de Luna",
+      "13 Cántaros Nicolás",
+      "César Príncipe",
+      "Charlatán"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-cesar-principe/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-bodegas-frutos-villar",
+    "nombre": "Bodegas Frutos Villar",
+    "razon_social": "Bodegas Frutos Villar, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "Autovía de Castilla, 115, 47270 Cigales",
+    "municipio": "Cigales",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasfrutosvillar.com/",
+    "marcas": [
+      "Viña Calderona (Rosado, Joven, Roble, Crianza y Reserva)",
+      "Conde Ansúrez (Rosado, Joven Roble, Crianza y Reserva)",
+      "Viña Cansina Rosado"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-frutos-villar/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-bodegas-carlos-martin",
+    "nombre": "Bodegas Carlos Martín",
+    "zonas": [
+      "cigales"
+    ],
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Viña X"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-lcarlos-martin/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "trigueros-del-valle-bodegas-lezcano-lacalle",
+    "nombre": "Bodegas Lezcano-Lacalle",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Trigueros del Valle",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://lezcano-lacalle.com/",
+    "marcas": [
+      "DÚ Reserva",
+      "Lezcano-Lacalle Reserva",
+      "Maudes Crianza",
+      "Docetañidos Rosado",
+      "Poco Pico"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-lezcano-lacalle/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "penafiel-bodegas-protos",
+    "nombre": "Bodegas Protos",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Peñafiel",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasprotos.com/",
+    "marcas": [
+      "Protos Clarete",
+      "Aire de Protos",
+      "Protos Rosé"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-protos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mucientes-bodegas-salvueros",
+    "nombre": "Bodegas Salvueros",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Mucientes",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://salvueros.com/",
+    "marcas": [
+      "Salvueros rosado",
+      "Salvueros Rosado Garnacha Gris",
+      "Salvueros Tinto Roble",
+      "Salvueros Tinto Crianza",
+      "Salvueros Verdejo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-salvueros/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillas-de-santa-marta-bodegas-santa-rufina",
+    "nombre": "Bodegas Santa Rufina",
+    "razon_social": "Bodegas Santa Rufina, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "paseo fuente la teja, 32, 47290 Cubillas de Santa Marta",
+    "municipio": "Cubillas de Santa Marta",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegassantarufina.com/",
+    "marcas": [
+      "A Solas Verdejo",
+      "Ubalinda",
+      "Señorío de Sallana",
+      "Carlos Legend",
+      "Privilegios Reales"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-santa-rufina/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mucientes-bodegas-sinforiano",
+    "nombre": "Bodegas Sinforiano",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Mucientes",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://sinforianobodegas.com/",
+    "marcas": [
+      "Sinfo (Rosado, Rosado Fermentado en Barrica, Tinto Roble)",
+      "50 Vendimias",
+      "Sinforiano (Crianza, Reserva)",
+      "Quelías",
+      "Raimun",
+      "Valdesalud"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-sinforiano/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillas-de-santa-marta-bodegas-y-vinedos-alfredo-santamaria",
+    "nombre": "Bodegas y Viñedos Alfredo Santamaría",
+    "razon_social": "Bodegas y Viñedos Alfredo Santamaría, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "Calle Pte., 18, 47290 Cubillas de Santa Marta",
+    "municipio": "Cubillas de Santa Marta",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodega-santamaria.com/",
+    "marcas": [
+      "Valvinoso (Blanco, Rosado y Tinto)",
+      "Trascasas . Tinto viñas viejas",
+      "Alfredo Santamaría.Tinto selección especial"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-y-vinedos-alfredo-santamaria/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillas-de-santa-marta-bodegas-y-vinedos-pago-las-norias",
+    "nombre": "Bodegas y Viñedos Pago Las Norias",
+    "razon_social": "Bodegas y Viñedos Pago Las Norias, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "Finca Villa Julia s/n, 47290 Cubillas de Santa Marta",
+    "municipio": "Cubillas de Santa Marta",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://pagolasnorias.com/",
+    "marcas": [
+      "Artino rosado",
+      "Artino tinto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/bodegas-y-vinedos-pago-las-norias/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillas-de-santa-marta-c-h-vinos-de-cubillas",
+    "nombre": "C.H. Vinos de Cubillas",
+    "razon_social": "C.H. Vinos de Cubillas, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "VA-VP-4405, 31, 47290 Cubillas de Santa Marta",
+    "municipio": "Cubillas de Santa Marta",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegaschvinosdecubillas.com/",
+    "marcas": [
+      "Valdecabado rosado",
+      "Valceache 150",
+      "Valdecabado tinto barrica",
+      "Valdecabado crianza",
+      "Selección de Viñedos Viejos Valdecabado SV3"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/ch-vinos-de-cubillas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valoria-la-buena-concejo-bodegas",
+    "nombre": "Concejo Bodegas",
+    "razon_social": "Concejo Bodegas, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "VA-103, km 3, 47200 Valoria la Buena",
+    "municipio": "Valoria la Buena",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://concejobodegas.com/",
+    "marcas": [
+      "Carredueñas rosado",
+      "Carredueñas dolce",
+      "Carredueñas tinto",
+      "Viña Concejo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/concejo-bodegas-s-l/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cubillas-de-santa-marta-farran-diez-bodegas-y-vinedos",
+    "nombre": "Farrán Díez Bodegas y Viñedos",
+    "razon_social": "Farrán Díez Bodegas y Viñedos, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "Carretera Cubillas, KM 1, 47290 Cubillas de Santa Marta",
+    "municipio": "Cubillas de Santa Marta",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasfarran.com/",
+    "marcas": [
+      "Malvanegra",
+      "Carramonte",
+      "Valdián",
+      "Viña Farrán",
+      "Ajedrez"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/farran-diez-bodegas-y-vinedos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-finca-museum",
+    "nombre": "Finca Museum",
+    "razon_social": "Finca Museum, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "Carretera Cigales Corcos, Km 3, 47270 Cigales",
+    "municipio": "Cigales",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasmuseum.com/",
+    "marcas": [
+      "Vinea Rosado",
+      "Vinea Verdejo",
+      "Vinea Crianza",
+      "Museum Reserva",
+      "Numerus Clausus"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/finca-museum/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "duenas-herederas-de-remigio-salas",
+    "nombre": "Herederas de Remigio Salas",
+    "zonas": [
+      "cigales"
+    ],
+    "municipio": "Dueñas",
+    "provincia": "Palencia",
+    "ccaa": "Castilla y León",
+    "web": "https://lasluceras.es/",
+    "marcas": [
+      "Las Luceras rosado",
+      "Las Luceras tinto",
+      "Las Luceras blanco"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/herederas-de-remigio-salas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "corcos-hijos-de-crescencia-merino",
+    "nombre": "Hijos de Crescencia Merino",
+    "razon_social": "Hijos de Crescencia Merino, S.L.",
+    "zonas": [
+      "cigales"
+    ],
+    "direccion": "C. Corrales, nº3, 47280 Corcos",
+    "municipio": "Corcos",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegascatajarros.com/",
+    "marcas": [
+      "Viña Catajarros"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/hijos-de-crescencia-merino/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-tovar-bodega-de-bodegas",
+    "nombre": "Tovar Bodega de Bodegas",
+    "zonas": [
+      "cigales"
+    ],
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://tovarbodegas.com/",
+    "marcas": [
+      "Tovar Rosado Barrica"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/tovar-bodega-de-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cigales-vina-buena",
+    "nombre": "Viña Buena",
+    "razon_social": "Viña Buena, S.A.",
+    "zonas": [
+      "cigales"
+    ],
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://vinabuena.com/",
+    "marcas": [
+      "Viña Sesmero",
+      "El Berrojo",
+      "Valeriano rosado",
+      "Valeriano tinto",
+      "Valeriano blanco"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://do-cigales.es/bodegas/vina-buena/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   }
