@@ -11838,6 +11838,11 @@
         "url": "https://ribeirasacra.org/subzona-amandi/es",
         "fecha": "2026-12-08",
         "que": "bodegas inscritas por subzona"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable de bodegas: marcas, web y coordenadas"
       }
     ],
     "expediente_ue": "PDO-ES-A1128",
@@ -15093,7 +15098,7 @@
       {
         "url": "https://www.dotoro.com/bodegas-y-marcas/",
         "fecha": "2026-12-08",
-        "que": "listado de bodegas, transcrito a mano"
+        "que": "listado de bodegas citado por un asistente de IA; página de acceso restringido, sin comprobar"
       }
     ],
     "expediente_ue": "PDO-ES-A0886",

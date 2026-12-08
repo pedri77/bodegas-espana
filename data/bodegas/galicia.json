@@ -6695,6 +6695,10 @@
     "municipio": "Sober",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.58984,
+      42.42376
+    ],
     "detalle": "basico",
     "verificado": true,
     "fuentes": [
@@ -6702,6 +6706,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/13",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6721,6 +6730,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/156",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6737,6 +6751,10 @@
     "ccaa": "Galicia",
     "web": "https://www.algueira.com/",
     "visitas": true,
+    "coordenadas": [
+      -7.47462,
+      42.41777
+    ],
     "marcas": [
       "Algueira",
       "Algueira Amaral",
@@ -6762,6 +6780,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/14",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6783,6 +6806,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/142",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6798,6 +6826,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.adegatear.com/",
+    "coordenadas": [
+      -7.57257,
+      42.43261
+    ],
     "marcas": [
       "Capador",
       "Don Nilo",
@@ -6812,6 +6844,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/43",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6826,6 +6863,10 @@
     "municipio": "Sober",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.51818,
+      42.42968
+    ],
     "marcas": [
       "Guimaro",
       "Guimaro A Ponte",
@@ -6841,6 +6882,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/40",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6856,6 +6902,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.alouvino.com/",
+    "coordenadas": [
+      -7.58282,
+      42.44186
+    ],
     "marcas": [
       "22º",
       "Albarda",
@@ -6869,6 +6919,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/157",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6884,6 +6939,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.bodegasoutelo.es/",
+    "coordenadas": [
+      -7.53965,
+      42.42475
+    ],
     "marcas": [
       "Cardenal Rodrigo de Castro"
     ],
@@ -6894,6 +6953,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/19",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6910,6 +6974,10 @@
     "ccaa": "Galicia",
     "web": "https://www.bodegasgallegas.com/",
     "visitas": true,
+    "coordenadas": [
+      -7.58903,
+      42.49438
+    ],
     "marcas": [
       "Rectoral de Amandi"
     ],
@@ -6920,6 +6988,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/20",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6934,6 +7007,10 @@
     "municipio": "Sober",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.4776,
+      42.41775
+    ],
     "marcas": [
       "Prómine",
       "Prómine Barrica"
@@ -6945,6 +7022,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/18",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6959,6 +7041,10 @@
     "municipio": "Sober",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.52001,
+      42.41697
+    ],
     "marcas": [
       "Camiño Novo",
       "Essencia",
@@ -6972,6 +7058,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/24",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -6987,6 +7078,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.donbernardino.com/",
+    "coordenadas": [
+      -7.52871,
+      42.42109
+    ],
     "marcas": [
       "Antergo",
       "Don Bernardino",
@@ -7004,6 +7099,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/23",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7019,6 +7119,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.dominiomarcelino.com/",
+    "coordenadas": [
+      -7.58586,
+      42.46055
+    ],
     "marcas": [
       "Marcelino I"
     ],
@@ -7029,6 +7133,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/113",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7044,6 +7153,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.regoa.es/",
+    "coordenadas": [
+      -7.55016,
+      42.39616
+    ],
     "marcas": [
       "Régoa",
       "Régoa Iria",
@@ -7056,6 +7169,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/35",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7070,6 +7188,10 @@
     "municipio": "Sober",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.52001,
+      42.41697
+    ],
     "marcas": [
       "Ámboa",
       "Ímbrice",
@@ -7082,6 +7204,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/133",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7098,6 +7225,10 @@
     "ccaa": "Galicia",
     "web": "https://www.reginaviarum.es/",
     "visitas": true,
+    "coordenadas": [
+      -7.47654,
+      42.40885
+    ],
     "marcas": [
       "Finca La Capitana",
       "Heroico",
@@ -7115,6 +7246,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/34",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7129,6 +7265,10 @@
     "municipio": "Sober",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.57622,
+      42.45845
+    ],
     "marcas": [
       "Camino Empedrado",
       "Camino Empedrado 42º Norte",
@@ -7142,6 +7282,11 @@
         "url": "https://ribeirasacra.org/directorio/es/11/151",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Amandi"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7157,6 +7302,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.adegaslareu.com/",
+    "coordenadas": [
+      -7.73686,
+      42.6431
+    ],
     "marcas": [
       "Noa",
       "Ouvenza",
@@ -7169,6 +7318,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/47",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7185,10 +7339,17 @@
     "ccaa": "Galicia",
     "web": "https://www.viaromana.es/",
     "visitas": true,
+    "coordenadas": [
+      -7.73023,
+      42.59435
+    ],
     "marcas": [
       "Vía Romana",
       "Vía Romana VR",
-      "Via Romana do Camiño"
+      "Via Romana do Camiño",
+      "Conde de Lagariños",
+      "Pazo de Outeiro",
+      "Ribeirapena"
     ],
     "detalle": "basico",
     "verificado": true,
@@ -7197,6 +7358,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/48",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7211,6 +7377,10 @@
     "municipio": "Chantada",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.73045,
+      42.57983
+    ],
     "marcas": [
       "18 Monasterios",
       "Albarduxe",
@@ -7224,6 +7394,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/126",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7239,6 +7414,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.adegasamedo.com/",
+    "coordenadas": [
+      -7.72699,
+      42.61223
+    ],
     "marcas": [
       "Amedo",
       "As Glorias",
@@ -7252,6 +7431,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/51",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7266,6 +7450,10 @@
     "municipio": "Chantada",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.72303,
+      42.61
+    ],
     "marcas": [
       "Ribada",
       "Ribada Selección",
@@ -7278,6 +7466,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/58",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7292,6 +7485,10 @@
     "municipio": "Chantada",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.71833,
+      42.55868
+    ],
     "marcas": [
       "Bacelo dos Condes",
       "Besta Roxa",
@@ -7311,6 +7508,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/56",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7325,6 +7527,10 @@
     "municipio": "Chantada",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.71868,
+      42.56307
+    ],
     "marcas": [
       "Cabo do Mundo"
     ],
@@ -7335,6 +7541,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/57",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7347,6 +7558,10 @@
     ],
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.71669,
+      42.61403
+    ],
     "marcas": [
       "Finca Figueira"
     ],
@@ -7357,6 +7572,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/152",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7372,6 +7592,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.condadodesequeiras.com/",
+    "coordenadas": [
+      -7.73043,
+      42.58759
+    ],
     "marcas": [
       "Besos de Laura",
       "Caricias de Sara",
@@ -7385,6 +7609,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/60",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7400,6 +7629,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.bodegapincelo.com/",
+    "coordenadas": [
+      -7.72783,
+      42.56823
+    ],
     "marcas": [
       "1985 El Origen",
       "Momentum de Pincelo",
@@ -7413,6 +7646,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/64",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7427,6 +7665,10 @@
     "municipio": "Chantada",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.71953,
+      42.61201
+    ],
     "marcas": [
       "Cypressus",
       "Os Cipreses"
@@ -7438,6 +7680,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/65",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7452,6 +7699,13 @@
     "municipio": "A Peroxa",
     "provincia": "Ourense",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.80636,
+      42.43295
+    ],
+    "marcas": [
+      "Aba Solleira"
+    ],
     "detalle": "basico",
     "verificado": true,
     "fuentes": [
@@ -7459,6 +7713,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/136",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7473,6 +7732,11 @@
     "municipio": "Chantada",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "web": "https://bodegadiegodelemos.blogspot.com/",
+    "coordenadas": [
+      -7.72676,
+      42.56805
+    ],
     "marcas": [
       "Diego de Lemos"
     ],
@@ -7483,6 +7747,11 @@
         "url": "https://ribeirasacra.org/directorio/es/12/67",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Chantada"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7504,6 +7773,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/144",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7519,6 +7793,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://atriumvitis.blogspot.com.es/",
+    "coordenadas": [
+      -7.25863,
+      42.46783
+    ],
     "marcas": [
       "Argos",
       "Atrium Vitis",
@@ -7535,6 +7813,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/70",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7549,6 +7832,10 @@
     "municipio": "Quiroga",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.20844,
+      42.44859
+    ],
     "detalle": "basico",
     "verificado": true,
     "fuentes": [
@@ -7556,6 +7843,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/139",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7571,12 +7863,24 @@
     "provincia": "Ourense",
     "ccaa": "Galicia",
     "web": "https://www.dominiodobibei.com/",
+    "coordenadas": [
+      -7.20948,
+      42.31034
+    ],
     "marcas": [
       "Dominio do Bibei",
       "Lacima",
       "Lalama",
       "Lapena",
-      "Lapola"
+      "Lapola",
+      "A Moucha",
+      "Casa Marcelo",
+      "Fernanda",
+      "Mahama",
+      "Pascuala",
+      "Refugallo",
+      "Vid Vicious",
+      "Xabre"
     ],
     "detalle": "basico",
     "verificado": true,
@@ -7585,6 +7889,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/72",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7599,6 +7908,10 @@
     "municipio": "Quiroga",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.34722,
+      42.47472
+    ],
     "marcas": [
       "Don Cosme",
       "Fusco"
@@ -7610,6 +7923,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/73",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7624,6 +7942,10 @@
     "municipio": "Quiroga",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.1761,
+      42.39678
+    ],
     "marcas": [
       "Alvaredos-Hobbs"
     ],
@@ -7634,6 +7956,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/140",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7649,6 +7976,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.pazodelacuesta.com/",
+    "coordenadas": [
+      -7.28785,
+      42.46206
+    ],
     "detalle": "basico",
     "verificado": true,
     "fuentes": [
@@ -7656,6 +7987,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/148",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7670,6 +8006,10 @@
     "municipio": "A Pobra de Trives",
     "provincia": "Ourense",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.24127,
+      42.34087
+    ],
     "marcas": [
       "Corga",
       "Erea"
@@ -7681,6 +8021,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/127",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7695,6 +8040,10 @@
     "municipio": "Quiroga",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.25933,
+      42.46362
+    ],
     "detalle": "basico",
     "verificado": true,
     "fuentes": [
@@ -7702,6 +8051,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/147",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7716,8 +8070,13 @@
     "municipio": "Monforte de Lemos",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.40257,
+      42.48201
+    ],
     "marcas": [
-      "Xisto"
+      "Xisto",
+      "Tolo do Xisto"
     ],
     "detalle": "basico",
     "verificado": true,
@@ -7726,6 +8085,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/135",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7741,6 +8105,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "visitas": true,
+    "coordenadas": [
+      -7.26335,
+      42.47267
+    ],
     "marcas": [
       "Torente",
       "Val de Quiroga",
@@ -7753,6 +8121,11 @@
         "url": "https://ribeirasacra.org/directorio/es/13/78",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Quiroga-Bibei"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7767,6 +8140,10 @@
     "municipio": "Pantón",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.62018,
+      42.48139
+    ],
     "marcas": [
       "Javier Fernández",
       "Saiñas"
@@ -7778,6 +8155,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/84",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7794,6 +8176,10 @@
     "ccaa": "Galicia",
     "web": "https://www.adegasmoure.com/",
     "visitas": true,
+    "coordenadas": [
+      -7.6767,
+      42.5662
+    ],
     "marcas": [
       "A Fuga",
       "A Rosa do Viño",
@@ -7810,6 +8196,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/80",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7825,12 +8216,19 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.almadasdonas.com/",
+    "coordenadas": [
+      -7.707,
+      42.44929
+    ],
     "marcas": [
       "Alma3once",
       "Almalarga",
       "Almalola",
       "Almamadre",
-      "Almanova"
+      "Almanova",
+      "Celeiros",
+      "Punta Minchocas",
+      "Verdes Matas"
     ],
     "detalle": "basico",
     "verificado": true,
@@ -7839,6 +8237,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/92",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7851,6 +8254,10 @@
     ],
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.62451,
+      42.50697
+    ],
     "marcas": [
       "Don Ventura",
       "Pena do Lobo",
@@ -7864,6 +8271,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/81",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7880,6 +8292,10 @@
     "ccaa": "Galicia",
     "web": "https://www.casamoreiras.com/",
     "visitas": true,
+    "coordenadas": [
+      -7.61027,
+      42.49779
+    ],
     "marcas": [
       "Adrás",
       "Campaza",
@@ -7899,6 +8315,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/82",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7918,6 +8339,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/146",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7932,6 +8358,10 @@
     "municipio": "Pantón",
     "provincia": "Lugo",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.7056,
+      42.52964
+    ],
     "marcas": [
       "Bancales de los Alcornoques",
       "Beterna",
@@ -7952,6 +8382,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/85",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7976,6 +8411,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/128",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -7991,6 +8431,10 @@
     "provincia": "Lugo",
     "ccaa": "Galicia",
     "web": "https://www.virxendosremedios.es/",
+    "coordenadas": [
+      -7.70914,
+      42.58485
+    ],
     "marcas": [
       "Castro Candaz Boca do Demo",
       "Castro Candaz Finca El Curvado",
@@ -8010,6 +8454,11 @@
         "url": "https://ribeirasacra.org/directorio/es/14/97",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Miño"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8025,6 +8474,10 @@
     "provincia": "Ourense",
     "ccaa": "Galicia",
     "visitas": true,
+    "coordenadas": [
+      -7.44392,
+      42.39428
+    ],
     "marcas": [
       "Alodio",
       "Do Pereira",
@@ -8037,6 +8490,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/99",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8052,6 +8510,10 @@
     "provincia": "Ourense",
     "ccaa": "Galicia",
     "web": "https://www.pombares.com/",
+    "coordenadas": [
+      -7.74015,
+      42.42622
+    ],
     "marcas": [
       "Pombares"
     ],
@@ -8062,6 +8524,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/100",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8078,6 +8545,10 @@
     "ccaa": "Galicia",
     "web": "https://www.pontedaboga.com/",
     "visitas": true,
+    "coordenadas": [
+      -7.38556,
+      42.38694
+    ],
     "marcas": [
       "A Ponte da Boga",
       "Bancales Olvidados",
@@ -8099,6 +8570,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/101",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8115,6 +8591,10 @@
     "ccaa": "Galicia",
     "web": "https://www.adegavella.com/",
     "visitas": true,
+    "coordenadas": [
+      -7.44025,
+      42.3951
+    ],
     "marcas": [
       "12 Adega Vella",
       "1904 Adega Vella",
@@ -8130,6 +8610,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/107",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8145,6 +8630,10 @@
     "provincia": "Ourense",
     "ccaa": "Galicia",
     "web": "https://www.temera.com/",
+    "coordenadas": [
+      -7.43766,
+      42.39106
+    ],
     "marcas": [
       "A Cerca",
       "Alodio 212",
@@ -8169,6 +8658,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/105",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8184,11 +8678,18 @@
     "provincia": "Ourense",
     "ccaa": "Galicia",
     "web": "https://www.envinate.es/",
+    "coordenadas": [
+      -7.47979,
+      42.37371
+    ],
     "marcas": [
       "Envinate",
       "Lousas",
       "Lousas Camiño Novo",
-      "Lousas Seoane"
+      "Lousas Seoane",
+      "Lousas Parcela Camiño Novo",
+      "Lousas Parcela Seoane",
+      "Lousas Viña de Aldea"
     ],
     "detalle": "basico",
     "verificado": true,
@@ -8197,6 +8698,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/125",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8211,6 +8717,10 @@
     "municipio": "Parada de Sil",
     "provincia": "Ourense",
     "ccaa": "Galicia",
+    "coordenadas": [
+      -7.5214,
+      42.3817
+    ],
     "marcas": [
       "Bellaleira",
       "Martín Lagarón"
@@ -8222,6 +8732,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/108",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8241,6 +8756,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/155",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   },
@@ -8262,7 +8782,8 @@
       "Arpegio",
       "Ourive",
       "Portico da Gloria",
-      "Vel´uveyra"
+      "Vel´uveyra",
+      "Veluveira"
     ],
     "detalle": "basico",
     "verificado": true,
@@ -8271,6 +8792,11 @@
         "url": "https://ribeirasacra.org/directorio/es/15/109",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeiras do Sil"
+      },
+      {
+        "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
+        "fecha": "2026-12-08",
+        "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
   }
