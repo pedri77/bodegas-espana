@@ -1,7 +1,12 @@
 ---
 import '../styles/global.css';
 import { url, meta, REPO } from '../lib/datos.js';
-const { titulo, descripcion = 'Zonas vinícolas, bodegas y vinos de España, con datos abiertos y fuente en cada ficha.' } = Astro.props;
+const { titulo, descripcion = 'Zonas vinícolas, bodegas y vinos de España, con datos abiertos y fuente en cada ficha.', sinBuscador = false, og = 'og/portada.png', migas } = Astro.props;
+const sitio = Astro.site ? new URL(url('/'), Astro.site).href : null;
+const absoluta = (ruta) => (sitio ? new URL(ruta.replace(/^\//, ''), sitio).href : url('/' + ruta.replace(/^\//, '')));
+const canonica = sitio ? new URL(Astro.url.pathname, Astro.site).href : null;
+// migas: [{ nombre, ruta? }] → datos estructurados BreadcrumbList (la última no lleva enlace)
+const migasLd = migas?.length ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: migas.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.nombre, ...(m.ruta ? { item: absoluta(m.ruta) } : {}) })) } : null;
 const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de España';
 ---
 <!doctype html>
@@ -11,6 +16,18 @@ const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
+    {canonica && <link rel="canonical" href={canonica} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bodegas de España" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content={tituloCompleto} />
+    <meta property="og:description" content={descripcion} />
+    {canonica && <meta property="og:url" content={canonica} />}
+    <meta property="og:image" content={absoluta(og)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {migasLd && <script type="application/ld+json" set:html={JSON.stringify(migasLd)} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -27,6 +44,14 @@ const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de 
           <a href={url('/calidad/')}>Calidad</a>
           <a href={url('/datos/')}>Datos</a>
         </nav>
+        {!sinBuscador && (
+          <div class="buscador compacto" data-base={url('/')} role="search">
+            <label class="oculto" for="q-cabecera">Buscar bodegas, zonas, uvas o vinos</label>
+            <input id="q-cabecera" type="search" autocomplete="off" placeholder="Buscar bodega, zona o uva…" />
+            <ul class="resultados" hidden></ul>
+            <p class="mono estado-busqueda" role="status"></p>
+          </div>
+        )}
       </header>
       <main><slot /></main>
       <footer class="pie">
@@ -42,6 +67,44 @@ const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de 
         if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { g.forEach(function (e) { e.classList.add('en-vista'); }); return; }
         var o = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('en-vista'); o.unobserve(e.target); } }); }, { threshold: 0.25 });
         g.forEach(function (e) { o.observe(e); });
+      })();
+    </script>
+    <script is:inline>
+      // Buscador: el de la cabecera y el de la portada comparten índice (buscar.json), que se descarga al enfocar por primera vez.
+      (function () {
+        var limpiar = function (t) { return t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' ').trim(); };
+        var ORDEN = { Zona: 0, Subzona: 1, Uva: 2, Bodega: 3, Vino: 4 };
+        var indice = null, cargando = null;
+        document.querySelectorAll('.buscador').forEach(function (caja) {
+          var entrada = caja.querySelector('input'), salida = caja.querySelector('.resultados'), aviso = caja.querySelector('.estado-busqueda');
+          var cargar = function () {
+            return (cargando = cargando || fetch(caja.dataset.base + 'buscar.json').then(function (r) { return r.json(); }).then(function (d) { indice = d; }).catch(function () { cargando = null; aviso.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.'; }));
+          };
+          function buscar() {
+            var q = limpiar(entrada.value);
+            salida.replaceChildren();
+            if (!q || !indice) { salida.hidden = true; aviso.textContent = ''; return; }
+            var palabras = q.split(' ');
+            var hallados = indice.filter(function (e) { return palabras.every(function (p) { return e.k.includes(p); }); })
+              .sort(function (a, b) { return Number(!limpiar(a.n).startsWith(q)) - Number(!limpiar(b.n).startsWith(q)) || ORDEN[a.t] - ORDEN[b.t] || a.n.localeCompare(b.n, 'es'); });
+            hallados.slice(0, 10).forEach(function (e) {
+              var li = document.createElement('li'), a = document.createElement('a');
+              a.href = caja.dataset.base + e.u;
+              var tipo = document.createElement('span'); tipo.className = 'mono'; tipo.textContent = e.t;
+              var nombre = document.createElement('strong'); nombre.textContent = e.n;
+              var detalle = document.createElement('span'); detalle.textContent = e.d;
+              a.append(tipo, nombre, detalle); li.append(a); salida.append(li);
+            });
+            salida.hidden = hallados.length === 0;
+            aviso.textContent = hallados.length === 0 ? 'Sin resultados. Prueba con otro nombre o con menos palabras.' : hallados.length > 10 ? '10 de ' + hallados.length + ' resultados' : hallados.length === 1 ? '1 resultado' : hallados.length + ' resultados';
+          }
+          entrada.addEventListener('focus', cargar, { once: true });
+          entrada.addEventListener('input', function () { cargar().then(buscar); });
+          entrada.addEventListener('keydown', function (ev) {
+            if (ev.key === 'Escape') { entrada.value = ''; buscar(); }
+            if (ev.key === 'Enter') { var primero = salida.querySelector('a'); if (primero) location.href = primero.href; }
+          });
+        });
       })();
     </script>
   </body>

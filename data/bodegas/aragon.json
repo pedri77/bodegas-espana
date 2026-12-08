@@ -30,8 +30,18 @@
         "url": "https://dosomontano.com/bodega/abinasa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.08229,
+      42.07774
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "estadilla-aldahara",
@@ -64,8 +74,18 @@
         "url": "https://dosomontano.com/bodega/aldahara/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.24773,
+      42.04459
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "adahuesca-alodia",
@@ -98,8 +118,18 @@
         "url": "https://dosomontano.com/bodega/alodia/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.02592,
+      42.19881
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguarres-bal-d-isabena",
@@ -132,8 +162,18 @@
         "url": "https://dosomontano.com/bodega/bal-disabena/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.4674,
+      42.20037
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-batan-de-salas-de-beroz",
@@ -166,8 +206,18 @@
         "url": "https://dosomontano.com/bodega/batan-de-salas-de-beroz/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-blecua",
@@ -200,8 +250,18 @@
         "url": "https://dosomontano.com/bodega/blecua/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.15577,
+      42.19505
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "barbastro-chesa",
@@ -234,8 +294,18 @@
         "url": "https://dosomontano.com/bodega/chesa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "enate-dalcamp",
@@ -268,8 +338,18 @@
         "url": "https://dosomontano.com/bodega/dalcamp/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.2199,
+      42.07986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-el-grillo-y-la-luna",
@@ -302,8 +382,18 @@
         "url": "https://dosomontano.com/bodega/el-grillo-y-la-luna/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "salas-bajas-enate",
@@ -336,8 +426,18 @@
         "url": "https://dosomontano.com/bodega/enate/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.08836,
+      42.0948
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-fabregas",
@@ -370,8 +470,18 @@
         "url": "https://dosomontano.com/bodega/fabregas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.11897,
+      42.03904
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "lascellas-idrias",
@@ -404,8 +514,18 @@
         "url": "https://dosomontano.com/bodega/idrias/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.08229,
+      42.07774
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bespen-lasierra",
@@ -438,8 +558,18 @@
         "url": "https://dosomontano.com/bodega/la-sierra/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.15433,
+      42.05669
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "barbastro-laus",
@@ -472,8 +602,18 @@
         "url": "https://dosomontano.com/bodega/laus/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castillazuelo-leo-nine-wines",
@@ -506,8 +646,18 @@
         "url": "https://dosomontano.com/bodega/leonine-wines/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.06637,
+      42.0704
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "el-grado-mipanas",
@@ -526,8 +676,18 @@
         "url": "https://dosomontano.com/bodega/mipanas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.20217,
+      42.13103
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ilche-monte-odina",
@@ -560,8 +720,18 @@
         "url": "https://dosomontano.com/bodega/monte-odina/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.05501,
+      41.94314
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ubiergo-obergo",
@@ -594,8 +764,18 @@
         "url": "https://dosomontano.com/bodega/obergo/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.26635,
+      42.15764
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ponzano-osca",
@@ -628,8 +808,18 @@
         "url": "https://dosomontano.com/bodega/osca/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.07683,
+      42.06658
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "enate-otto-bestue",
@@ -662,8 +852,18 @@
         "url": "https://dosomontano.com/bodega/otto-bestue/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.2199,
+      42.07986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-pirineos",
@@ -696,8 +896,18 @@
         "url": "https://dosomontano.com/bodega/pirineos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cofita-sers",
@@ -730,8 +940,18 @@
         "url": "https://dosomontano.com/bodega/sers/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.19514,
+      41.98842
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-sommos",
@@ -764,8 +984,18 @@
         "url": "https://dosomontano.com/bodega/sommos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "antillon-valdovinos",
@@ -798,8 +1028,18 @@
         "url": "https://dosomontano.com/bodega/valdovinos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.17349,
+      42.02498
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almonacid-de-la-sierra-bodega-familia-navascues",
@@ -817,8 +1057,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32114,
+      41.41357
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alfamen-bodegas-esteban-martin",
@@ -836,8 +1086,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.23234,
+      41.46001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-bodegas-luis-marin",
@@ -855,8 +1115,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "paniza-bodegas-paniza",
@@ -874,8 +1144,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.2023,
+      41.27387
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-bodegas-san-valero",
@@ -893,8 +1173,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almonacid-de-la-sierra-bodem-bodegas",
@@ -912,8 +1202,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32114,
+      41.41357
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-care",
@@ -931,8 +1231,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-grandes-vinos",
@@ -950,8 +1260,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tosos-hacienda-molleda",
@@ -969,8 +1289,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.10908,
+      41.30601
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "muel-heredad-anson",
@@ -988,8 +1318,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.12533,
+      41.47271
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-ignacio-marin",
@@ -1007,8 +1347,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almonacid-de-la-sierra-libre-y-salvaje",
@@ -1026,8 +1376,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32114,
+      41.41357
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almonacid-de-la-sierra-manuel-moneva",
@@ -1045,8 +1405,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32114,
+      41.41357
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almonacid-de-la-sierra-roberto-zazurca",
@@ -1064,8 +1434,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32114,
+      41.41357
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-romeo-yrisarri",
@@ -1083,8 +1463,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almonacid-de-la-sierra-vinedos-y-bodegas-pablo",
@@ -1102,8 +1492,18 @@
         "url": "https://carinenawines.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32114,
+      41.41357
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "calatayud-bodegas-a-luis-pablo-uriol",
@@ -1337,8 +1737,18 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.55071,
+      41.84952
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bulbuente-bodegas-roman",
@@ -1357,9 +1767,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Roman S.C."
+    "razon_social": "Bodegas Roman S.C.",
+    "coordenadas": [
+      -1.61797,
+      41.82727
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "borja-bodegas-alto-moncayo",
@@ -1378,9 +1798,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Alto Moncayo S.A."
+    "razon_social": "Bodegas Alto Moncayo S.A.",
+    "coordenadas": [
+      -1.55071,
+      41.84952
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tabuenca-cooperativa-nuestra-senora-nino-perdido",
@@ -1398,8 +1828,18 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.52396,
+      41.6837
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "magallon-bodegas-ruberte",
@@ -1418,9 +1858,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Ruberte S.L."
+    "razon_social": "Bodegas Ruberte S.L.",
+    "coordenadas": [
+      -1.39504,
+      41.81244
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuendejalon-bodegas-aragonesas",
@@ -1439,9 +1889,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Aragonesas S.A."
+    "razon_social": "Bodegas Aragonesas S.A.",
+    "coordenadas": [
+      -1.4593,
+      41.73345
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vera-de-moncayo-pagos-del-moncayo",
@@ -1460,9 +1920,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega Pagos del Moncayo S.L."
+    "razon_social": "Bodega Pagos del Moncayo S.L.",
+    "coordenadas": [
+      -1.68061,
+      41.8312
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "magallon-cooperativa-santo-cristo",
@@ -1480,8 +1950,18 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.39504,
+      41.81244
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "magallon-bodega-picos",
@@ -1500,9 +1980,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega Picos S.L."
+    "razon_social": "Bodega Picos S.L.",
+    "coordenadas": [
+      -1.39504,
+      41.81244
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ainzon-bodegas-ainzon",
@@ -1521,8 +2011,18 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.53045,
+      41.77237
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "borja-bodegas-borsao",
@@ -1541,9 +2041,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Borsao S.A."
+    "razon_social": "Bodegas Borsao S.A.",
+    "coordenadas": [
+      -1.55071,
+      41.84952
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pozuelo-de-aragon-santa-ana-crianzas-y-vinedos",
@@ -1561,9 +2071,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Santa Ana Crianzas y Viñedos S.Coop."
+    "razon_social": "Santa Ana Crianzas y Viñedos S.Coop.",
+    "coordenadas": [
+      -1.38076,
+      41.75309
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuendejalon-cooperativa-san-juan-bautista",
@@ -1582,8 +2102,18 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.4593,
+      41.73345
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ainzon-bodegas-cabal",
@@ -1602,9 +2132,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Cabal S.L."
+    "razon_social": "Bodegas Cabal S.L.",
+    "coordenadas": [
+      -1.53045,
+      41.77237
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tabuenca-bodega-palmeri-sicilia",
@@ -1623,9 +2163,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega Palmeri Sicilia S.L."
+    "razon_social": "Bodega Palmeri Sicilia S.L.",
+    "coordenadas": [
+      -1.52396,
+      41.6837
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "borja-bodegas-morca",
@@ -1644,9 +2194,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Morca SL"
+    "razon_social": "Bodegas Morca SL",
+    "coordenadas": [
+      -1.55071,
+      41.84952
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pozuelo-de-aragon-cooper-cellars",
@@ -1665,9 +2225,19 @@
         "url": "https://docampodeborja.com/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Cooper Cellars SL"
+    "razon_social": "Cooper Cellars SL",
+    "coordenadas": [
+      -1.38076,
+      41.75309
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "somontano-meler",
@@ -1703,8 +2273,18 @@
         "url": "https://dosomontano.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "barbastro-lalanne",
@@ -1722,8 +2302,18 @@
         "url": "https://dosomontano.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.12325,
+      42.03511
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mezalocha-pago-ayles",
@@ -1741,9 +2331,19 @@
         "url": "https://www.aragon.es/-/denominacion-origen-protegida-ayles",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Abrera S.A."
+    "razon_social": "Abrera S.A.",
+    "coordenadas": [
+      -1.0708,
+      41.41142
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carinena-bodegas-solar-de-urbezo",
@@ -1761,8 +2361,18 @@
         "url": "https://www.aragon.es/-/denominacion-origen-protegida-urbezo",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Solar de Urbezo SL"
+    "razon_social": "Bodegas Solar de Urbezo SL",
+    "coordenadas": [
+      -1.20808,
+      41.34928
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

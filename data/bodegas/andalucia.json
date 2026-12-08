@@ -17,8 +17,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "trebujena-albarizas",
@@ -37,10 +47,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "S.C.A. Vitivinícola Albarizas",
-    "direccion": "Avda. de Jerez s/n, 11560 Trebujena"
+    "direccion": "Avda. de Jerez s/n, 11560 Trebujena",
+    "coordenadas": [
+      -6.17187,
+      36.86294
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-artisan-xeranthia",
@@ -58,10 +78,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Artisan Xeranthia Wines, S.L.U.",
-    "direccion": "C/Camino Cruz del Canto, nº 3 Pta. 7, 11408 Jerez de la Frontera"
+    "direccion": "C/Camino Cruz del Canto, nº 3 Pta. 7, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-xeres-sherry-bodega-conde-peraleja",
@@ -100,8 +130,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.4087,
+      36.72634
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodega-de-los-infantes-de-orleans-y-borbon",
@@ -120,10 +160,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodega de los Infantes de Orleans y Borbón S.A",
-    "direccion": "Calle Baños nº 1, 11540 Sanlúcar de Barrameda"
+    "direccion": "Calle Baños nº 1, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35609,
+      36.7768
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodega-diez-merito",
@@ -142,10 +192,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Bodega Díez Mérito s.l.",
-    "direccion": "C/Diego Fernández de Herrera,4, 11401 Jerez de la Frontera"
+    "direccion": "C/Diego Fernández de Herrera,4, 11401 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodega-fernando-de-castilla",
@@ -164,10 +224,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Rey Fernando de Castilla S.L",
-    "direccion": "Calle Jardinillo 7-11, 11404 Jerez de la Frontera"
+    "direccion": "Calle Jardinillo 7-11, 11404 Jerez de la Frontera",
+    "coordenadas": [
+      -6.1431,
+      36.68924
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "el-puerto-de-santa-maria-bodega-gonzalez-obregon",
@@ -185,8 +255,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.23515,
+      36.63211
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodega-jose-y-miguel-martin",
@@ -204,10 +284,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Jose y Miguel Martin, S.L.",
-    "direccion": "calle Cenizas, s/n, 11408 Jerez de la Frontera"
+    "direccion": "calle Cenizas, s/n, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodega-juan-garcia-jarana",
@@ -225,8 +315,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-xeres-sherry-bodega-manuel-aragon",
@@ -265,10 +365,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Alonso S.L.",
-    "direccion": "Calle Bolsa 114, 11540 Sanlúcar de Barrameda"
+    "direccion": "Calle Bolsa 114, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35157,
+      36.78149
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-alvaro-domecq",
@@ -287,10 +397,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Álvaro Domecq, S.L.",
-    "direccion": "Calle Madre de Dios ,s/n, 11401 Jerez de la Frontera"
+    "direccion": "Calle Madre de Dios ,s/n, 11401 Jerez de la Frontera",
+    "coordenadas": [
+      -6.12872,
+      36.67864
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodega-san-francisco-javier",
@@ -308,10 +428,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas y Viñedos Balbaina S.L.",
-    "direccion": "C/ San Francisco Javier, 8, 11404 Jerez de la Frontera"
+    "direccion": "C/ San Francisco Javier, 8, 11404 Jerez de la Frontera",
+    "coordenadas": [
+      -6.14296,
+      36.69009
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-xeres-sherry-bodega-santa-petronila",
@@ -348,10 +478,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Arfe S.L.",
-    "direccion": "C/ Molino de Viento nº 12, 11401 Jerez de la Frontera"
+    "direccion": "C/ Molino de Viento nº 12, 11401 Jerez de la Frontera",
+    "coordenadas": [
+      -6.13519,
+      36.6782
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-argueso",
@@ -370,10 +510,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Herederos de Argüeso, S.A.",
-    "direccion": "Calle Mar 8, 11540 Sanlúcar de Barrameda"
+    "direccion": "Calle Mar 8, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35168,
+      36.78103
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-barbadillo",
@@ -392,10 +542,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Barbadillo SL",
-    "direccion": "Calle Luis Eguilaz 11, 11540 Sanlúcar de Barrameda"
+    "direccion": "Calle Luis Eguilaz 11, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.34783,
+      36.77761
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-baron",
@@ -414,10 +574,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Barón S.A",
-    "direccion": "C/Molinillo 2 Y 3, 11540 Sanlúcar de Barrameda"
+    "direccion": "C/Molinillo 2 Y 3, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35603,
+      36.77331
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-barrero",
@@ -436,10 +606,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Barrero, S.A.U.",
-    "direccion": "Banda Playa, 76, 11540 Sanlúcar de Barrameda"
+    "direccion": "Banda Playa, 76, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35363,
+      36.78087
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "chipiona-bodegas-cesar-l-florido-romero",
@@ -458,8 +638,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.4087,
+      36.72634
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-delgado-zuleta",
@@ -478,10 +668,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Delgado Zuleta S.A.",
-    "direccion": "Avenida Rocío Jurado s/n., 11540 Sanlúcar de Barrameda"
+    "direccion": "Avenida Rocío Jurado s/n., 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35751,
+      36.76927
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-del-rio",
@@ -499,10 +699,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Angel del Rio e Hijos, SL",
-    "direccion": "Avda. de Huelva, S/N (Junto Astilleros), 11540 Sanlúcar de Barrameda"
+    "direccion": "Avda. de Huelva, S/N (Junto Astilleros), 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-dios-baco",
@@ -521,10 +731,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Dios Baco, S.L.",
-    "direccion": "C/ Tecnología A-14, 11407 Jerez de la Frontera"
+    "direccion": "C/ Tecnología A-14, 11407 Jerez de la Frontera",
+    "coordenadas": [
+      -6.1258,
+      36.71164
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rota-bodegas-el-gato",
@@ -543,10 +763,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Bodegas El Gato S.L.",
-    "direccion": "Avda. de San Fernando, 40, 11520 Rota"
+    "direccion": "Avda. de San Fernando, 40, 11520 Rota",
+    "coordenadas": [
+      -6.35541,
+      36.66837
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-elias-gonzalez-guzman",
@@ -565,8 +795,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-el-maestro-sierra",
@@ -585,8 +825,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-puerto-de-santa-maria-bodegas-e-m-c-tres",
@@ -604,10 +854,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Embotelladores, Manipuladores y Comercializadores Tres, S.L.",
-    "direccion": "calle Torno 27, 11500 El Puerto de Santa María"
+    "direccion": "calle Torno 27, 11500 El Puerto de Santa María",
+    "coordenadas": [
+      -6.20482,
+      36.61812
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-faustino-gonzalez",
@@ -626,10 +886,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Faustino Gonzalez S.L",
-    "direccion": "Calle Barja , 1, 11402 Jerez de la Frontera"
+    "direccion": "Calle Barja , 1, 11402 Jerez de la Frontera",
+    "coordenadas": [
+      -6.1363,
+      36.67931
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-fundador",
@@ -648,10 +918,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "BODEGAS FUNDADOR S.L.",
-    "direccion": "C/ Puerta de Rota, s/n, 11403 Jerez de la Frontera"
+    "direccion": "C/ Puerta de Rota, s/n, 11403 Jerez de la Frontera",
+    "coordenadas": [
+      -6.1466,
+      36.68285
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "el-puerto-de-santa-maria-bodegas-gutierrez-colosia",
@@ -670,8 +950,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.23515,
+      36.63211
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-hidalgo-la-gitana",
@@ -690,10 +980,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Hidalgo La Gitana, S.A.",
-    "direccion": "Calle Banda de la Playa, 42, 11540 Sanlúcar de Barrameda"
+    "direccion": "Calle Banda de la Playa, 42, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35363,
+      36.78087
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "chipiona-bodegas-jose-mellado-martin",
@@ -712,10 +1012,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas José Mellado Martín S.L.",
-    "direccion": "Crta. de Rota Km 2, 11550 Chipiona"
+    "direccion": "Crta. de Rota Km 2, 11550 Chipiona",
+    "coordenadas": [
+      -6.42501,
+      36.72778
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-juan-pinero",
@@ -736,8 +1046,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-la-cigarrera",
@@ -756,8 +1076,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-luis-perez",
@@ -776,10 +1106,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Tecnología y Desarrollo Agroalimentario S.L.",
-    "direccion": "Carretera del Calvario s/n KM 2.5, 11408 Jerez de la Frontera"
+    "direccion": "Carretera del Calvario s/n KM 2.5, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-lustau",
@@ -798,10 +1138,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Emilio Lustau S.A",
-    "direccion": "C/ Arcos, 53., 11402 Jerez de la Frontera"
+    "direccion": "C/ Arcos, 53., 11402 Jerez de la Frontera",
+    "coordenadas": [
+      -6.13134,
+      36.68399
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-mercedes-marquez-gomez-e-hijos",
@@ -819,8 +1169,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-puerto-de-santa-maria-bodegas-osborne",
@@ -839,8 +1199,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.23515,
+      36.63211
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-portales-perez",
@@ -859,10 +1229,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Portales Pérez SL",
-    "direccion": "Carmen Viejo,30, 11540 Sanlúcar de Barrameda"
+    "direccion": "Carmen Viejo,30, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.35172,
+      36.77793
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-xeres-sherry-bodegas-primitivo-collantes",
@@ -901,10 +1281,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Bodegas José Estevez S.A.",
-    "direccion": "Carretera Nacional IV Km 640, 11408 Jerez de la Frontera"
+    "direccion": "Carretera Nacional IV Km 640, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-romate",
@@ -923,10 +1313,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Sánchez Romate Hnos., S. A.",
-    "direccion": "Calle Lealas 26-30, 11403 Jerez de la Frontera"
+    "direccion": "Calle Lealas 26-30, 11403 Jerez de la Frontera",
+    "coordenadas": [
+      -6.14245,
+      36.69015
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-serdio",
@@ -944,10 +1344,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "CELANOVA ASSET MANAGEMENT, S.L.",
-    "direccion": "Calle Muro - ,28, 11404 Jerez de la Frontera"
+    "direccion": "Calle Muro - ,28, 11404 Jerez de la Frontera",
+    "coordenadas": [
+      -6.14538,
+      36.68633
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-tio-pepe",
@@ -966,10 +1376,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Gonzalez Byass S.A",
-    "direccion": "C/ Manuel Maria González, 12, 11400 Jerez de la Frontera"
+    "direccion": "C/ Manuel Maria González, 12, 11400 Jerez de la Frontera",
+    "coordenadas": [
+      -6.14148,
+      36.68008
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-tradicion",
@@ -988,10 +1408,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Tradición S.L.",
-    "direccion": "C/ Cordobeses, 3, 11408 Jerez de la Frontera"
+    "direccion": "C/ Cordobeses, 3, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -6.14613,
+      36.68542
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-xeres-sherry-bodegas-velez",
@@ -1029,10 +1459,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Bodegas Williams & Humbert, S.A.",
-    "direccion": "Ctra. Nacional IV, Km 641,75, 11408 Jerez de la Frontera"
+    "direccion": "Ctra. Nacional IV, Km 641,75, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-bodegas-ximenez-spinola",
@@ -1051,10 +1491,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Bodegas Ximénez-Spínola S.L",
-    "direccion": "Ctra. Jerez-Las Tablas, Salida 21 Km. 1,5, 11408 Jerez de la Frontera"
+    "direccion": "Ctra. Jerez-Las Tablas, Salida 21 Km. 1,5, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-yuste",
@@ -1073,8 +1523,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-cayetano-del-pino",
@@ -1093,9 +1553,19 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "CAYETANO DEL PINO Y CIA., S. A."
+    "razon_social": "CAYETANO DEL PINO Y CIA., S. A.",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "trebujena-cooperativa-agricola-virgen-de-palomares-s-c-a",
@@ -1114,8 +1584,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.17305,
+      36.86996
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-cooperativa-virgen-de-la-caridad",
@@ -1134,8 +1614,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanlucar-de-barrameda-covisan-s-c-a",
@@ -1154,10 +1644,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Cooperativa del Campo Vitivinícola Sanluqueña, S.C.A.",
-    "direccion": "Carretera Sanlúcar-Jerez, km. 1,3, 11540 Sanlúcar de Barrameda"
+    "direccion": "Carretera Sanlúcar-Jerez, km. 1,3, 11540 Sanlúcar de Barrameda",
+    "coordenadas": [
+      -6.30936,
+      36.80549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-destiladores-y-bodegueros",
@@ -1178,8 +1678,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.1431,
+      36.68924
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-emilio-hidalgo",
@@ -1198,10 +1708,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Emilio Hidalgo S.A",
-    "direccion": "C/ Clavel 29, 11402 Jerez de la Frontera"
+    "direccion": "C/ Clavel 29, 11402 Jerez de la Frontera",
+    "coordenadas": [
+      -6.13307,
+      36.6864
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-galeria-del-jerez",
@@ -1220,10 +1740,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Bodegas Altanza, S.A.",
-    "direccion": "C/ Asta 2, 11404 Jerez de la Frontera"
+    "direccion": "C/ Asta 2, 11404 Jerez de la Frontera",
+    "coordenadas": [
+      -6.14353,
+      36.69072
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-nuestra-sra-de-las-angustias-covijerez",
@@ -1242,10 +1772,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "S.C.A. Nuestra Señora de las Angustias",
-    "direccion": "Ctra. N-IV km 638, 11407 Jerez de la Frontera"
+    "direccion": "Ctra. N-IV km 638, 11407 Jerez de la Frontera",
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-xeres-sherry-sdad-coop-and-union-de-viticultores-chiclaneros",
@@ -1282,8 +1822,18 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -5.96687,
+      36.68233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "jerez-de-la-frontera-vinedos-la-trinidad",
@@ -1301,10 +1851,20 @@
         "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "razon_social": "Viñedos La Trinidad S.L.",
-    "direccion": "Carretera CA-3102, Km: 3,6, 11408 Jerez de la Frontera"
+    "direccion": "Carretera CA-3102, Km: 3,6, 11408 Jerez de la Frontera",
+    "coordenadas": [
+      -6.13852,
+      36.72165
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "moriles-bodega-los-gabrieles-de-moriles",
@@ -1322,8 +1882,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.62952,
+      37.42676
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-alvear",
@@ -1341,8 +1911,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-cabrinana",
@@ -1360,8 +1940,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-cruz-conde",
@@ -1379,8 +1969,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "puente-genil-bodegas-delgado",
@@ -1398,8 +1998,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.76161,
+      37.40305
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cordoba-bodegas-el-gallo",
@@ -1417,8 +2027,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.70204,
+      37.84903
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "baena-bodegas-jesus-nazareno",
@@ -1436,8 +2056,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.31323,
+      37.67878
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-la-aurora",
@@ -1455,8 +2085,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "dona-mencia-bodegas-luque",
@@ -1474,8 +2114,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.36848,
+      37.55454
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-maillo-e-hijos",
@@ -1493,8 +2143,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-de-piedra-bodegas-malaga-virgen",
@@ -1524,8 +2184,18 @@
         "url": "https://www.fccaa.es/productos-sm",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.75506,
+      37.12363
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-navarro",
@@ -1543,8 +2213,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-perez-barquero",
@@ -1562,8 +2242,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-bodegas-robles",
@@ -1581,8 +2271,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-rambla-bodegas-sillero",
@@ -1600,8 +2300,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.784,
+      37.66744
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aguilar-de-la-frontera-bodegas-toro-albala",
@@ -1619,8 +2329,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.67788,
+      37.46205
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montemayor-c-b-bodegas-ulia",
@@ -1638,8 +2358,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.65814,
+      37.65532
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "puente-genil-c-b-lagar-los-frailes",
@@ -1657,8 +2387,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.76161,
+      37.40305
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-coop-a-la-union",
@@ -1676,8 +2416,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "moriles-coop-olv-y-vit-san-jeronimo",
@@ -1695,8 +2445,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.62952,
+      37.42676
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "puente-genil-coop-v-la-purisima",
@@ -1714,8 +2474,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.76161,
+      37.40305
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montemayor-coop-v-san-acacio",
@@ -1733,8 +2503,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.65814,
+      37.65532
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "moriles-coop-vit-n-s-rosario",
@@ -1752,8 +2532,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.62952,
+      37.42676
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aguilar-de-la-frontera-coop-vitiv-local",
@@ -1771,8 +2561,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.67788,
+      37.46205
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "moriles-el-montesillo",
@@ -1790,8 +2590,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.62952,
+      37.42676
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-explotaciones-los-borbones",
@@ -1809,8 +2619,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-gracia-hnos",
@@ -1828,8 +2648,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lucena-hdros-de-angel-lara-carmona",
@@ -1847,8 +2677,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.54386,
+      37.35646
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lucena-herederos-de-torres-burgos",
@@ -1866,8 +2706,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.54386,
+      37.35646
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aguilar-de-la-frontera-hermanos-aragon-bonilla",
@@ -1885,8 +2735,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.67788,
+      37.46205
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montalban-de-cordoba-hijos-de-m-del-pino",
@@ -1904,8 +2764,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.75018,
+      37.55146
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-la-inglesa",
@@ -1923,8 +2793,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-lagar-blanco",
@@ -1942,8 +2822,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cordoba-lagar-canada-navarro",
@@ -1961,8 +2851,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.70204,
+      37.84903
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "moriles-lagar-casablanca",
@@ -1980,8 +2880,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.62952,
+      37.42676
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aguilar-de-la-frontera-lagar-de-benavides",
@@ -1999,8 +2909,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.67788,
+      37.46205
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-lagar-de-la-canada",
@@ -2018,8 +2938,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-lagar-de-la-salud",
@@ -2037,8 +2967,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "moriles-lagar-el-monte",
@@ -2056,8 +2996,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.62952,
+      37.42676
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-lagar-la-primilla",
@@ -2075,8 +3025,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-lagar-los-raigones",
@@ -2094,8 +3054,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-navisa-ind-vinicola",
@@ -2113,8 +3083,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "montilla-vinos-y-envinados-del-sur",
@@ -2132,8 +3112,18 @@
         "url": "https://www.montillamoriles.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.63827,
+      37.57272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "condado-de-huelva-agroalimentaria-virgen-del-rocio",
@@ -3238,5 +4228,545 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
+  },
+  {
+    "id": "cogollos-de-guadix-bodegas-al-zagal",
+    "nombre": "Bodegas Al Zagal",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Cogollos de Guadix",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasalzagal.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/al-zagal",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.17704,
+      37.23071
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "darro-anchuron",
+    "nombre": "Anchurón",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Darro",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://anchuron.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/anchuron",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.28592,
+      37.36629
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "jete-bodegas-calvente",
+    "nombre": "Bodegas Calvente",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Jete",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegascalvente.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/calvente",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.66375,
+      36.79633
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "galera-carayol-castellar",
+    "nombre": "Carayol & Castellar",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Galera",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegascarayolycastellar.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/carayol-castellar",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.56299,
+      37.71779
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "guadix-cerro-de-las-cruces",
+    "nombre": "Cerro de las Cruces",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Guadix",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://cerrodelascruces.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/cerro-de-las-cruces",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.0803,
+      37.3887
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "galera-domingo-y-quiles",
+    "nombre": "Domingo y Quiles",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Galera",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasdomingoyquiles.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/domingo-y-quiles",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.56299,
+      37.71779
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "huescar-fernandez-herrero",
+    "nombre": "Fernández Herrero",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Huéscar",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://irving.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/fernandez-herrero",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.58708,
+      37.89157
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "murtas-finca-cuatro-vientos",
+    "nombre": "Finca Cuatro Vientos",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Murtas",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegacuatrovientos.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/finca-cuatro-vientos",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.13126,
+      36.86717
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "deifontes-bodegas-fontedei",
+    "nombre": "Bodegas Fontedei",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Deifontes",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasfontedei.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/fontedei",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.59429,
+      37.34384
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "polopos-haza-del-lino",
+    "nombre": "Haza del Lino",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Pólopos",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://hazadellino.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/haza-del-lino",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.301,
+      36.77666
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "galera-bodegas-jaraiz",
+    "nombre": "Bodegas Jaraiz",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Galera",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasjaraiz.blogspot.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/jaraiz",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.56299,
+      37.71779
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "albondon-bodega-los-martos",
+    "nombre": "Bodega Los Martos",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Albondón",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegalosmartos.com/info",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/los-martos",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.20678,
+      36.84287
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "cortes-y-graena-bodegas-munana",
+    "nombre": "Bodegas Muñana",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Cortes y Graena",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasmunana.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/mu%C3%B1ana",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.23462,
+      37.30299
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "albunol-bodegas-nazaries",
+    "nombre": "Bodegas Nazaríes",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Albuñol",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasnazaries.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/nazaries",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.18674,
+      36.78009
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "torvizcon-piedras-blancas",
+    "nombre": "Piedras Blancas",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Torvizcón",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegapiedrasblancas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/piedras-blancas",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.28129,
+      36.85434
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villamena-senorio-de-nevada",
+    "nombre": "Señorío de Nevada",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Villamena",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://senoriodenevada.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/se%C3%B1orio-de-nevada",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.60333,
+      36.97579
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "policar-bodega-vertijana",
+    "nombre": "Bodega Vertijana",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Polícar",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasvertijana.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/vertijana",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.24089,
+      37.24799
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "caniles-bodegas-vilaplana",
+    "nombre": "Bodegas Vilaplana",
+    "zonas": [
+      "granada"
+    ],
+    "municipio": "Caniles",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasvilaplana.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.dopvinosdegranada.es/vilaplana",
+        "fecha": "2026-12-08",
+        "que": "ficha de la bodega en el directorio del Consejo Regulador (valencia_granada.py); da la localidad y la web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.68102,
+      37.41574
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

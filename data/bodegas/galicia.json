@@ -17,8 +17,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monterrei-bodega-pazos-del-rey",
@@ -38,8 +48,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.51965,
+      41.94785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "toen-adegas-pazo-das-tapias",
@@ -59,8 +79,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.96667,
+      42.30654
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-gargalo",
@@ -80,8 +110,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-bodegas-madrevella",
@@ -101,8 +141,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monterrei-castro-de-lobarzan",
@@ -122,8 +172,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.51965,
+      41.94785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monterrei-crego-e-monaguillo",
@@ -143,8 +203,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.51965,
+      41.94785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oimbra-adegas-minius",
@@ -164,8 +234,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oimbra-quinta-do-buble",
@@ -185,8 +265,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monterrei-terras-do-cigarron",
@@ -206,8 +296,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.51965,
+      41.94785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oimbra-triay-adegas-de-oimbra",
@@ -227,8 +327,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-pazo-blanco-nunez",
@@ -248,8 +358,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monterrei-fragas-do-lecer",
@@ -269,8 +389,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.51965,
+      41.94785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monterrei-bodegas-via-arxentea",
@@ -290,8 +420,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.51965,
+      41.94785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-bodega-abeledos",
@@ -311,8 +451,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-pazo-de-valdeconde",
@@ -332,8 +482,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oimbra-bodega-tabu",
@@ -353,8 +513,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-franco-basalo",
@@ -374,8 +544,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-bodegas-alba-al-bar",
@@ -395,8 +575,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oimbra-adega-trasdovento",
@@ -416,8 +606,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-bodega-ramon-bigotes",
@@ -437,8 +637,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oimbra-terra-de-godello",
@@ -458,8 +668,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.52082,
+      41.86995
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "verin-rectoral-del-monaguillo",
@@ -479,8 +699,18 @@
         "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.41524,
+      41.90726
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-adega-a-coroa",
@@ -501,8 +731,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-adega-alan",
@@ -523,8 +763,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilamartin-de-valdeorras-adega-avelina",
@@ -545,8 +795,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.05402,
+      42.44755
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rubia-adega-cepado",
@@ -567,8 +827,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.8962,
+      42.4675
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "petin-adega-da-pinguela",
@@ -589,8 +859,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.10016,
+      42.3674
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-adega-melillas-e-fillos",
@@ -611,8 +891,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rubia-adega-o-casal",
@@ -633,8 +923,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.8962,
+      42.4675
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-adega-quinta-da-peza",
@@ -655,8 +955,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "petin-baron-do-sil",
@@ -677,8 +987,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.10016,
+      42.3674
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rubia-bodega-a-tapada",
@@ -698,8 +1018,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.8962,
+      42.4675
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-bodega-avancia",
@@ -720,8 +1050,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-bodega-cooperativa-jesus-nazareno",
@@ -740,8 +1080,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-bodega-cooperativa-virgen-de-las-vinas",
@@ -760,8 +1110,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilamartin-de-valdeorras-arnadoval",
@@ -781,8 +1141,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.05402,
+      42.44755
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-bodegas-godeval",
@@ -803,8 +1173,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-bodega-joaquin-rebolledo",
@@ -825,8 +1205,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-bodega-jose-luis-aristegui-anido",
@@ -844,8 +1234,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "larouco-bodega-ladera-sagrada",
@@ -865,8 +1265,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.16572,
+      42.35491
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-bolo-bodega-manuel-corzo-rodriguez",
@@ -885,8 +1295,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.10564,
+      42.2966
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-bodega-rafael-palacios",
@@ -907,8 +1327,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-bodega-roandi",
@@ -929,8 +1359,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilamartin-de-valdeorras-bodega-ruchel",
@@ -951,8 +1391,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.05402,
+      42.44755
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "petin-bodega-sampayolo",
@@ -973,8 +1423,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.10016,
+      42.3674
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilamartin-de-valdeorras-bodega-santa-marta",
@@ -995,8 +1455,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.05402,
+      42.44755
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-bodega-testeiro",
@@ -1016,8 +1486,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilamartin-de-valdeorras-bodega-valdesil",
@@ -1038,8 +1518,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.05402,
+      42.44755
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-bodegas-blare",
@@ -1059,8 +1549,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-bolo-cia-vinos-telmo-rodriguez",
@@ -1080,8 +1580,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.10564,
+      42.2966
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilamartin-de-valdeorras-guitian-y-blanco",
@@ -1102,8 +1612,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.05402,
+      42.44755
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-hacienda-ucedinos",
@@ -1124,8 +1644,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "petin-ibericoriginal-equilibrio",
@@ -1145,8 +1675,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.10016,
+      42.3674
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "larouco-pago-de-los-capellanes",
@@ -1166,8 +1706,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.16572,
+      42.35491
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "larouco-vina-costeira",
@@ -1187,8 +1737,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.16572,
+      42.35491
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-rua-vina-somoza-bodegas-y-vinedos",
@@ -1209,8 +1769,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.12336,
+      42.41192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-barco-de-valdeorras-virgen-del-galir",
@@ -1231,8 +1801,18 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.98302,
+      42.41608
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leiro-a-vilerma",
@@ -1276,8 +1856,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-as-pegas",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "toen-adega-catro-ferrados",
@@ -1296,8 +1886,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-catro-ferrados",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.96667,
+      42.30654
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "toen-adega-do-cesteiro",
@@ -1317,8 +1917,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-do-cesteiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.96667,
+      42.30654
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "toen-adega-do-demo",
@@ -1362,8 +1972,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-do-veleiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-adega-manuel-formigo",
@@ -1382,8 +2002,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-manuel-formigo",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13019,
+      42.32536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arnoia-adega-manuel-rojo",
@@ -1428,8 +2058,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-o-cotarelo",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castrelo-de-mino-adega-pousadoiro",
@@ -1448,8 +2088,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-pousadoiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.06503,
+      42.29408
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-adega-sameiras",
@@ -1468,8 +2118,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-sameiras",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenlle-adega-vina-carpazal",
@@ -1487,8 +2147,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adega-vina-carpazal",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castrelo-de-mino-adegas-celme",
@@ -1532,8 +2202,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adegas-cenlle",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenlle-adegas-do-rexurdir",
@@ -1551,8 +2231,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adegas-do-rexurdir",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castrelo-de-mino-adegas-francisco-fernandez-sousa",
@@ -1571,8 +2261,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adegas-francisco-fernandez-sousa",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.06503,
+      42.29408
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ourense-adegas-laudes",
@@ -1590,8 +2290,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adegas-laudes",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.88681,
+      42.35019
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-adegas-maleiga",
@@ -1612,8 +2322,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adegas-maleiga",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13019,
+      42.32536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenlle-quinta-do-avelino",
@@ -1658,8 +2378,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/adegas-pazo-do-mar",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.96667,
+      42.30654
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arnoia-tear-dos-dodi",
@@ -1697,8 +2427,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/ameijeiras-vazquez-maria-teresa",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07737,
+      42.44091
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-antonio-miguez-amil",
@@ -1717,8 +2457,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/antonio-miguez-amil",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leiro-xulia-bande",
@@ -1737,8 +2487,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/bande-pivida-julia",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenlle-bodega-alanis",
@@ -2086,8 +2846,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/brixon",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.06503,
+      42.29408
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-bruno-lopez-dominguez",
@@ -2105,8 +2875,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/bruno-lopez-dominguez",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-casal-de-arman",
@@ -2150,8 +2930,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/casal-do-canteiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.06503,
+      42.29408
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castrelo-de-mino-casar-de-vide",
@@ -2172,8 +2962,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/casar-de-vide",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.06503,
+      42.29408
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-castro-rei",
@@ -2217,8 +3017,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/cesar-manuel-garcia-alvarez",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-elisa-collarte",
@@ -2236,8 +3046,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/collarte-bernardez-elisa",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leiro-coto-de-gomariz",
@@ -2256,8 +3076,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/coto-de-gomariz",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenlle-cunas-davia",
@@ -2304,8 +3134,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/dominio-de-razamonde",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leiro-dominio-do-bibei",
@@ -2349,8 +3189,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/dvagar-adegas",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-carballino-eduardo-bravo",
@@ -2370,8 +3220,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/eduardo-bravo",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07737,
+      42.44091
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castrelo-de-mino-eduardo-pena",
@@ -2435,8 +3295,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/emilio-docampo-dieguez",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenlle-eulogio-collarte-boullosa",
@@ -2454,8 +3324,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/eulogio-collarte-boullosa",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-fernando-cibeira",
@@ -2473,8 +3353,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/fernando-cibeira",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13019,
+      42.32536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-adega-do-moucho",
@@ -2492,8 +3382,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/francisco-garcia",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-granxa-d-outeiro",
@@ -2513,8 +3413,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/granxadouteiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leiro-heredeiros-de-avelino-lorenzo",
@@ -2583,8 +3493,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/iria-otero-mazoy",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-ivan-vazquez-pateiro",
@@ -2603,8 +3523,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/ivan-vazquez-pateiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13019,
+      42.32536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-javier-estevez-abeledo",
@@ -2622,8 +3552,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/javier-estevez-abeledo",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13019,
+      42.32536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-la-chica-de-ayer",
@@ -2667,8 +3607,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/ladeirasdoribeiro",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arnoia-lagar-do-merens",
@@ -2751,8 +3701,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/montero-rey",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13019,
+      42.32536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arnoia-nairoa",
@@ -2848,8 +3808,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/pazo-lalon",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "boboras-pazo-tizon",
@@ -2945,8 +3915,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/rodriguez-dominguez-maria-lucila",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.06503,
+      42.29408
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-arco-da-vella-a-adega-de-eladio",
@@ -2991,8 +3971,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/secretos-de-familia",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-senorio-de-beade",
@@ -3036,8 +4026,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/sotelo-barroso-manuel",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.13799,
+      42.28945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beade-terras-do-castelo",
@@ -3106,8 +4106,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/vazquez-martinez-joaquin",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.07917,
+      42.33986
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadavia-vina-costeira",
@@ -3153,8 +4163,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/vina-do-penedo",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leiro-vina-mein-emilio-rojo",
@@ -3175,8 +4195,18 @@
         "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros/vina-mein",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.15755,
+      42.37322
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribeiro-bodega-sanclodio",
@@ -3225,8 +4255,18 @@
         "url": "https://doriasbaixas.com/bodega/a-pazos-de-lusco-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.48552,
+      42.11146
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "as-neves-abadia-de-tortoreos",
@@ -3252,8 +4292,18 @@
         "url": "https://doriasbaixas.com/bodega/abadia-de-tortoreos-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.40136,
+      42.12196
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-adega-condes-de-albarei",
@@ -3281,8 +4331,18 @@
         "url": "https://doriasbaixas.com/bodega/adega-condes-de-albarei-s-a-u/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanxenxo-adega-dos-eidos",
@@ -3308,8 +4368,18 @@
         "url": "https://doriasbaixas.com/bodega/adega-dos-eidos-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.82474,
+      42.41913
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meis-adega-laureatus",
@@ -3336,8 +4406,18 @@
         "url": "https://doriasbaixas.com/bodega/adega-laureatus-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.72291,
+      42.49804
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "caldas-de-reis-adega-pedralonga",
@@ -3363,8 +4443,18 @@
         "url": "https://doriasbaixas.com/bodega/adega-pedralonga-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.65677,
+      42.61556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-adega-pombal-a-lanzada",
@@ -3414,8 +4504,18 @@
         "url": "https://doriasbaixas.com/bodega/adega-san-salvador-de-soutomaior-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Soutomaior"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.56714,
+      42.33566
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vedra-adega-valdes",
@@ -3444,8 +4544,18 @@
         "url": "https://doriasbaixas.com/bodega/adega-valdes-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.46613,
+      42.77983
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-adega-vieites",
@@ -3495,8 +4605,18 @@
         "url": "https://doriasbaixas.com/bodega/adegas-castrobrey-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.22072,
+      42.79854
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arbo-adegas-chan-de-vide",
@@ -3523,8 +4643,18 @@
         "url": "https://doriasbaixas.com/bodega/adegas-chan-de-vide/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "crecente-adega-destinos-cruzados",
@@ -3551,8 +4681,18 @@
         "url": "https://doriasbaixas.com/bodega/adegas-destinos-cruzados-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.20975,
+      42.18697
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilanova-de-arousa-adegas-gran-vinum",
@@ -3579,8 +4719,18 @@
         "url": "https://doriasbaixas.com/bodega/adegas-gran-vinum-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.77813,
+      42.55481
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-adegas-morgadio",
@@ -3657,8 +4807,18 @@
         "url": "https://doriasbaixas.com/bodega/adegas-terra-santa-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-guarda-adegas-valminor",
@@ -3687,8 +4847,18 @@
         "url": "https://doriasbaixas.com/bodega/adegas-valminor-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.86089,
+      41.9024
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilanova-de-arousa-agro-de-bazan",
@@ -3709,8 +4879,18 @@
         "url": "https://doriasbaixas.com/bodega/agro-de-bazan-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.77813,
+      42.55481
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-agrupacion-de-cosecheros-albarino-do-salnes",
@@ -3735,8 +4915,18 @@
         "url": "https://doriasbaixas.com/bodega/agrupacion-de-cosecheros-albarino-do-salnes-s-a-t/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-attis-bodegas-y-vinedos",
@@ -3771,8 +4961,18 @@
         "url": "https://doriasbaixas.com/bodega/attis-bodegas-y-vinedos-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-caniza-augusto-expres",
@@ -3795,8 +4995,18 @@
         "url": "https://doriasbaixas.com/bodega/augusto-expres-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.28965,
+      42.20274
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-benjamin-miguez-noval",
@@ -3843,8 +5053,18 @@
         "url": "https://doriasbaixas.com/bodega/bocaleon-iberica-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.46613,
+      42.77983
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arbo-bodegas-as-laxas",
@@ -3872,8 +5092,18 @@
         "url": "https://doriasbaixas.com/bodega/bodega-as-laxas-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-bodega-lagar-da-cachada",
@@ -3898,8 +5128,18 @@
         "url": "https://doriasbaixas.com/bodega/bodega-lagar-da-cachada/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-bodegas-adonis",
@@ -3922,8 +5162,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-adonis-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-aguiuncho",
@@ -4036,8 +5286,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-altos-de-torona-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.65935,
+      42.06582
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-aquitania",
@@ -4113,8 +5373,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-castro-martin-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-chaves",
@@ -4194,8 +5464,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-eidosela-s-c-g/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-escudeiro",
@@ -4245,8 +5525,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-fillaboa-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.48552,
+      42.11146
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-forjas-del-salnes",
@@ -4324,8 +5614,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-gerardo-mendez-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilagarcia-de-arousa-bodegas-la-cana",
@@ -4351,8 +5651,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-la-cana-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75174,
+      42.59824
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "salvaterra-de-mino-bodegas-la-val",
@@ -4381,8 +5691,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-la-val-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.48552,
+      42.11146
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-lagar-de-pintos",
@@ -4434,8 +5754,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-larchago-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arbo-bodegas-marques-de-vizhoja",
@@ -4459,8 +5789,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-marques-de-vizhoja-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-bodegas-martin-codax",
@@ -4491,8 +5831,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-martin-codax-s-a-u/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-bodegas-pablo-padin",
@@ -4593,8 +5943,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-santiago-roma-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pontevedra-bodegas-santiago-ruiz",
@@ -4619,8 +5979,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-santiago-ruiz-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-bodegas-seixido",
@@ -4644,8 +6014,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-seixido-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "a-guarda-bodegas-terras-gauda",
@@ -4672,8 +6052,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-terras-gauda-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.86089,
+      41.9024
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "as-neves-bodegas-vina-nora",
@@ -4699,8 +6089,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-vina-nora-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.40136,
+      42.12196
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pontevedra-bodegas-vionta",
@@ -4725,8 +6125,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-vionta-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanxenxo-bodegas-y-vinedos-deiva",
@@ -4749,8 +6159,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-y-vinedos-deiva-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.82474,
+      42.41913
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arbo-bodegas-y-vinedos-veiga-da-princesa",
@@ -4775,8 +6195,18 @@
         "url": "https://doriasbaixas.com/bodega/bodegas-y-vinedos-veiga-da-princesa-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-bouza-de-carril",
@@ -4801,8 +6231,18 @@
         "url": "https://doriasbaixas.com/bodega/bouza-de-carril-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-bouza-do-rei",
@@ -4829,8 +6269,18 @@
         "url": "https://doriasbaixas.com/bodega/bouza-do-rei-s-a-t/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-cabaleiro-do-val",
@@ -4924,8 +6374,18 @@
         "url": "https://doriasbaixas.com/bodega/carballal-de-sande-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-carballal-vazquez-abal",
@@ -4951,8 +6411,18 @@
         "url": "https://doriasbaixas.com/bodega/carballal-vazquez-abal-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-bodega-anadigna",
@@ -4978,8 +6448,18 @@
         "url": "https://doriasbaixas.com/bodega/carlos-rey-lustres/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-casal-fuentes",
@@ -5024,8 +6504,18 @@
         "url": "https://doriasbaixas.com/bodega/cazapitas-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.74835,
+      42.00498
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-coanga",
@@ -5054,8 +6544,18 @@
         "url": "https://doriasbaixas.com/bodega/coanga-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-compania-de-vinos-trico",
@@ -5111,8 +6611,18 @@
         "url": "https://doriasbaixas.com/bodega/cooperativa-vitivinicola-arousana-s-c-g/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "salceda-de-caselas-corisca",
@@ -5136,8 +6646,18 @@
         "url": "https://doriasbaixas.com/bodega/corisca-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.57404,
+      42.10105
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "soutomaior-cosecheros-reunidos-de-soutomaior",
@@ -5162,8 +6682,18 @@
         "url": "https://doriasbaixas.com/bodega/cosecheros-reunidos-de-soutomaior-s-a-t/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Soutomaior"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.56714,
+      42.33566
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-datri-mar",
@@ -5187,8 +6717,18 @@
         "url": "https://doriasbaixas.com/bodega/datri-mar-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-eido-da-fonte",
@@ -5261,8 +6801,18 @@
         "url": "https://doriasbaixas.com/bodega/enoturismo-maria-manuela-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.42285,
+      42.8272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-eulogio-pomares-zarate-e-hijos",
@@ -5290,8 +6840,18 @@
         "url": "https://doriasbaixas.com/bodega/eulogio-pomares-zarate-e-hijos-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-fento-wines",
@@ -5347,8 +6907,18 @@
         "url": "https://doriasbaixas.com/bodega/frore-de-carme-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75174,
+      42.59824
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "teo-gomez-y-rial",
@@ -5373,8 +6943,18 @@
         "url": "https://doriasbaixas.com/bodega/gomez-y-rial-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.5653,
+      42.79753
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-gontan-familiy-wines",
@@ -5418,8 +6998,18 @@
         "url": "https://doriasbaixas.com/bodega/grupo-vinicola-marques-de-vargas-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.48552,
+      42.11146
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pontevedra-just-b-galicia-wines",
@@ -5446,8 +7036,18 @@
         "url": "https://doriasbaixas.com/bodega/just-b-galicia-wines-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "caldas-de-reis-lagar-da-condesa",
@@ -5473,8 +7073,18 @@
         "url": "https://doriasbaixas.com/bodega/lagar-da-condesa-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.65677,
+      42.61556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-lagar-da-xesteira",
@@ -5521,8 +7131,18 @@
         "url": "https://doriasbaixas.com/bodega/lagar-de-bendana-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.31367,
+      42.85817
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-lagar-de-besada",
@@ -5600,8 +7220,18 @@
         "url": "https://doriasbaixas.com/bodega/lagar-de-fornelos-s-a/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.83365,
+      41.94003
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-maior-de-mendoza",
@@ -5683,8 +7313,18 @@
         "url": "https://doriasbaixas.com/bodega/mar-de-frades-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.72291,
+      42.49804
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pontevedra-mariscos-selectos-cambados",
@@ -5708,8 +7348,18 @@
         "url": "https://doriasbaixas.com/bodega/mariscos-selectos-cambados-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-nanclares-y-prieto-viticultores",
@@ -5740,8 +7390,18 @@
         "url": "https://doriasbaixas.com/bodega/nanclares-y-prieto-viticultores-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-notas-frutales-de-albarino",
@@ -5810,8 +7470,18 @@
         "url": "https://doriasbaixas.com/bodega/pazo-almuina/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-pazo-as-barreiras",
@@ -5856,8 +7526,18 @@
         "url": "https://doriasbaixas.com/bodega/pazo-da-sinsela-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-pazo-de-barrantes",
@@ -5908,8 +7588,18 @@
         "url": "https://doriasbaixas.com/bodega/pazo-de-rubianes-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75174,
+      42.59824
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meis-pazo-de-senorans",
@@ -5938,8 +7628,18 @@
         "url": "https://doriasbaixas.com/bodega/pazo-de-senorans-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.72291,
+      42.49804
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arbo-pazo-pondal",
@@ -5967,8 +7667,18 @@
         "url": "https://doriasbaixas.com/bodega/pazo-pondal-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.3196,
+      42.12331
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "soutomaior-quinta-das-eiras",
@@ -5992,8 +7702,18 @@
         "url": "https://doriasbaixas.com/bodega/quinta-das-eiras-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Soutomaior"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.56714,
+      42.33566
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-rosal-quinta-de-couselo-s-l",
@@ -6017,8 +7737,18 @@
         "url": "https://doriasbaixas.com/bodega/quinta-de-couselo-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona O Rosal"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.83365,
+      41.94003
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pontevedra-rectoral-do-umia",
@@ -6044,8 +7774,18 @@
         "url": "https://doriasbaixas.com/bodega/rectoral-do-umia-s-a-u/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.61959,
+      42.43663
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-rego-da-insua",
@@ -6096,8 +7836,18 @@
         "url": "https://doriasbaixas.com/bodega/senorio-de-rubios-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.40136,
+      42.12196
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-senorio-de-sobral",
@@ -6145,8 +7895,18 @@
         "url": "https://doriasbaixas.com/bodega/serylau-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-solagra",
@@ -6199,8 +7959,18 @@
         "url": "https://doriasbaixas.com/bodega/sucesores-de-benito-santos-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.77813,
+      42.55481
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-terra-de-mareas-do-nordes",
@@ -6227,8 +7997,18 @@
         "url": "https://doriasbaixas.com/bodega/terra-de-mareas-do-nordes-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "portas-terrae-rias-baixas",
@@ -6248,8 +8028,18 @@
         "url": "https://doriasbaixas.com/bodega/terrae-rias-baixas-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.66821,
+      42.56453
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meis-terras-de-compostela",
@@ -6274,8 +8064,18 @@
         "url": "https://doriasbaixas.com/bodega/terras-de-compostela-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.72291,
+      42.49804
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-terras-do-abelan",
@@ -6347,8 +8147,18 @@
         "url": "https://doriasbaixas.com/bodega/vedeira-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.5653,
+      42.79753
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-veiga-naum",
@@ -6372,8 +8182,18 @@
         "url": "https://doriasbaixas.com/bodega/veiga-naum-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-via-atlantica-adegas-e-vinedos",
@@ -6455,8 +8275,18 @@
         "url": "https://doriasbaixas.com/bodega/vina-almirante-s-c-g/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.66821,
+      42.56453
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-vina-blanca-del-salnes",
@@ -6505,8 +8335,18 @@
         "url": "https://doriasbaixas.com/bodega/vina-caeira/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.64717,
+      42.5229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rias-baixas-vina-cartin",
@@ -6559,8 +8399,18 @@
         "url": "https://doriasbaixas.com/bodega/vina-moraima-s-c-g/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.64717,
+      42.5229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanxenxo-vina-pedreira",
@@ -6584,8 +8434,18 @@
         "url": "https://doriasbaixas.com/bodega/vina-pedreira-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.82474,
+      42.41913
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "salvaterra-de-mino-vinas-e-adegas-galegas",
@@ -6612,8 +8472,18 @@
         "url": "https://doriasbaixas.com/bodega/vinas-e-adegas-galegas-s-l-u/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.48552,
+      42.11146
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-vinedos-y-bodegas-fadog",
@@ -6636,8 +8506,18 @@
         "url": "https://doriasbaixas.com/bodega/vinedos-y-bodegas-fadog-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-vinedos-y-bodega-veiga-serantes",
@@ -6657,8 +8537,18 @@
         "url": "https://doriasbaixas.com/bodega/vinedos-y-bodegas-veiga-serantes-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cambados-vinos-de-troviscoso",
@@ -6681,8 +8571,18 @@
         "url": "https://doriasbaixas.com/bodega/vinos-de-troviscoso-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.8009,
+      42.50475
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sober-a-man-de-prado",
@@ -6735,8 +8635,18 @@
         "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.55476,
+      42.4332
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sober-adega-algueira",
@@ -6811,8 +8721,18 @@
         "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.55476,
+      42.4332
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sober-adega-tear",
@@ -7778,8 +9698,18 @@
         "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.3688,
+      42.56439
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "quiroga-atrium-vitis",
@@ -8416,8 +10346,18 @@
         "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.6478,
+      42.63951
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "o-savinao-virxen-dos-remedios",
@@ -8761,8 +10701,18 @@
         "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.4762,
+      42.36953
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "parada-de-sil-ronsel-do-sil",
@@ -8797,8 +10747,18 @@
         "url": "https://ribeirasacra.org/bodegas_csv.php?idioma=es",
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -7.56239,
+      42.36386
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meis-adegas-terras-de-asorei",
@@ -8816,9 +10776,19 @@
         "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Adegas Terras de Asorei, S.L."
+    "razon_social": "Adegas Terras de Asorei, S.L.",
+    "coordenadas": [
+      -8.72291,
+      42.49804
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sanxenxo-balbina",
@@ -8836,9 +10806,19 @@
         "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Balbina, S.L."
+    "razon_social": "Balbina, S.L.",
+    "coordenadas": [
+      -8.82474,
+      42.41913
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gondomar-bodega-pentecostes",
@@ -8856,9 +10836,19 @@
         "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega Pentecostes, S.L."
+    "razon_social": "Bodega Pentecostes, S.L.",
+    "coordenadas": [
+      -8.74644,
+      42.10499
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribadumia-chan-de-rosas-y-vinedos",
@@ -8876,9 +10866,19 @@
         "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Chan de Rosas y Viñedos, S.L."
+    "razon_social": "Chan de Rosas y Viñedos, S.L.",
+    "coordenadas": [
+      -8.75854,
+      42.51273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-miguel-torres",
@@ -8896,9 +10896,19 @@
         "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Miguel Torres,S.A."
+    "razon_social": "Miguel Torres,S.A.",
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "meano-terras-de-mareas-do-nordes",
@@ -8916,9 +10926,19 @@
         "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Terras de Mareas Do Nordes, S.L."
+    "razon_social": "Terras de Mareas Do Nordes, S.L.",
+    "coordenadas": [
+      -8.78533,
+      42.44901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ribeiro-bodegas-grm",
@@ -8991,9 +11011,19 @@
         "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas y listado de certificados del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Compañía de Vinos Telmo Rodríguez, S.L."
+    "razon_social": "Compañía de Vinos Telmo Rodríguez, S.L.",
+    "coordenadas": [
+      -7.10564,
+      42.2966
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdeorras-cova-da-xabreira",
@@ -9248,9 +11278,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Adega Entre Os Ríos, SL"
+    "razon_social": "Adega Entre Os Ríos, SL",
+    "coordenadas": [
+      -8.94811,
+      42.62496
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "boiro-bodegas-calidade-antonio-saborido-lopez",
@@ -9268,9 +11308,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Calidade Antonio Saborido López, SL"
+    "razon_social": "Bodegas Calidade Antonio Saborido López, SL",
+    "coordenadas": [
+      -8.88895,
+      42.6787
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valga-bodegas-castellum-augusti",
@@ -9288,9 +11338,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Castellum Augusti SL"
+    "razon_social": "Bodegas Castellum Augusti SL",
+    "coordenadas": [
+      -8.65421,
+      42.69009
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rianxo-cazapitas",
@@ -9308,9 +11368,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Cazapitas, SL"
+    "razon_social": "Cazapitas, SL",
+    "coordenadas": [
+      -8.7854,
+      42.68377
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "betanzos-adegas-lorenzo-bescansa",
@@ -9328,9 +11398,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/IXP-Betanzos_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Adegas Lorenzo Bescansa, SLU"
+    "razon_social": "Adegas Lorenzo Bescansa, SLU",
+    "coordenadas": [
+      -8.22246,
+      43.27484
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "paderne-casa-beade",
@@ -9348,9 +11428,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/IXP-Betanzos_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Casa Beade, SL"
+    "razon_social": "Casa Beade, SL",
+    "coordenadas": [
+      -8.16364,
+      43.29554
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bergondo-pagos-de-brigante",
@@ -9368,9 +11458,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/IXP-Betanzos_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Pagos de Brigante, SL"
+    "razon_social": "Pagos de Brigante, SL",
+    "coordenadas": [
+      -8.25019,
+      43.31089
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "marin-adega-ardan",
@@ -9388,9 +11488,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Adega Ardán, SL"
+    "razon_social": "Adega Ardán, SL",
+    "coordenadas": [
+      -8.70948,
+      42.36137
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "moana-bodegas-costas-de-exportacion",
@@ -9408,9 +11518,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Costas de Exportación, SL"
+    "razon_social": "Bodegas Costas de Exportación, SL",
+    "coordenadas": [
+      -8.71385,
+      42.30097
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "vilaboa-os-areeiros",
@@ -9428,9 +11548,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Enoturismo Marse SL"
+    "razon_social": "Enoturismo Marse SL",
+    "coordenadas": [
+      -8.65108,
+      42.35227
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "poio-mercedarios-monasterio-san-juan-de-poio",
@@ -9448,8 +11578,18 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -8.70716,
+      42.44119
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "redondela-100-polas",
@@ -9467,9 +11607,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "100 Polas, SL"
+    "razon_social": "100 Polas, SL",
+    "coordenadas": [
+      -8.61406,
+      42.27808
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "redondela-videiras-no-mar",
@@ -9487,9 +11637,19 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Videiras No Mar SL"
+    "razon_social": "Videiras No Mar SL",
+    "coordenadas": [
+      -8.61406,
+      42.27808
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "amoeiro-adega-terras-mancas",
@@ -9507,8 +11667,18 @@
         "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Val%20do%20Mi%C3%B1o%20Ourense_operadoras%20certificadas.pdf",
         "fecha": "2026-12-08",
         "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Adega Terras Mancas SL"
+    "razon_social": "Adega Terras Mancas SL",
+    "coordenadas": [
+      -7.94781,
+      42.39753
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

@@ -16,8 +16,18 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.67341,
+      38.04061
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bullas-bodega-carrascalejo",
@@ -36,9 +46,19 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega Carrascalejo SL"
+    "razon_social": "Bodega Carrascalejo SL",
+    "coordenadas": [
+      -1.67341,
+      38.04061
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bullas-bodega-monastrell",
@@ -77,8 +97,18 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.54016,
+      38.00835
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cehegin-bodega-pura-vina",
@@ -97,9 +127,19 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega Pura Viña SL"
+    "razon_social": "Bodega Pura Viña SL",
+    "coordenadas": [
+      -1.7451,
+      38.07592
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cehegin-bodegas-carreno",
@@ -118,13 +158,23 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "marcas": [
       "Begastri",
       "Viña Azeniche",
       "Marmallejo"
-    ]
+    ],
+    "coordenadas": [
+      -1.7451,
+      38.07592
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lorca-bodegas-contreras",
@@ -143,9 +193,19 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Contreras SL"
+    "razon_social": "Bodegas Contreras SL",
+    "coordenadas": [
+      -1.75375,
+      37.6991
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bullas-bodegas-del-rosario",
@@ -164,8 +224,18 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.67341,
+      38.04061
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cehegin-bodegas-hydria",
@@ -184,8 +254,18 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.7451,
+      38.07592
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cehegin-bodegas-lavia",
@@ -204,9 +284,19 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodegas Lavia SL"
+    "razon_social": "Bodegas Lavia SL",
+    "coordenadas": [
+      -1.7451,
+      38.07592
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mula-bodegas-llano-monte",
@@ -225,8 +315,18 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.54016,
+      38.00835
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "caravaca-de-la-cruz-bodegas-saura",
@@ -245,8 +345,18 @@
         "url": "https://vinosdebullas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.02669,
+      38.00674
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-antonio-candela",
@@ -264,8 +374,18 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-barahonda",
@@ -283,8 +403,18 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-castano",
@@ -302,8 +432,18 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-conde-de-montornes",
@@ -321,8 +461,18 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-evine",
@@ -340,8 +490,18 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-la-purisima",
@@ -359,8 +519,18 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecla-vinavista",
@@ -378,7 +548,17 @@
         "url": "https://yeclavino.com/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.15026,
+      38.60622
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

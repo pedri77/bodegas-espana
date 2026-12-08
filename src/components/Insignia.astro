@@ -1,0 +1,23 @@
+---
+// Insignia de figura de calidad (DOCa, DO, Vino de Pago, Vino de Calidad, Vino de la Tierra, subzona) con su sello europeo.
+// Los iconos son propios y decorativos: no reproducen los logotipos oficiales de DOP e IGP. El texto va siempre escrito.
+import { FIGURAS } from '../lib/datos.js';
+const { figura, sello, corta = false, href } = Astro.props;
+const CORTAS = { VP: 'Pago', DOCa: 'DOCa', DO: 'DO', VC: 'VC', VT: 'VT', subzona: 'Subzona', 'sin-ig': 'Sin IG' };
+const texto = corta ? CORTAS[figura] ?? figura : FIGURAS[figura] ?? figura;
+const Marca = href ? 'a' : 'span';
+---
+<Marca class={`insignia insignia-${figura}`} href={href} title={corta ? `${FIGURAS[figura] ?? figura}${sello ? ` · ${sello}` : ''}` : undefined}>
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+    {figura === 'VP' && <><path d="M3.5 11.5 12 4.5l8.5 7" /><path d="M6 10v9.5h12V10" /><path d="M10 19.5v-5h4v5" /></>}
+    {figura === 'VT' && <><path d="M2.5 17c3-5 5.5-7 8-7s4 2 5.5 4 3 3 5.5 3" /><path d="M2.5 20.5h19" /><circle cx="17.5" cy="6.5" r="2.2" /></>}
+    {figura === 'subzona' && <><circle cx="12" cy="12" r="8.5" stroke-dasharray="3 2.5" /><circle cx="12" cy="12" r="3.2" class="relleno" /></>}
+    {figura === 'sin-ig' && <circle cx="12" cy="12" r="8.5" stroke-dasharray="2 3" />}
+    {(figura === 'DO' || figura === 'DOCa' || figura === 'VC') && <>
+      <path d="M12 2.5l2.2 2 2.9-.5 1 2.8 2.8 1-.5 2.9 2 2.3-2 2.2.5 2.9-2.8 1-1 2.8-2.9-.5-2.2 2-2.2-2-2.9.5-1-2.8-2.8-1 .5-2.9-2-2.2 2-2.3-.5-2.9 2.8-1 1-2.8 2.9.5z" />
+      {figura === 'DOCa' && <circle cx="12" cy="12" r="4" class="relleno" />}
+      {figura === 'DO' && <circle cx="12" cy="12" r="3.6" />}
+    </>}
+  </svg>
+  <span>{texto}</span>{sello && !corta && <span class="sello">{sello}</span>}
+</Marca>

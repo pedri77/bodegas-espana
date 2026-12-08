@@ -16,8 +16,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodega-dussart-pedron",
@@ -36,8 +46,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodega-casas-de-eufemia",
@@ -57,8 +77,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bodega-casas-de-moya",
@@ -79,8 +109,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-hispano-suizas",
@@ -101,8 +141,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "caudete-de-las-fuentes-iranzo-fields",
@@ -123,8 +173,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.29131,
+      39.54537
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-ladron-de-lunas",
@@ -145,15 +205,26 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-murviedro",
     "nombre": "Bodegas Murviedro",
     "razon_social": "Bodegas Murviedro, S.A.",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "valencia"
     ],
     "direccion": "Ampliación Polígono El Romeral s/n, 46340 Requena",
     "municipio": "Requena",
@@ -167,8 +238,23 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "caudete-de-las-fuentes-bodegas-nodus",
@@ -189,8 +275,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.29131,
+      39.54537
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bodegas-palmera",
@@ -210,8 +306,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venta-del-moro-bodegas-proexa",
@@ -231,8 +337,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.39181,
+      39.45588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-rebollar-ernesto-carcel",
@@ -253,8 +369,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-vegalfaro",
@@ -275,8 +401,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-bodegas-y-vinedos-novos",
@@ -317,8 +453,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sinarcas-bodegas-pasiego",
@@ -338,9 +484,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Bodega y Vinos Pasiego, S.L."
+    "razon_social": "Bodega y Vinos Pasiego, S.L.",
+    "coordenadas": [
+      -1.20946,
+      39.74601
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-y-vinedos-haya",
@@ -360,8 +516,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-y-vinedos-pigar",
@@ -381,8 +547,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bru-jl-vineyards-wines",
@@ -402,8 +578,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-cerro-gallina",
@@ -424,15 +610,26 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-cherubino-valsangiacomo",
     "nombre": "Cherubino Valsangiacomo",
     "razon_social": "Cherubino Valsangiacomo, S.A.",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "valencia"
     ],
     "provincia": "Valencia",
     "ccaa": "Comunitat Valenciana",
@@ -444,6 +641,11 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
       }
     ]
   },
@@ -466,8 +668,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-c-v-c-r-e",
@@ -488,8 +700,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bodegas-utielanas",
@@ -509,9 +731,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Coop. Agrícola de Utiel Coop. V."
+    "razon_social": "Coop. Agrícola de Utiel Coop. V.",
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bodegas-covilor",
@@ -531,9 +763,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Coop. A. V. Virgen de Loreto"
+    "razon_social": "Coop. A. V. Virgen de Loreto",
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camporrobles-coop-del-campo-de-camporrobles-coop-v",
@@ -552,8 +794,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.37767,
+      39.63728
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-covinas-coop-v",
@@ -573,8 +825,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-bodegas-castillo-san-damian",
@@ -653,8 +915,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenterrobles-vinea-clausa",
@@ -672,8 +944,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.36848,
+      39.57866
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "siete-aguas-setvins",
@@ -691,8 +973,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.92535,
+      39.48465
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodega-y-vinedos-carres",
@@ -711,8 +1003,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villargordo-del-cabriel-bodega-las-mercedes-del-cabriel",
@@ -730,8 +1032,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.45098,
+      39.53253
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-jose-v-pardo",
@@ -749,8 +1061,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-y-vinedos-sentencia",
@@ -770,9 +1092,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Juan Pedrón, C.B."
+    "razon_social": "Juan Pedrón, C.B.",
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venta-del-moro-latorre-agrovinicola",
@@ -793,8 +1125,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.39181,
+      39.45588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-finca-cor-vi",
@@ -813,8 +1155,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-lupanda",
@@ -832,8 +1184,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-bodegas-rodeno",
@@ -872,9 +1234,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Minaval, S.L."
+    "razon_social": "Minaval, S.L.",
+    "coordenadas": [
+      -1.29131,
+      39.54537
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venta-del-moro-neleman-organic-wineyards",
@@ -893,9 +1265,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Neleman Wines, S.L. U."
+    "razon_social": "Neleman Wines, S.L. U.",
+    "coordenadas": [
+      -1.39181,
+      39.45588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-vibe",
@@ -915,9 +1297,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "New Cat, S.A."
+    "razon_social": "New Cat, S.A.",
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-escuadra-bodega-y-vinedo",
@@ -953,8 +1345,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venta-del-moro-bodega-sexto-elemento",
@@ -972,8 +1374,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.39181,
+      39.45588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-del-valle",
@@ -991,8 +1403,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-s-a-t-517-c-v-montesanco",
@@ -1011,8 +1433,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bodegas-la-picaraza",
@@ -1031,9 +1463,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "S.A.T. 696 Cv la Picaraza"
+    "razon_social": "S.A.T. 696 Cv la Picaraza",
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-emilio-clemente",
@@ -1053,9 +1495,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "S.A.T. 7.237 Finca Caballero"
+    "razon_social": "S.A.T. 7.237 Finca Caballero",
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-torre-oria",
@@ -1076,8 +1528,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-turbula-vinea",
@@ -1097,14 +1559,25 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-costa-de-plata",
     "nombre": "Costa de Plata",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "valencia"
     ],
     "provincia": "Valencia",
     "ccaa": "Comunitat Valenciana",
@@ -1116,6 +1589,11 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
       }
     ],
     "razon_social": "Vicente Gandía Plá, S.A."
@@ -1137,8 +1615,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-vinos-y-sabores-ecologicos",
@@ -1159,8 +1647,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sinarcas-bodega-sinarcas",
@@ -1180,9 +1678,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Vitivinícola la Protectora Coop. V."
+    "razon_social": "Vitivinícola la Protectora Coop. V.",
+    "coordenadas": [
+      -1.20946,
+      39.74601
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-mitos",
@@ -1203,8 +1711,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-bodegas-ortiz-latorre-s-c-v",
@@ -1223,8 +1741,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venta-del-moro-vilasira",
@@ -1244,9 +1772,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Buttercup & Westley S.L."
+    "razon_social": "Buttercup & Westley S.L.",
+    "coordenadas": [
+      -1.39181,
+      39.45588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-casa-don-pedro",
@@ -1264,8 +1802,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-cooperativa-agricola-san-antonio-de-padua-coop-v",
@@ -1284,8 +1832,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenterrobles-coop-a-v-apostol-santiago",
@@ -1304,8 +1862,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.36848,
+      39.57866
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venta-del-moro-coop-v-del-campo-san-gregorio-magno",
@@ -1324,8 +1892,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.39181,
+      39.45588
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-coop-v-del-campo-san-jose-obrero",
@@ -1344,8 +1922,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-vinedos-la-madronera",
@@ -1365,14 +1953,25 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "utiel-requena-la-baronia-de-turis-coop-v",
     "nombre": "La Baronía de Turis, Coop. V.",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "valencia"
     ],
     "provincia": "Valencia",
     "ccaa": "Comunitat Valenciana",
@@ -1384,6 +1983,11 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
       }
     ]
   },
@@ -1406,8 +2010,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.36848,
+      39.57866
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "requena-bodegas-finca-ardal",
@@ -1427,9 +2041,19 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "S.A.T. N.º 60 VIÑA ARDAL"
+    "razon_social": "S.A.T. N.º 60 VIÑA ARDAL",
+    "coordenadas": [
+      -1.13753,
+      39.43661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camporrobles-s-a-t-n-o-1-143-solidaridad",
@@ -1448,8 +2072,18 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.37767,
+      39.63728
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almedijar-alcovi",
@@ -1467,8 +2101,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.40882,
+      39.87212
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "les-useres-baron-d-alba",
@@ -1486,8 +2130,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.13284,
+      40.1791
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cabanes-bellmunt-oliver-viticultors",
@@ -1505,8 +2159,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.09538,
+      40.1438
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sant-mateu-besalduch-valls-bellmunt",
@@ -1524,8 +2188,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.17643,
+      40.46604
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "viver-cooperativa-de-viver",
@@ -1543,8 +2217,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.62964,
+      39.93205
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "les-useres-el-mollet-vino-y-cultura",
@@ -1562,8 +2246,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.13284,
+      40.1791
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "les-useres-flors",
@@ -1581,8 +2275,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -0.13284,
+      40.1791
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "canet-lo-roig-la-canetana",
@@ -1600,8 +2304,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.23275,
+      40.56162
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "les-useres-les-useres",
@@ -1619,9 +2333,19 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Les Useres SAT"
+    "razon_social": "Les Useres SAT",
+    "coordenadas": [
+      -0.13284,
+      40.1791
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "canet-lo-roig-l-estanquer",
@@ -1639,8 +2363,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.23275,
+      40.56162
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "benlloc-mas-de-rander",
@@ -1658,8 +2392,18 @@
         "url": "https://igpcastello.com/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      0.05636,
+      40.20749
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castello-vizuecos",
@@ -1678,5 +2422,1233 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
+  },
+  {
+    "id": "cheste-cheste-agraria",
+    "nombre": "Cheste Agraria",
+    "razon_social": "Cheste Agraria, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Cheste",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.67707,
+      39.50883
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-font-de-la-figuera-coop-vin-la-vina",
+    "nombre": "Coop. Vin la Viña",
+    "razon_social": "Coop. Vin la Viña, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "La Font de la Figuera",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.89164,
+      38.82618
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "godelleta-coop-vin-san-pedro-apostol",
+    "nombre": "Coop. Vin. San Pedro Apóstol",
+    "razon_social": "Coop. Vin. San Pedro Apóstol, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Godelleta",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.66566,
+      39.42645
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "montserrat-coop-agrovinicola-de-montserrat",
+    "nombre": "Coop. Agrovinícola de Montserrat",
+    "razon_social": "Coop. Agrovinícola de Montserrat, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Montserrat",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.58398,
+      39.36257
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "ontinyent-coop-vinicola-onteniense",
+    "nombre": "Coop. Vinícola Onteniense",
+    "razon_social": "Coop. Vinícola Onteniense, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Ontinyent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.65423,
+      38.81366
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "titaguas-coop-agr-santa-barbara-de-titaguas",
+    "nombre": "Coop. Agr. Santa Bárbara de Titaguas",
+    "razon_social": "Coop. Agr. Santa Bárbara de Titaguas, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Titaguas",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.11184,
+      39.87085
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villar-del-arzobispo-coop-agr-del-villar",
+    "nombre": "Coop. Agr. del Villar",
+    "razon_social": "Coop. Agr. del Villar, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Villar del Arzobispo",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.81688,
+      39.70782
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "titaguas-bodegas-polo-monleon",
+    "nombre": "Bodegas Polo Monleón",
+    "razon_social": "SAT 368 CV Bodegas Polo Monleón",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Titaguas",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.11184,
+      39.87085
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-font-de-la-figuera-antonio-arraez",
+    "nombre": "Antonio Arráez",
+    "razon_social": "Antonio Arráez, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "La Font de la Figuera",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.89164,
+      38.82618
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "cheste-mamerto-de-la-vara",
+    "nombre": "Mamerto de la Vara",
+    "razon_social": "Mamerto de la Vara, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Cheste",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.67707,
+      39.50883
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "quatretonda-coop-vin-de-quatretonda",
+    "nombre": "Coop. Vin. de Quatretonda",
+    "razon_social": "Coop. Vin. de Quatretonda, Coop. V.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Quatretonda",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.38438,
+      38.96926
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "almassora-bodegas-y-destilerias-vidal",
+    "nombre": "Bodegas y Destilerías Vidal",
+    "razon_social": "Bodegas y Destilerías Vidal, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Almassora",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.06725,
+      39.95059
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fontanars-dels-alforins-bodegas-los-frailes",
+    "nombre": "Bodegas los Frailes",
+    "razon_social": "Bodegas los Frailes, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Fontanars dels Alforins",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.78577,
+      38.77971
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fontanars-dels-alforins-bodegas-los-pinos",
+    "nombre": "Bodegas los Pinos",
+    "razon_social": "Bodegas los Pinos, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Fontanars dels Alforins",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.78577,
+      38.77971
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "benicassim-carmelitano",
+    "nombre": "Carmelitano",
+    "razon_social": "Carmelitano, S.A.U.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Benicàssim",
+    "provincia": "Castellón",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      0.04215,
+      40.05569
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "moixent-bodeval-de-moxente",
+    "nombre": "Bodeval de Moxente",
+    "razon_social": "Bodeval de Moxente, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Moixent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.79724,
+      38.8645
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "bunol-vinas-del-portillo",
+    "nombre": "Viñas del Portillo",
+    "razon_social": "Viñas del Portillo, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Buñol",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.84801,
+      39.42945
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "moixent-celler-del-roure",
+    "nombre": "Celler del Roure",
+    "razon_social": "Celler del Roure, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Moixent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.79724,
+      38.8645
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "calles-bodegas-vegamar",
+    "nombre": "Bodegas Vegamar",
+    "razon_social": "Bodegas Vegamar, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Calles",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.94914,
+      39.74162
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "enguera-bodegas-enguera",
+    "nombre": "Bodegas Enguera",
+    "razon_social": "Bodegas Enguera, S.A.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Enguera",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.81016,
+      38.96347
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fontanars-dels-alforins-vicente-ribera-e-hijo",
+    "nombre": "Vicente Ribera e Hijo",
+    "razon_social": "Vicente Ribera e Hijo, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Fontanars dels Alforins",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.78577,
+      38.77971
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "agullent-la-casa-de-las-vides",
+    "nombre": "La Casa de las Vides",
+    "razon_social": "SAT 399 CV el Galtero",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Agullent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.55718,
+      38.83465
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "ontinyent-bodegas-el-angosto",
+    "nombre": "Bodegas el Angosto",
+    "razon_social": "Viveros Cambra SAT 7207",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Ontinyent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.65423,
+      38.81366
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fontanars-dels-alforins-rafael-cambra",
+    "nombre": "Rafael Cambra",
+    "razon_social": "Rafael Cambra, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Fontanars dels Alforins",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.78577,
+      38.77971
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "moixent-pago-casa-gran",
+    "nombre": "Pago Casa Gran",
+    "razon_social": "Pago Casa Gran, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Moixent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.79724,
+      38.8645
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "chiva-bodegas-vinival",
+    "nombre": "Bodegas Vinival",
+    "razon_social": "Bodegas Vinival, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Chiva",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.74074,
+      39.48794
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "benissa-bodegas-antonio-llobell",
+    "nombre": "Bodegas Antonio Llobell",
+    "razon_social": "Bodegas Antonio Llobell, S.R.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Benissa",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      0.03674,
+      38.69218
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "bocairent-guilella-agricola",
+    "nombre": "Guilella Agrícola",
+    "razon_social": "Guilella Agrícola, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Bocairent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.60909,
+      38.74289
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pinoso-bodegas-volver",
+    "nombre": "Bodegas Volver",
+    "razon_social": "Bodegas Volver, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Pinoso",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.02913,
+      38.41283
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fontanars-dels-alforins-fil-loxera-y-cia",
+    "nombre": "Fil.Loxera y Cia",
+    "razon_social": "Fil.Loxera y Cia, C.B.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Fontanars dels Alforins",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.78577,
+      38.77971
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "agullent-can-leandro-vinyes-i-vins",
+    "nombre": "Can Leandro Vinyes i Vins",
+    "razon_social": "Can Leandro Vinyes i Vins, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Agullent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.55718,
+      38.83465
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "ontinyent-herseca-vitivinicola",
+    "nombre": "Herseca Vitivinícola",
+    "razon_social": "Herseca Vitivinícola, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Ontinyent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.65423,
+      38.81366
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "guadassequies-mostos-y-vinos-de-beniganim",
+    "nombre": "Mostos y Vinos de Benigánim",
+    "razon_social": "Mostos y Vinos de Benigánim, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Guadasséquies",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.4942,
+      38.92763
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fontanars-dels-alforins-vinya-alfori",
+    "nombre": "Vinya Alforí",
+    "razon_social": "Vinya Alforí, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Fontanars dels Alforins",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.78577,
+      38.77971
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "alpuente-serrania-vins",
+    "nombre": "Serranía Vins",
+    "razon_social": "Serranía Vins, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Alpuente",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.02678,
+      39.90803
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "chelva-terra-d-art",
+    "nombre": "Terra d'Art",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Chelva",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.01714,
+      39.74315
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-font-de-la-figuera-javi-revert-viticultor",
+    "nombre": "Javi Revert Viticultor",
+    "razon_social": "Javi Revert Viticultor, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "La Font de la Figuera",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.89164,
+      38.82618
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "bocairent-toni-beneito",
+    "nombre": "Toni Beneito",
+    "razon_social": "Toni Beneito, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Bocairent",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.60909,
+      38.74289
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "godella-bodegas-urbanas",
+    "nombre": "Bodegas Urbanas",
+    "razon_social": "Cervezas Fernandez Pons, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Godella",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.42537,
+      39.53531
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "ayora-bodegas-tio-pio",
+    "nombre": "Bodegas Tío Pío",
+    "razon_social": "Madeira, S.L.",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Ayora",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.07347,
+      39.01923
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "aras-de-los-olmos-mas-de-la-losa",
+    "nombre": "Mas de la Losa",
+    "zonas": [
+      "valencia"
+    ],
+    "municipio": "Aras de los Olmos",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinovalencia.org/certificacion/dop-valencia/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.14771,
+      39.92853
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

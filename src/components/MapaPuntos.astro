@@ -1,27 +1,38 @@
 ---
 // Mapa de las bodegas de una zona que tienen coordenadas, sobre las comunidades autónomas. Cada punto enlaza a su ficha.
-import { comunidades, fronteras } from '../lib/mapa.js';
+import { comunidades } from '../lib/mapa.js';
 import puntos from '../lib/puntos.generado.json';
 import { url } from '../lib/datos.js';
 const { bodegas, rotulo } = Astro.props;
-const ps = bodegas.filter((b) => puntos[b.id]).map((b) => ({ b, x: puntos[b.id][0], y: puntos[b.id][1] }));
-const xs = ps.map((p) => p.x), ys = ps.map((p) => p.y);
+const mapa = url('/mapa.svg');
+const ps0 = bodegas.filter((b) => puntos[b.id]).map((b) => ({ b, x: puntos[b.id][0], y: puntos[b.id][1] }));
+const aprox = ps0.filter((p) => p.b.coordenadas_precision === 'municipio').length;
+const xs = ps0.map((p) => p.x), ys = ps0.map((p) => p.y);
 const lado = Math.max(40, (Math.max(...xs) - Math.min(...xs)) * 1.35, (Math.max(...ys) - Math.min(...ys)) * 1.35);
 const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2;
 const caja = `${(cx - lado / 2).toFixed(1)} ${(cy - lado * 0.36).toFixed(1)} ${lado.toFixed(1)} ${(lado * 0.72).toFixed(1)}`;
 const r = lado / 110;
+// Las bodegas situadas en el mismo punto (el centro de su localidad) se reparten en espiral a su alrededor para poder tocarlas una a una.
+const vistos = new Map();
+const ps = ps0.map((p) => {
+  const k = `${p.x}|${p.y}`, n = vistos.get(k) ?? 0;
+  vistos.set(k, n + 1);
+  if (n === 0) return p;
+  const ang = n * 2.4, d = r * 1.5 * Math.sqrt(n);
+  return { ...p, x: +(p.x + Math.cos(ang) * d).toFixed(2), y: +(p.y + Math.sin(ang) * d).toFixed(2) };
+});
 ---
 {ps.length >= 3 && (
   <figure class="mapa-puntos">
     <svg viewBox={caja} role="img" aria-label={`Mapa de ${ps.length} bodegas de ${rotulo}`}>
-      {comunidades.map((c) => <path d={c.d} class="suelo" />)}
-      <path d={fronteras} class="linde" style={`stroke-width:${(r * 0.5).toFixed(2)}`} />
+      {comunidades.map((c) => <use href={`${mapa}#c${c.id}`} class="suelo" />)}
+      <use href={`${mapa}#lindes`} class="linde" style={`stroke-width:${(r * 0.5).toFixed(2)}`} />
       {ps.map((p, i) => (
         <a href={url(`/bodegas/${p.b.id}/`)} aria-label={p.b.nombre}>
           <circle cx={p.x} cy={p.y} r={r} class="punto-mapa" style={`--i:${Math.min(i, 60)};stroke-width:${(r * 0.3).toFixed(2)}`}><title>{p.b.nombre}</title></circle>
         </a>
       ))}
     </svg>
-    <figcaption class="mono">{ps.length} de {bodegas.length} bodegas tienen coordenadas · toca un punto para abrir su ficha · geometría: IGN, vía es-atlas</figcaption>
+    <figcaption class="mono">{ps.length} de {bodegas.length} bodegas situadas{aprox > 0 && `, ${aprox} solo por su localidad (agrupadas alrededor del centro)`} · toca un punto para abrir su ficha · geometría: IGN, vía es-atlas{aprox > 0 && ' · © colaboradores de OpenStreetMap'}</figcaption>
   </figure>
 )}

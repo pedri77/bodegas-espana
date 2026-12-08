@@ -27,6 +27,11 @@
         "url": "https://madridenoturismo.org/bodega/el-regajal/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -75,7 +80,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.68029,
+      39.99377
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arganda-del-rey-vinicola-de-arganda",
@@ -116,6 +126,11 @@
         "url": "https://vinicoladearganda.com/nuestros-vinos/",
         "fecha": "2026-12-08",
         "que": "vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -164,7 +179,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.4448,
+      40.29135
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "belmonte-de-tajo-bodega-ecologica-andres-morate",
@@ -188,8 +208,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.33343,
+      40.13694
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "belmonte-de-tajo-san-isidro-de-belmonte",
@@ -212,8 +242,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.33343,
+      40.13694
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "colmenar-de-oreja-bodega-jesus-diaz-e-hijos",
@@ -243,6 +283,11 @@
         "url": "https://madridenoturismo.org/bodega/bodegas-jesus-diaz-e-hijos/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -291,7 +336,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.45258,
+      40.0809
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "colmenar-de-oreja-bodegas-figueroa",
@@ -318,8 +368,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.45258,
+      40.0809
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "colmenar-de-oreja-bodegas-y-vinedos-peral",
@@ -348,6 +408,11 @@
         "url": "https://madridenoturismo.org/bodega/bodegas-peral/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -396,7 +461,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.45258,
+      40.0809
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "colmenar-de-oreja-bodegas-y-vinedos-pedro-garcia",
@@ -427,6 +497,11 @@
         "url": "https://madridenoturismo.org/bodega/bodegas-y-vinedos-pedro-garcia/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -476,7 +551,12 @@
       }
     ],
     "visitas": true,
-    "fundacion": 1931
+    "fundacion": 1931,
+    "coordenadas": [
+      -3.45258,
+      40.0809
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "chinchon-bodega-cinco-leguas",
@@ -500,8 +580,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.47654,
+      40.16184
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "chinchon-bodega-cooperativa-san-roque",
@@ -523,8 +613,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.47654,
+      40.16184
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "chinchon-bodega-del-nero",
@@ -556,6 +656,11 @@
         "url": "https://madridenoturismo.org/bodega/bodega-del-nero/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -593,7 +698,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.47654,
+      40.16184
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "chinchon-bodegas-senorio-de-val-azul",
@@ -624,6 +734,11 @@
         "url": "https://madridenoturismo.org/bodega/bodega-val-azul/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -683,7 +798,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.47654,
+      40.16184
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "morata-de-tajuna-bodegas-licinia",
@@ -707,8 +827,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.44818,
+      40.22999
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "morata-de-tajuna-bodegas-muss",
@@ -731,8 +861,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.44818,
+      40.22999
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "nuevo-baztan-bodega-cuarto-lote",
@@ -762,6 +902,11 @@
         "url": "https://madridenoturismo.org/bodega/bodegas-cuarto-lote/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -788,7 +933,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.2512,
+      40.37576
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tielmes-bodegas-tagonius",
@@ -814,8 +964,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.30187,
+      40.23471
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "titulcia-vina-bayona",
@@ -839,8 +999,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.55839,
+      40.14725
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdelaguna-bodegas-pablo-morate",
@@ -872,6 +1042,11 @@
         "url": "https://madridenoturismo.org/bodega/bodegas-pablo-morate/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -932,7 +1107,12 @@
       }
     ],
     "visitas": true,
-    "fundacion": 1873
+    "fundacion": 1873,
+    "coordenadas": [
+      -3.37228,
+      40.17548
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdilecha-cooperativa-del-campo-san-isidro",
@@ -954,8 +1134,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.30342,
+      40.29559
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villaconejos-vinos-laguna",
@@ -988,6 +1178,11 @@
         "url": "https://madridenoturismo.org/bodega/vinos-y-aceites-laguna/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -1014,7 +1209,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.50005,
+      40.11217
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarejo-de-salvanes-recespana",
@@ -1038,8 +1238,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.26849,
+      40.13006
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarejo-de-salvanes-vinos-jeromin",
@@ -1084,6 +1294,11 @@
         "url": "https://madridenoturismo.org/bodega/vinos-jeromin/",
         "fecha": "2026-12-08",
         "que": "experiencias"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "experiencias": [
@@ -1099,7 +1314,12 @@
         ]
       }
     ],
-    "visitas": true
+    "visitas": true,
+    "coordenadas": [
+      -3.26849,
+      40.13006
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldea-del-fresno-a-pie-de-tierra",
@@ -1130,8 +1350,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.22347,
+      40.30988
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldea-del-fresno-marques-de-grinon-family-estates",
@@ -1156,8 +1386,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.22347,
+      40.30988
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navalcarnero-bodega-andres-diaz",
@@ -1181,8 +1421,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.01291,
+      40.28878
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navalcarnero-bodegas-munoz-martin",
@@ -1209,8 +1459,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.01291,
+      40.28878
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cadalso-de-los-vidrios-bodega-aumesquet-garrido",
@@ -1233,8 +1493,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.43317,
+      40.29904
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cadalso-de-los-vidrios-bodega-cooperativa-cristo-del-humilladero",
@@ -1270,8 +1540,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.43317,
+      40.29904
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cadalso-de-los-vidrios-bodega-miguel-santiago",
@@ -1295,8 +1575,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.43317,
+      40.29904
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cadalso-de-los-vidrios-comando-g",
@@ -1326,8 +1616,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.43317,
+      40.29904
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cadalso-de-los-vidrios-4-monos-viticultores",
@@ -1357,8 +1657,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.43317,
+      40.29904
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenicientos-bodega-ecologica-luis-saavedra",
@@ -1386,8 +1696,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.50802,
+      40.24388
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenicientos-san-esteban-protomartir",
@@ -1412,8 +1732,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.50802,
+      40.24388
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navas-del-rey-bodega-familia-cardena",
@@ -1437,8 +1767,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.27052,
+      40.38296
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pelayos-de-la-presa-bodega-maranones",
@@ -1466,8 +1806,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.32617,
+      40.3607
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pelayos-de-la-presa-ca-di-mat",
@@ -1492,8 +1842,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.32617,
+      40.3607
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-martin-de-valdeiglesias-bodega-bernabeleva",
@@ -1521,8 +1881,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.36442,
+      40.36223
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-martin-de-valdeiglesias-bodegas-y-vinedos-valleyglesias",
@@ -1550,8 +1920,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.36442,
+      40.36223
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-martin-de-valdeiglesias-bodegas-don-alvaro-de-luna",
@@ -1575,8 +1955,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.36442,
+      40.36223
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-martin-de-valdeiglesias-las-moradas-de-san-martin",
@@ -1604,8 +1994,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.36442,
+      40.36223
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-martin-de-valdeiglesias-bodega-y-vinedos-tierra-calma",
@@ -1635,8 +2035,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.36442,
+      40.36223
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villa-del-prado-bodegas-nueva-valverde",
@@ -1660,8 +2070,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.30573,
+      40.27439
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villa-del-prado-bodega-virgen-de-la-poveda",
@@ -1687,8 +2107,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.30573,
+      40.27439
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-molar-tinta-castiza",
@@ -1713,8 +2143,18 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.57195,
+      40.70108
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "venturada-bodegas-vina-bardela",
@@ -1741,7 +2181,17 @@
         "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
         "fecha": "2026-12-08",
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.61986,
+      40.79764
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

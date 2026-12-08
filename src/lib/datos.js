@@ -98,7 +98,7 @@ export const faltaDe = (b) => {
   const falta = [
     vs.length === 0 ? 'vinos' : b.detalle !== 'completo' ? 'el catálogo completo' : null,
     (b.experiencias ?? []).length === 0 ? 'experiencias' : null,
-    b.coordenadas ? null : 'coordenadas',
+    b.coordenadas && b.coordenadas_precision !== 'municipio' ? null : 'coordenadas precisas',
     vs.some((v) => (v.puntuaciones ?? []).length > 0) ? null : 'puntuaciones',
   ].filter(Boolean);
   if (falta.length === 0) return 'datos completos';
@@ -131,3 +131,28 @@ export const enlaceCompra = (c) => {
   return { href: u.toString(), afiliado: true, tienda: t.nombre };
 };
 export const hayAfiliacion = tiendasRaw.some((t) => t.afiliacion?.activa);
+
+// Bodegas cercanas a una dada: por distancia si tiene coordenadas; si no, las de su municipio; si no, las de su zona.
+const conCoordenadas = bodegas.filter((b) => Array.isArray(b.coordenadas));
+const km = ([lon1, lat1], [lon2, lat2]) => {
+  const rad = Math.PI / 180;
+  const a = Math.sin(((lat2 - lat1) * rad) / 2) ** 2 + Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(((lon2 - lon1) * rad) / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(a));
+};
+const porMunicipio = new Map();
+for (const b of bodegas) if (b.municipio) { const k = `${b.municipio}|${b.provincia ?? ''}`; porMunicipio.set(k, [...(porMunicipio.get(k) ?? []), b]); }
+export const cercanasDe = (b, n = 6) => {
+  if (Array.isArray(b.coordenadas)) {
+    // Si alguna de las dos está situada solo por su localidad, la distancia es orientativa: se redondea y no se da por debajo de 1 km.
+    const lista = conCoordenadas.filter((x) => x.id !== b.id).map((x) => {
+      const d = km(b.coordenadas, x.coordenadas);
+      const aprox = b.coordenadas_precision === 'municipio' || x.coordenadas_precision === 'municipio';
+      return { b: x, d, km: aprox && d < 1 ? null : d, aprox };
+    }).sort((x, y) => x.d - y.d).slice(0, n);
+    if (lista.length) return { criterio: 'distancia', lista };
+  }
+  const vecinas = b.municipio ? (porMunicipio.get(`${b.municipio}|${b.provincia ?? ''}`) ?? []).filter((x) => x.id !== b.id) : [];
+  if (vecinas.length) return { criterio: 'municipio', lista: vecinas.slice(0, n).map((x) => ({ b: x })) };
+  const zona = (b.zonas ?? [])[0];
+  return { criterio: 'zona', lista: zona ? bodegasDeZona(zona).filter((x) => x.id !== b.id).slice(0, n).map((x) => ({ b: x })) : [] };
+};

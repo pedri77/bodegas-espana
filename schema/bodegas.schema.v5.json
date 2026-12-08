@@ -375,6 +375,10 @@
         "coordenadas": {
           "$ref": "#/$defs/lonlat"
         },
+        "coordenadas_precision": {
+          "description": "Solo si las coordenadas no vienen de la bodega o de su Consejo: 'direccion' (geocodificación de la dirección) o 'municipio' (centro de la localidad).",
+          "enum": ["direccion", "municipio"]
+        },
         "web": {
           "type": "string",
           "format": "uri"

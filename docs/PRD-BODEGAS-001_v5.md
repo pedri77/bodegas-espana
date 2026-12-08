@@ -27,6 +27,10 @@
 | Una bodega inscrita en dos denominaciones tiene una sola ficha con varias zonas | La ingesta añade la zona a la ficha existente en vez de duplicarla |
 | Dirección y coordenadas también en bodegas que anuncian visitas en el directorio de su Consejo | Son establecimientos abiertos al público; el resto sigue la regla de sociedades y cooperativas |
 | El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
+| Coordenadas aproximadas por geocodificación | Las bodegas sin coordenadas de origen se sitúan con Nominatim (OpenStreetMap, ODbL): por su dirección publicada si Nominatim reconoce la vía, y si no por el centro de su localidad. La ficha lo dice y no publica `geo` cuando solo es la localidad |
+| Ficha de bodega sin huecos | Cuando faltan datos propios, la ficha muestra los de su denominación (rotulados como de la zona) y un bloque «Lo que aún no sabemos» con lo que falta y por qué |
+| Imagen para compartir por ficha | PNG de 1200×630 generado en el build con sharp, sin servicios externos; añade unos 3 minutos al build y 100 MB al sitio |
+| Mapa de situación en fichero aparte | Las fichas citan `public/mapa.svg` con `<use>` en vez de incrustar 90 KB de trazados por página |
 | Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
 ### Cambios de v3 a v4
@@ -300,6 +304,7 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `municipio` | texto | Opcional: solo si la fuente lo da sin ambigüedad |
 | `provincia`, `ccaa` | texto | |
 | `coordenadas` | `[lon, lat]` | |
+| `coordenadas_precision` | `direccion` o `municipio` | Solo si las coordenadas son una geocodificación (Nominatim, OpenStreetMap) y no vienen de la bodega o de su Consejo |
 | `web` | URL | |
 | `fundacion` | año | Opcional |
 | `visitas` | booleano o null | Enoturismo |
@@ -425,7 +430,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 69 % (3.011 de 4.362) |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 70 % (3.070 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 

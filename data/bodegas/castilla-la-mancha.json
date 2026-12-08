@@ -134,8 +134,18 @@
       {
         "url": "https://vinosdeucles.es/nosotros/",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.0434,
+      39.92734
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-de-pedro-naharro-bodega-soledad",
@@ -167,6 +177,11 @@
       {
         "url": "https://www.vinetur.com/es/pdf/108256/bodega-soledad-cierra-la-vendimia-mas-temprana-de-su-historia-tras-un-verano-de-calor-extremo.pdf",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "web": "https://www.bodegasoledad.com/",
@@ -182,7 +197,12 @@
           }
         ]
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.01101,
+      39.92507
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "santa-cruz-de-la-zarza-bodegas-la-estacion",
@@ -209,8 +229,18 @@
       {
         "url": "https://www.vinoseleccion.com/blog/vinos/denominacion-origen-ucles/",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.18065,
+      39.97322
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "mota-del-cuervo-alimentacion-vinos-y-bebidas",
@@ -229,8 +259,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86895,
+      39.45865
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sisante-bodega-la-morenilla",
@@ -254,8 +294,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.16807,
+      39.40284
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-mesas-bodegas-gardel",
@@ -284,8 +334,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.73313,
+      39.37612
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-pedroneras-bodegas-pedroheras",
@@ -313,8 +373,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.6377,
+      39.45821
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-de-pedro-naharro-bodegas-y-vinedos-fontana",
@@ -343,8 +413,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.0434,
+      39.92734
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pozoamargo-bodegas-y-vinedos-illana",
@@ -373,8 +453,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19421,
+      39.33234
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "los-hinojosos-coop-del-campo-san-fernando-sdad-coop",
@@ -397,8 +487,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.85451,
+      39.59711
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-los-pinos-coop-la-candelaria",
@@ -426,8 +526,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.37956,
+      39.29598
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-haro-coop-la-magdalena",
@@ -455,8 +565,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.26173,
+      39.2947
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villamayor-de-santiago-coop-la-vid-y-la-espiga",
@@ -484,8 +604,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.91735,
+      39.72785
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuente-de-pedro-naharro-coop-ntra-sra-de-la-soledad",
@@ -513,8 +643,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.0434,
+      39.92734
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-alberca-de-zancara-coop-ntra-sra-de-la-asuncion",
@@ -537,8 +677,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49831,
+      39.49756
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-provencio-coop-ntra-sra-del-rosario",
@@ -566,8 +716,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57195,
+      39.3815
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villaverde-y-pasaconsol-coop-pasaconsol",
@@ -590,8 +750,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.27928,
+      39.7744
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-fernando-alonso-coop-purisima-concepcion",
@@ -619,8 +789,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.32828,
+      39.3487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-benitez-coop-san-gines",
@@ -648,8 +828,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.11301,
+      39.30343
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-mesas-dominio-de-castilla",
@@ -668,8 +858,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.73313,
+      39.37612
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-pedroneras-dominio-de-punctum",
@@ -698,8 +898,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.6377,
+      39.45821
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pozoamargo-elimanu4",
@@ -718,8 +928,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19421,
+      39.33234
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "los-hinojosos-finca-antigua",
@@ -748,8 +968,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.85451,
+      39.59711
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-mesas-irjimpa",
@@ -778,8 +1008,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.73313,
+      39.37612
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-clemente-martin-puig",
@@ -808,8 +1048,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.43266,
+      39.4083
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "monreal-del-llano-mont-reaga",
@@ -838,8 +1088,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.77198,
+      39.56033
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mota-del-cuervo-ntra-sra-de-manjavacas-soc-coop-clm",
@@ -862,8 +1122,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86895,
+      39.45865
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pozoamargo-ntra-sra-de-la-cabeza",
@@ -898,8 +1168,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19421,
+      39.33234
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-provencio-pago-de-la-jaraba",
@@ -928,8 +1208,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57195,
+      39.3815
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "belmonte-san-isidro-labrador-scclm",
@@ -952,8 +1242,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70244,
+      39.56436
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-pedernoso-santa-ana-s-coop-de-c-lm",
@@ -976,8 +1276,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.75073,
+      39.4804
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-mesas-sdad-coop-santo-nino-de-la-bola",
@@ -1005,8 +1315,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.73313,
+      39.37612
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-clemente-sdad-coop-agraria-ntra-sra-de-rus",
@@ -1034,8 +1354,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.43266,
+      39.4083
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-clemente-vialcon-s-c-a",
@@ -1053,8 +1383,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.43266,
+      39.4083
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-alcoholes-de-tomelloso",
@@ -1083,8 +1423,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-alejandro-fernandez-tinto-pesquera",
@@ -1113,8 +1463,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-altosa",
@@ -1142,8 +1502,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-bgas-simbolo-sdad-coop-clm-ntra-sra-crip",
@@ -1171,8 +1541,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-bodega-angel-trevino",
@@ -1195,8 +1575,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-bodega-camporroso",
@@ -1215,8 +1605,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "picon-bodega-casalobos",
@@ -1245,8 +1645,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.07341,
+      39.059
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-bodegas-bastida",
@@ -1275,8 +1685,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-bodegas-centro-espanolas",
@@ -1305,8 +1725,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcazar-de-san-juan-bodegas-de-alort",
@@ -1324,8 +1754,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.23922,
+      39.28403
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-bodegas-isidro-milagro",
@@ -1349,8 +1789,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarta-de-san-juan-bodegas-isla",
@@ -1379,8 +1829,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43444,
+      39.21062
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ciudad-real-bodegas-la-reconquista",
@@ -1404,8 +1864,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.97361,
+      38.97178
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-bodegas-loreto",
@@ -1423,8 +1893,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrubia-de-los-ojos-bodegas-lozano",
@@ -1453,8 +1933,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.64527,
+      39.21632
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "carrion-de-calatrava-bodegas-naranjo",
@@ -1483,8 +1973,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.83528,
+      39.04945
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-solana-bodegas-romero-de-avila-salcedo",
@@ -1513,8 +2013,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.21315,
+      38.92783
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pedro-munoz-bodegas-san-isidro-de-pedro-munoz",
@@ -1538,8 +2048,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.94138,
+      39.39899
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-bodegas-vidal-del-saz-s-l-u-emb",
@@ -1557,8 +2077,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cinco-casas-bodegas-y-vinedos-de-cinco-casas",
@@ -1587,8 +2117,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.23637,
+      39.17437
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-bodegas-y-vinedos-los-angeles",
@@ -1612,8 +2152,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-bodegas-y-vinedos-verum",
@@ -1632,8 +2182,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-bodegas-yuntero",
@@ -1661,8 +2221,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "calzada-de-calatrava-castillo-de-salvatierra-s-c-l",
@@ -1680,8 +2250,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.76008,
+      38.61458
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrubia-de-los-ojos-coop-el-progreso-scclm",
@@ -1709,8 +2289,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.64527,
+      39.21632
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcazar-de-san-juan-coop-la-union",
@@ -1733,8 +2323,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.23922,
+      39.28403
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "daimiel-coop-los-pozos-s-c-l",
@@ -1762,8 +2362,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.61034,
+      39.06758
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarta-de-san-juan-coop-ntra-sra-de-la-paz",
@@ -1791,8 +2401,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43444,
+      39.21062
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "argamasilla-de-alba-coop-ntra-sra-de-penarroya-sdad-coop",
@@ -1820,8 +2440,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.05162,
+      39.07701
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arenas-de-san-juan-coop-san-bernabe-apostol",
@@ -1844,8 +2474,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.50733,
+      39.20761
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "las-labores-coop-san-isidro-labrador",
@@ -1863,8 +2503,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.51154,
+      39.22039
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alameda-de-cervera-coop-san-lorenzo",
@@ -1887,8 +2537,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.12685,
+      39.26503
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-solana-coop-santa-catalina",
@@ -1916,8 +2576,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.21315,
+      38.92783
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-coop-vinicola-del-carmen",
@@ -1940,8 +2610,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "herencia-coop-vitivinicola-san-jose",
@@ -1964,8 +2644,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.40239,
+      39.30223
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cozar-coop-de-clm-cozar-de-la-sierra",
@@ -1993,8 +2683,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08741,
+      38.66009
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcazar-de-san-juan-dcoop-sociedad-cooperativa-andaluza",
@@ -2012,8 +2712,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.23922,
+      39.28403
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrubia-de-los-ojos-ebesa",
@@ -2031,8 +2741,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.64527,
+      39.21632
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-explo-hnos-delgado",
@@ -2056,8 +2776,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "membrilla-galan-de-membrilla-bgas-rezuelo-scclm",
@@ -2080,8 +2810,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.32473,
+      38.91618
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "daimiel-garcia-carrion-1890",
@@ -2110,8 +2850,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.61034,
+      39.06758
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-gestiones-y-tramitaciones-cumoe",
@@ -2140,8 +2890,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdepenas-grupo-de-bodegas-vinartis",
@@ -2166,8 +2926,18 @@
         "url": "https://dovaldepenas.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.40291,
+      38.78716
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-solana-hnos-mateos-higuera",
@@ -2196,8 +2966,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.21315,
+      38.92783
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcazar-de-san-juan-hotel-chateau-vinasoro",
@@ -2220,8 +3000,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.23922,
+      39.28403
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "daimiel-indus-vinico-los-candeales",
@@ -2250,8 +3040,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.61034,
+      39.06758
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alhambra-mugaburu-s-l-finca-cinco-navajos",
@@ -2269,8 +3069,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.05732,
+      38.91711
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-ning-bo-dute-int-trade-co-ltd",
@@ -2288,8 +3098,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-los-infantes-ntra-sra-de-la-antigua-y-sto-tomas-de-vva",
@@ -2317,8 +3137,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.03611,
+      38.72104
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torre-de-juan-abad-ntra-sra-de-la-antigua-y-sto-tomas-de-vva",
@@ -2336,8 +3166,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.22986,
+      38.59857
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bolanos-de-calatrava-oleovinicola-campo-de-calatrava-s-c-clm",
@@ -2360,8 +3200,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.62552,
+      38.9107
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pedro-munoz-s-a-t-3-753-coloman",
@@ -2389,8 +3239,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.94138,
+      39.39899
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-s-a-t-3-756-san-jose",
@@ -2413,8 +3273,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-s-a-t-3888-virgen-de-loreto",
@@ -2442,8 +3312,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-sacramento-wines",
@@ -2462,8 +3342,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-sdad-coop-cristo-de-la-vega",
@@ -2491,8 +3381,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "almagro-sdad-coop-agr-ntra-sra-de-las-nieves",
@@ -2520,8 +3420,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.73121,
+      38.89835
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arenas-de-san-juan-sdad-coop-el-torreon",
@@ -2544,8 +3454,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.50733,
+      39.20761
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "malagon-shanghai-hosteleros",
@@ -2564,8 +3484,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.98466,
+      39.21301
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-vimanco",
@@ -2584,8 +3514,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-vinicola-de-castilla",
@@ -2614,8 +3554,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-vinicola-de-tomelloso-s-c-l",
@@ -2643,8 +3593,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-vinos-y-bodegas",
@@ -2668,8 +3628,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-virgen-de-las-vinas-bodega-y-almazara",
@@ -2697,8 +3667,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villacanas-agroinfantes-scec",
@@ -2721,8 +3701,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36511,
+      39.58272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "noblejas-alcasor-s-a-l",
@@ -2745,8 +3735,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43246,
+      39.99556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-alcardete-bgas-latue-san-isidro-s-c-c-l-m",
@@ -2774,8 +3774,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.02478,
+      39.68119
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-alcardete-bodegas-alcardet-ntra-sra-del-pilar",
@@ -2799,8 +3809,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.02478,
+      39.68119
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "noblejas-bodegas-antonio-ballesteros",
@@ -2824,8 +3844,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43246,
+      39.99556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-villa-de-don-fadrique-bodegas-j-santos",
@@ -2854,8 +3884,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.20625,
+      39.62772
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "miguel-esteban-bodegas-lairen",
@@ -2883,8 +3923,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.1035,
+      39.51517
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "quintanar-de-la-orden-bodegas-leganza",
@@ -2913,8 +3963,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.01839,
+      39.5983
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "noblejas-bodegas-montenoble",
@@ -2933,8 +3993,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43246,
+      39.99556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzaneque-bodegas-noc",
@@ -2962,8 +4032,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.79488,
+      39.64052
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-alcardete-bodegas-verduguez",
@@ -2992,8 +4072,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.02478,
+      39.68119
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yepes-bodegas-y-vinedos-casa-del-valle",
@@ -3022,8 +4112,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.68696,
+      39.91372
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "madridejos-bogarve-1915",
@@ -3052,8 +4152,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.53837,
+      39.46788
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villacanas-coop-angel-del-alcazar-scclm",
@@ -3076,8 +4186,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36511,
+      39.58272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-toboso-coop-la-humildad",
@@ -3105,8 +4225,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.98296,
+      39.51734
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "quero-coop-ntra-sra-del-pilar",
@@ -3134,8 +4264,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.25933,
+      39.51403
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villacanas-coop-san-antonio-abad",
@@ -3163,8 +4303,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36511,
+      39.58272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "dosbarrios-coop-santo-tomas-cantuariense",
@@ -3187,8 +4337,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.50099,
+      39.84811
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "noblejas-coop-stmo-cristo-de-las-injurias",
@@ -3211,8 +4371,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43246,
+      39.99556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villafranca-de-los-caballeros-cristo-de-santa-ana-soc-coop-de-c-lm",
@@ -3235,8 +4405,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36861,
+      39.45578
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "dosbarrios-del-aguila-sola",
@@ -3265,8 +4445,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.50099,
+      39.84811
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villacanas-explotaciones-agricolas-hnos-raboso-s-a-l",
@@ -3284,8 +4474,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36511,
+      39.58272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-puebla-de-almoradiel-felix-solis-s-l-puebla",
@@ -3313,8 +4513,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.13593,
+      39.59268
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-puebla-de-almoradiel-finca-la-blanca",
@@ -3338,8 +4548,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.13593,
+      39.59268
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villacanas-jose-luis-guillermo-mendieta",
@@ -3368,8 +4588,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36511,
+      39.58272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-toboso-los-gredales-de-el-toboso",
@@ -3398,8 +4628,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.98296,
+      39.51734
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "corral-de-almaguer-ntra-sra-de-la-muela-y-la-paz-s-coop-clm",
@@ -3422,8 +4662,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.18853,
+      39.75964
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "quintanar-de-la-orden-ntra-sra-de-la-piedad-s-coop-de-c-l-m",
@@ -3451,8 +4701,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.01839,
+      39.5983
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villafranca-de-los-caballeros-proyectos-agricolas-y-ganaderos",
@@ -3481,8 +4741,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36861,
+      39.45578
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-puebla-de-almoradiel-santo-cristo-de-la-salud-scclm",
@@ -3510,8 +4780,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.13593,
+      39.59268
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-puebla-de-almoradiel-scclm-ntra-sra-del-egido",
@@ -3539,8 +4819,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.13593,
+      39.59268
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lillo-unidad-de-lillo-s-coop-de-clm",
@@ -3563,8 +4853,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.33428,
+      39.70474
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "consuegra-vinicola-castillo-de-consuegra-scclm",
@@ -3587,8 +4887,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.68923,
+      39.47978
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "noblejas-vinedos-y-bodegas-munoz",
@@ -3617,8 +4927,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43246,
+      39.99556
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "los-hinojosos-coop-del-campo-san-fernando",
@@ -3636,8 +4956,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.85451,
+      39.59711
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-guijarro-coop-dulce-nombre-de-jesus",
@@ -3655,8 +4985,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.16008,
+      39.34499
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "horcajo-de-santiago-coop-el-vitor",
@@ -3674,8 +5014,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.03388,
+      39.84914
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "santa-maria-de-los-llanos-coop-san-isidro-labrador",
@@ -3693,8 +5043,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.81084,
+      39.4819
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mota-del-cuervo-ntra-sra-de-manjavacas-soc-coop",
@@ -3712,8 +5072,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86895,
+      39.45865
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "santa-maria-de-los-llanos-s-a-t-2231-virgen-de-los-llanos",
@@ -3731,8 +5101,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.81084,
+      39.4819
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-fernando-alonso-vinos-molina-s-a-movinsa",
@@ -3750,8 +5130,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.32828,
+      39.3487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-bodegas-mugata-n",
@@ -3770,8 +5160,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-roda-bodega-roman-paladino",
@@ -3790,8 +5190,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19828,
+      39.17229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-bodegas-ayuso",
@@ -3820,8 +5230,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-roda-bodegas-celaya",
@@ -3840,8 +5260,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19828,
+      39.17229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-bodegas-cesar-velasco",
@@ -3865,8 +5295,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-bodegas-martinez-saez",
@@ -3894,8 +5334,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-roda-bodegas-morgante",
@@ -3914,8 +5364,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19828,
+      39.17229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-castillo-aresan",
@@ -3944,8 +5404,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villalgordo-del-jucar-coop-san-isidro",
@@ -3973,8 +5443,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.04527,
+      39.32057
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-roda-don-quijote-wines-s-l",
@@ -3992,8 +5472,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19828,
+      39.17229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-juan-ramon-lozano",
@@ -4022,8 +5512,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-roda-la-remediadora-sdad-coop-de-clm",
@@ -4051,8 +5551,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19828,
+      39.17229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-manvi",
@@ -4081,8 +5591,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tarazona-de-la-mancha-sdad-coop-de-clm-del-campo-la-union-ab",
@@ -4110,8 +5630,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.93664,
+      39.23938
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-roda-setabis-training",
@@ -4130,8 +5660,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19828,
+      39.17229
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarrobledo-vinicola-de-villarrobledo-s-c-l",
@@ -4159,8 +5699,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.61049,
+      39.19366
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-bodegas-vidal-del-saz",
@@ -4184,8 +5734,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-felix-solis-manzanares",
@@ -4203,8 +5763,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-puebla-de-almoradiel-alcoholera-de-la-puebla",
@@ -4223,8 +5793,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.13593,
+      39.59268
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-alcardete-bodegas-alcardet-ntra-sra-del-pilar-2",
@@ -4242,8 +5822,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.02478,
+      39.68119
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "corral-de-almaguer-bodegas-gallego-laporte",
@@ -4262,8 +5852,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.18853,
+      39.75964
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camunas-coop-la-fe",
@@ -4281,8 +5881,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.48023,
+      39.39847
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mora-coop-ntra-sra-de-la-antigua",
@@ -4300,8 +5910,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.73775,
+      39.68763
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villatobas-coop-ntra-sra-de-la-asuncion",
@@ -4319,8 +5939,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.32311,
+      39.87629
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "miguel-esteban-coop-ntra-sra-del-carmen",
@@ -4338,8 +5968,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.1035,
+      39.51517
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-villa-de-don-fadrique-coop-san-isidro-labrador",
@@ -4357,8 +5997,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.20625,
+      39.62772
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "consuegra-coop-san-isidro-labrador",
@@ -4376,8 +6026,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.68923,
+      39.47978
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "madridejos-coop-santo-cristo-del-prado",
@@ -4395,8 +6055,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.53837,
+      39.46788
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villacanas-explotaciones-agricolas-hnos-raboso",
@@ -4414,8 +6084,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.36511,
+      39.58272
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-toboso-finca-la-venta-de-don-quijote",
@@ -4434,8 +6114,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.98296,
+      39.51734
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-alcardete-hros-de-egido-y-de-la-torre",
@@ -4454,8 +6144,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.02478,
+      39.68119
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "corral-de-almaguer-ntra-sra-de-la-muela-y-la-paz",
@@ -4474,8 +6174,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.18853,
+      39.75964
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "quintanar-de-la-orden-quintaplast-la-mancha",
@@ -4494,8 +6204,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.01839,
+      39.5983
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-villa-de-don-fadrique-s-a-t-147-don-fadrique",
@@ -4513,8 +6233,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.20625,
+      39.62772
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-villa-de-don-fadrique-s-a-t-7-536-monte-la-villa",
@@ -4532,8 +6262,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.20625,
+      39.62772
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-puebla-de-almoradiel-s-a-t-villalara",
@@ -4551,8 +6291,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.13593,
+      39.59268
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "consuegra-vinicola-castillo-de-consuegra",
@@ -4570,8 +6320,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.68923,
+      39.47978
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "socuellamos-s-a-t-juan-pablo-ii-6958",
@@ -4589,8 +6349,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.84198,
+      39.25636
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarta-de-san-juan-francisco-isla",
@@ -4609,8 +6379,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.43444,
+      39.21062
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tomelloso-glomol",
@@ -4629,8 +6409,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97053,
+      39.20814
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "pedro-munoz-bodegas-san-isidro-de-pedro-munoz-2",
@@ -4648,8 +6438,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.94138,
+      39.39899
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-bodegas-don-quijote",
@@ -4668,8 +6468,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "membrilla-galan-de-membrilla-bgas-rezuelo",
@@ -4687,8 +6497,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.32473,
+      38.91618
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "granatula-de-calatrava-soc-coop-ntra-sra-loreto-y-zuqueca",
@@ -4706,8 +6526,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.69552,
+      38.76409
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "campo-de-criptana-movialsa",
@@ -4725,8 +6555,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08058,
+      39.36176
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bolanos-de-calatrava-oleovinicola-campo-de-calatrava",
@@ -4744,8 +6584,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.62552,
+      38.9107
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcazar-de-san-juan-bodegas-mendieta",
@@ -4764,8 +6614,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.23922,
+      39.28403
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arenales-de-san-gregorio-virgen-de-las-vinas-bodega-y-almazara",
@@ -4783,8 +6643,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.04392,
+      39.29954
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "minaya-santiago-el-mayor-s-coop-de-c-lm",
@@ -4802,8 +6672,18 @@
         "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
         "fecha": "2026-12-08",
         "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.31468,
+      39.21973
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcubillas-bodega-alcubillas",
@@ -4821,8 +6701,18 @@
         "url": "https://dovaldepenas.es/bodega-alcubillas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.14592,
+      38.75592
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdepenas-bodega-los-llanos",
@@ -4840,8 +6730,18 @@
         "url": "https://dovaldepenas.es/bodega-los-llanos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.40291,
+      38.78716
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdepenas-bodegas-juan-antonio-megia-e-hijos",
@@ -4859,8 +6759,18 @@
         "url": "https://dovaldepenas.es/bodegas-juan-antonio-megia-e-hijos/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.40291,
+      38.78716
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdepenas-felix-solis-avantis",
@@ -4878,8 +6788,18 @@
         "url": "https://dovaldepenas.es/felix-solis-avantis/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega de la Asociación Interprofesional de la DO Valdepeñas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.40291,
+      38.78716
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valdepenas-bodega-galan",
@@ -5151,8 +7071,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.21772,
+      40.16958
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "santa-cruz-del-retamar-arrayan",
@@ -5171,8 +7101,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.28285,
+      40.17371
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camarena-bodegas-y-vinedos-gonzalez",
@@ -5191,8 +7131,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.11492,
+      40.10757
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camarena-canopy-consul",
@@ -5211,8 +7161,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.11492,
+      40.10757
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuensalida-condes-de-fuensalida",
@@ -5231,8 +7191,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.17954,
+      40.06585
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-torre-de-esteban-hambran-hibeu",
@@ -5251,8 +7221,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.21772,
+      40.16958
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valmojado-lopez-campos",
@@ -5271,8 +7251,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.10352,
+      40.21538
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mentrida-ntra-sra-natividad",
@@ -5291,8 +7281,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.18288,
+      40.23286
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "escalona-san-roque",
@@ -5310,8 +7310,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.39083,
+      40.15086
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valmojado-santo-domingo-de-guzman",
@@ -5330,8 +7340,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.10352,
+      40.21538
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arcicollar-tavera",
@@ -5350,8 +7370,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.10084,
+      40.05477
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camarena-uva-de-vida",
@@ -5370,8 +7400,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.11492,
+      40.10757
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-torre-de-esteban-hambran-vinicola-delgado",
@@ -5389,8 +7429,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.21772,
+      40.16958
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "camarena-vinedos-de-camarena",
@@ -5409,8 +7459,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.11492,
+      40.10757
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mentrida-viticola-mentridana",
@@ -5428,8 +7488,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.18288,
+      40.23286
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuensalida-atalaque",
@@ -5448,8 +7518,18 @@
         "url": "https://www.domentrida.es/bodegas-y-cooperativas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.17954,
+      40.06585
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "madrigueras-agraria-san-isidro-de-madrigueras",
@@ -5468,8 +7548,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.81468,
+      39.23245
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "landete-altolandon-vinedos-y-bodega",
@@ -5488,8 +7578,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.35465,
+      39.89674
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuentealbilla-bodega-andres-iniesta",
@@ -5508,8 +7608,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.56819,
+      39.24917
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-la-jara-bodega-finca-el-palacio",
@@ -5528,8 +7638,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.94269,
+      39.42355
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcala-del-jucar-bodega-la-cepa-de-pelayo",
@@ -5548,8 +7668,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.40372,
+      39.18583
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuentealbilla-bodega-maricubas",
@@ -5568,8 +7698,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.56819,
+      39.24917
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alborea-bodega-pardo-tolosa",
@@ -5588,8 +7728,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.38645,
+      39.29058
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-la-jara-bodega-y-vinedos-moratalla",
@@ -5608,8 +7758,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.94269,
+      39.42355
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-herrumblar-bodegas-antares",
@@ -5628,8 +7788,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.61314,
+      39.401
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mahora-bodegas-cantos",
@@ -5648,8 +7818,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.71672,
+      39.20559
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-de-juan-nunez-bodegas-d-florentino-perez",
@@ -5668,8 +7848,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.5758,
+      39.09661
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-ibanez-bodegas-gonzalez-cabezas",
@@ -5688,8 +7878,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.45923,
+      39.31175
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "casas-ibanez-bodegas-ibanesas-de-exportacion",
@@ -5708,8 +7908,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.45923,
+      39.31175
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "motilla-del-palancar-bodegas-roblealto",
@@ -5727,8 +7937,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.90972,
+      39.56313
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villamalea-bodegas-saac",
@@ -5747,8 +7967,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.54897,
+      39.35959
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ledana-bodegas-sidl-1946",
@@ -5767,8 +7997,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.712,
+      39.36898
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villarta-bodegas-villavid",
@@ -5787,8 +8027,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.64998,
+      39.44282
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villanueva-de-la-jara-bodegas-y-vinedos-ponce",
@@ -5807,8 +8057,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.94269,
+      39.42355
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villagarcia-del-llano-carril-cruzado",
@@ -5826,8 +8086,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.84705,
+      39.32655
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "castillejo-de-iniesta-castijorge",
@@ -5846,8 +8116,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.75084,
+      39.53079
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mahora-cien-y-pico-wine",
@@ -5866,8 +8146,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.71672,
+      39.20559
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuentealbilla-finca-el-molar",
@@ -5886,8 +8176,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.56819,
+      39.24917
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ledana-finca-sandoval",
@@ -5906,8 +8206,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.712,
+      39.36898
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villagarcia-del-llano-imperio",
@@ -5925,8 +8235,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro de la localidad, no la bodega (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.84705,
+      39.32655
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aliaguilla-la-aliaguillera",
@@ -5945,8 +8265,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.32208,
+      39.7291
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ledana-la-nina-de-cuenca-y-vinedos-propios",
@@ -5965,8 +8295,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.712,
+      39.36898
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-peral-ntra-sra-del-espino",
@@ -5985,8 +8325,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.88526,
+      39.49155
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villalpardo-san-antonio-de-padua",
@@ -6004,8 +8354,18 @@
         "url": "https://manchuelawine.com/listado-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.63259,
+      39.47053
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-guardia-bodega-martue",
@@ -6023,8 +8383,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.52972,
+      39.79281
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "malpica-de-tajo-bodega-marques-de-grinon",
@@ -6042,8 +8412,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.58192,
+      39.88436
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "dehesa-del-carrizal-bodega-dehesa-del-carrizal",

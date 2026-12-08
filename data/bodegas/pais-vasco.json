@@ -16,8 +16,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.14566,
+      43.20442
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "galdakao-berez-galanta",
@@ -36,8 +46,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.83645,
+      43.2303
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "morga-talleri-berria",
@@ -56,8 +76,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.76035,
+      43.30161
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gordexola-ulibarri",
@@ -75,8 +105,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.08032,
+      43.17163
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "markina-xemein-axpe",
@@ -95,8 +135,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.48771,
+      43.26437
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laukiz-basobe",
@@ -114,8 +164,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.91437,
+      43.34816
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "muxika-lapazaran",
@@ -134,8 +194,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.68659,
+      43.25938
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lezama-garkalde",
@@ -153,8 +223,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.82762,
+      43.27536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "durango-bikandi",
@@ -173,8 +253,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.65355,
+      43.16035
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "busturia-amunategi",
@@ -193,8 +283,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.71907,
+      43.37246
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mendexa-talai-azpia",
@@ -212,8 +312,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.48661,
+      43.34792
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bakio-abio-txakolina",
@@ -231,8 +341,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.81181,
+      43.41966
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gatika-butroi",
@@ -251,8 +371,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8913,
+      43.36451
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lezama-eguzkialde",
@@ -270,8 +400,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.82762,
+      43.27536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gernika-lumo-itsasmendi",
@@ -290,8 +430,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.69242,
+      43.31351
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ibarrangelu-hasi-berriak",
@@ -310,8 +460,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.65123,
+      43.39128
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "orozko-lvre-wines",
@@ -330,8 +490,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8805,
+      43.08889
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gamiz-fika-uriarte",
@@ -349,8 +519,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.81235,
+      43.31238
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bakio-doniene-gorrondona",
@@ -369,8 +549,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.81181,
+      43.41966
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "larrabetzu-gorka-izagirre",
@@ -389,8 +579,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.78209,
+      43.26757
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "orduna-llarena",
@@ -408,8 +608,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.03017,
+      43.00853
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "orduna-gure-ahaleginak",
@@ -428,8 +638,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.03017,
+      43.00853
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "artea-ugabe",
@@ -447,8 +667,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80003,
+      43.12737
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lezama-magalarte-lezama",
@@ -467,8 +697,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.82762,
+      43.27536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "bakio-zabala",
@@ -487,8 +727,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.81181,
+      43.41966
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zaratamo-uriondo",
@@ -506,8 +756,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86738,
+      43.20816
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zamudio-magalarte-zamudio",
@@ -526,8 +786,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86642,
+      43.28664
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zalla-txa-txabarri",
@@ -546,8 +816,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.14566,
+      43.20442
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "amorebieta-etxano-etxerriaga",
@@ -566,8 +846,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.71919,
+      43.21461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lezama-erdikoetxe",
@@ -585,8 +875,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.82762,
+      43.27536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "muxika-berroja",
@@ -605,8 +905,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.68659,
+      43.25938
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lezama-basalbeiti",
@@ -624,8 +934,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.82762,
+      43.27536
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arratzu-urdaibai",
@@ -644,8 +964,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63437,
+      43.31332
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "durango-txakoli-arritxola",
@@ -664,8 +994,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.65355,
+      43.16035
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "galdames-bodegas-de-galdames",
@@ -684,8 +1024,18 @@
         "url": "https://bizkaikotxakolina.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.09814,
+      43.26213
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-agerre",
@@ -703,8 +1053,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zestoa-aitaren",
@@ -722,8 +1082,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.24169,
+      43.23604
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-aizpurua",
@@ -741,8 +1111,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-akarregi-txiki",
@@ -760,8 +1140,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oiartzun-aldako",
@@ -779,8 +1169,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.83921,
+      43.27664
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-ameztoi",
@@ -798,8 +1198,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aia-arbela",
@@ -817,8 +1227,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.14958,
+      43.24411
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zarautz-arregi",
@@ -836,8 +1256,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1677,
+      43.27657
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zarautz-basa-lore",
@@ -855,8 +1285,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1677,
+      43.27657
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "olaberria-bengoetxe",
@@ -874,8 +1314,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.206,
+      43.02233
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "orio-blai",
@@ -893,8 +1343,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.10515,
+      43.28612
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "deba-erlete-goikoa",
@@ -912,8 +1372,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.32189,
+      43.26462
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-gaintza",
@@ -931,8 +1401,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-ganeta",
@@ -950,8 +1430,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "deba-gorosti",
@@ -969,8 +1459,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.32189,
+      43.26462
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "amasa-villabona-hika",
@@ -1007,8 +1507,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.82571,
+      43.36177
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alkiza-inazio-urruzola",
@@ -1026,8 +1536,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1122,
+      43.17166
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-izar-leku",
@@ -1045,8 +1565,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aia-k5",
@@ -1064,8 +1594,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.14958,
+      43.24411
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "orio-katxina",
@@ -1083,8 +1623,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.10515,
+      43.28612
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zarautz-makatzak-wild-wines",
@@ -1102,8 +1652,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1677,
+      43.27657
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zarautz-mokoroa",
@@ -1121,8 +1681,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1677,
+      43.27657
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "onati-murgialdai",
@@ -1140,8 +1710,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.41422,
+      43.01178
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zarautz-rezabal",
@@ -1159,8 +1739,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1677,
+      43.27657
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mutriku-sagarmina",
@@ -1178,8 +1768,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.39947,
+      43.29295
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "zarautz-talai-berri",
@@ -1197,8 +1797,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.1677,
+      43.27657
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-txomin-etxaniz",
@@ -1216,8 +1826,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "getaria-ulacia",
@@ -1235,8 +1855,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.21482,
+      43.2923
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "beizama-urkizahar",
@@ -1254,8 +1884,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.20362,
+      43.12606
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aia-zudugarai",
@@ -1273,8 +1913,18 @@
         "url": "https://www.getariakotxakolina.eus/es/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.14958,
+      43.24411
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laudio-llodio-beldio-txakolina",
@@ -1314,8 +1964,18 @@
         "url": "https://txakolidealava.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97164,
+      43.02549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arabako-txakolina-artomana-txakolina",
@@ -1354,8 +2014,18 @@
         "url": "https://txakolidealava.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.01704,
+      43.16723
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "amurrio-bat-gara",
@@ -1374,8 +2044,18 @@
         "url": "https://txakolidealava.eus/bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97164,
+      43.02549
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ayala-aiara-txikubin",

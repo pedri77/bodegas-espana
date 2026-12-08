@@ -15,6 +15,11 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "marcas": [
@@ -22,7 +27,12 @@
       "Aroma de Ibias",
       "Villa de Cecos",
       "Valcecos"
-    ]
+    ],
+    "coordenadas": [
+      -6.8109,
+      43.00391
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cangas-del-narcea-martinez-parrondo",
@@ -40,12 +50,22 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "marcas": [
       "Martínez Parrondo",
       "Martínez Parrondo Premium"
-    ]
+    ],
+    "coordenadas": [
+      -6.551,
+      43.10362
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cangas-del-narcea-bodega-las-danzas",
@@ -64,13 +84,23 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Bodega y Viñedos Las Danzas S.L.U.",
     "marcas": [
       "La Media Vuelta",
       "Danza Prima"
-    ]
+    ],
+    "coordenadas": [
+      -6.551,
+      43.10362
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cangas-del-narcea-bodega-la-verdea-tc",
@@ -89,12 +119,22 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "marcas": [
       "Verdea",
       "Verdea 620"
-    ]
+    ],
+    "coordenadas": [
+      -6.551,
+      43.10362
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cangas-del-narcea-monasterio-de-corias",
@@ -113,6 +153,11 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Vinos Cangas S.L.",
@@ -130,7 +175,12 @@
       "MC Finca La Zorrina",
       "Tierra Astur",
       "Ardaliz"
-    ]
+    ],
+    "coordenadas": [
+      -6.551,
+      43.10362
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ibias-siluvio-bodegas-y-vinedos",
@@ -149,6 +199,11 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Dominio de Ibias Clalalet S.L.",
@@ -156,7 +211,12 @@
       "Siluvio",
       "Casona d´Ibias",
       "Cachicán"
-    ]
+    ],
+    "coordenadas": [
+      -6.8109,
+      43.00391
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ibias-vina-aurea",
@@ -174,12 +234,22 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Viña Aurea S.L.",
     "marcas": [
       "Viña Áurea"
-    ]
+    ],
+    "coordenadas": [
+      -6.8109,
+      43.00391
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cangas-del-narcea-bodega-musgon-y-5-mas",
@@ -198,12 +268,22 @@
         "url": "https://docangas.es/las-bodegas/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
     "razon_social": "Musgón y 5 más S.L.",
     "marcas": [
       "Picanzu",
       "Raitán"
-    ]
+    ],
+    "coordenadas": [
+      -6.551,
+      43.10362
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

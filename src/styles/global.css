@@ -213,3 +213,48 @@ a.g-rotulo { color: var(--texto); }
 .buscador-lista input, .buscador-lista select { height: 48px; padding: 0 14px; border-radius: 6px; border: 1px solid var(--borde-fuerte); background: var(--superficie); color: var(--texto); font: inherit; width: 100%; }
 #lista-bodegas > li { content-visibility: auto; contain-intrinsic-size: auto 170px; }
 #mas-bodegas { align-self: flex-start; }
+
+/* Buscador de cabecera, insignias, tabla de zonas y ficha sin huecos */
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.buscador.compacto { flex: 1 1 240px; max-width: 340px; gap: 0; }
+.buscador.compacto input { height: 44px; font-size: 16px; }
+.buscador.compacto .resultados { position: absolute; top: 50px; right: 0; z-index: 20; width: min(92vw, 440px); max-height: 70vh; overflow-y: auto; box-shadow: 0 18px 40px rgba(0, 0, 0, .55); }
+.buscador.compacto .estado-busqueda { position: absolute; top: 48px; right: 4px; z-index: 21; padding: 2px 8px; border-radius: 4px; background: var(--superficie); }
+.buscador.compacto .resultados:not([hidden]) + .estado-busqueda { display: none; }
+.estado-busqueda:empty { display: none; }
+@media (max-width: 720px) { .buscador.compacto { flex-basis: 100%; max-width: none; } .buscador.compacto .resultados { left: 0; right: auto; width: 100%; } }
+.insignias { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.insignia { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 0 10px 0 7px; border-radius: 999px; border: 1px solid currentColor; color: var(--tinto); font-size: 13px; font-weight: 700; letter-spacing: .02em; text-decoration: none; white-space: nowrap; }
+a.insignia:hover { color: var(--tinto); background: var(--superficie); }
+.insignia svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; flex: none; }
+.insignia .relleno { fill: currentColor; stroke: none; }
+.insignia .sello { font-family: 'IBM Plex Mono', ui-monospace, monospace; font-weight: 500; font-size: 11px; padding-left: 6px; border-left: 1px solid currentColor; opacity: .85; }
+.insignia-DOCa { color: var(--acento); } a.insignia-DOCa:hover { color: var(--acento); }
+.insignia-VP { color: var(--generoso); } a.insignia-VP:hover { color: var(--generoso); }
+.insignia-VT { color: var(--espumoso); } a.insignia-VT:hover { color: var(--espumoso); }
+.insignia-VC { color: var(--rosado); } .insignia-subzona, .insignia-sin-ig { color: var(--texto-3); }
+.tabla-zonas th button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--texto-3); }
+.tabla-zonas th button:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+.tabla-zonas th button::after { content: '↕'; opacity: .45; }
+.tabla-zonas th[aria-sort='ascending'] button, .tabla-zonas th[aria-sort='descending'] button { color: var(--acento); }
+.tabla-zonas th[aria-sort='ascending'] button::after { content: '↑'; opacity: 1; }
+.tabla-zonas th[aria-sort='descending'] button::after { content: '↓'; opacity: 1; }
+.tabla-zonas thead th { position: sticky; top: 0; background: var(--fondo); white-space: nowrap; vertical-align: bottom; }
+.tabla-zonas .num { text-align: right; } .tabla-zonas th.num button { justify-content: flex-end; }
+.tabla-zonas tbody th { font-weight: 400; min-width: 250px; }
+.tabla-zonas tbody tr:hover { background: var(--superficie); }
+.zona-celda { display: flex; align-items: center; gap: 12px; }
+.zona-celda img, .sin-miniatura { width: 72px; height: 40px; flex: none; border-radius: 4px; object-fit: cover; border: 1px solid var(--borde); }
+.sin-miniatura { background: repeating-linear-gradient(135deg, var(--superficie) 0 6px, transparent 6px 12px); }
+.zona-celda > span:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-width: 0; }
+.zona-celda a { font-weight: 700; font-size: 17px; }
+.zona-celda .insignia { min-height: 22px; font-size: 11px; padding: 0 8px 0 5px; }
+.zona-celda .insignia svg { width: 14px; height: 14px; }
+.sin-dato { color: var(--texto-3); font-size: 13px; }
+@media (max-width: 720px) { .tabla-zonas td:nth-child(2), .tabla-zonas th:nth-child(2) { display: none; } .zona-celda img, .sin-miniatura { width: 56px; height: 32px; } .tabla-zonas tbody th { min-width: 210px; } }
+.denominacion { display: flex; flex-wrap: wrap; gap: 24px 32px; align-items: flex-start; }
+.denominacion > .pila { flex: 1 1 340px; min-width: 0; }
+.denominacion-img { flex: 0 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 6px; text-decoration: none; }
+.denominacion-img img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--borde); }
+.pendientes .tarjeta { border-style: dashed; background: transparent; }
+.pendientes .tarjeta strong { font-size: 20px; }

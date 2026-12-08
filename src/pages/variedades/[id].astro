@@ -19,8 +19,9 @@ const tonos = new Map([...porCcaa].map(([c, n]) => [c, 1 + Math.min(3, Math.floo
 const barras = [...porCcaa].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([c, n]) => ({ rotulo: c, valor: n, color: v.color === 'tinta' ? 'var(--tinto)' : 'var(--blanco)' }));
 const roles = [{ rotulo: 'Principal', valor: principal.length, color: '#ebd27a' }, { rotulo: 'Autorizada', valor: autorizada.length, color: '#963550' }];
 ---
-<Base titulo={v.nombre} descripcion={`${v.nombre}, uva ${v.color}: sinónimos y zonas de España donde se cultiva.`}>
+<Base titulo={v.nombre} og={`og/variedades/${v.id}.png`} migas={[{ nombre: 'Inicio', ruta: '/' }, { nombre: 'Variedades', ruta: '/variedades/' }, { nombre: v.nombre }]} descripcion={`${v.nombre}, uva ${v.color}: sinónimos y zonas de España donde se cultiva.`}>
   <section>
+    <nav class="mono migas" aria-label="Ruta"><a href={url('/')}>Inicio</a> / <a href={url('/variedades/')}>Variedades</a> / <span aria-current="page">{v.nombre}</span></nav>
     <div class="cabecera-uva">
       <Racimo id={v.id} color={v.color} tam={96} />
       <div>

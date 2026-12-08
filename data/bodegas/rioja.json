@@ -7594,8 +7594,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-benjamin-de-rothschild-vega-sicilia-macan/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67302,
+      42.56949
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torremontalbo-bodegas-amezola-de-la-mora",
@@ -11817,8 +11827,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-carlos-serres/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86198,
+      42.5849
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-vinedos-de-alfaro",
@@ -14175,8 +14195,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/sierra-cantabria/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63273,
+      42.539
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-vinas-leizaola",
@@ -14246,8 +14276,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/marques-de-la-concordia-family-of-wines/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.65322,
+      42.47363
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tudelilla-bodegas-el-cidacos",
@@ -14266,8 +14306,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-el-cidacos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.11259,
+      42.29123
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leza-aiurri",
@@ -14286,8 +14336,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/aiurri/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63741,
+      42.56842
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elciego-bodegas-muriel",
@@ -14306,8 +14366,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-muriel/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.62408,
+      42.50652
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-bodegas-del-medievo",
@@ -14326,8 +14396,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-del-medievo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.90784,
+      42.22982
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elciego-ibai-viticultores",
@@ -14372,8 +14452,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/el-coto-de-rioja/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.43317,
+      42.54407
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alberite-victor-ausejo-viticultor",
@@ -14392,8 +14482,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/victor-ausejo-viticultor/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.41073,
+      42.40169
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cordovin-bodegas-y-vinedos-valcuerna",
@@ -14411,8 +14511,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-y-vinedos-valcuerna/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8076,
+      42.38877
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alberite-criadores-de-rioja",
@@ -14431,8 +14541,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/criadores-de-rioja/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.41073,
+      42.40169
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-bodegas-d-mateos",
@@ -14451,8 +14571,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-d-mateos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.90784,
+      42.22982
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "hormilla-don-sancho-de-londono",
@@ -14471,8 +14601,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/don-sancho-de-londono/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.78191,
+      42.45192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "briones-jesus-fernando-gomez-cruzado",
@@ -14490,8 +14630,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/jesus-fernando-gomez-cruzado/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.79164,
+      42.51731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-bodegas-benetakoa",
@@ -14510,8 +14660,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-benetakoa/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oyon-oion-vina-bujanda",
@@ -14530,8 +14690,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/vina-bujanda/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.43317,
+      42.54407
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "urunuela-bodegas-martinez-corta",
@@ -14550,8 +14720,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-martinez-corta/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70098,
+      42.45682
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-bodegas-aldonia",
@@ -14570,8 +14750,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-aldonia/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.56273,
+      42.42926
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-bodegas-zintzo",
@@ -14590,8 +14780,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-zintzo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-bodega-202",
@@ -14610,8 +14810,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodega-202/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-bodegas-javier-san-pedro-ortega",
@@ -14630,8 +14840,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-javier-san-pedro-ortega/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gravalos-bodegas-escudero",
@@ -14656,8 +14876,18 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-escudero/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.98863,
+      42.11778
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oyon-oion-bodegas-marques-de-vitoria",
@@ -14676,8 +14906,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-marques-de-vitoria/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.43317,
+      42.54407
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-rmrioja",
@@ -14715,8 +14955,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-abel-estebas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8076,
+      42.38877
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-bodegas-cornelio-dinastia",
@@ -14761,8 +15011,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/consejo-de-la-alta/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.65322,
+      42.47363
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "agoncillo-bodegas-la-eralta",
@@ -14781,8 +15041,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/queserias-la-eralta-sl/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.2835,
+      42.43353
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-bodegas-ciceron",
@@ -14801,8 +15071,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-ciceron/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.90784,
+      42.22982
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-bodegas-vina-herminia",
@@ -14821,8 +15101,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-vina-herminia/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.90784,
+      42.22982
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "haro-bodega-virgen-de-la-vega",
@@ -14867,8 +15157,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-marques-del-atrio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19632,
+      42.45287
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "urunuela-bodegas-las-cepas",
@@ -14887,8 +15187,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-las-cepas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70098,
+      42.45682
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-dominio-de-nobleza",
@@ -14907,8 +15217,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/dominio-de-nobleza/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "albelda-de-iregua-tierra-antigua",
@@ -14926,8 +15246,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/tierra-antigua/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.46833,
+      42.36603
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-vina-del-lentisco",
@@ -14946,8 +15276,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/vina-del-lentisco/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecora-bodegas-juan-campinun",
@@ -14965,8 +15305,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-juan-campinun/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.46732,
+      42.5548
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alfaro-bodegas-palacios-remondo",
@@ -14984,8 +15334,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-palacios-remondo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.83024,
+      42.1631
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-premium-fincas-singulares",
@@ -15004,8 +15364,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/premium-fincas-singulares/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.56273,
+      42.42926
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "badaran-rulei-wines-bodega-adrian-moreno-llorente",
@@ -15024,8 +15394,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/rulei-wines-bodega-adrian-moreno-llorente/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80351,
+      42.36348
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "labastida-la-carbonera-soto-de-torres",
@@ -15044,8 +15424,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/soto-de-torres/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elciego-bodegas-eguia",
@@ -15064,8 +15454,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-eguia/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.62408,
+      42.50652
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-bodegas-blanco-perez-de-azpillaga",
@@ -15110,8 +15510,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-fos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.62408,
+      42.50652
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "labastida-bodegas-senorio-de-arana",
@@ -15130,8 +15540,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-senorio-de-arana/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "labastida-finca-de-la-rica",
@@ -15150,8 +15570,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/finca-de-la-rica/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abalos-bodegas-obalo",
@@ -15170,8 +15600,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-obalo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70293,
+      42.56708
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-bodega-lanzaga",
@@ -15190,8 +15630,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodega-lanzaga/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-finca-nueva",
@@ -15209,8 +15659,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/finca-nueva/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.56273,
+      42.42926
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "mendavia-bodegaslyng-gmail-com",
@@ -15229,8 +15689,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegaslynggmailcom/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19632,
+      42.45287
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "briones-finca-allende",
@@ -15249,8 +15719,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/finca-allende/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.79164,
+      42.51731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-rosario-vera",
@@ -15295,8 +15775,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/marques-de-tomares/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-pagos-del-rey",
@@ -15334,8 +15824,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-cerrolaza/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.45354,
+      42.46437
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alfaro-bodegas-de-familia-burgo-viejo",
@@ -15398,8 +15898,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/minuscula-wines/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-bodegas-ubide",
@@ -15418,8 +15928,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-ubide/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ollauri-bodegas-concejo-de-ollauri",
@@ -15464,8 +15984,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-nivarius/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.48352,
+      42.32631
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-bodegas-moraza",
@@ -15484,8 +16014,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-moraza/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-rio-tobia-bodega-clemente-garcia",
@@ -15687,8 +16227,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-cesar-del-rio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8076,
+      42.38877
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "entrena-izquierdo-roldan",
@@ -15756,8 +16306,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/viteri-vicente-gerardo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lagunilla-del-jubera-hacienda-grimon",
@@ -15851,8 +16411,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/el-cantillo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.79164,
+      42.51731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-perez-maestresala-s-c-bodegas",
@@ -15870,8 +16440,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/perez-maestresala-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-f-estecha-s-l-bodega",
@@ -15931,8 +16511,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/alegre-sc-antonio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-petralanda-uria-ignacio",
@@ -15951,8 +16541,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/petralanda-uria-ignacio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alcanadre-ochagavia-s-l-bodegas",
@@ -15971,8 +16571,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ochagavia-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.15724,
+      42.39902
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-alfredo-lezana",
@@ -16142,8 +16752,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/aransay-pena-yolanda/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.76594,
+      42.37494
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-s-a-t-covial",
@@ -16161,8 +16781,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/sat-covial/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-gonzalez-mendieta-jorge",
@@ -16180,8 +16810,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/gonzalez-mendieta-jorge/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rodezno-manzanos-s-c-hermanos",
@@ -16199,8 +16839,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/manzanos-sc-hermanos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.83553,
+      42.51843
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "badaran-moreno-llorente-adrian-narro",
@@ -16218,8 +16868,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/moreno-llorente-adrian-narro/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80351,
+      42.36348
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elciego-uribe-varela",
@@ -16262,8 +16922,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/castillo-perez-domingo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.79164,
+      42.51731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "labastida-permendi-sl-agro-excavaciones",
@@ -16281,8 +16951,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/permendislagro-excavaciones/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "brinas-seisas-alonso-david",
@@ -16300,8 +16980,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/seisas-alonso-david/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8322,
+      42.60472
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-martinez-garcia-vicente",
@@ -16319,8 +17009,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/martinez-garcia-vicente/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "azagra-manero-barricarte",
@@ -16365,8 +17065,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ayala-sc-hnos-de/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8322,
+      42.60472
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-basilio-izquierdo-s-l-bodegas",
@@ -16385,8 +17095,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/basilio-izquierdo-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villamediana-de-iregua-senorio-de-yerga-s-a-bodegas",
@@ -16404,8 +17124,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/senorio-de-yerga-sa-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.40072,
+      42.42953
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-casalbor-trade",
@@ -16448,8 +17178,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ruiz-alfaya-jose-david/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.95566,
+      42.6208
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "anguciana-vinos-pinedo",
@@ -16467,8 +17207,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/vinos-pinedo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.90369,
+      42.57316
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-bodegas-montsalla",
@@ -16487,8 +17237,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-montsalla/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.56273,
+      42.42926
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "logrono-agropecuaria-el-crucero",
@@ -16531,8 +17291,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/lerena-gonzalez-martin/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-besa-maestresala-s-c-bodegas",
@@ -16550,8 +17320,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/besa-maestresala-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cenicero-sagredo-monasterio-carlos",
@@ -16569,8 +17349,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/sagredo-monasterio-carlos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.65322,
+      42.47363
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-ramirez-pecina-perez-antonio",
@@ -16588,8 +17378,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ramirez-pecina-perez-antonio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-bodegas-vallemayor",
@@ -16608,8 +17408,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-vallemayor/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "haro-muga-foncea-cesar-oscar",
@@ -16627,8 +17437,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/muga-foncea-cesar-oscar/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86198,
+      42.5849
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-saenz-alcalde-joseba",
@@ -16646,8 +17466,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/saenz-alcalde-joseba/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-quinta-avenida",
@@ -16716,8 +17546,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/manzanares-canas-cipriano/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8168,
+      42.41975
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elciego-trepiana-frias-ma-dolores",
@@ -16735,8 +17575,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/trepiana-frias-ma-dolores/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.62408,
+      42.50652
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-grijalba-medrano",
@@ -16780,8 +17630,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/el-conjuro-del-ciego/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.62408,
+      42.50652
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-vina-balseca",
@@ -16824,8 +17684,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/san-cristobal-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-asensio-lopez-maestu-s-c-bodegas",
@@ -16843,8 +17713,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/lopez-maestu-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7372,
+      42.50306
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-garcia-crespo-s-c-bodegas",
@@ -16862,8 +17742,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/garcia-crespo-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "gravalos-zorruque-s-a-t-bodegas-y-vinedos",
@@ -16881,8 +17771,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/zorruque-sat-bodegas-y-vinedos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.98863,
+      42.11778
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elvillar-de-alava-bodegas-medrano-irazu",
@@ -16921,8 +17821,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-maset-rioja/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86198,
+      42.5849
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-blanco-pascual-roberto",
@@ -16940,8 +17850,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/blanco-pascual-roberto/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navaridas-lavalle-s-l-bodegas",
@@ -16959,8 +17879,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/lavalle-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63273,
+      42.539
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-villar-de-arnedo-bodega-y-vin-fuente-rubia",
@@ -17028,8 +17958,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/senda-galiana-sa-bodegas-y-vinas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.40072,
+      42.42953
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-villar-de-arnedo-soc-coop-bodega-ntra-sra-de-la-anunciacion",
@@ -17047,8 +17987,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/soccoopbodega-ntra-sra-de-la-anunciacion/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.07064,
+      42.31284
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-thalion",
@@ -17143,8 +18093,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-launa/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-viteri-s-l-bodegas-f",
@@ -17162,8 +18122,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/viteri-sl-bodegas-f/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-gil-cue-jose-antonio",
@@ -17181,8 +18151,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/gil-cue-jose-antonio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "huercanos-bodega-san-pedro",
@@ -17201,8 +18181,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodega-san-pedro/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66544,
+      42.43143
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-lopez-de-lacalle-jimenez-juan",
@@ -17221,8 +18211,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/lopez-de-lacalle-jimenez-juan/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elvillar-de-alava-gil-lopez",
@@ -17265,8 +18265,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/munoz-troncoso-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "albelda-de-iregua-latente-c-b-bodegas-y-vinedos",
@@ -17285,8 +18295,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/latente-cb-bodegas-y-vinedos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.46833,
+      42.36603
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-rubio-rodriguez",
@@ -17329,8 +18349,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/somalo-blanco-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7591,
+      42.34026
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "torremontalbo-bodegas-valgrande",
@@ -17349,8 +18379,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-valgrande/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.6848,
+      42.50989
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-basoco-basoco-jose",
@@ -17368,8 +18408,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/basoco-basoco-jose/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-heredad-larreina",
@@ -17465,8 +18515,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-gonzalez-teso/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "hormilla-bargondia",
@@ -17510,8 +18570,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/diajoeva-2010/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-senorio-de-san-vicente",
@@ -17555,8 +18625,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/siderales-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cordovin-benes-manzanares-angel-y-uno",
@@ -17574,8 +18654,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/benes-manzanares-angel-y-uno/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8076,
+      42.38877
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-mongar",
@@ -17636,8 +18726,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/corres-garcia-francisco/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7372,
+      42.50306
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tudelilla-santos-diaz-s-l-bodegas",
@@ -17655,8 +18755,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/santos-diaz-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.11259,
+      42.29123
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-hnos-pascual-miguel",
@@ -17675,8 +18785,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/hnos-pascual-miguel/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "najera-bodegas-ruconia",
@@ -17695,8 +18815,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-ruconia/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74417,
+      42.4189
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-vina-valdeloyo",
@@ -17840,8 +18970,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/amalur-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.45354,
+      42.46437
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-aguirre-viteri-jaime-higinio",
@@ -17859,8 +18999,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/aguirre-viteri-jaime-higinio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-solar-de-ayala",
@@ -17927,8 +19077,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/larrea-olarte-miguel-angel/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80351,
+      42.36348
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "logrono-carmelo-medrano-s-c-bodegas",
@@ -17946,8 +19106,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/carmelo-medrano-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.45354,
+      42.46437
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "hormilla-bodega-antigua-de-azenari",
@@ -17990,8 +19160,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodega-san-cosme-y-san-damian/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.19868,
+      42.34765
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-sierra-de-tolono",
@@ -18034,8 +19214,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/guzman-aldazabal-javier/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63273,
+      42.539
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-salazar-fernandez-jorge",
@@ -18071,8 +19261,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ruiz-monge-teodoro/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-grijalba-chapresto-valeriana",
@@ -18090,8 +19290,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/grijalba-chapresto-valeriana/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elciego-ibanez-blanco",
@@ -18159,8 +19369,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/maranon-medrano-carlos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-bodegas-cardema",
@@ -18203,8 +19423,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ruyavi-sl-bodegas-y-vinedos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-artuke-s-c-bodegas-y-vinedos",
@@ -18223,8 +19453,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/artuke-sc-bodegas-y-vinedos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-saenz-corcuera-ramon",
@@ -18243,8 +19483,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/saenz-corcuera-ramon/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-canas-gomez-s-c-bodegas",
@@ -18263,8 +19513,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/canas-gomez-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "autol-bodegas-torremaciel",
@@ -18333,8 +19593,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/santiago-sc-bodegas-de/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "haro-bolumburu-ormaechea-carlos",
@@ -18352,8 +19622,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bolumburu-ormaechea-carlos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.86198,
+      42.5849
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-senorio-de-valbornedo",
@@ -18397,8 +19677,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/campium-calleja-ma-pilar/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.46732,
+      42.5548
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fonzaleche-san-martin-de-abalos-s-l-b",
@@ -18416,8 +19706,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/san-martin-de-abalos-sl-b/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.99866,
+      42.58745
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecora-ibanez-vazquez",
@@ -18460,8 +19760,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/martinez-bobadilla-bonifacio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.76594,
+      42.37494
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-mendoza-lardi-s-l-bodegas",
@@ -18479,8 +19789,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/mendoza-lardi-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-santa-daria-bodega-cooperativa",
@@ -18521,8 +19841,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-luis-marin-diez/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.56273,
+      42.42926
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-sance",
@@ -18615,8 +19945,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodega-manuel-quintano-labastida/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-berzal-otero-s-c-bodegas",
@@ -18634,8 +19974,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/berzal-otero-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-senorio-de-baigorri",
@@ -18699,8 +20049,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/castillo-perez-sc-hermanos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.79164,
+      42.51731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "fuenmayor-las-erres-s-l-bodegas",
@@ -18719,8 +20079,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/las-erres-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-villar-de-arnedo-b-faustino-garcia-martinez",
@@ -18812,8 +20182,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/garcia-fernandez-y-3-ricardo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.78191,
+      42.45192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-asensio-ruiz-gomez-s-l-bodegas",
@@ -18832,8 +20212,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ruiz-gomez-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7372,
+      42.50306
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cripan-san-tirso-bodega-cooperativa",
@@ -18894,8 +20284,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/castillo-de-fuenmayor-sa-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57427,
+      42.46547
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-calleja-heredia-s-c-david-y-e",
@@ -18913,8 +20313,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/calleja-heredia-sc-david-y-e/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-ibanez-bujanda-s-c-felix",
@@ -18932,8 +20342,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ibanez-bujanda-sc-felix/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elvillar-de-alava-bodega-san-roque",
@@ -18977,8 +20397,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-riolanc/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ausejo-vina-caberas",
@@ -19048,8 +20478,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/biurko-gorri-sal/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.30766,
+      42.53359
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-senorio-de-urarte-s-l-bodegas",
@@ -19068,8 +20508,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/senorio-de-urarte-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "entrena-lopez-corral-c-b-bodegas",
@@ -19087,8 +20537,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/lopez-corral-cb-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.51553,
+      42.39241
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cuzcurrita-de-rio-tiron-hermanos-martinez-castillo",
@@ -19106,8 +20566,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/hermanos-martinez-castillo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.97115,
+      42.55075
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "leza-de-rio-leza-gutierrez-ezquerra-jose-ramon",
@@ -19125,8 +20595,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/gutierrez-ezquerra-jose-ramon/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.40487,
+      42.3291
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "sotes-velasco-s-l-bodegas",
@@ -19144,8 +20624,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/velasco-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.60619,
+      42.39468
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "alberite-jalon-s-l-bodegas",
@@ -19164,8 +20654,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/jalon-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.41073,
+      42.40169
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "huercanos-salinas-martinez-ma-angeles",
@@ -19183,8 +20683,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/salinas-martinez-ma-angeles/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66544,
+      42.43143
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "azofra-quiroga-de-pablo",
@@ -19203,8 +20713,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/quiroga-de-pablo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80246,
+      42.43906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-bodegas-lacus",
@@ -19223,8 +20743,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-lacus/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.90784,
+      42.22982
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navaridas-martinez-guzman",
@@ -19267,8 +20797,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/saenz-espinosa-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.07064,
+      42.31284
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-bodegas-larchago",
@@ -19287,8 +20827,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-larchago/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tudelilla-cosecheros-de-tudelilla",
@@ -19430,8 +20980,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-heredad-de-aduna/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67302,
+      42.56949
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-marquiegui-saenz-inar",
@@ -19449,8 +21009,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/marquiegui-saenz-inar/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-bodegas-loa",
@@ -19469,8 +21039,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-loa/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abalos-martinez-ruiz-miguel-angel",
@@ -19488,8 +21068,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/martinez-ruiz-miguel-angel/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70293,
+      42.56708
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "tudelilla-marrodan-arnedo-c-b-hnos",
@@ -19507,8 +21097,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/marrodan-arnedo-cb-hnos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.11259,
+      42.29123
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-rubio-coca-miguel-angel",
@@ -19526,8 +21126,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/rubio-coca-miguel-angel/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-ramirez-ramirez-ma-lurena",
@@ -19545,8 +21155,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ramirez-ramirez-ma-lurena/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elvillar-de-alava-perez-irazu",
@@ -19589,8 +21209,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/garcia-martelo-rodolfo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63273,
+      42.539
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rincon-de-soto-urtubia-perez-amos",
@@ -19609,8 +21239,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/urtubia-perez-amos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.84975,
+      42.2296
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-don-balbino",
@@ -19653,8 +21293,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/escribano-pascual-antonio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67302,
+      42.56949
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-garcia-perez-de-loza-s-c-hnos",
@@ -19672,8 +21322,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/garcia-perez-de-lozaschnos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "villabuena-de-alava-abecia-hornillos-patrocinio",
@@ -19691,8 +21351,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/abecia-hornillos-patrocinio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-val-d-opies-spain",
@@ -19710,8 +21380,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/val-dopies-spain/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.57598,
+      42.55001
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecora-san-sixto-s-coop-bodegas",
@@ -19729,8 +21409,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/san-sixto-s-coop-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.46732,
+      42.5548
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-amestoy-crespo-elena-y-otra",
@@ -19748,8 +21438,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/amestoy-crespo-elena-y-otra/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarrete-soc-coop-ltda-comarcal-de-navarrete",
@@ -19768,8 +21468,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/soccoopltdacomarcal-de-navarrete/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.56273,
+      42.42926
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "briones-puras-pecina-y-una-c-b-daniel",
@@ -19788,8 +21498,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/puras-pecina-y-una-cb-daniel/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.79164,
+      42.51731
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arenzana-de-abajo-bodegas-y-vinedos-moral",
@@ -19859,8 +21579,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/dehesa-de-zeladas-cb-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.36971,
+      42.3624
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "laguardia-r-m-rioja",
@@ -19929,8 +21659,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/berrueco-ruiz-de-gallo-j-pedro/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arenzana-de-abajo-interlocal-del-najerilla-sociedad-cooperativa-b",
@@ -20025,8 +21765,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/candido-besa-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "oyon-oion-cooperativa-vinicola-comy",
@@ -20095,8 +21845,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/senorio-de-villarrica/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7372,
+      42.50306
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-muro-najera-jesus-francisco",
@@ -20114,8 +21874,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/muro-najera-jesus-francisco/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.5677,
+      42.49593
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "galbarruli-perez-martinez-jesus",
@@ -20133,8 +21903,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/perez-martinez-jesus/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.95566,
+      42.6208
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-san-adrian-s-coop-bodega",
@@ -20221,8 +22001,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/apilanez-ruiz-y-dos-mas-vicente/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-serrano-arriezu-a-y-r",
@@ -20264,8 +22054,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/castresana-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.94064,
+      42.54161
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lanciego-mauleon-mauleon-s-c-hermanos",
@@ -20283,8 +22083,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/mauleon-mauleon-sc-hermanos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.49984,
+      42.54487
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-asensio-sodupe-orive-santos",
@@ -20303,8 +22113,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/sodupe-orive-santos/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7372,
+      42.50306
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "andosilla-bodegas-san-sebastian",
@@ -20372,8 +22192,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-san-prudencio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.41311,
+      42.52748
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "azagra-san-gregorio-s-coop-bodegas",
@@ -20391,8 +22221,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/san-gregorio-s-coop-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.87222,
+      42.29907
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-hnos-alonso-pangua",
@@ -20436,8 +22276,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/reinares-fernandez-noe/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.15724,
+      42.39902
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-vicente-de-la-sonsierra-ramirez-de-inoriza-s-c-b-y-v",
@@ -20456,8 +22306,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ramirez-de-inoriza-sc-b-y-v/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "san-asensio-heredad-pangua-sodupe",
@@ -20577,8 +22437,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/rufino-lecea-blanco/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7372,
+      42.50306
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "labastida-quintana-quintana-sc-ponciano",
@@ -20596,8 +22466,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/quintana-quintana-sc-ponciano/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.80889,
+      42.60508
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ollauri-bodegas-martinez-palacios",
@@ -20616,8 +22496,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-martinez-palacios/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.82367,
+      42.53704
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "logrono-olivier-riviere-vinos",
@@ -20805,8 +22695,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/eguiluz-martinez-ma-teresa/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8322,
+      42.60472
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "lapuebla-de-labarca-iza-manero",
@@ -20850,8 +22750,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-y-vinedos-eguiluz/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70293,
+      42.56708
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "elvillar-de-alava-bodegas-bhilar",
@@ -20894,8 +22804,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/perez-fernandez-jose-ma/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.74549,
+      42.57256
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-vinedos-montalvillo",
@@ -20938,8 +22858,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/martinez-lopez-pablo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.62408,
+      42.50652
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "autol-fuente-vieja-s-l-bodegas-y-vinas",
@@ -20958,8 +22888,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/fuente-vieja-sl-bodegas-y-vinas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.98412,
+      42.19668
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-ebro-hermosilla-s-l-bodegas",
@@ -20978,8 +22918,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/hermosilla-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.67504,
+      42.52273
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "brinas-herencia-yacente-e-c-dominguez",
@@ -20997,8 +22947,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/herencia-yacente-ec-dominguez/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.8322,
+      42.60472
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "hormilla-manero-fernandez-ma-del-mar",
@@ -21016,8 +22976,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/manero-fernandez-ma-del-mar/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.78191,
+      42.45192
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "entrena-bodegas-pastor",
@@ -21036,8 +23006,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-pastor/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.51553,
+      42.39241
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "aldeanueva-de-ebro-finca-montote",
@@ -21157,8 +23137,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/corcel-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.84975,
+      42.2296
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "entrena-terroba-ruiz-antonio",
@@ -21176,8 +23166,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/terroba-ruiz-antonio/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.51553,
+      42.39241
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "yecora-fernandez-marin",
@@ -21220,8 +23220,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/benigno-basoco-sc-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.66075,
+      42.53906
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "rioja-perez-ubago-santiago",
@@ -21308,8 +23318,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodega-senorio-de-barriobero/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.51553,
+      42.39241
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abalos-fernandez-eguiluz-s-l-bodegas",
@@ -21327,8 +23347,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/fernandez-eguiluz-sl-bodegas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70293,
+      42.56708
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abalos-ruiz-portal-garrido-carmelo",
@@ -21347,8 +23377,18 @@
         "url": "https://riojawine.com/es/bodegas-rioja/ruiz-portal-garrido-carmelo/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.70293,
+      42.56708
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "banos-de-rio-tobia-vinedos-planas-altas",
@@ -21366,7 +23406,17 @@
         "url": "https://riojawine.com/es/bodegas-rioja/vinedos-planas-altas/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.7591,
+      42.34026
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]
