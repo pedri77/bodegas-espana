@@ -3,12 +3,21 @@
 | Campo | Valor |
 |---|---|
 | ID | PRD-BODEGAS-001 |
-| Versión | v3 (borrador) |
+| Versión | v4 (borrador) |
 | Fecha | 2026-12-08 |
 | Autor | David Moya García |
 | Estado | Pendiente de revisión |
 | Repositorio previsto | `github.com/pedri77/bodegas-espana` (nombre por confirmar) |
-| Documentos asociados | `schema/bodegas.schema.v3.json`, datos en `data/`, prototipo en lienzo |
+| Documentos asociados | `schema/bodegas.schema.v4.json`, datos en `data/`, prototipo en lienzo |
+
+### Cambios de v3 a v4
+
+| Cambio | Efecto |
+|---|---|
+| La web deja de ser solo informativa: enlaces de compra preparados para afiliación | Nuevo apartado 7 bis, RF-14, entidad `tienda` y campo `compra` en el vino |
+| Experiencias en bodega (visita, cata, restaurante, alojamiento, tienda, eventos) | RF-15, campo `experiencias` en la bodega, filtro en el índice de bodegas |
+| Premios con añada | Campo `anada` en `premios` |
+| Aviso de edad en el pie | Apartado 7 bis |
 
 ### Cambios de v2 a v3
 
@@ -49,10 +58,12 @@ Web pública y estática, alojada en GitHub Pages, que reúne todas las zonas vi
 3. Tener una ficha por bodega con sus vinos, tipo, crianza y variedades.
 4. Expresar la calidad con clasificaciones oficiales, premios públicos y puntuaciones de Parker y Peñín con fuente.
 5. Que cualquier dato sea trazable a una fuente y corregible por pull request.
+6. Decir dónde se compra cada vino y qué experiencias ofrece cada bodega, con la afiliación preparada pero separada de la información.
 
 **No objetivos (v1)**
 
-- Venta de vino, precios o afiliación.
+- Venta directa de vino desde la web y publicación de precios.
+- Fotos de botellas tomadas de tiendas o bodegas sin permiso.
 - Copia en bloque de bases de datos de guías o de valoraciones de usuarios (Vivino).
 - Cuentas de usuario, comentarios o valoraciones.
 - Bodegas de fuera de España.
@@ -112,6 +123,8 @@ La revisión del prototipo detectó huecos de cobertura. Este apartado los convi
 | RF-10 | Botón "Corregir esta ficha" que abre un issue de GitHub con plantilla | v1 |
 | RF-11 | Descarga del conjunto de datos (JSON y CSV) con su licencia | v1 |
 | RF-12 | Bodegas cerca de mí, con permiso de ubicación | v3 |
+| RF-14 | "Dónde comprar" en cada vino: tienda, enlace y añada, sin precio. Hecho para Uclés | v1 |
+| RF-15 | Experiencias por bodega con fuente, y filtro por experiencia en el índice de bodegas. Hecho para Uclés | v1 |
 | RF-13 | Puntuaciones de Parker y Peñín por vino y añada, con enlace a la fuente, y filtro por puntuación mínima | v2 |
 
 ## 7. Calidad del vino
@@ -131,6 +144,25 @@ La calidad se expresa con cuatro ejes, siempre separados en pantalla:
 - No se descargan ni copian en bloque las bases de datos de las guías, que son de pago y están protegidas. No se reproducen notas de cata.
 - Cada puntuación enlaza a la guía para quien quiera el detalle.
 - Un vino sin puntuación no se muestra como peor: aparece como "sin puntuación publicada".
+
+## 7 bis. Compra, afiliación y experiencias
+
+### Compra y afiliación
+
+- Los datos guardan el enlace limpio al producto: tienda, URL, añada si la página es de una añada concreta, y fecha de consulta. Nunca el código de afiliado.
+- La afiliación se configura por tienda en `data/tiendas.json` (`afiliacion.activa`, `parametro`, `valor`). El código se añade al generar la página (`enlaceCompra` en `src/lib/datos.js`). Activar una tienda es cambiar una línea.
+- Estado: ninguna tienda tiene afiliación activa. La web lo dice junto a los enlaces.
+- Con afiliación activa, cada enlace lleva la etiqueta "afiliado", `rel="sponsored nofollow"` y un aviso visible. Pendiente de confirmar con asesoría los requisitos legales de ese aviso y de la publicidad de bebidas alcohólicas.
+- Independencia: ni el orden de los vinos ni las puntuaciones dependen de la tienda ni de la comisión. Un vino sin enlace de compra se muestra igual que uno con enlace.
+- No se publican precios ni disponibilidad: los da la tienda.
+- El pie indica que el contenido se dirige a mayores de 18 años.
+
+### Experiencias
+
+- Tipos: `visita`, `cata`, `restaurante`, `alojamiento`, `tienda`, `eventos`, `otra`.
+- Cada experiencia lleva al menos una fuente. Se indica que existe, no sus horarios ni precios, que cambian y los da la bodega.
+- Una bodega sin experiencias cargadas no se presenta como "sin visitas": se dice que no hay datos.
+- Fuentes previstas: web de la bodega, Rutas del Vino, guías de enoturismo y OpenStreetMap.
 
 ## 8. Fuentes de datos
 
@@ -156,7 +188,7 @@ Reglas: cada registro guarda `fuentes[]` con URL y fecha; un dato sin fuente se 
 
 ## 9. Modelo de datos
 
-Esquema formal en `schema/bodegas.schema.v3.json`. Los datos viven en `data/` y se validan con `npm run validar`.
+Esquema formal en `schema/bodegas.schema.v4.json`. Los datos viven en `data/` y se validan con `npm run validar`.
 
 ### 9.1 Entidades
 
@@ -220,7 +252,17 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `visitas` | booleano o null | Enoturismo |
 | `detalle` | enum | `basico`, `medio`, `completo` |
 | `ids_externos` | objeto | `{osm, wikidata}` |
+| `experiencias` | lista | `{tipo, detalle, reserva_url, fuentes}` |
 | `verificado`, `fuentes` | | Igual que en zona |
+
+**tienda**
+
+| Campo | Tipo | Notas |
+|---|---|---|
+| `id` | slug | `el-corte-ingles` |
+| `nombre`, `web` | texto, URL | |
+| `tipo` | enum | `bodega`, `tienda`, `gran-superficie` |
+| `afiliacion` | objeto | `{activa, red, parametro, valor}`; `parametro` y `valor` obligatorios si está activa |
 
 **puntuacion** (dentro de vino)
 
@@ -246,7 +288,8 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `crianza` | enum | `joven`, `roble`, `crianza`, `reserva`, `gran-reserva`, `otra`, `sin-dato` |
 | `variedades` | lista | `{variedad, porcentaje}` |
 | `ecologico` | booleano o null | |
-| `premios` | lista | `{concurso, anio, medalla, url}` |
+| `premios` | lista | `{concurso, anio, anada, medalla, url}` |
+| `compra` | lista | `{tienda, url, anada, fecha}` |
 | `puntuaciones` | lista | `{guia, puntos, anada, origen, url, fecha}` |
 | `verificado`, `fuentes` | | |
 
@@ -254,13 +297,14 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 
 ```
 data/
+  tiendas.json               # tiendas y su configuración de afiliación
   zonas.json                 # todas las zonas y subzonas
   variedades.json            # todas las variedades con sinónimos
   bodegas/<ccaa>.json        # una lista por comunidad
   vinos/<zona>.json          # una lista por zona
   geo/<zona>.geojson         # geometría simplificada
 schema/
-  bodegas.schema.v3.json
+  bodegas.schema.v4.json
 ```
 
 ## 10. Arquitectura
@@ -318,6 +362,8 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 | Datos que caducan | Flujo mensual con diff y fecha visible en cada ficha |
 | Sesgo hacia zonas famosas | Requisitos RC-01 a RC-04 como puerta de publicación |
 | Reclamación de una guía por el uso de sus notas | Solo notas ya públicas, una a una, con enlace y sin notas de cata; retirada inmediata si lo piden |
+| La afiliación resta credibilidad | Aviso visible, enlaces marcados y reglas de independencia del apartado 7 bis |
+| Enlaces de compra rotos o de añadas agotadas | Fecha de consulta en cada enlace y revisión en el flujo de actualización |
 | Cobertura desigual de puntuaciones | Mostrar "sin puntuación publicada" y no ordenar por nota por defecto |
 
 ## 15. Plan por versiones
@@ -340,8 +386,9 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 **Abiertas**
 
 1. Nombre y dominio del proyecto.
-2. Orden de carga de bodegas: por número de bodegas inscritas, por cercanía (Vinos de Madrid) o por notoriedad.
-3. ¿Se añaden más guías o concursos en v2 (Decanter, Bacchus, Concours Mondial de Bruxelles)?
+2. Programa o programas de afiliación (tiendas, red y condiciones).
+3. Orden de carga de bodegas: por número de bodegas inscritas, por cercanía (Vinos de Madrid) o por notoriedad.
+4. ¿Se añaden más guías o concursos en v2 (Decanter, Bacchus, Concours Mondial de Bruxelles)?
 
 ## 17. Fuentes consultadas para este PRD
 

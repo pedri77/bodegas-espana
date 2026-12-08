@@ -24,6 +24,19 @@
         "url": "https://directory.bottlebooks.me/en/producers/bodegas-finca-la-estacada,Pw0Knrgr",
         "fecha": "2026-12-08"
       }
+    ],
+    "compra": [
+      {
+        "tienda": "el-corte-ingles",
+        "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "tienda": "en-copa-de-balon",
+        "url": "https://www.encopadebalon.com/en/products/finca-la-estacada-6-meses-en-barrica-2022",
+        "anada": 2022,
+        "fecha": "2026-12-08"
+      }
     ]
   },
   {
@@ -49,6 +62,19 @@
       },
       {
         "url": "https://www.encopadebalon.com/en/products/finca-la-estacada-12-meses-2022",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "compra": [
+      {
+        "tienda": "el-corte-ingles",
+        "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "tienda": "en-copa-de-balon",
+        "url": "https://www.encopadebalon.com/en/products/finca-la-estacada-12-meses-2022",
+        "anada": 2022,
         "fecha": "2026-12-08"
       }
     ]
@@ -77,6 +103,13 @@
         "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
         "fecha": "2026-12-08"
       }
+    ],
+    "compra": [
+      {
+        "tienda": "el-corte-ingles",
+        "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      }
     ]
   },
   {
@@ -94,6 +127,14 @@
     "fuentes": [
       {
         "url": "https://encopadebalon.com/en/products/finca-la-estacada-varietales-2018",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "compra": [
+      {
+        "tienda": "en-copa-de-balon",
+        "url": "https://encopadebalon.com/en/products/finca-la-estacada-varietales-2018",
+        "anada": 2018,
         "fecha": "2026-12-08"
       }
     ]
@@ -186,6 +227,13 @@
         "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
         "fecha": "2026-12-08"
       }
+    ],
+    "compra": [
+      {
+        "tienda": "bodega-soledad",
+        "url": "https://www.bodegasoledad.com/",
+        "fecha": "2026-12-08"
+      }
     ]
   },
   {
@@ -213,6 +261,13 @@
         "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
         "fecha": "2026-12-08"
       }
+    ],
+    "compra": [
+      {
+        "tienda": "bodega-soledad",
+        "url": "https://www.bodegasoledad.com/",
+        "fecha": "2026-12-08"
+      }
     ]
   },
   {
@@ -234,6 +289,197 @@
       },
       {
         "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--dominio-de-fontana-crianza",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Dominio de Fontana Crianza",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinos-cutanda",
+        "url": "https://www.vinoscutanda.com/es/ucles/434-dominio-de-fontana-crianza-2021.html",
+        "anada": 2021,
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoscutanda.com/es/ucles/434-dominio-de-fontana-crianza-2021.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--dominio-de-fontana-roble",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Dominio de Fontana Roble",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinos-cutanda",
+        "url": "https://www.vinoscutanda.com/es/ucles/8865-dominio-de-fontana-roble-2021.html",
+        "anada": 2021,
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.vinoscutanda.com/es/ucles/8865-dominio-de-fontana-roble-2021.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--mesta-verdejo",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Mesta Verdejo",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinos-cutanda",
+        "url": "https://www.vinoscutanda.com/es/ucles/8866-mesta-verdejo-2024.html",
+        "anada": 2024,
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.vinoscutanda.com/es/ucles/8866-mesta-verdejo-2024.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--dominio-de-fontana-sauvignon-blanc-verdejo",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Dominio de Fontana Sauvignon Blanc Verdejo",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinos-cutanda",
+        "url": "https://www.vinoscutanda.com/es/ucles/9201-dominio-de-fontana-sauvignon-blanc-verdejo-2023.html",
+        "anada": 2023,
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.vinoscutanda.com/es/ucles/9201-dominio-de-fontana-sauvignon-blanc-verdejo-2023.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--quinta-de-quercus",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Quinta de Quercus",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "vinos-cutanda",
+        "url": "https://www.vinoscutanda.com/es/ucles/3780-quinta-de-quercus-2020.html",
+        "anada": 2020,
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.vinoscutanda.com/es/ucles/3780-quinta-de-quercus-2020.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodega-soledad--solmayor-tempranillo",
+    "bodega": "fuente-de-pedro-naharro-bodega-soledad",
+    "nombre": "Solmayor Tempranillo",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [
+      {
+        "concurso": "Premios Manojo, Concurso Nacional de Vinos de Bodegas Cooperativas",
+        "anio": 2026,
+        "anada": 2025,
+        "medalla": "Gran Manojo en Tintos Jóvenes",
+        "url": "https://www.vinetur.com/20260622103017/solmayor-tempranillo-2025-situa-a-bodega-soledad-en-la-cima-de-los-premios-manojo.html"
+      }
+    ],
+    "puntuaciones": [],
+    "compra": [
+      {
+        "tienda": "bodega-soledad",
+        "url": "https://www.bodegasoledad.com/",
+        "fecha": "2026-12-08"
+      }
+    ],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.vinetur.com/20260622103017/solmayor-tempranillo-2025-situa-a-bodega-soledad-en-la-cima-de-los-premios-manojo.html",
         "fecha": "2026-12-08"
       }
     ]

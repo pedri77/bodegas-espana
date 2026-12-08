@@ -30,6 +30,7 @@ const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de 
       <main><slot /></main>
       <footer class="pie">
         <p>Datos bajo licencia {meta.licencia}. {meta.atribucion.join(' · ')}.</p>
+        <p>Contenido sobre vino dirigido a mayores de 18 años.</p>
         <p><a href={REPO}>Código y datos en GitHub</a> · <a href={`${REPO}/issues/new/choose`}>Corregir un dato</a></p>
       </footer>
     </div>

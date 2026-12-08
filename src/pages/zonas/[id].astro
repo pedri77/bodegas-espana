@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
-import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
+import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
 export function getStaticPaths() {
   return zonas.map((z) => ({ params: { id: z.id }, props: { z } }));
 }
@@ -89,6 +89,7 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
               <span class="mono">{b.municipio}, {b.provincia}</span>
               <strong>{b.nombre}</strong>
               <span>{n === 0 ? 'Vinos por cargar' : n === 1 ? '1 vino cargado' : `${n} vinos cargados`}</span>
+              {tiposDeExperiencia(b).length > 0 && <span>{tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t]).join(' · ')}</span>}
               <span class={`pildora ${b.detalle !== 'basico' ? 'destacada' : ''}`}>{DETALLES[b.detalle]}</span>
             </a></li>
           );

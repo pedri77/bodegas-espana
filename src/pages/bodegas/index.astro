@@ -1,22 +1,48 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { bodegas, vinosDeBodega, zonaPorId, DETALLES, url } from '../../lib/datos.js';
+import { bodegas, vinosDeBodega, zonaPorId, tiposDeExperiencia, DETALLES, EXPERIENCIAS, url } from '../../lib/datos.js';
+const tipos = Object.keys(EXPERIENCIAS).filter((t) => bodegas.some((b) => tiposDeExperiencia(b).includes(t)));
 ---
 <Base titulo="Bodegas">
   <section>
     <h1>Bodegas</h1>
     <p class="suave">{bodegas.length === 1 ? 'Una bodega cargada por ahora.' : `${bodegas.length} bodegas cargadas por ahora.`} La carga avanza zona a zona.</p>
-    <ul class="rejilla">
+    {tipos.length > 0 && (
+      <div class="filtro" id="filtro-experiencia" role="group" aria-label="Filtrar por experiencia">
+        <button type="button" class="chip chip-btn" aria-pressed="true" data-exp="">Todas</button>
+        {tipos.map((t) => <button type="button" class="chip chip-btn" aria-pressed="false" data-exp={t}>Con {EXPERIENCIAS[t].toLowerCase()}</button>)}
+      </div>
+    )}
+    <p class="mono" id="resumen-bodegas" role="status"></p>
+    <ul class="rejilla" id="lista-bodegas">
       {bodegas.map((b) => (
-        <li>
+        <li data-exp={tiposDeExperiencia(b).join('|')}>
           <a class="tarjeta" href={url(`/bodegas/${b.id}/`)}>
             <span class="mono">{(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre).join(' · ') || 'Sin indicación geográfica'}</span>
             <strong>{b.nombre}</strong>
             <span>{b.municipio}, {b.provincia}</span>
             <span>{vinosDeBodega(b.id).length} vinos · {DETALLES[b.detalle]}</span>
+            {tiposDeExperiencia(b).length > 0 && <span>{tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t]).join(' · ')}</span>}
           </a>
         </li>
       ))}
     </ul>
   </section>
 </Base>
+
+<script>
+  const grupo = document.getElementById('filtro-experiencia');
+  const filas = [...document.querySelectorAll('#lista-bodegas > li')];
+  const resumen = document.getElementById('resumen-bodegas');
+  grupo?.addEventListener('click', (e) => {
+    const boton = e.target.closest('button');
+    if (!boton) return;
+    for (const b of grupo.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === boton));
+    let n = 0;
+    for (const li of filas) {
+      li.hidden = Boolean(boton.dataset.exp) && !li.dataset.exp.split('|').includes(boton.dataset.exp);
+      if (!li.hidden) n += 1;
+    }
+    resumen.textContent = boton.dataset.exp ? (n === 1 ? '1 bodega' : `${n} bodegas`) : '';
+  });
+</script>

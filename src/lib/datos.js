@@ -2,6 +2,7 @@
 import meta from '../../data/meta.json';
 import zonasRaw from '../../data/zonas.json';
 import variedadesRaw from '../../data/variedades.json';
+import tiendasRaw from '../../data/tiendas.json';
 
 const juntar = (mods) => Object.keys(mods).sort().flatMap((k) => mods[k].default);
 const bodegasRaw = juntar(import.meta.glob('../../data/bodegas/*.json', { eager: true }));
@@ -89,3 +90,21 @@ export const FALTA = {
   medio: 'faltan el catálogo completo y las puntuaciones',
   completo: 'catálogo y datos completos',
 };
+
+// --- Experiencias y compra ---
+export const tiendaPorId = new Map(tiendasRaw.map((t) => [t.id, t]));
+export const EXPERIENCIAS = {
+  visita: 'Visita', cata: 'Cata', restaurante: 'Restaurante', alojamiento: 'Alojamiento',
+  tienda: 'Tienda', eventos: 'Eventos', otra: 'Otra experiencia',
+};
+export const tiposDeExperiencia = (b) => [...new Set((b.experiencias ?? []).map((e) => e.tipo))];
+// El enlace se guarda limpio en los datos. El código de afiliado se añade aquí, desde data/tiendas.json.
+export const enlaceCompra = (c) => {
+  const t = tiendaPorId.get(c.tienda);
+  const a = t?.afiliacion;
+  if (!a?.activa) return { href: c.url, afiliado: false, tienda: t?.nombre ?? c.tienda };
+  const u = new URL(c.url);
+  u.searchParams.set(a.parametro, a.valor);
+  return { href: u.toString(), afiliado: true, tienda: t.nombre };
+};
+export const hayAfiliacion = tiendasRaw.some((t) => t.afiliacion?.activa);
