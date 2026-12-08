@@ -41,6 +41,8 @@ const salida = {
   recuadroCanarias: redondear(proyeccion.getCompositionBorders()),
 };
 writeFileSync(join(raiz, 'src/lib/mapa.generado.json'), JSON.stringify(salida) + '\n');
+// El mismo mapa como fichero estático: las fichas lo citan con <use> en vez de repetir 90 KB de trazados en cada página.
+writeFileSync(join(raiz, 'public/mapa.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${salida.viewBox}"><defs>${salida.comunidades.map((c) => `<path id="c${c.id}" d="${c.d}"/>`).join('')}<path id="lindes" d="${salida.fronteras}"/><path id="canarias" d="${salida.recuadroCanarias}"/></defs></svg>\n`);
 
 // Bodegas con coordenadas, proyectadas con la misma proyección: src/lib/puntos.generado.json → { id: [x, y] }
 import { readdirSync } from 'node:fs';

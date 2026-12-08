@@ -1,6 +1,8 @@
 ---
 // España con sus comunidades: resalta las de la ficha y, si hay coordenadas, marca el punto. Sustituye al contorno simplificado.
-import { comunidades, fronteras, recuadroCanarias, viewBox } from '../lib/mapa.js';
+import { comunidades, viewBox } from '../lib/mapa.js';
+import { url } from '../lib/datos.js';
+const mapa = url('/mapa.svg');
 import puntos from '../lib/puntos.generado.json';
 const { clave, ccaa = [], rotulo, tonos } = Astro.props;
 const p = clave ? puntos[clave] : null;
@@ -10,9 +12,9 @@ const izquierda = p && p[0] > 560;
 ---
 <figure class="mapa-lugar anima">
   <svg viewBox={viewBox} role="img" aria-label={`${rotulo}: situación en España (${ccaa.join(', ')})`}>
-    {comunidades.map((c) => <path d={c.d} class={`suelo tono-${nivel(c.nombre)}`}>{tonos && tonos.get(c.nombre) > 0 && <title>{c.nombre}: {tonos.get(c.nombre)} zonas</title>}</path>)}
-    <path d={fronteras} class="linde" />
-    <path d={recuadroCanarias} class="recuadro" />
+    {comunidades.map((c) => <use href={`${mapa}#c${c.id}`} class={`suelo tono-${nivel(c.nombre)}`}>{tonos && tonos.get(c.nombre) > 0 && <title>{c.nombre}: {tonos.get(c.nombre)} zonas</title>}</use>)}
+    <use href={`${mapa}#lindes`} class="linde" />
+    <use href={`${mapa}#canarias`} class="recuadro" />
     {p && (
       <g class="marca-lugar">
         <circle cx={p[0]} cy={p[1]} r="16" class="halo" />

@@ -38,7 +38,7 @@ const zonasTop = zonasPrincipales.map((z) => ({ rotulo: z.nombre.split(' / ')[0]
 const uvasTop = variedades.map((v) => ({ rotulo: v.nombre, valor: zonasPrincipales.filter((z) => (z.variedades ?? []).some((u) => u.variedad === v.id)).length, color: v.color === 'tinta' ? 'var(--tinto)' : 'var(--blanco)', href: url(`/variedades/${v.id}/`) })).sort((a, b) => b.valor - a.valor).slice(0, 10);
 const uvasColor = contar(variedades, (v) => v.color).map(([c, n]) => ({ rotulo: c === 'tinta' ? 'Tintas' : 'Blancas', valor: n, color: c === 'tinta' ? 'var(--tinto)' : 'var(--blanco)' }));
 ---
-<Base>
+<Base sinBuscador>
   <section class="hero portada">
     <div class="hero-texto">
       <p class="mono">Registro oficial completo · MAPA, 2 de julio de 2026</p>
@@ -46,9 +46,9 @@ const uvasColor = contar(variedades, (v) => v.color).map(([c, n]) => ({ rotulo: 
       <p class="suave">Cada zona con sus uvas, cada bodega con sus vinos, y cada dato con su fuente.</p>
       <div class="buscador" data-base={url('/')}>
         <label class="mono" for="q">Busca una zona, una uva, una bodega o un vino</label>
-        <input id="q" type="search" autocomplete="off" placeholder="Ej.: Godello, Tarancón, Cencibel, Uclés…" aria-controls="resultados" />
-        <ul id="resultados" class="resultados" hidden></ul>
-        <p id="estado-busqueda" class="mono" role="status"></p>
+        <input id="q" type="search" autocomplete="off" placeholder="Ej.: Godello, Tarancón, Cencibel, Uclés…" />
+        <ul class="resultados" hidden></ul>
+        <p class="mono estado-busqueda" role="status"></p>
       </div>
       <dl class="cifras">
         <div class="cifra"><dt>Zonas oficiales</dt><dd data-cuenta={zonasPrincipales.length}>{zonasPrincipales.length}</dd></div>
@@ -237,43 +237,4 @@ const uvasColor = contar(variedades, (v) => v.color).map(([c, n]) => ({ rotulo: 
     for (const dd of document.querySelectorAll('[data-cuenta]')) ver.observe(dd);
   }
 
-  // --- Buscador ---
-  const caja = document.querySelector('.buscador');
-  const entrada = document.getElementById('q');
-  const salida = document.getElementById('resultados');
-  const aviso = document.getElementById('estado-busqueda');
-  const limpiar = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' ').trim();
-  let indice = null;
-  let cargando = null;
-  const cargar = () => (cargando ??= fetch(caja.dataset.base + 'buscar.json').then((r) => r.json()).then((d) => (indice = d)).catch(() => { cargando = null; aviso.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.'; }));
-  const ORDEN = { Zona: 0, Subzona: 1, Uva: 2, Bodega: 3, Vino: 4 };
-
-  function buscar() {
-    const q = limpiar(entrada.value);
-    salida.replaceChildren();
-    if (!q || !indice) { salida.hidden = true; aviso.textContent = ''; return; }
-    const palabras = q.split(' ');
-    const hallados = indice
-      .filter((e) => palabras.every((p) => e.k.includes(p)))
-      .sort((a, b) => Number(!limpiar(a.n).startsWith(q)) - Number(!limpiar(b.n).startsWith(q)) || ORDEN[a.t] - ORDEN[b.t] || a.n.localeCompare(b.n, 'es'));
-    for (const e of hallados.slice(0, 10)) {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = caja.dataset.base + e.u;
-      const tipo = document.createElement('span');
-      tipo.className = 'mono';
-      tipo.textContent = e.t;
-      const nombre = document.createElement('strong');
-      nombre.textContent = e.n;
-      const detalle = document.createElement('span');
-      detalle.textContent = e.d;
-      a.append(tipo, nombre, detalle);
-      li.append(a);
-      salida.append(li);
-    }
-    salida.hidden = hallados.length === 0;
-    aviso.textContent = hallados.length === 0 ? 'Sin resultados. Prueba con otro nombre o con menos palabras.' : hallados.length > 10 ? `10 de ${hallados.length} resultados` : hallados.length === 1 ? '1 resultado' : `${hallados.length} resultados`;
-  }
-  entrada.addEventListener('focus', cargar, { once: true });
-  entrada.addEventListener('input', () => cargar().then(buscar));
 </script>
