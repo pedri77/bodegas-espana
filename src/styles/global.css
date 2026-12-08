@@ -108,6 +108,15 @@ th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--bor
 .region[data-ccaa]:hover { fill: var(--acento); }
 .con-seleccion .region[data-ccaa]:not(.activa) { opacity: .45; }
 .region.activa { fill: var(--acento); }
+@keyframes region-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+#mapa.entrada .region { animation: region-entra .45s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 30ms); }
+#mapa.entrada .recuento { animation: region-entra .4s ease-out .7s both; }
+.mapa-espana .filtro { margin: 0; }
+.leyenda-mapa { display: flex; align-items: center; gap: 4px; color: var(--texto-3); }
+.leyenda-mapa i { width: 22px; height: 10px; border-radius: 2px; background: currentColor; }
+.leyenda-mapa i.tono-0 { color: #2b1924; } .leyenda-mapa i.tono-1 { color: #4a2233; } .leyenda-mapa i.tono-2 { color: #6e2a41; } .leyenda-mapa i.tono-3 { color: #963550; } .leyenda-mapa i.tono-4 { color: #c2415f; }
+.leyenda-mapa span:first-child { margin-right: 4px; } .leyenda-mapa span:last-child { margin-left: 4px; }
+.mapa-info { min-height: 1.5em; color: var(--texto-2); }
 .fronteras { fill: none; stroke: var(--fondo); stroke-width: 1.2; stroke-linejoin: round; pointer-events: none; }
 .recuadro { fill: none; stroke: var(--borde-fuerte); stroke-dasharray: 3 3; pointer-events: none; }
 .recuento { fill: var(--texto); font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 11px; font-weight: 500; text-anchor: middle; pointer-events: none; paint-order: stroke; stroke: rgba(23, 13, 20, .55); stroke-width: 3px; }
@@ -126,3 +135,11 @@ th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--bor
 .experiencias .mono a { color: var(--texto-3); }
 .premio { font-size: 15px; color: var(--texto-2); }
 .compra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; font-size: 15px; padding-top: 10px; border-top: 1px solid var(--borde); }
+.portada .cifras .cifra:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.racimo, .icono-vino, .icono-barrica { flex: none; }
+.icono-barrica { vertical-align: -3px; margin-right: 6px; }
+.tarjeta.con-racimo { position: relative; padding-right: 70px; }
+.tarjeta.con-racimo .racimo { position: absolute; top: 14px; right: 14px; transition: transform .2s ease-out; }
+.tarjeta.con-racimo:hover .racimo { transform: rotate(-6deg) translateY(-2px); }
+.cabecera-uva { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.cabecera-uva > div { display: flex; flex-direction: column; gap: 8px; min-width: 0; }

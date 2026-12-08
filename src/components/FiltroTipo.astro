@@ -1,13 +1,14 @@
 ---
 // Chips que filtran por tipo de vino los elementos [data-tipo] del contenedor indicado.
 import { TIPOS } from '../lib/datos.js';
+import IconoVino from './IconoVino.astro';
 const { tipos, objetivo } = Astro.props;
 const lista = [...new Set(tipos)];
 ---
 {lista.length > 1 && (
   <div class="filtro" data-filtro={objetivo}>
     <button type="button" class="chip chip-btn" aria-pressed="true" data-valor="todos"><span class="punto" style="background:var(--texto)"></span>Todos</button>
-    {lista.map((t) => <button type="button" class="chip chip-btn" aria-pressed="false" data-valor={t}><span class={`punto ${t}`}></span>{TIPOS[t]}</button>)}
+    {lista.map((t) => <button type="button" class="chip chip-btn" aria-pressed="false" data-valor={t}><IconoVino tipo={t} tam={18} />{TIPOS[t]}</button>)}
   </div>
 )}
 <script>

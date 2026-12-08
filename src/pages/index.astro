@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import { zonas, variedades, bodegas, vinos, zonasPrincipales, subzonasDe, bodegasDeZona, FIGURAS, numero, url } from '../lib/datos.js';
 import { comunidades, fronteras, recuadroCanarias, viewBox } from '../lib/mapa.js';
 
-const porCcaa = new Map(comunidades.filter((c) => c.interactiva).map((c) => [c.nombre, { zonas: 0, inscritas: 0 }]));
+const porCcaa = new Map(comunidades.filter((c) => c.interactiva).map((c) => [c.nombre, { zonas: 0, inscritas: 0, fichas: 0 }]));
+for (const b of bodegas) { const g = porCcaa.get(b.ccaa); if (g) g.fichas += 1; }
 for (const z of zonasPrincipales) {
   for (const c of z.ccaa) {
     const g = porCcaa.get(c);
@@ -12,6 +13,10 @@ for (const z of zonasPrincipales) {
 }
 const maximo = Math.max(...[...porCcaa.values()].map((g) => g.zonas));
 const tono = (n) => (n === 0 ? 0 : 1 + Math.min(3, Math.floor((n / maximo) * 4)));
+// Bodegas con ficha: tramos fijos, para que el mapa no cambie de lectura con cada carga de datos
+const TRAMOS = [1, 50, 200, 400];
+const tonoFichas = (n) => TRAMOS.filter((t) => n >= t).length;
+const interactivas = comunidades.filter((c) => c.interactiva);
 const inscritasTotal = zonasPrincipales.reduce((s, z) => s + (z.cifras?.bodegas_inscritas ?? 0), 0);
 const lista = [...porCcaa.entries()].sort((a, b) => a[0].localeCompare(b[0], 'es'));
 const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.some((z) => z.figura === f));
@@ -29,24 +34,34 @@ const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.
         <p id="estado-busqueda" class="mono" role="status"></p>
       </div>
       <dl class="cifras">
-        <div class="cifra"><dt>Zonas oficiales</dt><dd>{zonasPrincipales.length}</dd></div>
-        <div class="cifra"><dt>Variedades</dt><dd>{variedades.length}</dd></div>
-        <div class="cifra"><dt>Bodegas inscritas en DOP</dt><dd>{numero(inscritasTotal)}</dd></div>
-        <div class="cifra"><dt>Bodegas con ficha</dt><dd>{numero(bodegas.length)}</dd></div>
+        <div class="cifra"><dt>Zonas oficiales</dt><dd data-cuenta={zonasPrincipales.length}>{zonasPrincipales.length}</dd></div>
+        <div class="cifra"><dt>Variedades</dt><dd data-cuenta={variedades.length}>{variedades.length}</dd></div>
+        <div class="cifra"><dt>Bodegas inscritas en DOP</dt><dd data-cuenta={inscritasTotal}>{numero(inscritasTotal)}</dd></div>
+        <div class="cifra"><dt>Bodegas con ficha</dt><dd data-cuenta={bodegas.length}>{numero(bodegas.length)}</dd></div>
+        <div class="cifra"><dt>Vinos</dt><dd data-cuenta={vinos.length}>{numero(vinos.length)}</dd></div>
       </dl>
     </div>
     <figure class="mapa-espana">
-      <svg viewBox={viewBox} aria-hidden="true" id="mapa">
-        {comunidades.map((c) => (
-          <path d={c.d} class={c.interactiva ? `region tono-${tono(porCcaa.get(c.nombre).zonas)}` : 'region inerte'} data-ccaa={c.interactiva ? c.nombre : undefined}>
-            {c.interactiva && <title>{c.nombre}: {porCcaa.get(c.nombre).zonas} zonas</title>}
-          </path>
-        ))}
+      <div class="filtro" id="modo-mapa" role="group" aria-label="Qué muestra el mapa">
+        <button type="button" class="chip chip-btn" aria-pressed="true" data-modo="fichas">Bodegas con ficha</button>
+        <button type="button" class="chip chip-btn" aria-pressed="false" data-modo="zonas">Zonas</button>
+      </div>
+      <svg viewBox={viewBox} aria-hidden="true" id="mapa" class="entrada">
+        {comunidades.map((c, i) => {
+          const g = porCcaa.get(c.nombre);
+          return c.interactiva
+            ? <path d={c.d} class={`region tono-${tonoFichas(g.fichas)}`} style={`--i:${i}`} data-ccaa={c.nombre} data-zonas={g.zonas} data-fichas={g.fichas} data-tono-zonas={tono(g.zonas)} data-tono-fichas={tonoFichas(g.fichas)}><title>{c.nombre}: {g.zonas} zonas, {numero(g.fichas)} bodegas con ficha</title></path>
+            : <path d={c.d} class="region inerte" />;
+        })}
         <path d={fronteras} class="fronteras" />
         <path d={recuadroCanarias} class="recuadro" />
-        {comunidades.filter((c) => c.interactiva).map((c) => <text x={c.cx} y={c.cy + 4} class="recuento" data-ccaa={c.nombre}>{porCcaa.get(c.nombre).zonas}</text>)}
+        {interactivas.map((c) => <text x={c.cx} y={c.cy + 4} class="recuento" data-ccaa={c.nombre} data-zonas={porCcaa.get(c.nombre).zonas} data-fichas={porCcaa.get(c.nombre).fichas}>{porCcaa.get(c.nombre).fichas}</text>)}
       </svg>
-      <figcaption class="mono">Número de zonas por comunidad · toca una para filtrar · geometría: IGN, vía es-atlas</figcaption>
+      <div class="leyenda-mapa mono" id="leyenda-mapa" aria-hidden="true">
+        <span>Menos</span>{[0, 1, 2, 3, 4].map((t) => <i class={`tono-${t}`}></i>)}<span>Más</span>
+      </div>
+      <p class="mono mapa-info" id="mapa-info" data-reposo="Bodegas con ficha por comunidad · toca una para ver sus zonas">Bodegas con ficha por comunidad · toca una para ver sus zonas</p>
+      <figcaption class="mono">Geometría: IGN, vía es-atlas</figcaption>
     </figure>
   </section>
 
@@ -120,6 +135,48 @@ const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.
       aplicar();
       document.getElementById('zonas').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     });
+  }
+
+  // --- Mapa: qué se pinta, y aviso al pasar por una comunidad ---
+  const mapa = document.getElementById('mapa');
+  const info = document.getElementById('mapa-info');
+  const miles = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  let modo = 'fichas';
+  document.getElementById('modo-mapa').addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    modo = b.dataset.modo;
+    for (const x of b.parentElement.children) x.setAttribute('aria-pressed', String(x === b));
+    for (const r of mapa.querySelectorAll('path[data-ccaa]')) {
+      r.classList.remove('tono-0', 'tono-1', 'tono-2', 'tono-3', 'tono-4');
+      r.classList.add('tono-' + (modo === 'fichas' ? r.dataset.tonoFichas : r.dataset.tonoZonas));
+    }
+    for (const t of mapa.querySelectorAll('text[data-ccaa]')) t.textContent = t.dataset[modo];
+    info.dataset.reposo = (modo === 'fichas' ? 'Bodegas con ficha' : 'Zonas') + ' por comunidad · toca una para ver sus zonas';
+    info.textContent = info.dataset.reposo;
+  });
+  const describir = (r) => `${r.dataset.ccaa} · ${r.dataset.zonas} ${r.dataset.zonas === '1' ? 'zona' : 'zonas'} · ${miles(r.dataset.fichas)} ${r.dataset.fichas === '1' ? 'bodega' : 'bodegas'} con ficha`;
+  mapa.addEventListener('pointerover', (e) => { const r = e.target.closest('path[data-ccaa]'); if (r) info.textContent = describir(r); });
+  mapa.addEventListener('pointerleave', () => { info.textContent = info.dataset.reposo; });
+  mapa.addEventListener('animationend', () => mapa.classList.remove('entrada'), { once: true });
+
+  // --- Cifras que suben al entrar en pantalla ---
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    const ver = new IntersectionObserver((entradas) => {
+      for (const en of entradas) {
+        if (!en.isIntersecting) continue;
+        ver.unobserve(en.target);
+        const fin = Number(en.target.dataset.cuenta);
+        const t0 = performance.now();
+        const paso = (t) => {
+          const p = Math.min(1, (t - t0) / 900);
+          en.target.textContent = miles(Math.round(fin * (1 - Math.pow(1 - p, 3))));
+          if (p < 1) requestAnimationFrame(paso);
+        };
+        requestAnimationFrame(paso);
+      }
+    }, { threshold: 0.6 });
+    for (const dd of document.querySelectorAll('[data-cuenta]')) ver.observe(dd);
   }
 
   // --- Buscador ---

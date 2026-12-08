@@ -1,4 +1,6 @@
 ---
+import IconoVino from '../../components/IconoVino.astro';
+import IconoBarrica from '../../components/IconoBarrica.astro';
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
@@ -24,6 +26,7 @@ const esquema = {
   address: { '@type': 'PostalAddress', streetAddress: b.direccion, addressLocality: b.municipio, addressRegion: b.provincia, addressCountry: 'ES' },
   ...(b.coordenadas ? { geo: { '@type': 'GeoCoordinates', longitude: b.coordenadas[0], latitude: b.coordenadas[1] } } : {}),
 };
+const MADERA = new Set(['roble', 'crianza', 'reserva', 'gran-reserva']);
 ---
 <Base titulo={b.nombre} descripcion={`${b.nombre}, bodega de ${lugarDe(b)}: vinos, tipo, crianza y uvas.`}>
   <script type="application/ld+json" set:html={JSON.stringify(esquema)} />
@@ -83,11 +86,11 @@ const esquema = {
           {vinos.map((v) => (
             <article class="vino-card" data-tipo={v.tipo}>
               <header>
-                <span class="mono tipo" style={`color:var(--${v.tipo})`}><span class={`punto ${v.tipo}`}></span>{TIPOS[v.tipo]} · {figuraDeVino(v)}</span>
+                <span class="mono tipo" style={`color:var(--${v.tipo})`}><IconoVino tipo={v.tipo} />{TIPOS[v.tipo]} · {figuraDeVino(v)}</span>
                 {!v.verificado && <span class="pildora dudosa">Sin verificar</span>}
               </header>
               <h3>{v.nombre}</h3>
-              <p class="suave">{crianzaDe(v)} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
+              <p class="suave">{MADERA.has(v.crianza) && <IconoBarrica />}{crianzaDe(v)} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
               {(v.premios ?? []).map((p) => <p class="premio"><a href={p.url}>{p.medalla ?? 'Premio'}</a> · {p.concurso} {p.anio}{p.anada && ` · añada ${p.anada}`}</p>)}
               <div class="slots">
                 {Object.entries(GUIAS).map(([clave, nombre]) => {

@@ -1,16 +1,19 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Racimo from '../../components/Racimo.astro';
 import { variedades, zonasDeVariedad, url } from '../../lib/datos.js';
 ---
 <Base titulo="Variedades">
   <section>
     <h1>Variedades</h1>
     <p class="suave">Cada uva con sus nombres locales y las zonas donde se trabaja.</p>
+    <p class="mono">Los racimos son ilustraciones: el color es el de la uva, la forma no es la real.</p>
     <ul class="rejilla">
       {variedades.map((v) => (
         <li>
-          <a class="tarjeta" href={url(`/variedades/${v.id}/`)}>
-            <span class="mono"><span class={`punto ${v.color}`} style="display:inline-block;margin-right:8px"></span>{v.color}</span>
+          <a class="tarjeta con-racimo" href={url(`/variedades/${v.id}/`)}>
+            <Racimo id={v.id} color={v.color} tam={44} />
+            <span class="mono">{v.color}</span>
             <strong>{v.nombre}</strong>
             {v.sinonimos?.length > 0 && <span>{v.sinonimos.map((s) => s.nombre).join(', ')}</span>}
             <span>{zonasDeVariedad(v.id).length} zonas</span>

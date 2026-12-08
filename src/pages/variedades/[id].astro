@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Racimo from '../../components/Racimo.astro';
 import { variedades, zonasDeVariedad, FIGURAS, url } from '../../lib/datos.js';
 export function getStaticPaths() {
   return variedades.map((v) => ({ params: { id: v.id }, props: { v } }));
@@ -11,8 +12,13 @@ const autorizada = usos.filter((u) => u.uso.rol === 'autorizada');
 ---
 <Base titulo={v.nombre} descripcion={`${v.nombre}, uva ${v.color}: sinónimos y zonas de España donde se cultiva.`}>
   <section>
-    <p class="mono">Uva {v.color}</p>
-    <h1>{v.nombre}</h1>
+    <div class="cabecera-uva">
+      <Racimo id={v.id} color={v.color} tam={96} />
+      <div>
+        <p class="mono">Uva {v.color}</p>
+        <h1>{v.nombre}</h1>
+      </div>
+    </div>
     {v.sinonimos?.length > 0 && (
       <dl class="datos">
         {v.sinonimos.map((s) => <><dt>{s.nombre}</dt><dd>{s.ambito ?? ''}</dd></>)}
