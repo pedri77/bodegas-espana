@@ -2,7 +2,7 @@
 import IconoVino from '../../components/IconoVino.astro';
 import IconoBarrica from '../../components/IconoBarrica.astro';
 import Base from '../../layouts/Base.astro';
-import MapaSituacion from '../../components/MapaSituacion.astro';
+import MapaLugar from '../../components/MapaLugar.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
 import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, lugarDe, crianzaDe, faltaDe, enlaceCompra, hayAfiliacion, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
 export function getStaticPaths() {
@@ -54,7 +54,7 @@ const MADERA = new Set(['roble', 'crianza', 'reserva', 'gran-reserva']);
         <p class="mono">{DETALLES[b.detalle]} · {faltaDe(b)}</p>
       </div>
     </div>
-    <MapaSituacion lon={b.coordenadas?.[0]} lat={b.coordenadas?.[1]} rotulo={b.municipio ?? b.nombre} />
+    <MapaLugar clave={b.id} ccaa={[b.ccaa]} rotulo={b.municipio ?? b.nombre} />
   </section>
 
   <section class="bloque">

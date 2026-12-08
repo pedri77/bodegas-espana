@@ -1,8 +1,9 @@
 ---
 import IconoVino from '../../components/IconoVino.astro';
 import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import Base from '../../layouts/Base.astro';
-import MapaSituacion from '../../components/MapaSituacion.astro';
+import MapaLugar from '../../components/MapaLugar.astro';
 import MapaPuntos from '../../components/MapaPuntos.astro';
 import GraficoBarras from '../../components/GraficoBarras.astro';
 import GraficoDonut from '../../components/GraficoDonut.astro';
@@ -12,7 +13,7 @@ export function getStaticPaths() {
   return zonas.map((z) => ({ params: { id: z.id }, props: { z } }));
 }
 const { z } = Astro.props;
-const hayImagen = existsSync(new URL(`../../../public/img/zonas/${z.id}.webp`, import.meta.url));
+const hayImagen = existsSync(join(process.cwd(), 'public/img/zonas', `${z.id}.webp`));
 const padre = z.zona_padre ? zonaPorId.get(z.zona_padre) : null;
 const subzonas = subzonasDe(z.id);
 const bodegas = bodegasDeZona(z.id);
@@ -46,7 +47,7 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
       </dl>
       {c && <p class="mono">Cifras del MAPA · campaña {c.campana}</p>}
     </div>
-    <MapaSituacion lon={z.centro?.[0]} lat={z.centro?.[1]} rotulo={z.nombre.split(' / ')[0]} />
+    <MapaLugar clave={`zona:${z.id}`} ccaa={z.ccaa} rotulo={z.nombre.split(' / ')[0]} />
   </section>
 
   {hayImagen && (

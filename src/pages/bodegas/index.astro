@@ -1,12 +1,39 @@
 ---
 import Base from '../../layouts/Base.astro';
+import GraficoDonut from '../../components/GraficoDonut.astro';
+import GraficoBarras from '../../components/GraficoBarras.astro';
 import { bodegas, vinosDeBodega, zonaPorId, tiposDeExperiencia, lugarDe, DETALLES, EXPERIENCIAS, url } from '../../lib/datos.js';
 const tipos = Object.keys(EXPERIENCIAS).filter((t) => bodegas.some((b) => tiposDeExperiencia(b).includes(t)));
+const PALETA = ['#c2415f', '#ebd27a', '#9fd8d0', '#f7b7ae', '#d08a3c', '#c9a0dc', '#6f8f5a', '#5a3d4c'];
+const contar = (lista, clave) => [...lista.reduce((m, x) => { for (const k of [].concat(clave(x) ?? [])) m.set(k, (m.get(k) ?? 0) + 1); return m; }, new Map())].sort((a, b) => b[1] - a[1]);
+const ccaas = contar(bodegas, (b) => b.ccaa);
+const porComunidad = ccaas.slice(0, 10).map(([c, n]) => ({ rotulo: c, valor: n }));
+const conVinos = bodegas.filter((b) => vinosDeBodega(b.id).length > 0).length;
+const partesVinos = [{ rotulo: 'Con vinos cargados', valor: conVinos, color: '#ebd27a' }, { rotulo: 'Solo la ficha', valor: bodegas.length - conVinos, color: '#5a3d4c' }];
+const visitables = bodegas.filter((b) => tiposDeExperiencia(b).length > 0).length;
+const partesVisita = [{ rotulo: 'Con visita u otra experiencia', valor: visitables, color: '#9fd8d0' }, { rotulo: 'Sin dato de visitas', valor: bodegas.length - visitables, color: '#5a3d4c' }];
+const porExperiencia = contar(bodegas, (b) => tiposDeExperiencia(b)).map(([t, n], i) => ({ rotulo: EXPERIENCIAS[t], valor: n, color: PALETA[i % 7] }));
+const limpiar = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 ---
 <Base titulo="Bodegas">
   <section>
     <h1>Bodegas</h1>
     <p class="suave">{bodegas.length === 1 ? 'Una bodega cargada por ahora.' : `${bodegas.length} bodegas cargadas por ahora.`} La carga avanza zona a zona.</p>
+    <div class="graficos">
+      <GraficoBarras titulo="Bodegas con ficha por comunidad" filas={porComunidad} nota={ccaas.length > 10 ? `Las 10 primeras de ${ccaas.length} comunidades` : null} />
+      <GraficoDonut titulo="Bodegas con vinos cargados" partes={partesVinos} centro={`${Math.round((conVinos / bodegas.length) * 100)} %`} sub="con vinos" />
+      <GraficoDonut titulo="Bodegas con experiencias" partes={partesVisita} centro={visitables} sub="visitables" nota="Solo cuenta lo que publica el Consejo Regulador de cada zona" />
+      {porExperiencia.length > 1 && <GraficoBarras titulo="Experiencias que ofrecen" filas={porExperiencia} />}
+    </div>
+    <div class="buscador-lista">
+      <label class="mono" for="q-bodegas">Filtra por nombre, municipio o zona</label>
+      <input id="q-bodegas" type="search" autocomplete="off" placeholder="Ej.: Haro, Albariño, Cooperativa…" />
+      <label class="mono" for="ccaa-bodegas">Comunidad</label>
+      <select id="ccaa-bodegas">
+        <option value="">Todas</option>
+        {ccaas.map(([c, n]) => <option value={c}>{c} ({n})</option>)}
+      </select>
+    </div>
     {tipos.length > 0 && (
       <div class="filtro" id="filtro-experiencia" role="group" aria-label="Filtrar por experiencia">
         <button type="button" class="chip chip-btn" aria-pressed="true" data-exp="">Todas</button>
@@ -16,7 +43,7 @@ const tipos = Object.keys(EXPERIENCIAS).filter((t) => bodegas.some((b) => tiposD
     <p class="mono" id="resumen-bodegas" role="status"></p>
     <ul class="rejilla" id="lista-bodegas">
       {bodegas.map((b) => (
-        <li data-exp={tiposDeExperiencia(b).join('|')}>
+        <li data-exp={tiposDeExperiencia(b).join('|')} data-ccaa={b.ccaa} data-k={limpiar([b.nombre, b.municipio ?? '', b.provincia ?? '', ...(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre ?? '')].join(' '))}>
           <a class="tarjeta" href={url(`/bodegas/${b.id}/`)}>
             <span class="mono">{(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre).join(' · ') || 'Sin indicación geográfica'}</span>
             <strong>{b.nombre}</strong>
@@ -27,22 +54,42 @@ const tipos = Object.keys(EXPERIENCIAS).filter((t) => bodegas.some((b) => tiposD
         </li>
       ))}
     </ul>
+    <button type="button" class="chip chip-btn" id="mas-bodegas" hidden>Ver más bodegas</button>
   </section>
 </Base>
 
 <script>
+  // Filtros combinados (experiencia, comunidad y texto) y lista por tandas: sin JavaScript se ve la lista entera.
   const grupo = document.getElementById('filtro-experiencia');
   const filas = [...document.querySelectorAll('#lista-bodegas > li')];
   const resumen = document.getElementById('resumen-bodegas');
+  const texto = document.getElementById('q-bodegas');
+  const comunidad = document.getElementById('ccaa-bodegas');
+  const mas = document.getElementById('mas-bodegas');
+  const TANDA = 60;
+  const estado = { exp: '', limite: TANDA };
+  const limpiar = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  function aplicar() {
+    const palabras = limpiar(texto.value).split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const li of filas) {
+      const ok = (!estado.exp || li.dataset.exp.split('|').includes(estado.exp)) && (!comunidad.value || li.dataset.ccaa === comunidad.value) && palabras.every((p) => li.dataset.k.includes(p));
+      if (ok) n += 1;
+      li.hidden = !ok || n > estado.limite;
+    }
+    mas.hidden = n <= estado.limite;
+    mas.textContent = `Ver ${Math.min(TANDA, n - estado.limite)} más (quedan ${n - estado.limite})`;
+    resumen.textContent = n === 1 ? '1 bodega' : `${n.toLocaleString('es-ES')} bodegas`;
+  }
+  const reiniciar = () => { estado.limite = TANDA; aplicar(); };
   grupo?.addEventListener('click', (e) => {
     const boton = e.target.closest('button');
     if (!boton) return;
     for (const b of grupo.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === boton));
-    let n = 0;
-    for (const li of filas) {
-      li.hidden = Boolean(boton.dataset.exp) && !li.dataset.exp.split('|').includes(boton.dataset.exp);
-      if (!li.hidden) n += 1;
-    }
-    resumen.textContent = boton.dataset.exp ? (n === 1 ? '1 bodega' : `${n} bodegas`) : '';
+    estado.exp = boton.dataset.exp; reiniciar();
   });
+  texto.addEventListener('input', reiniciar);
+  comunidad.addEventListener('change', reiniciar);
+  mas.addEventListener('click', () => { estado.limite += TANDA; aplicar(); });
+  aplicar();
 </script>

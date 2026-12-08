@@ -1,6 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Racimo from '../../components/Racimo.astro';
+import MapaLugar from '../../components/MapaLugar.astro';
+import GraficoBarras from '../../components/GraficoBarras.astro';
+import GraficoDonut from '../../components/GraficoDonut.astro';
 import { variedades, zonasDeVariedad, FIGURAS, url } from '../../lib/datos.js';
 export function getStaticPaths() {
   return variedades.map((v) => ({ params: { id: v.id }, props: { v } }));
@@ -9,6 +12,12 @@ const { v } = Astro.props;
 const usos = zonasDeVariedad(v.id);
 const principal = usos.filter((u) => u.uso.rol === 'principal');
 const autorizada = usos.filter((u) => u.uso.rol === 'autorizada');
+const porCcaa = new Map();
+for (const { zona } of usos) for (const c of zona.ccaa) porCcaa.set(c, (porCcaa.get(c) ?? 0) + 1);
+const maximo = Math.max(1, ...porCcaa.values());
+const tonos = new Map([...porCcaa].map(([c, n]) => [c, 1 + Math.min(3, Math.floor((n / maximo) * 4))]));
+const barras = [...porCcaa].sort((a, b) => b[1] - a[1]).slice(0, 8).map(([c, n]) => ({ rotulo: c, valor: n, color: v.color === 'tinta' ? 'var(--tinto)' : 'var(--blanco)' }));
+const roles = [{ rotulo: 'Principal', valor: principal.length, color: '#ebd27a' }, { rotulo: 'Autorizada', valor: autorizada.length, color: '#963550' }];
 ---
 <Base titulo={v.nombre} descripcion={`${v.nombre}, uva ${v.color}: sinónimos y zonas de España donde se cultiva.`}>
   <section>
@@ -25,6 +34,16 @@ const autorizada = usos.filter((u) => u.uso.rol === 'autorizada');
       </dl>
     )}
   </section>
+  {usos.length > 0 && (
+    <section class="bloque">
+      <h2>Dónde se cultiva</h2>
+      <div class="graficos">
+        <MapaLugar ccaa={[...porCcaa.keys()]} rotulo={v.nombre} tonos={tonos}>Comunidades con alguna zona que la autoriza · más oscuro, más zonas · geometría: IGN, vía es-atlas</MapaLugar>
+        <GraficoBarras titulo="Zonas que la autorizan, por comunidad" filas={barras} nota={porCcaa.size > 8 ? `Las 8 primeras de ${porCcaa.size} comunidades` : null} />
+        <GraficoDonut titulo="Papel en esas zonas" partes={roles} centro={usos.length} sub="zonas" />
+      </div>
+    </section>
+  )}
   {[['Uva principal en', principal], ['Autorizada en', autorizada]].map(([rotulo, lista]) => lista.length > 0 && (
     <section>
       <h2>{rotulo}</h2>
