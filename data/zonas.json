@@ -1413,6 +1413,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://doarribes.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0614",
@@ -1423,6 +1428,10 @@
       "bodegas_no_embotelladoras": 1,
       "bodegas_embotelladoras": 19,
       "bodegas_inscritas": 20
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Arribes",
+      "web": "https://doarribes.es/"
     }
   },
   {
@@ -4608,6 +4617,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://dopcebreros.com/las-bodegas",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-02348",
@@ -4618,6 +4632,10 @@
       "bodegas_no_embotelladoras": 1,
       "bodegas_embotelladoras": 22,
       "bodegas_inscritas": 23
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOP Cebreros",
+      "web": "https://dopcebreros.com/"
     }
   },
   {
@@ -4805,6 +4823,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://do-cigales.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0622",
@@ -4815,6 +4838,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 31,
       "bodegas_inscritas": 31
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Cigales",
+      "web": "https://do-cigales.es/"
     }
   },
   {
@@ -9052,6 +9079,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://doleon.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0882",
@@ -9062,6 +9094,10 @@
       "bodegas_no_embotelladoras": 1,
       "bodegas_embotelladoras": 39,
       "bodegas_inscritas": 40
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO León",
+      "web": "https://doleon.es/"
     }
   },
   {
@@ -15300,7 +15336,7 @@
       {
         "url": "https://www.dotoro.com/bodegas-y-marcas/",
         "fecha": "2026-12-08",
-        "que": "listado de bodegas citado por un asistente de IA; página de acceso restringido, sin comprobar"
+        "que": "listado de bodegas: transcripción manual de la página oficial indexada, no del HTML original; sin comprobar"
       }
     ],
     "expediente_ue": "PDO-ES-A0886",

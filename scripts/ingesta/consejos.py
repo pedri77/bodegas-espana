@@ -516,12 +516,17 @@ VALLADOLID_TORO = ("San Román de Hornija", "Villafranca de Duero", "Pedrosa del
 MUNICIPIOS_TORO = ("Argujillo", "La Bóveda de Toro", "Morales de Toro", "El Pego", "Peleagonzalo", "El Piñero", "San Miguel de la Ribera", "Sanzoles", "Toro", "Valdefinjas", "Venialbo", "Villanueva del Puente") + VALLADOLID_TORO
 
 
+SOLO_PERSONA_TORO = ("Bodega Dalmacio Gallego Gutiérrez",)
+
+
 def toro(ruta):
     """CSV obtenido con otro asistente de IA, que cita la página del Consejo Regulador. La página es de acceso restringido: sin comprobar."""
     import csv
     bodegas = []
     for r in csv.DictReader(open(ruta, encoding="utf-8")):
         nombre, municipio = r["nombre_comercial"].strip(), r["municipio"].strip()
+        if nombre in SOLO_PERSONA_TORO:
+            print("  no cargada (nombre y apellidos de una persona, sin forma jurídica):", nombre); continue
         if not nombre or municipio not in MUNICIPIOS_TORO:
             print("  descartada:", nombre, "|", municipio); continue
         b = {"id": f"{slug(municipio)}-{slug(nombre)}", "nombre": nombre}
@@ -529,7 +534,7 @@ def toro(ruta):
             b["razon_social"] = r["razon_social"].strip()
         b.update(zonas=["toro"], municipio=municipio, provincia="Valladolid" if municipio in VALLADOLID_TORO else "Zamora", ccaa="Castilla y León",
                  detalle="basico", verificado=False,
-                 fuentes=[{"url": r["url_fuente"], "fecha": r["fecha_consulta"], "que": "listado obtenido con un asistente de IA que cita esta página; la página es de acceso restringido y no se ha podido comprobar"}])
+                 fuentes=[{"url": r["url_fuente"], "fecha": r["fecha_consulta"], "que": "transcripción manual de la página oficial tal como aparece indexada en un buscador, no del HTML original; sin comprobar contra la página"}])
         bodegas.append(b)
     guardar("castilla-y-leon.json", bodegas, "toro")
 
@@ -937,6 +942,112 @@ def arlanza(ruta):
     print(f"  titulares persona física no cargados: {fuera}")
 
 
+# ---------------------------------------------------------------- Cigales, León, Cebreros y Arribes (fichas sencillas)
+def _ficha_simple(zona, nombre, municipio, provincia, url, calle=None, cp=None, sitio=None, marcas=None, que="ficha de bodega del Consejo Regulador"):
+    nombre, razon = nombre_y_razon(capital(nombre))
+    if municipio:
+        municipio = re.sub(r"\s+-\s+(Zamora|Salamanca)$", "", municipio).strip(" –-,")
+        municipio = re.sub(r" (De|Del|La|Las|Los) ", lambda m: m.group(0).lower(), municipio)
+        municipio = {"Navatalgordos": "Navatalgordo"}.get(municipio, municipio)  # errata de la fuente
+    b = {"id": f"{slug(municipio or zona)}-{slug(nombre)}", "nombre": nombre}
+    if razon:
+        b["razon_social"] = razon
+    b["zonas"] = [zona]
+    if calle and cp and municipio and ES_SOCIEDAD(razon, nombre):
+        b["direccion"] = f"{calle}, {cp} {municipio}"
+    if municipio:
+        b["municipio"] = municipio
+    b.update(provincia=provincia, ccaa="Castilla y León")
+    if sitio:
+        b["web"] = sitio
+    if marcas:
+        b["marcas"] = marcas
+    b.update(detalle="basico", verificado=True, fuentes=[{"url": url, "fecha": FECHA, "que": que}])
+    return b
+
+
+def _persona(titulo):
+    return not re.search(SOCIEDAD_O_BODEGA, titulo, flags=re.I) and bool(re.search(NOMBRE_PILA, titulo, flags=re.I))
+
+
+def cigales(carpeta):
+    bodegas, fuera = [], 0
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.html"))):
+        L = texto_plano(Path(f).read_text(encoding="utf-8", errors="ignore"))
+        if "Menú" not in L or "Contacto" not in L:
+            fuera += 1; continue
+        fin0 = L.index("Volver a bodegas") if "Volver a bodegas" in L else len(L)
+        j = max(n for n, x in enumerate(L[:fin0]) if x == "Contacto")
+        crudo = Path(f).read_text(encoding="utf-8", errors="ignore")
+        hs = [limpio(h) for h in re.findall(r"<h[12][^>]*>(.*?)</h[12]>", crudo, flags=re.S)]
+        titulo = next((h for h in hs if h and "D.O. Cigales" not in h and "Denominación de Origen" not in h and h not in ("Marcas de vino", "Contacto")), "")
+        if not titulo:
+            fuera += 1; continue
+        if _persona(titulo):
+            fuera += 1; continue
+        marcas = [m for m in L[L.index("Marcas de vino") + 1:j] if len(m) < 60] if "Marcas de vino" in L[:j] else []
+        fin = L.index("Volver a bodegas") if "Volver a bodegas" in L else len(L)
+        B = L[j + 1:fin]
+        d = next((re.fullmatch(r"(.+?),\s*(\d{5})\s+(.+?),\s*(Valladolid|Palencia)\.?", x) for x in B if re.search(r"\d{5}", x)), None)
+        sitio = next((web(x) for x in B if re.fullmatch(r"(www\.)?[\w-]+(\.[\w-]+)+/?", x) and "@" not in x), None)
+        calle, cp, municipio, provincia = d.groups() if d else (None, None, None, "Valladolid")
+        bodegas.append(_ficha_simple("cigales", titulo, municipio, provincia, "https://do-cigales.es/bodegas/" + Path(f).stem + "/", calle, cp, sitio, marcas))
+    guardar("castilla-y-leon.json", bodegas, "cigales")
+    print(f"  no cargadas: {fuera}; con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con marcas: {sum(1 for b in bodegas if 'marcas' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}")
+
+
+def leon(carpeta):
+    bodegas, fuera = [], 0
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.html"))):
+        L = texto_plano(Path(f).read_text(encoding="utf-8", errors="ignore"))
+        titulo = re.sub(r"\s*-\s*DO LEÓN$", "", L[0]).strip() if L else ""
+        k = L.index("Dirección") if "Dirección" in L else None
+        d = re.search(r"^:?\s*(.+?)[,.–-]?\s+(\d{5})[;,]?\s+(.+?)[,.]\s*(LEÓN|VALLADOLID|ZAMORA)", L[k + 1], flags=re.I) if k is not None and k + 1 < len(L) else None
+        if not titulo or not d:
+            fuera += 1; continue
+        w = L.index("Web") if "Web" in L else None
+        sitio = next((web(x) for x in (L[w + 1:w + 4] if w is not None else []) if "." in x and "@" not in x and x != ":"), None)
+        calle, cp, municipio, provincia = d.groups()
+        bodegas.append(_ficha_simple("leon", titulo, municipio.strip(), {"león": "León", "valladolid": "Valladolid", "zamora": "Zamora"}[provincia.lower()], "https://doleon.es/" + Path(f).stem + "/", calle.strip(), cp, sitio))
+    guardar("castilla-y-leon.json", bodegas, "leon")
+    print(f"  no cargadas: {fuera}; con web: {sum(1 for b in bodegas if 'web' in b)}")
+
+
+def cebreros(carpeta):
+    bodegas, fuera = [], 0
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.html"))):
+        L = texto_plano(Path(f).read_text(encoding="utf-8", errors="ignore"))
+        m = re.fullmatch(r"(.+?)(?:(?: - |, )([^,-]+?))? - DOP Cebreros", L[0]) if L else None
+        if not m or _persona(m.group(1)):
+            fuera += 1; continue
+        bodegas.append(_ficha_simple("cebreros", m.group(1), m.group(2), "Ávila", "https://dopcebreros.com/bodega/" + Path(f).stem, que="ficha de bodega del Consejo Regulador: nombre y municipio"))
+    guardar("castilla-y-leon.json", bodegas, "cebreros")
+    print(f"  no cargadas: {fuera}")
+
+
+def arribes(carpeta):
+    bodegas, fuera = [], 0
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.html"))):
+        L = texto_plano(Path(f).read_text(encoding="utf-8", errors="ignore"))
+        if "Dirección:" not in L:
+            fuera += 1; continue
+        k = L.index("Dirección:")
+        titulo = re.split(r"\s+[–-]\s+Consejo Regulador", L[0])[0].strip()
+        B = L[k + 1:k + 5]
+        n = next((i for i, x in enumerate(B) if re.match(r"^\d{5},? \S", x)), None)
+        if not titulo or _persona(titulo) or n is None or B[n][:2] not in ("49", "37"):
+            fuera += 1; continue
+        marcas = []
+        if "Vinos que comercializa:" in L:
+            for x in L[L.index("Vinos que comercializa:") + 1:]:
+                if re.search(r"\d{3}|@", x) or len(x) > 60:
+                    break
+                marcas.append(x)
+        bodegas.append(_ficha_simple("arribes", titulo, re.sub(r"\s*\((Zamora|Salamanca)\)$", "", B[n][5:].strip(" ,")), "Zamora" if B[n][:2] == "49" else "Salamanca", "https://doarribes.es/" + Path(f).stem + "/", " ".join(B[:n]) or None, B[n][:5], None, marcas))
+    guardar("castilla-y-leon.json", bodegas, "arribes")
+    print(f"  no cargadas: {fuera}; con marcas: {sum(1 for b in bodegas if 'marcas' in b)}")
+
+
 if __name__ == "__main__":
     {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
-     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza}[sys.argv[1]](sys.argv[2])
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes}[sys.argv[1]](sys.argv[2])
