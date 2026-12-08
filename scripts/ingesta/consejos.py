@@ -507,5 +507,84 @@ def toro(ruta):
     guardar("castilla-y-leon.json", bodegas, "toro")
 
 
+# ---------------------------------------------------------------- Rioja
+SUB_RIOJA = {"Rioja Alta": "rioja-alta", "Rioja Alavesa": "rioja-alavesa", "Rioja Oriental": "rioja-oriental"}
+CCAA_RIOJA = {"La Rioja": "La Rioja", "Álava": "País Vasco", "Navarra": "Navarra", "Burgos": "Castilla y León"}
+CP_RIOJA = {"26": "La Rioja", "01": "Álava", "31": "Navarra", "09": "Burgos"}
+EXP_RIOJA = {
+    "visita": ("Visitas a bodegas con degustación", "Visitas o actividades de viñedo", "Visitas exclusivas VIP"),
+    "cata": ("Catas / Degustaciones de vinos", "Cursos de cata", "Catas / Degustaciones de otros productos"),
+    "restaurante": ("Restaurante", "Restaurante abierto al público", "Comidas bajo petición", "Wine bar"),
+    "alojamiento": ("Hotel", "Alojamiento en bodega"),
+    "tienda": ("Tienda",),
+    "eventos": ("Eventos y reuniones de empresa", "Eventos familiares (bodas, bautizos,...)", "Conciertos", "Exposiciones"),
+}
+MINUSCULAS = ("de", "del", "la", "las", "los", "y", "e", "el", "en")
+
+
+def titulo_si_mayusculas(n):
+    if n.isupper() and len(n) > 4:
+        n = " ".join(p.lower() if p.lower() in MINUSCULAS and i else p.capitalize() for i, p in enumerate(n.split()))
+    return n
+
+
+def uri(u):
+    u = (u or "").strip()
+    return u if re.fullmatch(r"https?://[A-Za-z0-9.-]+\.[a-z]{2,}(/[\w./%~+?=&#-]*)?", u) else None
+
+
+def rioja(ruta):
+    """JSON del directorio de bodegas del Consejo Regulador (variable dcWineryData de riojawine.com/es/bodegas-rioja/)."""
+    bodegas, cuenta = [], {}
+    for x in json.loads(Path(ruta).read_text(encoding="utf-8")):
+        nombre, razon = nombre_y_razon(titulo_si_mayusculas(limpio(x["name"])))
+        cp = (x.get("cp") or "").strip().zfill(5) if (x.get("cp") or "").strip().isdigit() else None
+        provincia = x.get("province") or CP_RIOJA.get((cp or "")[:2])
+        if not nombre or provincia not in CCAA_RIOJA:
+            print("  descartada:", x["name"], "|", x.get("province"), cp); continue
+        municipio = limpio(x.get("city") or "") or None
+        sub = SUB_RIOJA.get(x.get("zone_name"))
+        fuente = {"url": x["permalink"], "fecha": FECHA}
+        etiquetas = [a for k in ("visit-types", "facilities") for a in x["attributes"].get(k, [])]
+        exps = []
+        for tipo, claves in EXP_RIOJA.items():
+            hay = [e for e in dict.fromkeys(etiquetas) if e in claves]
+            if hay:
+                e = {"tipo": tipo, "detalle": "; ".join(hay)}
+                if tipo == "visita" and uri(x.get("url_visits")):
+                    e["reserva_url"] = uri(x["url_visits"])
+                e["fuentes"] = [fuente]
+                exps.append(e)
+        b = {"id": f"{slug(municipio or 'rioja')}-{slug(nombre)}", "nombre": nombre}
+        if razon:
+            b["razon_social"] = razon
+        b["zonas"] = [f"rioja--{sub}" if sub else "rioja"]
+        # dirección y coordenadas: solo sociedades, cooperativas o bodegas que anuncian visitas en el directorio
+        publica = ES_SOCIEDAD(razon, nombre) or bool(exps)
+        calle = limpio(x.get("address") or "")
+        if publica and calle and municipio:
+            b["direccion"] = re.sub(r",\s*España$", "", calle)
+        if municipio:
+            b["municipio"] = municipio
+        b.update(provincia=provincia, ccaa=CCAA_RIOJA[provincia])
+        try:
+            lat, lon = float(x["lat"]), float(x["lng"])
+            if publica and 41.8 < lat < 42.8 and -3.3 < lon < -1.5:
+                b["coordenadas"] = [round(lon, 5), round(lat, 5)]
+        except (TypeError, ValueError):
+            pass
+        if web(x.get("url") or ""):
+            b["web"] = web(x["url"])
+        if exps:
+            b["visitas"] = any(e["tipo"] == "visita" for e in exps)
+            b["experiencias"] = exps
+        b.update(detalle="basico", verificado=True, fuentes=[dict(fuente, que="ficha del directorio de bodegas del Consejo Regulador" + (f"; zona {x['zone_name']}" if sub else ""))])
+        bodegas.append(b)
+        cuenta[x.get("zone_name")] = cuenta.get(x.get("zone_name"), 0) + 1
+    guardar("rioja.json", bodegas, "rioja")
+    print(f"  por zona: {cuenta}")
+    print(f"  con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, con coordenadas: {sum(1 for b in bodegas if 'coordenadas' in b)}, con experiencias: {sum(1 for b in bodegas if 'experiencias' in b)}")
+
+
 if __name__ == "__main__":
-    {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro}[sys.argv[1]](sys.argv[2])
+    {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja}[sys.argv[1]](sys.argv[2])
