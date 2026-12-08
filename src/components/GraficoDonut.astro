@@ -1,0 +1,33 @@
+---
+// Donut en SVG. partes: [{ rotulo, valor, color }]. Los arcos se dibujan al entrar en pantalla (clase .en-vista).
+const { titulo, partes, centro, sub, nota } = Astro.props;
+const total = partes.reduce((s, p) => s + p.valor, 0) || 1;
+const R = 42, C = 2 * Math.PI * R;
+let acumulado = 0;
+const arcos = partes.filter((p) => p.valor > 0).map((p, i) => {
+  const largo = (p.valor / total) * C;
+  const a = { ...p, largo, desfase: -acumulado, i, pct: Math.round((p.valor / total) * 100) };
+  acumulado += largo;
+  return a;
+});
+const descripcion = `${titulo}: ` + arcos.map((a) => `${a.rotulo} ${a.valor}`).join(', ');
+---
+<figure class="grafico donut anima">
+  <figcaption class="mono">{titulo}</figcaption>
+  <div class="donut-cuerpo">
+    <svg viewBox="0 0 100 100" role="img" aria-label={descripcion}>
+      <circle cx="50" cy="50" r={R} class="donut-pista" />
+      {arcos.map((a) => (
+        <circle cx="50" cy="50" r={R} class="donut-arco" stroke={a.color}
+          stroke-dasharray={`${a.largo.toFixed(2)} ${(C - a.largo).toFixed(2)}`} stroke-dashoffset={a.desfase.toFixed(2)}
+          style={`--largo:${a.largo.toFixed(2)};--resto:${(C - a.largo).toFixed(2)};--c:${C.toFixed(2)};--i:${a.i}`} />
+      ))}
+      {centro != null && <text x="50" y={sub ? 49 : 54} class="donut-centro">{centro}</text>}
+      {sub && <text x="50" y="61" class="donut-sub">{sub}</text>}
+    </svg>
+    <ul class="leyenda">
+      {arcos.map((a) => <li><i style={`background:${a.color}`}></i><span>{a.rotulo}</span><span class="mono">{a.valor} · {a.pct} %</span></li>)}
+    </ul>
+  </div>
+  {nota && <p class="mono">{nota}</p>}
+</figure>
