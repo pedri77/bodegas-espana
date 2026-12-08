@@ -1,0 +1,423 @@
+[
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva bodegas y viñedos",
+    "zonas": [
+      "ribera-del-guadiana--canamero"
+    ],
+    "direccion": "C/Coto Nº 54 C.P. 10136",
+    "municipio": "Cañamero",
+    "provincia": "Cáceres",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-canalva/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "corte-de-peleas-bodegas-la-corte",
+    "nombre": "Bodegas La Corte",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Ctra. a Corte de Peleas, 06196 Corte de Peleas, Badajoz",
+    "municipio": "Corte de Peleas",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-la-corte/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad",
+    "nombre": "Bodegas La Soledad",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Calle Santa Marta, 56. 06207 Aceuchal",
+    "municipio": "Aceuchal",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-la-soledad/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Bodegas López Morenas",
+    "razon_social": "Bodegas López Morenas S.L",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Calle Melilla, 13, 06360 Fuente del Maestre, Badajoz",
+    "municipio": "Fuente del Maestre",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-lopez-morenas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran",
+    "nombre": "Bodegas Orán",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Ctra Arroyo San Serván, 6, 06200 Almendralejo, Badajoz",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-oran/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "alange-bodegas-palacio-quemado",
+    "nombre": "Bodegas Palacio Quemado",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Carretera Almendralejo – Palomas, km 6’9, 06840 Alange (Badajoz)",
+    "municipio": "Alange",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "web": "https://www.palacioquemado.es/",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-palacio-quemado/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-periane",
+    "nombre": "Bodegas Periane",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "c/ San Judas, 4 / Ctra. Badajoz, 44 06200 Almendralejo (Badajoz)",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "web": "https://www.bodegasperiane.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-periane/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco",
+    "nombre": "Bodegas Pozanco",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Km. 15,700, BA-001, 06800, Badajoz",
+    "municipio": "Mérida",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-pozanco/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-romale",
+    "nombre": "Bodegas Romale",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "C/ Mecánica Parcela 6 Manzana D, 06200, Almendralejo",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-romale/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "canamero-bodegas-ruiz-torres",
+    "nombre": "Bodegas Ruiz Torres",
+    "zonas": [
+      "ribera-del-guadiana--canamero"
+    ],
+    "direccion": "Km.33, Carretera, EX-116, 10136 Cañamero, Cáceres",
+    "municipio": "Cañamero",
+    "provincia": "Cáceres",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-ruiz-torres/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santa-marta-de-los-barros-bodegas-santa-marta",
+    "nombre": "Bodegas Santa Marta",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "municipio": "Santa Marta de los Barros",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-santa-marta/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Bodegas Toribio",
+    "zonas": [
+      "ribera-del-guadiana--matanegra"
+    ],
+    "direccion": "Carretera BA-160, S/N, PK 4,2, Finca Juan del Valle. 06310 Puebla de Sancho Pérez, Badajoz",
+    "municipio": "Puebla de Sancho Pérez",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-toribio/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-vinarroba",
+    "nombre": "Bodegas Viñarroba",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Camino Calerizo, s/n. 06200 Almendralejo (Badajoz)",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/bodegas-vinaroba/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "CAVE San José",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "municipio": "Villafranca de los Barros",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/cave-san-jose/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Pago Los Balancines",
+    "zonas": [
+      "ribera-del-guadiana--ribera-alta"
+    ],
+    "direccion": "Paraje de la agraria s/n, 06475 Oliva de Mérida, Badajoz",
+    "municipio": "Oliva de Mérida",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/pago-los-balancines/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Soc. Coop. Montevirgen",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Calle Hermano Rocha, 18 06208 Villalba de los Barros, Badajoz",
+    "municipio": "Villalba de los Barros",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/soc-coop-montevirgen/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
+    "nombre": "Sociedad Cooperativa de Olivareros y Viticultores",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Carretera de Los Santos S/N. 06225 Ribera del Fresno, Badajoz, España",
+    "municipio": "Ribera del Fresno",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/soc-coop-olivareros-y-viticultores/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Sociedad Cooperativa Viñaoliva",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Calle Automoción, 1 Apartado de correos 149 06200 ALMENDRALEJO",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/soc-coop-vinaoliva/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-albuera-valdeorite-bodegas",
+    "nombre": "Valdeorite Bodegas",
+    "zonas": [
+      "ribera-del-guadiana--ribera-baja"
+    ],
+    "direccion": "Ctra. Nacional 432. 06170 Badajoz",
+    "municipio": "La Albuera",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/valdeorite-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-valdequemao-vides-vinos",
+    "nombre": "Valdequemao Vides & Vinos",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Ctra. Fuente del Maestre, 10, 06220 Villafranca de los Barros, Badajoz",
+    "municipio": "Villafranca de los Barros",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/valdequemao-vides-vinos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-viticultores-de-barros",
+    "nombre": "Viticultores de Barros",
+    "zonas": [
+      "ribera-del-guadiana--tierra-de-barros"
+    ],
+    "direccion": "Ctra. Badajoz, s/n - 06200 Almendralejo (Badajoz)",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/bodegas/viticultores-de-barros/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega certificada del Consejo Regulador"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2482 @@
+[
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--canalva-blanco",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva blanco",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/canalva-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--canalva-tinto",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva Tinto",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/canalva-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--canalva-roble",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva Roble",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/canalva-roble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--fuente-cortijo",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Fuente Cortijo",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/fuente-cortijo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--canalva-elegance-blanco",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva Elegance blanco",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/elegance-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--canalva-elegance-roble",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva Elegance Roble",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/canalva-elegance-garnacha/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--canalva-elegance-crianza",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Cañalva Elegance Crianza",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/canalva-elegance-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "canamero-canalva-bodegas-y-vinedos--eburus",
+    "bodega": "canamero-canalva-bodegas-y-vinedos",
+    "nombre": "Eburus",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/eburus/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "corte-de-peleas-bodegas-la-corte--conde-la-corte-macabeo",
+    "bodega": "corte-de-peleas-bodegas-la-corte",
+    "nombre": "Conde la Corte Macabeo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/conde-la-corte-macabeo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "corte-de-peleas-bodegas-la-corte--conde-la-corte-pardina",
+    "bodega": "corte-de-peleas-bodegas-la-corte",
+    "nombre": "Conde la Corte Pardina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/conde-la-corte-pardina/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "corte-de-peleas-bodegas-la-corte--conde-la-corte-tempranillo",
+    "bodega": "corte-de-peleas-bodegas-la-corte",
+    "nombre": "Conde la Corte Tempranillo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/conde-la-corte-tempranillo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "corte-de-peleas-bodegas-la-corte--conde-la-corte-crianza",
+    "bodega": "corte-de-peleas-bodegas-la-corte",
+    "nombre": "Conde la Corte Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/conde-la-corte-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--orgullo-de-barros-blanco",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Orgullo de Barros Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/orgullo-de-barros-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--orgullo-de-barros-dulce",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Orgullo de Barros Dulce",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/orgullo-de-barros-dulce/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--orgullo-de-barros-rosado",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Orgullo de Barros Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/orgullo-de-barros-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--orgullo-de-barros-tinto-joven",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Orgullo de Barros Tinto joven",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/orgullo-de-barros-tinto-joven/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--orgullo-de-barros-crianza",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Orgullo de Barros Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/orgullo-de-barros-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--senorio-de-pedraza-blanco",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Señorío de Pedraza Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-pedraza-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--senorio-de-pedraza-tinto",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Señorío de Pedraza Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-pedraza-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "aceuchal-bodegas-la-soledad--senorio-de-pedraza-tinto-crianza",
+    "bodega": "aceuchal-bodegas-la-soledad",
+    "nombre": "Señorío de Pedraza Tinto Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-pedraza-tinto-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--seilon-blanco",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Seilón Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/seilon-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--armegil-crianza",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Armegil Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/armegil-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--armegil",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Armegil",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/armegil/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--palacio-beltrus",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Palacio Beltrus",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/palacio-beltrus/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--silanus-crianza",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Silanus Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/silanus-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--silanus-tinto",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Silanus Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/silanus-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--magus-crianza",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Magus Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/magus-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--magus-tinto",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Magus Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/magus-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--magus-rosado",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Magus Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/magus-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--magus-blanco",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Magus Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/magus-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--soto-del-realon-crianza",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Soto del Realón Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/soto-del-realon-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--soto-del-realon-tinto",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Soto del Realón Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/soto-del-realon-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--soto-del-realon-rosado",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Soto del Realón Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/soto-del-realon-2/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--soto-del-realon",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Soto del Realón",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/soto-del-realon/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--seilon-crianza",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Seilón Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/seilon-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--seilon-ecologico",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Seilón Ecológico",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/seilon-ecologico/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--seilon-rosado",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Seilón Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/seilon-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "fuente-del-maestre-bodegas-lopez-morenas--seilon-tinto-joven",
+    "bodega": "fuente-del-maestre-bodegas-lopez-morenas",
+    "nombre": "Seilón Tinto Joven",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/seilon-tinto-joven/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-blanco",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-seleccion-barrica",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Orán Selección Barrica",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-seleccion-barrica/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--vina-roja-seleccion",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Viña Roja Selección",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-roja-seleccion/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Reserva"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--vina-roja-joven",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Viña Roja Joven",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-roja-joven/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-flor",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorio de Oran Flor",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-flor/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-reserva",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Reserva",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-reserva/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Gran Reserva"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-crianza",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-petalo",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Pétalo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-petalo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-joven",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Joven",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-rosado",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-oran--senorio-de-oran-reserva-2",
+    "bodega": "almendralejo-bodegas-oran",
+    "nombre": "Señorío de Oran Reserva",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/senorio-de-oran-reserva-2/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Reserva"
+      }
+    ]
+  },
+  {
+    "id": "alange-bodegas-palacio-quemado--palacio-quemado-tinto-crianza",
+    "bodega": "alange-bodegas-palacio-quemado",
+    "nombre": "Palacio Quemado Tinto Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/palacio-quemado-tinto-roble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "alange-bodegas-palacio-quemado--palacio-quemado-reserva",
+    "bodega": "alange-bodegas-palacio-quemado",
+    "nombre": "Palacio Quemado Reserva",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/palacio-quemado-tinto-reserva/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Reserva"
+      }
+    ]
+  },
+  {
+    "id": "alange-bodegas-palacio-quemado--palacio-quemado-vendimia-seleccionada",
+    "bodega": "alange-bodegas-palacio-quemado",
+    "nombre": "Palacio Quemado Vendimia Seleccionada",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/palacio-quemado-pq-tinto-roble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco--vinedos-de-pozanco-tinto",
+    "bodega": "merida-bodegas-pozanco",
+    "nombre": "Viñedos de Pozanco tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vinedos-de-pozanco-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco--vinedos-de-pozanco",
+    "bodega": "merida-bodegas-pozanco",
+    "nombre": "Viñedos de Pozanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vinedos-de-pozanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco--francisco-morales-edicion-limitada",
+    "bodega": "merida-bodegas-pozanco",
+    "nombre": "Francisco Morales Edición Limitada",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/francisco-morales/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco--sinoble",
+    "bodega": "merida-bodegas-pozanco",
+    "nombre": "Sinoble",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/sinoble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco--sinoble-2",
+    "bodega": "merida-bodegas-pozanco",
+    "nombre": "Sinoble",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/sinoble-2/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "merida-bodegas-pozanco--sinoble-3",
+    "bodega": "merida-bodegas-pozanco",
+    "nombre": "Sinoble",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/sinoble-3/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Espumoso de Calidad"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-romale--vina-romale-blanco",
+    "bodega": "almendralejo-bodegas-romale",
+    "nombre": "Viña Romale Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-romale-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-romale--vina-romale",
+    "bodega": "almendralejo-bodegas-romale",
+    "nombre": "Viña Romale",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-romale/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-romale--privilegio-de-romale-roble",
+    "bodega": "almendralejo-bodegas-romale",
+    "nombre": "Privilegio de Romale Roble",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/privilegio-de-romale-roble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-romale--privilegio-de-romale-crianza",
+    "bodega": "almendralejo-bodegas-romale",
+    "nombre": "Privilegio de Romale Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/privilegio-de-romale-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-romale--privilegio-romale-reserva",
+    "bodega": "almendralejo-bodegas-romale",
+    "nombre": "Privilegio Romale Reserva",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/privilegio-romale-reserva/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Reserva"
+      }
+    ]
+  },
+  {
+    "id": "canamero-bodegas-ruiz-torres--attelea-roble",
+    "bodega": "canamero-bodegas-ruiz-torres",
+    "nombre": "Attelea Roble",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/attelea-roble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "canamero-bodegas-ruiz-torres--attelea-crianza",
+    "bodega": "canamero-bodegas-ruiz-torres",
+    "nombre": "Attelea Crianza",
+    "zona": "ribera-del-guadiana--canamero",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/attelea-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "santa-marta-de-los-barros-bodegas-santa-marta--blason-del-turra-macabeo",
+    "bodega": "santa-marta-de-los-barros-bodegas-santa-marta",
+    "nombre": "Blasón del Turra Macabeo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/blason-del-turra-macabeo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "santa-marta-de-los-barros-bodegas-santa-marta--blason-del-turra-pardina",
+    "bodega": "santa-marta-de-los-barros-bodegas-santa-marta",
+    "nombre": "Blasón del Turra Pardina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/blason-del-turra-pardina/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "santa-marta-de-los-barros-bodegas-santa-marta--blason-del-turra-tempranillo",
+    "bodega": "santa-marta-de-los-barros-bodegas-santa-marta",
+    "nombre": "Blasón del Turra Tempranillo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/blason-del-turra-tempranillo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "santa-marta-de-los-barros-bodegas-santa-marta--compas",
+    "bodega": "santa-marta-de-los-barros-bodegas-santa-marta",
+    "nombre": "Compás",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/compas/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "santa-marta-de-los-barros-bodegas-santa-marta--valdeaurum",
+    "bodega": "santa-marta-de-los-barros-bodegas-santa-marta",
+    "nombre": "Valdeaurum",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/valdeaurum/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--vina-puebla",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Viña Puebla",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-puebla/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Fermentado en Barrica"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--vina-puebla-mana",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Viña Puebla Mana",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-puebla-mana/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Fermentado en Barrica"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--vina-puebla-seleccion",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Viña Puebla Selección",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-puebla-seleccion/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--paire-vina-puebla-edicion-i",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Paire Viña Puebla Edición I",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/paire-vina-puebla-edicion-i/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--paire-vina-puebla-edicion-ii",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Paire Viña Puebla Edición II",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/paire-vina-puebla-edicion-ii/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--vina-puebla-eden",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Viña Puebla Edén",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-puebla-eden/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--vina-puebla-madre-del-agua",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Viña Puebla Madre del Agua",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-puebla-madre-del-agua/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "puebla-de-sancho-perez-bodegas-toribio--vina-puebla-px",
+    "bodega": "puebla-de-sancho-perez-bodegas-toribio",
+    "nombre": "Viña Puebla PX",
+    "zona": "ribera-del-guadiana--matanegra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-puebla-px/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Fermentado en Barrica"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-vinarroba--vinarroba-blanco",
+    "bodega": "almendralejo-bodegas-vinarroba",
+    "nombre": "Viñarroba blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vinarroba-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-vinarroba--vinarroba-rosado",
+    "bodega": "almendralejo-bodegas-vinarroba",
+    "nombre": "Viñarroba Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vinarroba-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-vinarroba--vinarroba-tinto",
+    "bodega": "almendralejo-bodegas-vinarroba",
+    "nombre": "Viñarroba Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vinarroba-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose--vina-canchal-blanco",
+    "bodega": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "Viña Canchal Blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-canchal-blanco/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose--vina-canchal-semidulce",
+    "bodega": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "Viña Canchal semidulce",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-canchal-semidulce/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose--vina-canchal-rosado",
+    "bodega": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "Viña Canchal Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-canchal-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose--vina-canchal-tinto",
+    "bodega": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "Viña Canchal Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-canchal-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose--vina-canchal-crianza",
+    "bodega": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "Viña Canchal Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-canchal-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-cave-san-jose--vina-canchal-cabernet-sauvignon",
+    "bodega": "villafranca-de-los-barros-cave-san-jose",
+    "nombre": "Viña Canchal Cabernet Sauvignon",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vina-canchal-cabernet-sauvignon/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--balancines-blanco-fermentado-en-barrica",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Balancines Blanco Fermentado en Barrica",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/balancines-blanco-fermentado-en-barrica/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Fermentado en Barrica"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--balancines-alunado",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Balancines Alunado",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/balancines-alunado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Crianza"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--balancines-gold-tinto-crianza",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Balancines Gold Tinto Crianza",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/balancines-gold-tinto-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--balancines-haragan",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Balancines Haragán",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/balancines-haragan/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Reserva"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--mastines-garnacha-tintorera",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Mastines Garnacha Tintorera",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/mastines-garnacha-tintorera/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Vino de Guarda"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--mastines-garnacha-salvaje",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Mastines Garnacha Salvaje",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/mastines-garnacha-salvaje/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Vino de Guarda"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--mastines-cabernet-indigena",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Mastines Cabernet Indigena",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/mastines-cabernet-indigena/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Vino de Guarda"
+      }
+    ]
+  },
+  {
+    "id": "oliva-de-merida-pago-los-balancines--huno-reserva",
+    "bodega": "oliva-de-merida-pago-los-balancines",
+    "nombre": "Huno Reserva",
+    "zona": "ribera-del-guadiana--ribera-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/huno-tinto-reserva/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Reserva"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-pardina",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Pardina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-pardina/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-macabeo",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Macabeo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-macabeo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-semidulce",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Semidulce",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-semidulce/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-tinto",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-crianza",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-tinto-2",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-tinto-2/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "villalba-de-los-barros-soc-coop-montevirgen--marques-montevirgen-de-villalba-semidulce-2",
+    "bodega": "villalba-de-los-barros-soc-coop-montevirgen",
+    "nombre": "Marqués Montevirgen de Villalba Semidulce",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-montevirgen-de-villalba-rosado-semidulce/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores--batilo-pardina",
+    "bodega": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
+    "nombre": "Batilo Pardina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/batilo-pardina/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores--batilotinto",
+    "bodega": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
+    "nombre": "BatiloTinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/batilotinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores--marques-del-campo-espina",
+    "bodega": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
+    "nombre": "Marqués del Campo Espina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/marques-de-campo-espino/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores--batilo-rosado",
+    "bodega": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
+    "nombre": "Batilo Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/batilo-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva--zaleo-pardina",
+    "bodega": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Zaleo Pardina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/zaleo-pardina/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva--zaleo-semidulce",
+    "bodega": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Zaleo Semidulce",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/zaleo-semidulce/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva--zaleo-rosado",
+    "bodega": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Zaleo Rosado",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/zaleo-rosado/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Rosado"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva--zaleo-tinto",
+    "bodega": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Zaleo Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/zaleo-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva--zaleo-premium",
+    "bodega": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Zaleo Premium",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/zaleo-premium/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-sociedad-cooperativa-vinaoliva--gracil-de-zaleo",
+    "bodega": "almendralejo-sociedad-cooperativa-vinaoliva",
+    "nombre": "Grácil de Zaleo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/gracil-de-zaleo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "la-albuera-valdeorite-bodegas--lar-de-barros",
+    "bodega": "la-albuera-valdeorite-bodegas",
+    "nombre": "Lar de Barros",
+    "zona": "ribera-del-guadiana--ribera-baja",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/lar-de-barros/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "la-albuera-valdeorite-bodegas--lar-de-barros-crianza",
+    "bodega": "la-albuera-valdeorite-bodegas",
+    "nombre": "Lar de Barros Crianza",
+    "zona": "ribera-del-guadiana--ribera-baja",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/lar-de-barros-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "la-albuera-valdeorite-bodegas--lar-de-barros-2",
+    "bodega": "la-albuera-valdeorite-bodegas",
+    "nombre": "Lar de Barros",
+    "zona": "ribera-del-guadiana--ribera-baja",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/lar-de-barros-2/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-valdequemao-vides-vinos--valdequemao-pardina",
+    "bodega": "villafranca-de-los-barros-valdequemao-vides-vinos",
+    "nombre": "Valdequemao Pardina",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/valdequemao-pardina/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-valdequemao-vides-vinos--valdequemao-macabeo",
+    "bodega": "villafranca-de-los-barros-valdequemao-vides-vinos",
+    "nombre": "Valdequemao Macabeo",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/valdequemao-macabeo/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-valdequemao-vides-vinos--valdequemao-cosecha",
+    "bodega": "villafranca-de-los-barros-valdequemao-vides-vinos",
+    "nombre": "Valdequemao Cosecha",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/valdequemao-cosecha/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-valdequemao-vides-vinos--valdequemao-roble",
+    "bodega": "villafranca-de-los-barros-valdequemao-vides-vinos",
+    "nombre": "Valdequemao Roble",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/valdequemao-roble/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Roble"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-barros-valdequemao-vides-vinos--valdequemao-crianza",
+    "bodega": "villafranca-de-los-barros-valdequemao-vides-vinos",
+    "nombre": "Valdequemao Crianza",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/valdequemao-crianza/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-viticultores-de-barros--emperador-de-barros-blanco",
+    "bodega": "almendralejo-viticultores-de-barros",
+    "nombre": "Emperador de Barros blanco",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/emperador-de-barros-cayetana/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Blanco Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-viticultores-de-barros--emperador-de-barros-tinto",
+    "bodega": "almendralejo-viticultores-de-barros",
+    "nombre": "Emperador de Barros Tinto",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "joven",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/emperador-de-barros-tinto/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Joven"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-viticultores-de-barros--vizana",
+    "bodega": "almendralejo-viticultores-de-barros",
+    "nombre": "Vizana",
+    "zona": "ribera-del-guadiana--tierra-de-barros",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riberadelguadiana.eu/vinos/vizana/",
+        "fecha": "2026-12-08",
+        "que": "vino certificado: Tinto Crianza"
+      }
+    ]
+  }
+]

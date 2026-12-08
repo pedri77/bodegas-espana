@@ -34,5 +34,14 @@
     "afiliacion": {
       "activa": false
     }
+  },
+  {
+    "id": "vinoaceite",
+    "nombre": "Vinoaceite, tienda oficial de Vinícola de Arganda",
+    "web": "https://www.vinoaceite.com/",
+    "tipo": "bodega",
+    "afiliacion": {
+      "activa": false
+    }
   }
 ]

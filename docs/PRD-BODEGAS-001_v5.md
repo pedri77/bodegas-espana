@@ -3,12 +3,26 @@
 | Campo | Valor |
 |---|---|
 | ID | PRD-BODEGAS-001 |
-| Versión | v4 (borrador) |
+| Versión | v5 (borrador) |
 | Fecha | 2026-12-08 |
 | Autor | David Moya García |
 | Estado | Pendiente de revisión |
 | Repositorio previsto | `github.com/pedri77/bodegas-espana` (nombre por confirmar) |
-| Documentos asociados | `schema/bodegas.schema.v4.json`, datos en `data/`, prototipo en lienzo |
+| Documentos asociados | `schema/bodegas.schema.v5.json`, datos en `data/`, prototipo en lienzo |
+
+### Cambios de v4 a v5
+
+| Cambio | Efecto |
+|---|---|
+| DO Vinos de Madrid cargada: 45 bodegas en sus cuatro subzonas, del listado oficial del Consejo Regulador | RC-10 cumplido; 49 bodegas con ficha |
+| Marcas comerciales por bodega | Campo `marcas`, esquema v5, buscables desde la portada |
+| Subzona Arganda en profundidad: experiencias de 11 de sus 22 bodegas y los 8 vinos de Vinícola de Arganda | Primer caso de zona con experiencias de una ruta del vino |
+| Meses de barrica por vino | Campo `barrica_meses`; la mención de crianza solo se rellena si la declara la bodega |
+| Rueda (74), Monterrei (23) y Ribera del Guadiana (21, con 124 vinos) desde las webs de sus Consejos | 167 bodegas con ficha, un 3,8 % de las 4.362 |
+| Rías Baixas (133), Ribeiro (88) y Valdeorras (35), con las cinco subzonas de Rías Baixas | 423 bodegas con ficha, un 9,7 % de las 4.362 |
+| Ribeira Sacra (59, con sus cinco subzonas) y Toro (63, transcrito a mano y sin verificar) | 545 bodegas con ficha, un 12,5 % de las 4.362 |
+| El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
+| Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
 ### Cambios de v3 a v4
 
@@ -102,7 +116,7 @@ La revisión del prototipo detectó huecos de cobertura. Este apartado los convi
 
 ### 5.3 Bodegas
 
-- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 4 bodegas con ficha.
+- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 545 bodegas con ficha en 11 zonas (Uclés, Vinos de Madrid, Ribeiro y Toro completas, esta última sin verificar; Rueda, Rías Baixas, Ribeira Sacra, Valdeorras, Monterrei y Ribera del Guadiana parciales).
 - **RC-08.** Entran todas las bodegas, también las que solo elaboran vino sin DO ni IGP. Llegan por OpenStreetMap, Wikidata o alta manual, y sus vinos llevan `figura: sin-ig`.
 - **RC-09.** Cada ficha declara su nivel de detalle (`basico`, `medio`, `completo`) y la web lo muestra, para que una ficha pobre se vea como pendiente y no como bodega menor.
 - **RC-10.** Caso de prueba: Finca La Estacada (Tarancón, DO Uclés) es la primera ficha completa. Después, las bodegas de Arganda del Rey (DO Vinos de Madrid).
@@ -177,6 +191,8 @@ La calidad se expresa con cuatro ejes, siempre separados en pantalla:
 | Alta manual y pull requests | Correcciones y bodegas pequeñas | Aportación bajo la licencia del proyecto | 4 |
 | Robert Parker (The Wine Advocate) y Guía Peñín | Puntuaciones por vino y añada | Solo notas citadas en fuentes públicas, una a una y con enlace | 3 |
 
+Privacidad: de los listados de bodegas se cargan nombre comercial, razón social de sociedades, web y marcas. No se cargan teléfonos, correos electrónicos ni personas de contacto, aunque el listado los publique. Un titular que figura solo como persona física en un registro no se carga. Si el Consejo lo presenta como bodega con ese nombre en su web, se carga el nombre pero no la dirección ni las coordenadas, porque pueden ser un domicilio. La dirección postal solo se publica cuando el titular es una sociedad o una cooperativa.
+
 Reglas: cada registro guarda `fuentes[]` con URL y fecha; un dato sin fuente se marca `verificado: false` y la web lo señala.
 
 **Licencia (decidido en v2):** el conjunto de datos se publica bajo ODbL 1.0 y el código bajo MIT. Consecuencias:
@@ -188,7 +204,7 @@ Reglas: cada registro guarda `fuentes[]` con URL y fecha; un dato sin fuente se 
 
 ## 9. Modelo de datos
 
-Esquema formal en `schema/bodegas.schema.v4.json`. Los datos viven en `data/` y se validan con `npm run validar`.
+Esquema formal en `schema/bodegas.schema.v5.json`. Los datos viven en `data/` y se validan con `npm run validar`.
 
 ### 9.1 Entidades
 
@@ -245,7 +261,8 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `razon_social` | texto | Opcional |
 | `zonas` | lista de slug | Una bodega puede estar en varias, o en ninguna |
 | `direccion` | texto | Opcional |
-| `municipio`, `provincia`, `ccaa` | texto | |
+| `municipio` | texto | Opcional: solo si la fuente lo da sin ambigüedad |
+| `provincia`, `ccaa` | texto | |
 | `coordenadas` | `[lon, lat]` | |
 | `web` | URL | |
 | `fundacion` | año | Opcional |
@@ -253,6 +270,7 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `detalle` | enum | `basico`, `medio`, `completo` |
 | `ids_externos` | objeto | `{osm, wikidata}` |
 | `experiencias` | lista | `{tipo, detalle, reserva_url, fuentes}` |
+| `marcas` | lista de texto | Marcas comerciales declaradas al Consejo Regulador |
 | `verificado`, `fuentes` | | Igual que en zona |
 
 **tienda**
@@ -285,7 +303,8 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `zona` | slug o null | Zona o subzona de la etiqueta; null si no tiene |
 | `figura` | enum | `VP`, `DOCa`, `DO`, `VC`, `VT`, `sin-ig` |
 | `tipo` | enum | Igual que `tipos_vino` |
-| `crianza` | enum | `joven`, `roble`, `crianza`, `reserva`, `gran-reserva`, `otra`, `sin-dato` |
+| `crianza` | enum | `joven`, `roble`, `crianza`, `reserva`, `gran-reserva`, `otra`, `sin-dato`. Solo la mención que declara la bodega; no se deduce de los meses |
+| `barrica_meses` | entero | Meses en barrica, si la bodega los publica |
 | `variedades` | lista | `{variedad, porcentaje}` |
 | `ecologico` | booleano o null | |
 | `premios` | lista | `{concurso, anio, anada, medalla, url}` |
@@ -304,7 +323,7 @@ data/
   vinos/<zona>.json          # una lista por zona
   geo/<zona>.geojson         # geometría simplificada
 schema/
-  bodegas.schema.v4.json
+  bodegas.schema.v5.json
 ```
 
 ## 10. Arquitectura
@@ -370,7 +389,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04 y RC-06 hechos; RC-02 y RC-05 parciales; RC-07 al 0,1 % |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 12,5 % (545 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 
@@ -409,3 +428,4 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 - MAPA, listado de DOP e IGP por comunidad (2 de julio de 2026): https://www.mapa.gob.es/es/dam/jcr:fdf0c8b7-f92c-404b-ba48-0868c79cb514/04_igs_por_ccaa.pdf
 - MAPA, variedades autorizadas en las indicaciones geográficas (9 de julio de 2026): https://www.mapa.gob.es/es/dam/jcr:0249fe88-d47a-45eb-b3ac-9e902068ce39/top_vitis.pdf
 - MAPA, datos de las DOP de vinos, campaña 2023/2024: https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf
+- Consejo Regulador de la DO Vinos de Madrid, memoria 2023 (listado de bodegas): https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf

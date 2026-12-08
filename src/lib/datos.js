@@ -82,11 +82,34 @@ export const vinosDeZona = (id) => {
 export const nombreFuente = (f) => {
   try { return new URL(f.url).hostname.replace(/^www\./, ''); } catch { return f.url; }
 };
-export const figuraDeVino = (v) =>
-  v.zona ? `${v.figura} ${zonaPorId.get(v.zona)?.nombre ?? ''}`.trim() : v.verificado ? FIGURAS[v.figura] : 'Figura sin confirmar';
+export const figuraDeVino = (v) => {
+  if (!v.zona) return v.verificado ? FIGURAS[v.figura] : 'Figura sin confirmar';
+  const z = zonaPorId.get(v.zona);
+  const padre = z?.zona_padre ? zonaPorId.get(z.zona_padre) : null;
+  return padre ? `${v.figura} ${padre.nombre} · ${z.nombre}` : `${v.figura} ${z?.nombre ?? ''}`.trim();
+};
+export const crianzaDe = (v) =>
+  v.barrica_meses
+    ? `${v.crianza === 'otra' ? '' : CRIANZAS[v.crianza] + ', '}${v.barrica_meses} meses en barrica`
+    : CRIANZAS[v.crianza];
+// Qué le falta a una ficha de bodega, según sus datos reales.
+export const faltaDe = (b) => {
+  const vs = vinosDeBodega(b.id);
+  const falta = [
+    vs.length === 0 ? 'vinos' : b.detalle !== 'completo' ? 'el catálogo completo' : null,
+    (b.experiencias ?? []).length === 0 ? 'experiencias' : null,
+    b.coordenadas ? null : 'coordenadas',
+    vs.some((v) => (v.puntuaciones ?? []).length > 0) ? null : 'puntuaciones',
+  ].filter(Boolean);
+  if (falta.length === 0) return 'datos completos';
+  const lista = falta.length > 1 ? `${falta.slice(0, -1).join(', ')} y ${falta.at(-1)}` : falta[0];
+  return `${falta.length === 1 && falta[0] === 'el catálogo completo' ? 'falta' : 'faltan'} ${lista}`;
+};
+// Lugar de una bodega: municipio y provincia, o solo provincia si el municipio no consta.
+export const lugarDe = (b) => [b.municipio, b.provincia].filter(Boolean).join(', ');
 export const NIVEL = { basico: 1, medio: 2, completo: 3 };
 export const FALTA = {
-  basico: 'faltan vinos, coordenadas y puntuaciones',
+  basico: 'faltan vinos, experiencias y puntuaciones',
   medio: 'faltan el catálogo completo y las puntuaciones',
   completo: 'catálogo y datos completos',
 };

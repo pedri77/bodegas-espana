@@ -1,4 +1,4 @@
-// Valida todos los ficheros de data/ contra schema/bodegas.schema.v4.json
+// Valida todos los ficheros de data/ contra schema/bodegas.schema.v5.json
 // y comprueba la integridad de referencias entre entidades.
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -27,7 +27,7 @@ const errores = [];
 
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 addFormats(ajv);
-const validar = ajv.compile(leer('schema/bodegas.schema.v4.json'));
+const validar = ajv.compile(leer('schema/bodegas.schema.v5.json'));
 if (!validar(datos)) {
   for (const e of validar.errors) errores.push(`esquema ${e.instancePath || '/'}: ${e.message}`);
 }

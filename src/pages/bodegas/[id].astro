@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
-import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, enlaceCompra, hayAfiliacion, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
+import { bodegas, vinosDeBodega, bodegasDeZona, zonaPorId, variedadPorId, nombreFuente, figuraDeVino, lugarDe, crianzaDe, faltaDe, enlaceCompra, hayAfiliacion, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, NIVEL, FALTA, url, REPO } from '../../lib/datos.js';
 export function getStaticPaths() {
   return bodegas.map((b) => ({ params: { id: b.id }, props: { b } }));
 }
@@ -10,6 +10,12 @@ const { b } = Astro.props;
 const vinos = vinosDeBodega(b.id);
 const zonasB = (b.zonas ?? []).map((z) => zonaPorId.get(z)).filter(Boolean);
 const principal = zonasB[0];
+const padre = principal?.zona_padre ? zonaPorId.get(principal.zona_padre) : null;
+const etiqueta = (z) => {
+  const p = z.zona_padre ? zonaPorId.get(z.zona_padre) : null;
+  if (p) return `${p.figura} ${p.nombre} · subzona ${z.nombre}`;
+  return `${z.figura === 'VT' ? 'Vino de la Tierra de' : z.figura} ${z.nombre}`;
+};
 const vecinas = principal ? bodegasDeZona(principal.id).filter((x) => x.id !== b.id) : [];
 const corregir = `${REPO}/issues/new?template=corregir-ficha.yml&title=${encodeURIComponent('Corregir: ' + b.nombre)}`;
 const dominio = b.web ? b.web.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') : null;
@@ -19,19 +25,20 @@ const esquema = {
   ...(b.coordenadas ? { geo: { '@type': 'GeoCoordinates', longitude: b.coordenadas[0], latitude: b.coordenadas[1] } } : {}),
 };
 ---
-<Base titulo={b.nombre} descripcion={`${b.nombre}, bodega de ${b.municipio} (${b.provincia}): vinos, tipo, crianza y uvas.`}>
+<Base titulo={b.nombre} descripcion={`${b.nombre}, bodega de ${lugarDe(b)}: vinos, tipo, crianza y uvas.`}>
   <script type="application/ld+json" set:html={JSON.stringify(esquema)} />
   <section class="hero">
     <div class="hero-texto">
-      <p class="mono migas"><a href={url('/zonas/')}>Zonas</a> / {principal ? <a href={url(`/zonas/${principal.id}/`)}>{principal.nombre}</a> : 'Sin indicación geográfica'} / {b.nombre}</p>
-      <p class="mono eyebrow">{zonasB.length ? zonasB.map((z) => `${z.figura === 'VT' ? 'Vino de la Tierra de' : z.figura} ${z.nombre}`).join(' · ') : 'Sin indicación geográfica'}</p>
+      <p class="mono migas"><a href={url('/zonas/')}>Zonas</a> / {padre && <><a href={url(`/zonas/${padre.id}/`)}>{padre.nombre}</a> / </>}{principal ? <a href={url(`/zonas/${principal.id}/`)}>{principal.nombre}</a> : 'Sin indicación geográfica'} / {b.nombre}</p>
+      <p class="mono eyebrow">{zonasB.length ? zonasB.map(etiqueta).join(' · ') : 'Sin indicación geográfica'}</p>
       <h1 class="h1-bodega">{b.nombre}</h1>
       {!b.verificado && <p class="aviso">Ficha sin verificar: algún dato no tiene fuente todavía.</p>}
       <dl class="datos">
-        <dt>Dónde</dt><dd>{b.direccion ?? b.municipio} ({b.provincia})</dd>
+        <dt>Dónde</dt><dd>{b.direccion ?? b.municipio ?? 'Municipio sin dato'}{!(b.direccion ?? '').includes(b.provincia) && ` (${b.provincia})`}</dd>
         {b.fundacion && <><dt>Fundación</dt><dd>{b.fundacion}</dd></>}
         {b.visitas != null && <><dt>Visitas</dt><dd>{b.visitas ? 'Sí' : 'No'}</dd></>}
         {b.razon_social && <><dt>Razón social</dt><dd>{b.razon_social}</dd></>}
+        {b.marcas?.length > 0 && <><dt>Marcas</dt><dd>{b.marcas.join(', ')}</dd></>}
       </dl>
       <div class="acciones">
         {b.web && <a class="boton" href={b.web}>{dominio}</a>}
@@ -41,10 +48,10 @@ const esquema = {
         <div role="img" aria-label={`Nivel de detalle: ${NIVEL[b.detalle]} de 3`}>
           {[1, 2, 3].map((n) => <span class={n <= NIVEL[b.detalle] ? 'lleno' : ''}></span>)}
         </div>
-        <p class="mono">{DETALLES[b.detalle]} · {FALTA[b.detalle]}</p>
+        <p class="mono">{DETALLES[b.detalle]} · {faltaDe(b)}</p>
       </div>
     </div>
-    <MapaSituacion lon={b.coordenadas?.[0]} lat={b.coordenadas?.[1]} rotulo={b.municipio} />
+    <MapaSituacion lon={b.coordenadas?.[0]} lat={b.coordenadas?.[1]} rotulo={b.municipio ?? b.nombre} />
   </section>
 
   <section class="bloque">
@@ -80,7 +87,7 @@ const esquema = {
                 {!v.verificado && <span class="pildora dudosa">Sin verificar</span>}
               </header>
               <h3>{v.nombre}</h3>
-              <p class="suave">{CRIANZAS[v.crianza]} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
+              <p class="suave">{crianzaDe(v)} · {(v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'}</p>
               {(v.premios ?? []).map((p) => <p class="premio"><a href={p.url}>{p.medalla ?? 'Premio'}</a> · {p.concurso} {p.anio}{p.anada && ` · añada ${p.anada}`}</p>)}
               <div class="slots">
                 {Object.entries(GUIAS).map(([clave, nombre]) => {
@@ -110,7 +117,7 @@ const esquema = {
     <section class="bloque">
       <h2>Más bodegas de {principal.nombre}</h2>
       <ul class="lista">
-        {vecinas.map((x) => <li><a href={url(`/bodegas/${x.id}/`)}>{x.nombre}</a><span class="suave">{x.municipio}, {x.provincia}</span></li>)}
+        {vecinas.map((x) => <li><a href={url(`/bodegas/${x.id}/`)}>{x.nombre}</a><span class="suave">{lugarDe(x)}</span></li>)}
       </ul>
     </section>
   )}

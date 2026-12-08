@@ -1,0 +1,3725 @@
+[
+  {
+    "id": "la-seca-bodega-campo-eliseo",
+    "nombre": "Bodega Campo Eliseo",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.campoeliseo.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-cuatro-rayas",
+    "nombre": "Bodega Cuatro Rayas",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.cuatrorayas.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.cuatrorayas.es/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-protos",
+    "nombre": "Bodegas Protos",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasprotos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://tienda.bodegasprotos.com",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-javier-sanz-viticultor",
+    "nombre": "Javier Sanz Viticultor",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegajaviersanz.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "http://www.bodegajaviersanz.com/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "matapozuelos-bodegas-garciarevalo",
+    "nombre": "Bodegas Garciarévalo",
+    "razon_social": "Bodegas Garciarévalo, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Matapozuelos",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.garciarevalo.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.garciarevalo.com/es/tienda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "medina-del-campo-bodega-emina",
+    "nombre": "Bodega Emina",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Medina del Campo",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.emina.es/bodega-emina-rueda/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nieva-blanco-nieva",
+    "nombre": "Blanco Nieva",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Nieva",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinedosdenieva.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "olmedo-bodega-eresma-la-soterrana",
+    "nombre": "Bodega Eresma - La Soterraña",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Olmedo",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegaslasoterrana.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://bodegaslasoterrana.com/producto/eresma/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rubi-de-bracamonte-bodegas-pita",
+    "nombre": "Bodegas Pita",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rubí de Bracamonte",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegaspita.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-altos-de-ontanon",
+    "nombre": "Altos de Ontañon",
+    "razon_social": "Altos de Ontañon, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.ontanon.es/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-aura",
+    "nombre": "AURA",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.lanencasa.com/rueda/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.lanencasa.com/rueda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-beronia",
+    "nombre": "Beronia",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.gonzalezbyass.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodega-gotica",
+    "nombre": "Bodega Gótica",
+    "razon_social": "Bodega Gótica, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegagotica.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodega-hermanos-del-villar",
+    "nombre": "Bodega Hermanos del Villar",
+    "razon_social": "Bodega Hermanos del Villar, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.orodecastilla.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://orodecastilla.com/categoria-producto/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodega-pago-traslagares",
+    "nombre": "Bodega Pago Traslagares",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.traslagares.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-felix-sanz",
+    "nombre": "Bodegas Félix Sanz",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasfelixsanz.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.bodegasfelixsanz.es/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-garcigrande",
+    "nombre": "Bodegas Garcigrande",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.hispanobodegas.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-grupo-yllera",
+    "nombre": "Bodegas Grupo Yllera",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.grupoyllera.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-marques-de-riscal",
+    "nombre": "Bodegas Marqués de Riscal",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.marquesderiscal.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-menade",
+    "nombre": "Bodegas Menade",
+    "razon_social": "Bodegas Menade, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.menade.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-mocen",
+    "nombre": "Bodegas Mocén",
+    "razon_social": "Bodegas Mocén, S.A.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasmocen.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-pandora",
+    "nombre": "Bodegas Pandora",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegaspandora.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://bodegaspandora.com/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-ramon-bilbao",
+    "nombre": "Bodegas Ramón Bilbao",
+    "razon_social": "Bodegas Ramón Bilbao, S.A.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasramonbilbao.es/visita-rueda/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://tienda.bodegasramonbilbao.es/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-rodriguez-y-sanzo",
+    "nombre": "Bodegas Rodríguez y Sanzo",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.rodriguezsanzo.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "http://tienda.rodriguezsanzo.com/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-vinisimo",
+    "nombre": "Bodegas Vinísimo",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://vinisimo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-bodegas-viore",
+    "nombre": "Bodegas Viore",
+    "razon_social": "Bodegas Viore, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasriojanas.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "http://bodegasriojanas.com/es/vinos/viore-viore-verdejo-blanco-do-rueda.html",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-finca-montepedroso",
+    "nombre": "Finca Montepedroso",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.fincamontepedroso.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-grupo-valdecuevas",
+    "nombre": "Grupo Valdecuevas",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.valdecuevas.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.valdecuevas.es/es/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-j-fernando-vinedos-y-bodegas",
+    "nombre": "J. Fernando Viñedos y Bodegas",
+    "razon_social": "J. Fernando Viñedos y Bodegas, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.jfernandofamilywines.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-lagar-de-moha",
+    "nombre": "Lagar de Moha",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.lagardemoha.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.lagardemoha.com/vinos/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-marques-de-la-concordia-family-of-wines",
+    "nombre": "Marqués de la Concordia Family Of Wines",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.marquesdelaconcordia.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-pagos-del-rey",
+    "nombre": "Pagos del Rey",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.pagosdelrey.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://tienda.pagosdelrey.com/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-palacio-de-bornos",
+    "nombre": "Palacio de Bornos",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.palaciodebornos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-uvas-felices",
+    "nombre": "Uvas Felices",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rueda-vinos-sanz",
+    "nombre": "Vinos Sanz",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Rueda",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinossanz.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "serrada-bodegas-de-alberto",
+    "nombre": "Bodegas De Alberto",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Serrada",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.dealberto.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://tienda.dealberto.com/es/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "serrada-bodegas-val-de-vid",
+    "nombre": "Bodegas Val de Vid",
+    "razon_social": "Bodegas Val de Vid, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Serrada",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.valdevid.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "serrada-diez-siglos-de-verdejo",
+    "nombre": "Diez Siglos de Verdejo",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Serrada",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.diezsiglos.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.diezsiglos.es/tienda-diez-siglos/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tordesillas-bodegas-muelas-tordesillas",
+    "nombre": "Bodegas Muelas Tordesillas",
+    "razon_social": "Bodegas Muelas Tordesillas, C.B.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Tordesillas",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegamuelas.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://bodegamuelas.com/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villaverde-de-medina-bodegas-castelo-de-medina",
+    "nombre": "Bodegas Castelo de Medina",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Villaverde de Medina",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.castelodemedina.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://castelodemedina.com/es/tienda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "alcazaren-vinas-murillo",
+    "nombre": "Viñas Murillo",
+    "razon_social": "Viñas Murillo, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Alcazarén",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinasmurillo.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.vinasmurillo.es/tienda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "aldeanueva-del-codonal-bodegas-y-vinedos-shaya",
+    "nombre": "Bodegas y Viñedos Shaya",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Aldeanueva del Codonal",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "web": "https://www.shaya.es/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-belondrade",
+    "nombre": "Belondrade",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.belondrade.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://belondrade.com/boutique/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-martinsancho",
+    "nombre": "Bodega Martinsancho",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.martinsancho.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-reina-de-castilla-sdad-coop",
+    "nombre": "Bodega Reina de Castilla, Sdad. Coop.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.reinadecastilla.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://reinadecastilla.es/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodega-tres-pilares",
+    "nombre": "Bodega Tres Pilares",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodega3pilares.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.bodega3pilares.com/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-cyatho",
+    "nombre": "Bodegas Cyatho",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegascyatho.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-jose-pariente",
+    "nombre": "Bodegas José Pariente",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.josepariente.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://josepariente.com/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-naia",
+    "nombre": "Bodegas Naia",
+    "razon_social": "Bodegas Naia, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasnaia.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-pedro-escudero",
+    "nombre": "Bodegas Pedro Escudero",
+    "razon_social": "Bodegas Pedro Escudero, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.pedroescuderoviticultor.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.pedroescuderoviticultor.com/es/catalogo",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-prius",
+    "nombre": "Bodegas Prius",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.solarmsancho.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-verdeal",
+    "nombre": "Bodegas Verdeal",
+    "razon_social": "Bodegas Verdeal, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasverdeal.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.bodegasverdeal.com/es/vinos",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-vidal-soblechero",
+    "nombre": "Bodegas Vidal Soblechero",
+    "razon_social": "Bodegas Vidal Soblechero, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://es-es.facebook.com/BodegasClavidor",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-y-vinedos-mayor-de-castilla",
+    "nombre": "Bodegas y Viñedos Mayor de Castilla",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.garciacarrion.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.garciacarrion.com/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-j-f-arriezu",
+    "nombre": "J.F. Arriezu",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.arriezuvineyards.com/",
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.arriezuvineyards.com/la-tienda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nava-del-rey-alvarez-y-diez",
+    "nombre": "Álvarez y Díez",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Nava del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.alvarezydiez.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nava-del-rey-bodega-la-granadilla",
+    "nombre": "Bodega La Granadilla",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Nava del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegaslagranadilla.es/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nava-del-rey-bodega-valdehermoso",
+    "nombre": "Bodega Valdehermoso",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Nava del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegavaldehermoso.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nava-del-rey-bodegas-senorio-de-nava",
+    "nombre": "Bodegas Señorío de Nava",
+    "razon_social": "Bodegas Señorío de Nava, S.A.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Nava del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.senoriodenava.es/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.senoriodenava.es/do-rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nieva-herrero-bodega",
+    "nombre": "Herrero Bodega",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Nieva",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "web": "https://www.herrerobodega.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://www.herrerobodega.com",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "olmedo-bodegas-nidia",
+    "nombre": "Bodegas Nidia",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Olmedo",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasnidia.com/",
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://bodegasnidia.com/tienda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pozaldez-bodegas-felix-lorenzo-cachazo",
+    "nombre": "Bodegas Félix Lorenzo Cachazo",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Pozaldez",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.cachazo.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pozaldez-bodegas-rueda-perez",
+    "nombre": "Bodegas Rueda Pérez",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Pozaldez",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasruedaperez.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pozaldez-bodegas-y-vinedos-angel-lorenzo-cachazo",
+    "nombre": "Bodegas y Viñedos Ángel Lorenzo Cachazo",
+    "razon_social": "Bodegas y Viñedos Ángel Lorenzo Cachazo, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Pozaldez",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.martivilli.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://martivilli.com/tienda-online/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "puras-arroyo-izquierdo",
+    "nombre": "Arroyo Izquierdo",
+    "razon_social": "Arroyo Izquierdo, S.L.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Puras",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santiuste-de-san-juan-bautista-avelino-vegas",
+    "nombre": "Avelino Vegas",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Santiuste de San Juan Bautista",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "web": "https://www.avelinovegas.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santiuste-de-san-juan-bautista-bodegas-cerrosol",
+    "nombre": "Bodegas Cerrosol",
+    "razon_social": "Bodegas Cerrosol, S.A.",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Santiuste de San Juan Bautista",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegascerrosol.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://tienda.bodegascerrosol.com/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "serrada-bodegas-y-vinedos-vicaral",
+    "nombre": "Bodegas y Viñedos Vicaral",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Serrada",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "serrada-union-vitivinicola-s-a-marques-de-caceres",
+    "nombre": "Unión Vitivinícola, S.A. (MARQUÉS DE CÁCERES)",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Serrada",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.marquesdecaceres.com/",
+    "visitas": false,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torrecilla-de-la-abadesa-bodegas-copaboca",
+    "nombre": "Bodegas Copaboca",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Torrecilla de la Abadesa",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.copaboca.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://copaboca.com/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-duero-seleccion-de-torres-s-l-bodega-magarin",
+    "nombre": "Selección de Torres, S.L. (BODEGA MAGARÍN)",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Villafranca de Duero",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.torres.es/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://shop.torres.es/es/vinos/comprar/denominacion-de-origen/d-o-rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-duero-bodegas-javier-ruiz",
+    "nombre": "Bodegas Javier Ruiz",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Villanueva de Duero",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasjavierruiz.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea propia",
+        "reserva_url": "https://bodegasjavierruiz.com/tienda/",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villaverde-de-medina-dominio-de-donas",
+    "nombre": "Dominio de Donas",
+    "razon_social": "Dominio de Donas, S.L.U",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "Villaverde de Medina",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.entrecanalesdomecq.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-seca-bodegas-monica",
+    "nombre": "Bodegas Mónica",
+    "zonas": [
+      "rueda"
+    ],
+    "municipio": "La Seca",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://vinosvaleriafernandez.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Bodega visitable, adherida a la Ruta del Vino de Rueda",
+        "fuentes": [
+          {
+            "url": "https://dorueda.com/bodegas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dorueda.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-a-velasco-e-hijos",
+    "nombre": "Bodega A. Velasco e Hijos",
+    "razon_social": "A. Velasco e Hijos S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-bernard-magrez",
+    "nombre": "Bodega Bernard Magrez",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-bucrana",
+    "nombre": "Bodega Bucrana",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-campo-de-toro",
+    "nombre": "Bodega Campo de Toro",
+    "razon_social": "Bodega Campo de Toro, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-caserio-de-duenas",
+    "nombre": "Bodega Caserío de Dueñas",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-cyan",
+    "nombre": "Bodega Cyan",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodega-dalmacio-gallego-gutierrez",
+    "nombre": "Bodega Dalmacio Gallego Gutiérrez",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-divina-proporcion",
+    "nombre": "Bodega Divina Proporción",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "sanzoles-bodega-la-presa",
+    "nombre": "Bodega La Presa",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Sanzoles",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-la-vina-del-abuelo",
+    "nombre": "Bodega La Viña del Abuelo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-latarce",
+    "nombre": "Bodega Latarce",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodega-legado-de-orniz",
+    "nombre": "Bodega Legado de Orniz",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-liberalia-enologica",
+    "nombre": "Bodega Liberalia Enológica",
+    "razon_social": "Liberalia Enológica S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "valdefinjas-bodega-numanthia",
+    "nombre": "Bodega Numanthia",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Valdefinjas",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "venialbo-bodega-quadravia",
+    "nombre": "Bodega Quadravía",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Venialbo",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "venialbo-bodega-ramon-ramos-ii",
+    "nombre": "Bodega Ramón Ramos II",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Venialbo",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodega-rejadorada",
+    "nombre": "Bodega Rejadorada",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-sobreno",
+    "nombre": "Bodega Sobreño",
+    "razon_social": "Bodega Sobreño S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "argujillo-bodega-valmartin",
+    "nombre": "Bodega Valmartin",
+    "razon_social": "Bodega Valmartin, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Argujillo",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-vatan",
+    "nombre": "Bodega Vatán",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodega-vetus",
+    "nombre": "Bodega Vetus",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodega-vocarraje",
+    "nombre": "Bodega Vocarraje",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodegas-alonso-conde",
+    "nombre": "Bodegas Alonso Conde",
+    "razon_social": "Bodegas Alonso Conde S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-bigardo",
+    "nombre": "Bodegas Bigardo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-campo-eliseo",
+    "nombre": "Bodegas Campo Eliseo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-carodorum",
+    "nombre": "Bodegas Carodorum",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "el-pego-bodegas-coral-duero",
+    "nombre": "Bodegas Coral Duero",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "El Pego",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-covitoro",
+    "nombre": "Bodegas Covitoro",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-diez-gomez",
+    "nombre": "Bodegas Díez Gómez",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-dominio-del-bienamado",
+    "nombre": "Bodegas Dominio del Bienamado",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodegas-ernesto-del-palacio",
+    "nombre": "Bodegas Ernesto del Palacio",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-frontaura",
+    "nombre": "Bodegas Frontaura",
+    "razon_social": "Bodegas Frontaura S.L.U.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodegas-iturria",
+    "nombre": "Bodegas Iturria",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodegas-mazas",
+    "nombre": "Bodegas Mazas",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-monte-la-reina",
+    "nombre": "Bodegas Monte la Reina",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-piedra",
+    "nombre": "Bodegas Piedra",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-rodriguez-y-sanzo",
+    "nombre": "Bodegas Rodríguez y Sanzo",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-torreduero",
+    "nombre": "Bodegas Torreduero",
+    "razon_social": "Bodegas Torreduero S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-valbusenda",
+    "nombre": "Bodegas Valbusenda",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-bodegas-vega-sauco",
+    "nombre": "Bodegas Vega Sauco",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-vinaguarena",
+    "nombre": "Bodegas Viñaguareña",
+    "razon_social": "Bodegas Viñaguareña S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-y-vinedos-la-guardesa-de-toro",
+    "nombre": "Bodegas y Viñedos La Guardesa de Toro",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-bodegas-y-vinedos-maires",
+    "nombre": "Bodegas y Viñedos Maires",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-bodegas-y-vinedos-pintia",
+    "nombre": "Bodegas y Viñedos Pintia",
+    "razon_social": "Bodegas y Viñedos Pintia, S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "valdefinjas-campina",
+    "nombre": "Campiña",
+    "razon_social": "Campiña, S. Coop. CYL",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Valdefinjas",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "el-pego-cuatro-mil-cepas",
+    "nombre": "Cuatro Mil Cepas",
+    "razon_social": "Cuatro Mil Cepas S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "El Pego",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-dominio-del-bendito",
+    "nombre": "Dominio del Bendito",
+    "razon_social": "Dominio del Bendito, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "san-roman-de-hornija-elias-mora",
+    "nombre": "Elías Mora",
+    "razon_social": "Elías Mora, S.L.U.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "San Román de Hornija",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-farina",
+    "nombre": "Fariña",
+    "razon_social": "Fariña S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-francisco-casas",
+    "nombre": "Francisco Casas",
+    "razon_social": "Francisco Casas S.A.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-frutos-villar-bodegas",
+    "nombre": "Frutos Villar Bodegas",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "el-pinero-galindo-san-millan-bodega-y-vinedos",
+    "nombre": "Galindo San Millán Bodega y Viñedos",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "El Piñero",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "pedrosa-del-rey-garcia-carrion-1890",
+    "nombre": "García Carrión 1890",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Pedrosa del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-gil-luna",
+    "nombre": "Gil Luna",
+    "razon_social": "Gil Luna, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-moises-gran-vino",
+    "nombre": "Moisés Gran Vino",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "morales-de-toro-pagos-del-rey",
+    "nombre": "Pagos del Rey",
+    "razon_social": "Pagos del Rey S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Morales de Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-palacio-de-villachica",
+    "nombre": "Palacio de Villachica",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-quinta-de-la-quietud",
+    "nombre": "Quinta de la Quietud",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "pedrosa-del-rey-san-roman-bodegas-y-vinedos",
+    "nombre": "San Román Bodegas y Viñedos",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Pedrosa del Rey",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-duero-seleccion-de-torres",
+    "nombre": "Selección de Torres",
+    "razon_social": "Selección de Torres S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Villafranca de Duero",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "valdefinjas-teso-la-monja",
+    "nombre": "Teso La Monja",
+    "razon_social": "Teso La Monja, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Valdefinjas",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "toro-valdigal",
+    "nombre": "Valdigal",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Toro",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  },
+  {
+    "id": "sanzoles-vina-zangarron",
+    "nombre": "Viña Zangarrón",
+    "razon_social": "Viña Zangarrón, S.L.",
+    "zonas": [
+      "toro"
+    ],
+    "municipio": "Sanzoles",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.dotoro.com/bodegas-y-marcas/",
+        "fecha": "2026-12-08",
+        "que": "listado del Consejo Regulador, transcrito a mano; pendiente de comprobar contra la página"
+      }
+    ]
+  }
+]
