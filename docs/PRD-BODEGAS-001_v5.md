@@ -18,6 +18,7 @@
 | Marcas comerciales por bodega | Campo `marcas`, esquema v5, buscables desde la portada |
 | Subzona Arganda en profundidad: experiencias de 11 de sus 22 bodegas y los 8 vinos de Vinícola de Arganda | Primer caso de zona con experiencias de una ruta del vino |
 | Meses de barrica por vino | Campo `barrica_meses`; la mención de crianza solo se rellena si la declara la bodega |
+| Rueda (74), Monterrei (23) y Ribera del Guadiana (21, con 124 vinos) desde las webs de sus Consejos | 167 bodegas con ficha, un 3,8 % de las 4.362 |
 | Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
 ### Cambios de v3 a v4
@@ -112,7 +113,7 @@ La revisión del prototipo detectó huecos de cobertura. Este apartado los convi
 
 ### 5.3 Bodegas
 
-- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 49 bodegas con ficha (Uclés y Vinos de Madrid completas).
+- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 167 bodegas con ficha (Uclés y Vinos de Madrid completas; Rueda, Monterrei y Ribera del Guadiana casi completas).
 - **RC-08.** Entran todas las bodegas, también las que solo elaboran vino sin DO ni IGP. Llegan por OpenStreetMap, Wikidata o alta manual, y sus vinos llevan `figura: sin-ig`.
 - **RC-09.** Cada ficha declara su nivel de detalle (`basico`, `medio`, `completo`) y la web lo muestra, para que una ficha pobre se vea como pendiente y no como bodega menor.
 - **RC-10.** Caso de prueba: Finca La Estacada (Tarancón, DO Uclés) es la primera ficha completa. Después, las bodegas de Arganda del Rey (DO Vinos de Madrid).
@@ -384,7 +385,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 1,1 % (49 de 4.362) |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 3,8 % (167 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 

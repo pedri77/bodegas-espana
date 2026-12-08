@@ -1,0 +1,485 @@
+[
+  {
+    "id": "oimbra-bodegas-ladairo",
+    "nombre": "Bodegas Ladairo",
+    "razon_social": "Bodegas Ladairo, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "R/ Ladairo, 42. O Rosal-Oímbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-pazos-del-rey",
+    "nombre": "Bodega Pazos del Rey",
+    "razon_social": "Bodega Pazos del Rey, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "C/ Carrero Blanco, 33. Albarellos-Monterrei",
+    "municipio": "Monterrei",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "toen-adegas-pazo-das-tapias",
+    "nombre": "Adegas Pazo das Tapias",
+    "razon_social": "Adegas Pazo das Tapias, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Ctra. Ourense – Castrelo Km. 12,5. Feá-Toén",
+    "municipio": "Toén",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-gargalo",
+    "nombre": "Gargalo",
+    "razon_social": "Gargalo, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Rúa do Castelo, 59. Pazos-Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-bodegas-madrevella",
+    "nombre": "Bodegas Madrevella",
+    "razon_social": "Bodegas Madrevella, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Ctra. Portugal, s/n. Tamagos-Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-castro-de-lobarzan",
+    "nombre": "Castro de Lobarzán",
+    "razon_social": "Castro de Lobarzán, S.C.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Ctra. Requeixo, 51. Vilaza-Monterrei",
+    "municipio": "Monterrei",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-crego-e-monaguillo",
+    "nombre": "Crego e Monaguillo",
+    "razon_social": "Crego e Monaguillo, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Rúa Nova, s/n. Salgueira-Monterrei",
+    "municipio": "Monterrei",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "oimbra-adegas-minius",
+    "nombre": "Adegas Minius",
+    "razon_social": "Adegas Minius, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "C/ Cabildo, 10.Oímbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "oimbra-quinta-do-buble",
+    "nombre": "Quinta do Buble",
+    "razon_social": "Quinta do Buble, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Ladeira A Machada,s/n. Oímbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-terras-do-cigarron",
+    "nombre": "Terras do Cigarrón",
+    "razon_social": "Terras do Cigarrón, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Ctra. Xeral, 18. Albarellos-Monterrei",
+    "municipio": "Monterrei",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "oimbra-triay-adegas-de-oimbra",
+    "nombre": "Triay Adegas de Oímbra",
+    "razon_social": "Triay Adegas de Oímbra, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "C/ Ladairo, 36. O Rosal-Oímbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-pazo-blanco-nunez",
+    "nombre": "Pazo Blanco Núñez",
+    "razon_social": "Pazo Blanco Núñez, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Ctra.Xeral, 525-PK170, 4. Pazos-Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-fragas-do-lecer",
+    "nombre": "Fragas do Lecer",
+    "razon_social": "Fragas do Lecer, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "C/ Touza, 21. Vilaza-Monterrei",
+    "municipio": "Monterrei",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodegas-via-arxentea",
+    "nombre": "Bodegas Vía Arxéntea",
+    "razon_social": "Bodegas Vía Arxéntea, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "C/Progreso, 61. Vilaza-Monterrei",
+    "municipio": "Monterrei",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-bodega-abeledos",
+    "nombre": "Bodega Abeledos",
+    "razon_social": "Bodega Abeledos, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Avda. Portugal, 110-2ª. Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-pazo-de-valdeconde",
+    "nombre": "Pazo de Valdeconde",
+    "razon_social": "Pazo de Valdeconde, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Rúa Principal, 75 Mourazos- Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "oimbra-bodega-tabu",
+    "nombre": "Bodega Tabú",
+    "razon_social": "Bodega Tabú, S.L.N.E.U.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Pza. A Carreira, s/n. O Rosal-Oímbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-franco-basalo",
+    "nombre": "Franco Basalo",
+    "razon_social": "Franco Basalo, S.L.U.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Avda. San Lázaro, 7 Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-bodegas-alba-al-bar",
+    "nombre": "Bodegas Alba Al-Bar",
+    "razon_social": "Bodegas Alba Al-Bar, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Quintas de Arriba S/N. Queizás-Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "oimbra-adega-trasdovento",
+    "nombre": "Adega Trasdovento",
+    "razon_social": "Adega Trasdovento, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Casas dos Montes, 10 - Oimbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-bodega-ramon-bigotes",
+    "nombre": "Bodega Ramón Bigotes",
+    "razon_social": "Bodega Ramón Bigotes, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Estrada de Portugal nº 6 -Mourazos - Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "oimbra-terra-de-godello",
+    "nombre": "Terra de Godello",
+    "razon_social": "Terra de Godello, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Rúa Pozo, 14. O Rosal - Oímbra",
+    "municipio": "Oímbra",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  },
+  {
+    "id": "verin-rectoral-del-monaguillo",
+    "nombre": "Rectoral del Monaguillo",
+    "razon_social": "Rectoral del Monaguillo, S.L.",
+    "zonas": [
+      "monterrei"
+    ],
+    "direccion": "Rúa da Igrexa, 1. – Vilamaior - Verín",
+    "municipio": "Verín",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/wp-content/uploads/2026/11/Listado_inscritas_29-10-2026_CRDO-MONTERREI.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas inscritas a 29 de octubre de 2026"
+      }
+    ]
+  }
+]
