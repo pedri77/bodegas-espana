@@ -2741,7 +2741,8 @@
     "id": "requena-finca-san-blas",
     "nombre": "Finca San Blas",
     "zonas": [
-      "cava--altos-de-levante"
+      "cava--altos-de-levante",
+      "utiel-requena"
     ],
     "direccion": "Partida de San Blas s/n Camino del Duende, 46340 Requena",
     "municipio": "Requena",
@@ -2777,6 +2778,11 @@
         "url": "https://www.cava.wine/es/bodegas/finca-san-blas/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       }
     ]
   },
@@ -4283,7 +4289,8 @@
     "id": "requena-pago-de-tharsys",
     "nombre": "Pago de Tharsys",
     "zonas": [
-      "cava--altos-de-levante"
+      "cava--altos-de-levante",
+      "utiel-requena"
     ],
     "direccion": "Carretera N-III km 274, 46340 Requena",
     "municipio": "Requena",
@@ -4319,6 +4326,11 @@
         "url": "https://www.cava.wine/es/bodegas/pago-de-tharsys/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       }
     ]
   },

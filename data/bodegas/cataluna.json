@@ -7148,7 +7148,8 @@
     "id": "els-guiamets-cellers-unio",
     "nombre": "Cellers Unió",
     "zonas": [
-      "montsant"
+      "montsant",
+      "terra-alta"
     ],
     "municipio": "Els Guiamets",
     "provincia": "Tarragona",
@@ -7160,6 +7161,11 @@
         "url": "https://www.domontsant.com/directori-de-cellers/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
       }
     ]
   },
@@ -7300,7 +7306,8 @@
     "id": "falset-estones-vins",
     "nombre": "Estones Vins",
     "zonas": [
-      "montsant"
+      "montsant",
+      "terra-alta"
     ],
     "municipio": "Falset",
     "provincia": "Tarragona",
@@ -7312,6 +7319,11 @@
         "url": "https://www.domontsant.com/directori-de-cellers/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      },
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
       }
     ]
   },
@@ -7540,6 +7552,744 @@
         "url": "https://www.domontsant.com/directori-de-cellers/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "Agricola de Corbera d'Ebre",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors",
+    "nombre": "Altavins Viticultors",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bernavi",
+    "nombre": "Bernaví",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano",
+    "nombre": "Bielsa Ruano",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-caterra",
+    "nombre": "Caterra",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-alimara",
+    "nombre": "Celler Alimara",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrelats",
+    "nombre": "Celler Arrelats",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrufi",
+    "nombre": "Celler Arrufí",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores",
+    "nombre": "Celler Bàrbara Forès",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea",
+    "nombre": "Celler Batea",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Celler Coma d'en Bonet",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Celler Cooperatiu Gandesa",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro",
+    "nombre": "Celler Jordi Miró",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens",
+    "nombre": "Celler Josep Vicens",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-modernista",
+    "nombre": "Celler Modernista",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol",
+    "nombre": "Celler Piñol",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-serra-de-cavalls",
+    "nombre": "Celler Serra de Cavalls",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone",
+    "nombre": "Cellers Tarroné",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla",
+    "nombre": "Celler Rialla",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua",
+    "nombre": "Celler Xavier Clua",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-covilalba",
+    "nombre": "Covilalba",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria",
+    "nombre": "Edetària",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-essencia-de-lluna",
+    "nombre": "Essència de Lluna",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-frisach",
+    "nombre": "Frisach",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes",
+    "nombre": "Celler Herència Altés",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-la-botera",
+    "nombre": "Celler la Botera",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-la-bruixa-del-mudefers",
+    "nombre": "La Bruixa del Mudèfers",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-lafou-celler",
+    "nombre": "Lafou Celler",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Les Vinyes del Convent",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-pedro-masana",
+    "nombre": "Bodegas Pedro Masana",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-ramon-andreu",
+    "nombre": "Ramon Andreu",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-rosendo-esteve",
+    "nombre": "Rosendo Esteve",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins",
+    "nombre": "Sant Josep Vins",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-serra-barcelo",
+    "nombre": "Serra & Barceló",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-torres",
+    "nombre": "Bodegas Torres",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-algars",
+    "nombre": "Vins Algars",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-andreu-roca",
+    "nombre": "Vins Andreu Roca",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-de-mesies",
+    "nombre": "Vins de Mesies",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-del-tros",
+    "nombre": "Vins del Tros",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-viticultors-bateans",
+    "nombre": "Viticultors Bateans",
+    "zonas": [
+      "terra-alta"
+    ],
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "catálogo de vinos del Consejo Regulador (septiembre de 2026); solo incluye las bodegas que venden a través de él y no da municipio"
       }
     ]
   }

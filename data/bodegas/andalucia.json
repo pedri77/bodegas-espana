@@ -1305,5 +1305,822 @@
     ],
     "razon_social": "Viñedos La Trinidad S.L.",
     "direccion": "Carretera CA-3102, Km: 3,6, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "moriles-bodega-los-gabrieles-de-moriles",
+    "nombre": "Bodega Los Gabrieles de Moriles",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Moriles",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-alvear",
+    "nombre": "Bodegas Alvear",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-cabrinana",
+    "nombre": "Bodegas Cabriñana",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-cruz-conde",
+    "nombre": "Bodegas Cruz Conde",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "puente-genil-bodegas-delgado",
+    "nombre": "Bodegas Delgado",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Puente Genil",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "cordoba-bodegas-el-gallo",
+    "nombre": "Bodegas El Gallo",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Córdoba",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "baena-bodegas-jesus-nazareno",
+    "nombre": "Bodegas Jesús Nazareno",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Baena",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-la-aurora",
+    "nombre": "Bodegas La Aurora",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "dona-mencia-bodegas-luque",
+    "nombre": "Bodegas Luque",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Doña Mencía",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-maillo-e-hijos",
+    "nombre": "Bodegas Maillo e Hijos",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-piedra-bodegas-malaga-virgen",
+    "nombre": "Bodegas Málaga Virgen",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Fuente de Piedra",
+    "provincia": "Málaga",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-navarro",
+    "nombre": "Bodegas Navarro",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-perez-barquero",
+    "nombre": "Bodegas Pérez Barquero",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-bodegas-robles",
+    "nombre": "Bodegas Robles",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "la-rambla-bodegas-sillero",
+    "nombre": "Bodegas Sillero",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "La Rambla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "aguilar-de-la-frontera-bodegas-toro-albala",
+    "nombre": "Bodegas Toro Albalá",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Aguilar de la Frontera",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montemayor-c-b-bodegas-ulia",
+    "nombre": "C.B. Bodegas Ulía",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montemayor",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "puente-genil-c-b-lagar-los-frailes",
+    "nombre": "C.B. Lagar los Frailes",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Puente Genil",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-coop-a-la-union",
+    "nombre": "Coop. A. La Unión",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "moriles-coop-olv-y-vit-san-jeronimo",
+    "nombre": "Coop. Olv. y Vit. San Jerónimo",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Moriles",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "puente-genil-coop-v-la-purisima",
+    "nombre": "Coop. V. La Purísima",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Puente Genil",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montemayor-coop-v-san-acacio",
+    "nombre": "Coop. V. San Acacio",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montemayor",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "moriles-coop-vit-n-s-rosario",
+    "nombre": "Coop. Vit. N. S. Rosario",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Moriles",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "aguilar-de-la-frontera-coop-vitiv-local",
+    "nombre": "Coop. Vitiv. Local",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Aguilar de la Frontera",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "moriles-el-montesillo",
+    "nombre": "El Montesillo",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Moriles",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-explotaciones-los-borbones",
+    "nombre": "Explotaciones los Borbones",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-gracia-hnos",
+    "nombre": "Gracia Hnos",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "lucena-hdros-de-angel-lara-carmona",
+    "nombre": "Hdros. de Ángel Lara Carmona",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Lucena",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "lucena-herederos-de-torres-burgos",
+    "nombre": "Herederos de Torres Burgos",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Lucena",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "aguilar-de-la-frontera-hermanos-aragon-bonilla",
+    "nombre": "Hermanos Aragón Bonilla",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Aguilar de la Frontera",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montalban-de-cordoba-hijos-de-m-del-pino",
+    "nombre": "Hijos de M. del Pino",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montalbán de Córdoba",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-la-inglesa",
+    "nombre": "La Inglesa",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-lagar-blanco",
+    "nombre": "Lagar Blanco",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "cordoba-lagar-canada-navarro",
+    "nombre": "Lagar Cañada Navarro",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Córdoba",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "moriles-lagar-casablanca",
+    "nombre": "Lagar Casablanca",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Moriles",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "aguilar-de-la-frontera-lagar-de-benavides",
+    "nombre": "Lagar de Benavides",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Aguilar de la Frontera",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-lagar-de-la-canada",
+    "nombre": "Lagar de la Cañada",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-lagar-de-la-salud",
+    "nombre": "Lagar de la Salud",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "moriles-lagar-el-monte",
+    "nombre": "Lagar el Monte",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Moriles",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-lagar-la-primilla",
+    "nombre": "Lagar La Primilla",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-lagar-los-raigones",
+    "nombre": "Lagar Los Raigones",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-navisa-ind-vinicola",
+    "nombre": "Navisa, Ind. Vinícola",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
+  },
+  {
+    "id": "montilla-vinos-y-envinados-del-sur",
+    "nombre": "Vinos y Envinados del Sur",
+    "zonas": [
+      "montilla-moriles"
+    ],
+    "municipio": "Montilla",
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.montillamoriles.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; algunas tienen la sede fuera de la zona de producción"
+      }
+    ]
   }
 ]

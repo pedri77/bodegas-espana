@@ -216,6 +216,9 @@ Reglas que se aplican al cargar vinos desde la web de una bodega o de un Consejo
 | El listado de Jerez es común a Jerez y a Manzanilla-Sanlúcar y no dice en cuál elabora cada bodega | Jerez (sherry.wine) | Se asigna solo Jerez; Manzanilla queda sin bodegas hasta tener una fuente que las distinga |
 | Valtiendas se lee con navegador | dopvaltiendas.com no responde a la descarga directa | 9 bodegas con municipio; el texto leído se guarda como fuente |
 | Los CSV de Galicia solo añaden lo que falta | Rías Baixas, Ribeiro, Valdeorras, Monterrei y Barbanza e Iria | `candidatos_galicia.py`: entra el nombre que figura en la fuente oficial descargada; sin dirección |
+| Málaga y Sierras de Málaga no se leen | El robots.txt de vinomalaga.com excluye a todo agente salvo Googlebot | Quedan sin bodegas hasta tener otra fuente oficial |
+| Terra Alta se carga desde el catálogo de vinos del Consejo | Su web no publica directorio | Solo las bodegas del catálogo, sin municipio; Cellers Unió y Estones, ya en Montsant, suman la zona |
+| En Utiel-Requena, la persona física con nombre comercial entra por el nombre comercial | Los listados dan «NOMBRE Y APELLIDOS (BODEGA X)» | Se carga «Bodega X» sin razón social ni dirección |
 | Un listado de candidatos ajeno solo entra si se contrasta con la fuente oficial | CSV de León, Tierra del Vino de Zamora, Cebreros y Cigales, transcritos por otra herramienta | `scripts/ingesta/candidatos_csv.py` descarga la fuente y descarta el nombre o el municipio que no aparezca en ella |
 | Estar en el directorio de un Consejo no equivale a tener certificado vigente | Bierzo: 6 de las 59 bodegas del directorio no figuran en el listado de operadores certificados de 05/11/2026 | Esas 6 van con `verificado: false`; las otras 53 citan el listado como segunda fuente |
 
@@ -417,7 +420,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 55 % (2.411 de 4.362) |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 59 % (2.565 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 

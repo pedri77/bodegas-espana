@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "requena-agricola-purisima-concepcion-coop-v",
+    "nombre": "Agrícola Purísima Concepción, Coop. V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Carretera Almansa 54, Los Pedrones, 46355 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodega-dussart-pedron",
+    "nombre": "Bodega Dussart Pedrón",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegadussartpedron.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodega-casas-de-eufemia",
+    "nombre": "Bodega Casas de Eufemia",
+    "razon_social": "Bodega Casas de Eufemia, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. N322 km 452, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-bodega-casas-de-moya",
+    "nombre": "Bodega Casas de Moya",
+    "razon_social": "Bodega Casas de Moya, S.L.U.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Pol. Nuevo Tollo, Av. de las Bodegas 14, 46300 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.demoya.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-hispano-suizas",
+    "nombre": "Bodegas Hispano-Suizas",
+    "razon_social": "Bodegas Hispano-Suizas, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Nacional 322 Km 45, El Pontón, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegashispanosuizas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "caudete-de-las-fuentes-iranzo-fields",
+    "nombre": "Iranzo Fields",
+    "razon_social": "Bodegas Iranzo, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Madrid 60, 46315 Caudete de las Fuentes",
+    "municipio": "Caudete de las Fuentes",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasiranzo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-ladron-de-lunas",
+    "nombre": "Bodegas Ladrón de Lunas",
+    "razon_social": "Bodegas Ladrón de Lunas, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Villar de Olmos km 2, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.ladrondelunas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-murviedro",
+    "nombre": "Bodegas Murviedro",
+    "razon_social": "Bodegas Murviedro, S.A.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ampliación Polígono El Romeral s/n, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.murviedro.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "caudete-de-las-fuentes-bodegas-nodus",
+    "nombre": "Bodegas Nodus",
+    "razon_social": "Bodegas Nodus, S.L.U",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Finca El Renegado s/n, 46315 Caudete de las Fuentes",
+    "municipio": "Caudete de las Fuentes",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasnodus.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-bodegas-palmera",
+    "nombre": "Bodegas Palmera",
+    "razon_social": "Bodegas Palmera, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Partida Palomera 345, 46300 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "venta-del-moro-bodegas-proexa",
+    "nombre": "Bodegas Proexa",
+    "razon_social": "Bodegas Proexa, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Caudete 1, Los Marcos, 46310 Venta del Moro",
+    "municipio": "Venta del Moro",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-rebollar-ernesto-carcel",
+    "nombre": "Bodegas Rebollar Ernesto Carcel",
+    "razon_social": "Bodegas Rebollar Ernesto Carcel, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Pago de Santana s/n, El Rebollar, 46391 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.carceldecorpa.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-vegalfaro",
+    "nombre": "Bodegas Vegalfaro",
+    "razon_social": "Bodegas Vegalfaro, S.L.U.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Pontón-Utiel Km 3 Pol.48, Parc.81, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.vegalfaro.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-bodegas-y-vinedos-novos",
+    "nombre": "Bodegas y Viñedos Novos",
+    "razon_social": "Bodegas y Viñedos Novos, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://novos.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bvc-bodegas",
+    "nombre": "Bvc Bodegas",
+    "razon_social": "Bvc Bodegas, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Avenida Rafael Duyos 16-B, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bvcbodegas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "sinarcas-bodegas-pasiego",
+    "nombre": "Bodegas Pasiego",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Avda. Virgen de Tejeda 28, 46320 Sinarcas",
+    "municipio": "Sinarcas",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegaspasiego.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Bodega y Vinos Pasiego, S.L."
+  },
+  {
+    "id": "requena-bodegas-y-vinedos-haya",
+    "nombre": "Bodegas y Viñedos Haya",
+    "razon_social": "Bodegas y Viñedos Haya, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ Nueva 8, Los Cojos, 46354 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-y-vinedos-pigar",
+    "nombre": "Bodegas y Viñedos Pigar",
+    "razon_social": "Bodegas y Viñedos Pigar, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Comercio 10, Campo Arcís, 46352 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-bru-jl-vineyards-wines",
+    "nombre": "Bru & Jl Vineyards & Wines",
+    "razon_social": "Bru & Jl Vineyards & Wines, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ Arrope 1. P.I Nuevo Tollo, 46300 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-cerro-gallina",
+    "nombre": "Cerro Gallina",
+    "razon_social": "Cerro Gallina, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Travesía de la Industria 5, Campo Arcís, 46352 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.cerrogallina.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-cherubino-valsangiacomo",
+    "nombre": "Cherubino Valsangiacomo",
+    "razon_social": "Cherubino Valsangiacomo, S.A.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.valsan1831.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-chozas-carrascal-gr",
+    "nombre": "Chozas Carrascal Gr",
+    "razon_social": "Chozas Carrascal Gr, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Finca Carrascal, San Antonio, 46390 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.chozascarrascal.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-c-v-c-r-e",
+    "nombre": "C.V.C.R.e.",
+    "razon_social": "Compañía Vinícola del Campo de Requena, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Finca La Cabezuela Ctra. Nac. III km. 266, 46300 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.veradeestenas.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-bodegas-utielanas",
+    "nombre": "Bodegas Utielanas",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Actor Rambal 31, 46300 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasutielanas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Coop. Agrícola de Utiel Coop. V."
+  },
+  {
+    "id": "utiel-bodegas-covilor",
+    "nombre": "Bodegas Covilor",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Antonio Bartual 21, Las Cuevas, 46313 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegascovilor.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Coop. A. V. Virgen de Loreto"
+  },
+  {
+    "id": "camporrobles-coop-del-campo-de-camporrobles-coop-v",
+    "nombre": "Coop. del Campo de Camporrobles, Coop. V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Teatro Viejo 10, 46330 Camporrobles",
+    "municipio": "Camporrobles",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-covinas-coop-v",
+    "nombre": "Coviñas, Coop. V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Avenida Rafael Duyos s/n, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.covinas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-bodegas-castillo-san-damian",
+    "nombre": "Bodegas Castillo San Damián",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Discosta Norte, S.L."
+  },
+  {
+    "id": "utiel-requena-dominio-de-la-vega",
+    "nombre": "Dominio de la Vega",
+    "razon_social": "Dominio de la Vega, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.dominiodelavega.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-ecovitis",
+    "nombre": "Ecovitis",
+    "razon_social": "Ecovitis, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasierranorte.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-hacienda-y-vinedos-marques-del-atrio",
+    "nombre": "Hacienda y Viñedos Marques del Atrio",
+    "razon_social": "Hacienda y Viñedos Marques del Atrio, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Avda. Rafael Duyos 6-8, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "fuenterrobles-vinea-clausa",
+    "nombre": "Vinea Clausa",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Fuenterrobles",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "siete-aguas-setvins",
+    "nombre": "Setvins",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Siete Aguas",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodega-y-vinedos-carres",
+    "nombre": "Bodega y Viñedos Carres",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegacarres.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "villargordo-del-cabriel-bodega-las-mercedes-del-cabriel",
+    "nombre": "Bodega las Mercedes del Cabriel",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Villargordo del Cabriel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-jose-v-pardo",
+    "nombre": "Bodegas José V. Pardo",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-y-vinedos-sentencia",
+    "nombre": "Bodegas y Viñedos Sentencia",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ Carretera Almansa 23, Los Pedrones, 46355 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegassentencia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Juan Pedrón, C.B."
+  },
+  {
+    "id": "venta-del-moro-latorre-agrovinicola",
+    "nombre": "Latorre Agrovinícola",
+    "razon_social": "Latorre Agrovinícola, S.A",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Carretera Requena 2, 46310 Venta del Moro",
+    "municipio": "Venta del Moro",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.latorreagrovinicola.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-finca-cor-vi",
+    "nombre": "Finca Cor Vi",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.fincacorvi.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-lupanda",
+    "nombre": "Bodegas Lupanda",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-bodegas-rodeno",
+    "nombre": "Bodegas Rodeno",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasrodeno.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Mediterranea Arimar de Fomento, S.L."
+  },
+  {
+    "id": "caudete-de-las-fuentes-finca-casa-donana",
+    "nombre": "Finca Casa Doñana",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Madrid-Valencia km 252, 46004 Caudete de las Fuentes",
+    "municipio": "Caudete de las Fuentes",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Minaval, S.L."
+  },
+  {
+    "id": "venta-del-moro-neleman-organic-wineyards",
+    "nombre": "Neleman Organic Wineyards",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ San Vicente 23, Casas del Rey, 46310 Venta del Moro",
+    "municipio": "Venta del Moro",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Neleman Wines, S.L. U."
+  },
+  {
+    "id": "requena-bodegas-vibe",
+    "nombre": "Bodegas Vibe",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ Los Olmos 1, El Azagador, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasvibe.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "New Cat, S.A."
+  },
+  {
+    "id": "utiel-requena-escuadra-bodega-y-vinedo",
+    "nombre": "Escuadra, Bodega y Viñedo",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-carlos-carcel",
+    "nombre": "Bodegas Carlos Cárcel",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "venta-del-moro-bodega-sexto-elemento",
+    "nombre": "Bodega Sexto Elemento",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Venta del Moro",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-del-valle",
+    "nombre": "Bodegas del Valle",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-s-a-t-517-c-v-montesanco",
+    "nombre": "S.A.T. 517 C.V. Montesanco",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Casa la Viña-Carretera Utiel a Sisternas, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-bodegas-la-picaraza",
+    "nombre": "Bodegas la Picaraza",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Finca la Picaraza s/n, Las Casas, 46313 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "S.A.T. 696 Cv la Picaraza"
+  },
+  {
+    "id": "requena-bodegas-emilio-clemente",
+    "nombre": "Bodegas Emilio Clemente",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Camino San Blas s/n, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.eclemente.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "S.A.T. 7.237 Finca Caballero"
+  },
+  {
+    "id": "requena-torre-oria",
+    "nombre": "Torre Oria",
+    "razon_social": "Torre Oria, S.L",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Pontón-Utiel Km 3, El Derramador, 46390 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.torreoria.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-turbula-vinea",
+    "nombre": "Túrbula Vinea",
+    "razon_social": "Túrbula Vinea, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ Chera 21, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-costa-de-plata",
+    "nombre": "Costa de Plata",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.vicentegandia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Vicente Gandía Plá, S.A."
+  },
+  {
+    "id": "requena-vinicola-requenense-coop-v",
+    "nombre": "Vinícola Requenense, Coop. V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Avenida Rafael Duyos 6-8, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-vinos-y-sabores-ecologicos",
+    "nombre": "Vinos y Sabores Ecológicos",
+    "razon_social": "Vinos y Sabores Ecológicos, C.B",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "La Iglesia 6, La Portera, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.vinosysaboresecologicos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ]
+  },
+  {
+    "id": "sinarcas-bodega-sinarcas",
+    "nombre": "Bodega Sinarcas",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "La Protectora 40, 46320 Sinarcas",
+    "municipio": "Sinarcas",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasinarcas.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      }
+    ],
+    "razon_social": "Vitivinícola la Protectora Coop. V."
+  },
+  {
+    "id": "requena-bodegas-mitos",
+    "nombre": "Bodegas Mitos",
+    "razon_social": "Bodegas Mitos, S.A.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. CV-450 km 3, El Azagador, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.bodegasmitos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-bodegas-ortiz-latorre-s-c-v",
+    "nombre": "Bodegas Ortiz Latorre, S.C.V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Arrada Estación s/n, Las Cuevas, 46313 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "venta-del-moro-vilasira",
+    "nombre": "Vilasira",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. CV-475 km 2, 46310 Venta del Moro",
+    "municipio": "Venta del Moro",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.vilasira.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ],
+    "razon_social": "Buttercup & Westley S.L."
+  },
+  {
+    "id": "requena-casa-don-pedro",
+    "nombre": "Casa Don Pedro",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-cooperativa-agricola-san-antonio-de-padua-coop-v",
+    "nombre": "Cooperativa Agrícola San Antonio de Padua, Coop. V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Sinarcas s/n, La Torre, 46321 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "fuenterrobles-coop-a-v-apostol-santiago",
+    "nombre": "Coop. A. V. Apóstol Santiago",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Calvario s/n, 46314 Fuenterrobles",
+    "municipio": "Fuenterrobles",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "venta-del-moro-coop-v-del-campo-san-gregorio-magno",
+    "nombre": "Coop. V. del Campo San Gregorio Magno",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Extramuros s/n, Casas de Prada, 46310 Venta del Moro",
+    "municipio": "Venta del Moro",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-coop-v-del-campo-san-jose-obrero",
+    "nombre": "Coop. V. del Campo San José Obrero",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "C/ Cuenca s/n, Las Casas, 46313 Utiel",
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-vinedos-la-madronera",
+    "nombre": "Viñedos la Madroñera",
+    "razon_social": "Ecys, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Crta. Nac 322 km 430, Los Isidros, 46354 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "utiel-requena-la-baronia-de-turis-coop-v",
+    "nombre": "La Baronía de Turis, Coop. V.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.baroniadeturis.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "fuenterrobles-noemi-wines",
+    "nombre": "Noemí Wines",
+    "razon_social": "Noemí Wines, S.L.",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Rambla 47, 46314 Fuenterrobles",
+    "municipio": "Fuenterrobles",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.noemiwines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-finca-ardal",
+    "nombre": "Bodegas Finca Ardal",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Ctra. Nacional 322 km 452, El Pontón, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.fincaardal.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ],
+    "razon_social": "S.A.T. N.º 60 VIÑA ARDAL"
+  },
+  {
+    "id": "camporrobles-s-a-t-n-o-1-143-solidaridad",
+    "nombre": "S.A.T. N.º 1.143 SOLIDARIDAD",
+    "zonas": [
+      "utiel-requena"
+    ],
+    "direccion": "Avd. Constitución 69, 46330 Camporrobles",
+    "municipio": "Camporrobles",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://utielrequena.org/wp-content/uploads/2026/07/05-LISTADO-OTRAS-BODEGAS-18-07-2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
+      }
+    ]
+  }
+]
