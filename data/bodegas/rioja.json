@@ -5470,7 +5470,8 @@
     "id": "viana-bodegas-ondarre",
     "nombre": "Bodegas Ondarre",
     "zonas": [
-      "rioja--rioja-oriental"
+      "rioja--rioja-oriental",
+      "cava--valle-del-ebro"
     ],
     "direccion": "Carretera de Aras, s/n, 31230 Viana, Navarra",
     "municipio": "Viana",
@@ -5501,6 +5502,11 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-ondarre/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-ondarre/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   },
@@ -14631,7 +14637,8 @@
     "id": "gravalos-bodegas-escudero",
     "nombre": "Bodegas Escudero",
     "zonas": [
-      "rioja--rioja-oriental"
+      "rioja--rioja-oriental",
+      "cava--valle-del-ebro"
     ],
     "municipio": "Grávalos",
     "provincia": "La Rioja",
@@ -14644,6 +14651,11 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-escudero/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-escudero/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   },

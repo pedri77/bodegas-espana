@@ -21,6 +21,9 @@
 | Rueda (74), Monterrei (23) y Ribera del Guadiana (21, con 124 vinos) desde las webs de sus Consejos | 167 bodegas con ficha, un 3,8 % de las 4.362 |
 | Rías Baixas (133), Ribeiro (88) y Valdeorras (35), con las cinco subzonas de Rías Baixas | 423 bodegas con ficha, un 9,7 % de las 4.362 |
 | Ribeira Sacra (59, con sus cinco subzonas) y Toro (63, de un asistente de IA y sin verificar) | 545 bodegas con ficha, un 12,5 % de las 4.362 |
+| Rioja (553), Ribera del Duero (283), La Mancha (185) y Cava (142), con subzonas de Rioja y Cava | 1.704 bodegas con ficha, un 39 % de las 4.362 |
+| Una bodega inscrita en dos denominaciones tiene una sola ficha con varias zonas | La ingesta añade la zona a la ficha existente en vez de duplicarla |
+| Dirección y coordenadas también en bodegas que anuncian visitas en el directorio de su Consejo | Son establecimientos abiertos al público; el resto sigue la regla de sociedades y cooperativas |
 | El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
 | Regla de privacidad en la ingesta | No se cargan teléfonos, correos ni nombres de personas físicas (apartado 8) |
 
@@ -116,7 +119,7 @@ La revisión del prototipo detectó huecos de cobertura. Este apartado los convi
 
 ### 5.3 Bodegas
 
-- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 545 bodegas con ficha en 11 zonas (Uclés, Vinos de Madrid, Ribeiro y Toro completas, esta última sin verificar; Rueda, Rías Baixas, Ribeira Sacra, Valdeorras, Monterrei y Ribera del Guadiana parciales).
+- **RC-07.** Toda bodega inscrita en un Consejo Regulador tiene ficha. Objetivo: 4.362 bodegas inscritas en las 100 DOP con datos (MAPA, campaña 2023/2024). Las otras 6 DOP no traen cifras en el informe. Estado: 1.704 bodegas con ficha en 15 zonas (Uclés, Vinos de Madrid, Ribeiro y Toro completas, esta última sin verificar; el resto parciales: Rioja, Ribera del Duero, La Mancha, Cava, Rueda, Rías Baixas, Ribeira Sacra, Valdeorras, Monterrei y Ribera del Guadiana).
 - **RC-08.** Entran todas las bodegas, también las que solo elaboran vino sin DO ni IGP. Llegan por OpenStreetMap, Wikidata o alta manual, y sus vinos llevan `figura: sin-ig`.
 - **RC-09.** Cada ficha declara su nivel de detalle (`basico`, `medio`, `completo`) y la web lo muestra, para que una ficha pobre se vea como pendiente y no como bodega menor.
 - **RC-10.** Caso de prueba: Finca La Estacada (Tarancón, DO Uclés) es la primera ficha completa. Después, las bodegas de Arganda del Rey (DO Vinos de Madrid).
@@ -191,7 +194,7 @@ La calidad se expresa con cuatro ejes, siempre separados en pantalla:
 | Alta manual y pull requests | Correcciones y bodegas pequeñas | Aportación bajo la licencia del proyecto | 4 |
 | Robert Parker (The Wine Advocate) y Guía Peñín | Puntuaciones por vino y añada | Solo notas citadas en fuentes públicas, una a una y con enlace | 3 |
 
-Privacidad: de los listados de bodegas se cargan nombre comercial, razón social de sociedades, web y marcas. No se cargan teléfonos, correos electrónicos ni personas de contacto, aunque el listado los publique. Un titular que figura solo como persona física en un registro no se carga. Si el Consejo lo presenta como bodega con ese nombre en su web, se carga el nombre pero no la dirección ni las coordenadas, porque pueden ser un domicilio. La dirección postal solo se publica cuando el titular es una sociedad o una cooperativa.
+Privacidad: de los listados de bodegas se cargan nombre comercial, razón social de sociedades, web y marcas. No se cargan teléfonos, correos electrónicos ni personas de contacto, aunque el listado los publique. Un titular que figura solo como persona física en un registro no se carga. Si el Consejo lo presenta como bodega con ese nombre en su web, se carga el nombre pero no la dirección ni las coordenadas, porque pueden ser un domicilio. La dirección postal y las coordenadas solo se publican cuando el titular es una sociedad o una cooperativa, o cuando la bodega anuncia visitas en el directorio de su Consejo Regulador.
 
 Reglas: cada registro guarda `fuentes[]` con URL y fecha; un dato sin fuente se marca `verificado: false` y la web lo señala.
 
@@ -389,7 +392,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 12,5 % (545 de 4.362) |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 39 % (1.704 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 

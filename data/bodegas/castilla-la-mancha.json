@@ -211,5 +211,4586 @@
         "fecha": "2026-12-08"
       }
     ]
+  },
+  {
+    "id": "mota-del-cuervo-alimentacion-vinos-y-bebidas",
+    "nombre": "Alimentacion Vinos y Bebidas",
+    "razon_social": "Alimentacion Vinos y Bebidas, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Mota del Cuervo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "sisante-bodega-la-morenilla",
+    "nombre": "Bodega la Morenilla",
+    "razon_social": "Bodega la Morenilla, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Sisante",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "las-mesas-bodegas-gardel",
+    "nombre": "Bodegas Gardel",
+    "razon_social": "Bodegas Gardel, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Mesas",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "las-pedroneras-bodegas-pedroheras",
+    "nombre": "Bodegas Pedroheras",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Pedroñeras",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-y-vinedos-fontana",
+    "nombre": "Bodegas y Viñedos Fontana",
+    "razon_social": "Bodegas y Viñedos Fontana, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Fuente de Pedro Naharro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "pozoamargo-bodegas-y-vinedos-illana",
+    "nombre": "Bodegas y Viñedos Illana",
+    "razon_social": "Bodegas y Viñedos Illana, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Pozoamargo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "los-hinojosos-coop-del-campo-san-fernando-sdad-coop",
+    "nombre": "Coop. del Campo San Fernando Sdad.Coop.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Los Hinojosos",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-los-pinos-coop-la-candelaria",
+    "nombre": "Coop. la Candelaria",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Casas de los Pinos",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-haro-coop-la-magdalena",
+    "nombre": "Coop. la Magdalena",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Casas de Haro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "villamayor-de-santiago-coop-la-vid-y-la-espiga",
+    "nombre": "Coop. la Vid y la Espiga",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villamayor de Santiago",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-coop-ntra-sra-de-la-soledad",
+    "nombre": "Coop. Ntra. Sra. de la Soledad",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Fuente de Pedro Naharro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "la-alberca-de-zancara-coop-ntra-sra-de-la-asuncion",
+    "nombre": "Coop. Ntra.Sra.de la Asuncion",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Alberca de Záncara",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "el-provencio-coop-ntra-sra-del-rosario",
+    "nombre": "Coop. Ntra.Sra.del Rosario",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "El Provencio",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "villaverde-y-pasaconsol-coop-pasaconsol",
+    "nombre": "Coop. Pasaconsol",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villaverde y Pasaconsol",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-fernando-alonso-coop-purisima-concepcion",
+    "nombre": "Coop. Purisima Concepcion",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Casas de Fernando Alonso",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-benitez-coop-san-gines",
+    "nombre": "Coop. San Gines",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Casas de Benítez",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "las-mesas-dominio-de-castilla",
+    "nombre": "Dominio de Castilla",
+    "razon_social": "Dominio de Castilla, S.L.U.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Mesas",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "las-pedroneras-dominio-de-punctum",
+    "nombre": "Dominio de Punctum",
+    "razon_social": "Dominio de Punctum, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Pedroñeras",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "pozoamargo-elimanu4",
+    "nombre": "Elimanu4",
+    "razon_social": "Elimanu4, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Pozoamargo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "los-hinojosos-finca-antigua",
+    "nombre": "Finca Antigua",
+    "razon_social": "Finca Antigua, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Los Hinojosos",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "las-mesas-irjimpa",
+    "nombre": "Irjimpa",
+    "razon_social": "Irjimpa, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Mesas",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "san-clemente-martin-puig",
+    "nombre": "Martin Puig",
+    "razon_social": "Martin Puig, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "San Clemente",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "monreal-del-llano-mont-reaga",
+    "nombre": "Mont Reaga",
+    "razon_social": "Mont Reaga, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Monreal del Llano",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "mota-del-cuervo-ntra-sra-de-manjavacas-soc-coop-clm",
+    "nombre": "Ntra.Sra. de Manjavacas Soc. Coop. CLM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Mota del Cuervo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "pozoamargo-ntra-sra-de-la-cabeza",
+    "nombre": "Ntra.Sra.de la Cabeza",
+    "razon_social": "Ntra.Sra.de la Cabeza S.COOP.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Pozoamargo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "el-provencio-pago-de-la-jaraba",
+    "nombre": "Pago de la Jaraba",
+    "razon_social": "Pago de la Jaraba, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "El Provencio",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "belmonte-san-isidro-labrador-scclm",
+    "nombre": "San Isidro Labrador Scclm",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Belmonte",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "el-pedernoso-santa-ana-s-coop-de-c-lm",
+    "nombre": "Santa Ana S. Coop. de C-LM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "El Pedernoso",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "las-mesas-sdad-coop-santo-nino-de-la-bola",
+    "nombre": "Sdad.Coop. Santo Niño de la Bola",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Mesas",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "san-clemente-sdad-coop-agraria-ntra-sra-de-rus",
+    "nombre": "Sdad.Coop.Agraria Ntra.Sra.de Rus",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "San Clemente",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Cuenca"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "san-clemente-vialcon-s-c-a",
+    "nombre": "Vialcon, S.C.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "San Clemente",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-Embotellado-en-Cuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-alcoholes-de-tomelloso",
+    "nombre": "Alcoholes de Tomelloso",
+    "razon_social": "Alcoholes de Tomelloso, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-alejandro-fernandez-tinto-pesquera",
+    "nombre": "Alejandro Fernandez Tinto Pesquera",
+    "razon_social": "Alejandro Fernandez Tinto Pesquera, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-altosa",
+    "nombre": "Altosa",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-bgas-simbolo-sdad-coop-clm-ntra-sra-crip",
+    "nombre": "Bgas.Simbolo.Sdad.Coop.Clm Ntra.Sra.Crip",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-bodega-angel-trevino",
+    "nombre": "Bodega Angel Treviño",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-bodega-camporroso",
+    "nombre": "Bodega Camporroso",
+    "razon_social": "Bodega Camporroso, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "picon-bodega-casalobos",
+    "nombre": "Bodega Casalobos",
+    "razon_social": "Bodega Casalobos, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Picón",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-bodegas-bastida",
+    "nombre": "Bodegas Bastida",
+    "razon_social": "Bodegas Bastida SL",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-bodegas-centro-espanolas",
+    "nombre": "Bodegas Centro Españolas",
+    "razon_social": "Bodegas Centro Españolas, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alcazar-de-san-juan-bodegas-de-alort",
+    "nombre": "Bodegas de Alort",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alcázar de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "manzanares-bodegas-isidro-milagro",
+    "nombre": "Bodegas Isidro Milagro",
+    "razon_social": "Bodegas Isidro Milagro, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzanares",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villarta-de-san-juan-bodegas-isla",
+    "nombre": "Bodegas Isla",
+    "razon_social": "Bodegas Isla, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarta de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "ciudad-real-bodegas-la-reconquista",
+    "nombre": "Bodegas la Reconquista",
+    "razon_social": "Bodegas la Reconquista, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Ciudad Real",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-bodegas-loreto",
+    "nombre": "Bodegas Loreto",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villarrubia-de-los-ojos-bodegas-lozano",
+    "nombre": "Bodegas Lozano",
+    "razon_social": "Bodegas Lozano, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrubia de los Ojos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "carrion-de-calatrava-bodegas-naranjo",
+    "nombre": "Bodegas Naranjo",
+    "razon_social": "Bodegas Naranjo, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Carrión de Calatrava",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "la-solana-bodegas-romero-de-avila-salcedo",
+    "nombre": "Bodegas Romero de Avila Salcedo",
+    "razon_social": "Bodegas Romero de Avila Salcedo, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Solana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "pedro-munoz-bodegas-san-isidro-de-pedro-munoz",
+    "nombre": "Bodegas San Isidro de Pedro Muñoz",
+    "razon_social": "Bodegas San Isidro de Pedro Muñoz, S.C.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Pedro Muñoz",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-bodegas-vidal-del-saz-s-l-u-emb",
+    "nombre": "BODEGAS VIDAL DEL SAZ, S.L.U. (emb)",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "cinco-casas-bodegas-y-vinedos-de-cinco-casas",
+    "nombre": "Bodegas y Viñedos de Cinco Casas",
+    "razon_social": "Bodegas y Viñedos de Cinco Casas, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Cinco Casas",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-bodegas-y-vinedos-los-angeles",
+    "nombre": "Bodegas y Viñedos los Angeles",
+    "razon_social": "Bodegas y Viñedos los Angeles, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-bodegas-y-vinedos-verum",
+    "nombre": "Bodegas y Viñedos Verum",
+    "razon_social": "Bodegas y Viñedos Verum, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "manzanares-bodegas-yuntero",
+    "nombre": "Bodegas Yuntero",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzanares",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "calzada-de-calatrava-castillo-de-salvatierra-s-c-l",
+    "nombre": "Castillo de Salvatierra, S.C.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Calzada de Calatrava",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villarrubia-de-los-ojos-coop-el-progreso-scclm",
+    "nombre": "Coop. el Progreso Scclm",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrubia de los Ojos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alcazar-de-san-juan-coop-la-union",
+    "nombre": "Coop. la Union",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alcázar de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "daimiel-coop-los-pozos-s-c-l",
+    "nombre": "Coop. los Pozos, S.C.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Daimiel",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villarta-de-san-juan-coop-ntra-sra-de-la-paz",
+    "nombre": "Coop. Ntra.Sra.de la Paz",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarta de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "argamasilla-de-alba-coop-ntra-sra-de-penarroya-sdad-coop",
+    "nombre": "Coop. Ntra.Sra.de Peñarroya Sdad.Coop.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Argamasilla de Alba",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "arenas-de-san-juan-coop-san-bernabe-apostol",
+    "nombre": "Coop. San Bernabe Apostol",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Arenas de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "las-labores-coop-san-isidro-labrador",
+    "nombre": "Coop. San Isidro Labrador",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Las Labores",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alameda-de-cervera-coop-san-lorenzo",
+    "nombre": "Coop. San Lorenzo",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alameda de Cervera",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "la-solana-coop-santa-catalina",
+    "nombre": "Coop. Santa Catalina",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Solana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-coop-vinicola-del-carmen",
+    "nombre": "Coop. Vinicola del Carmen",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "herencia-coop-vitivinicola-san-jose",
+    "nombre": "Coop. Vitivinicola San Jose",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Herencia",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "cozar-coop-de-clm-cozar-de-la-sierra",
+    "nombre": "Coop.de CLM Cozar de la Sierra",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Cózar",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alcazar-de-san-juan-dcoop-sociedad-cooperativa-andaluza",
+    "nombre": "Dcoop Sociedad Cooperativa Andaluza",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alcázar de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villarrubia-de-los-ojos-ebesa",
+    "nombre": "Ebesa",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrubia de los Ojos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-explo-hnos-delgado",
+    "nombre": "Explo.Hnos. Delgado",
+    "razon_social": "Explo.Hnos. Delgado, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "membrilla-galan-de-membrilla-bgas-rezuelo-scclm",
+    "nombre": "Galan de Membrilla-Bgas.Rezuelo,Scclm",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Membrilla",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "daimiel-garcia-carrion-1890",
+    "nombre": "Garcia Carrión 1890",
+    "razon_social": "Garcia Carrión 1890, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Daimiel",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-gestiones-y-tramitaciones-cumoe",
+    "nombre": "Gestiones y Tramitaciones Cumoe",
+    "razon_social": "Gestiones y Tramitaciones Cumoe, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "valdepenas-grupo-de-bodegas-vinartis",
+    "nombre": "Grupo de Bodegas Vinartis",
+    "razon_social": "Grupo de Bodegas Vinartis, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Valdepeñas",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "la-solana-hnos-mateos-higuera",
+    "nombre": "Hnos. Mateos Higuera",
+    "razon_social": "Hnos. Mateos Higuera, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Solana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alcazar-de-san-juan-hotel-chateau-vinasoro",
+    "nombre": "Hotel Chateau Viñasoro",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alcázar de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "daimiel-indus-vinico-los-candeales",
+    "nombre": "Indus.Vinico.los Candeales",
+    "razon_social": "Indus.Vinico.los Candeales, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Daimiel",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alhambra-mugaburu-s-l-finca-cinco-navajos",
+    "nombre": "Mugaburu, S.L. - Finca Cinco Navajos",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alhambra",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "manzanares-ning-bo-dute-int-trade-co-ltd",
+    "nombre": "Ning Bo Dute Int. Trade Co.Ltd.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzanares",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-los-infantes-ntra-sra-de-la-antigua-y-sto-tomas-de-vva",
+    "nombre": "Ntra.Sra.de la Antigua y Sto. Tomas de Vva.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villanueva de los Infantes",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "torre-de-juan-abad-ntra-sra-de-la-antigua-y-sto-tomas-de-vva",
+    "nombre": "Ntra.Sra.de la Antigua y Sto. Tomas de Vva.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Torre de Juan Abad",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "bolanos-de-calatrava-oleovinicola-campo-de-calatrava-s-c-clm",
+    "nombre": "Oleovinicola Campo de Calatrava, S.C. CLM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Bolaños de Calatrava",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "pedro-munoz-s-a-t-3-753-coloman",
+    "nombre": "S.A.T. 3.753 Coloman",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Pedro Muñoz",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-s-a-t-3-756-san-jose",
+    "nombre": "S.A.T. 3.756 San Jose",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-s-a-t-3888-virgen-de-loreto",
+    "nombre": "S.A.T. 3888 Virgen de Loreto",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-sacramento-wines",
+    "nombre": "Sacramento Wines",
+    "razon_social": "Sacramento Wines, S.L.U.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-sdad-coop-cristo-de-la-vega",
+    "nombre": "Sdad. Coop. Cristo de la Vega",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "almagro-sdad-coop-agr-ntra-sra-de-las-nieves",
+    "nombre": "Sdad.Coop. Agr. Ntra. Sra. de las Nieves",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Almagro",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "arenas-de-san-juan-sdad-coop-el-torreon",
+    "nombre": "Sdad.Coop. el Torreon",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Arenas de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "malagon-shanghai-hosteleros",
+    "nombre": "Shanghai Hosteleros",
+    "razon_social": "Shanghai Hosteleros, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Malagón",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-vimanco",
+    "nombre": "Vimanco",
+    "razon_social": "Vimanco, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "manzanares-vinicola-de-castilla",
+    "nombre": "Vinicola de Castilla",
+    "razon_social": "Vinicola de Castilla, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzanares",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-vinicola-de-tomelloso-s-c-l",
+    "nombre": "Vinicola de Tomelloso, S.C.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-vinos-y-bodegas",
+    "nombre": "Vinos y Bodegas",
+    "razon_social": "Vinos y Bodegas, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-virgen-de-las-vinas-bodega-y-almazara",
+    "nombre": "Virgen de las Viñas Bodega y Almazara",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Ciudad-Real.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villacanas-agroinfantes-scec",
+    "nombre": "Agroinfantes, SCEC",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villacañas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "noblejas-alcasor-s-a-l",
+    "nombre": "Alcasor, S.A.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Noblejas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-alcardete-bgas-latue-san-isidro-s-c-c-l-m",
+    "nombre": "Bgas.Latue-San Isidro S.C.C.L.M.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villanueva de Alcardete",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-alcardete-bodegas-alcardet-ntra-sra-del-pilar",
+    "nombre": "Bodegas Alcardet - Ntra.Sra.del Pilar",
+    "razon_social": "Bodegas Alcardet - Ntra.Sra.del Pilar, S.COOP",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villanueva de Alcardete",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "noblejas-bodegas-antonio-ballesteros",
+    "nombre": "Bodegas Antonio Ballesteros",
+    "razon_social": "Bodegas Antonio Ballesteros, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Noblejas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-villa-de-don-fadrique-bodegas-j-santos",
+    "nombre": "Bodegas J.Santos",
+    "razon_social": "Bodegas J.Santos, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Villa de Don Fadrique",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "miguel-esteban-bodegas-lairen",
+    "nombre": "Bodegas Lairen",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Miguel Esteban",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "quintanar-de-la-orden-bodegas-leganza",
+    "nombre": "Bodegas Leganza",
+    "razon_social": "Bodegas Leganza, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Quintanar de la Orden",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "noblejas-bodegas-montenoble",
+    "nombre": "Bodegas Montenoble",
+    "razon_social": "Bodegas Montenoble, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Noblejas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "manzaneque-bodegas-noc",
+    "nombre": "Bodegas Noc",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzaneque",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-alcardete-bodegas-verduguez",
+    "nombre": "Bodegas Verduguez",
+    "razon_social": "Bodegas Verduguez, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villanueva de Alcardete",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "yepes-bodegas-y-vinedos-casa-del-valle",
+    "nombre": "Bodegas y Viñedos Casa del Valle",
+    "razon_social": "Bodegas y Viñedos Casa del Valle, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Yepes",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "madridejos-bogarve-1915",
+    "nombre": "Bogarve 1915",
+    "razon_social": "Bogarve 1915 S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Madridejos",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villacanas-coop-angel-del-alcazar-scclm",
+    "nombre": "Coop. Angel del Alcazar Scclm",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villacañas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "el-toboso-coop-la-humildad",
+    "nombre": "Coop. la Humildad",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "El Toboso",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "quero-coop-ntra-sra-del-pilar",
+    "nombre": "Coop. Ntra.Sra. del Pilar",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Quero",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villacanas-coop-san-antonio-abad",
+    "nombre": "Coop. San Antonio Abad",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villacañas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "dosbarrios-coop-santo-tomas-cantuariense",
+    "nombre": "Coop. Santo Tomas Cantuariense",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Dosbarrios",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "noblejas-coop-stmo-cristo-de-las-injurias",
+    "nombre": "Coop. Stmo. Cristo de las Injurias",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Noblejas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-caballeros-cristo-de-santa-ana-soc-coop-de-c-lm",
+    "nombre": "Cristo de Santa Ana, Soc.Coop. de C-LM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villafranca de los Caballeros",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "dosbarrios-del-aguila-sola",
+    "nombre": "Del Aguila Sola",
+    "razon_social": "Del Aguila Sola, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Dosbarrios",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villacanas-explotaciones-agricolas-hnos-raboso-s-a-l",
+    "nombre": "Explotaciones Agricolas Hnos.Raboso, S.A.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villacañas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-puebla-de-almoradiel-felix-solis-s-l-puebla",
+    "nombre": "Felix Solis, S.L. (Puebla)",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Puebla de Almoradiel",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-puebla-de-almoradiel-finca-la-blanca",
+    "nombre": "Finca la Blanca",
+    "razon_social": "Finca la Blanca, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Puebla de Almoradiel",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villacanas-jose-luis-guillermo-mendieta",
+    "nombre": "Jose Luis Guillermo Mendieta",
+    "razon_social": "Jose Luis Guillermo Mendieta, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villacañas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "el-toboso-los-gredales-de-el-toboso",
+    "nombre": "Los Gredales de el Toboso",
+    "razon_social": "Los Gredales de el Toboso, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "El Toboso",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "corral-de-almaguer-ntra-sra-de-la-muela-y-la-paz-s-coop-clm",
+    "nombre": "Ntra.Sra.de la Muela y la Paz, S.COOP. CLM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Corral de Almaguer",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "quintanar-de-la-orden-ntra-sra-de-la-piedad-s-coop-de-c-l-m",
+    "nombre": "Ntra.Sra.de la Piedad, S.COOP. de C.-L.M.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Quintanar de la Orden",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villafranca-de-los-caballeros-proyectos-agricolas-y-ganaderos",
+    "nombre": "Proyectos Agricolas y Ganaderos",
+    "razon_social": "Proyectos Agricolas y Ganaderos, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villafranca de los Caballeros",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-puebla-de-almoradiel-santo-cristo-de-la-salud-scclm",
+    "nombre": "Santo Cristo de la Salud, Scclm",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Puebla de Almoradiel",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-puebla-de-almoradiel-scclm-ntra-sra-del-egido",
+    "nombre": "Scclm Ntra. Sra. del Egido",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Puebla de Almoradiel",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "lillo-unidad-de-lillo-s-coop-de-clm",
+    "nombre": "Unidad de Lillo, S.COOP. de CLM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Lillo",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "consuegra-vinicola-castillo-de-consuegra-scclm",
+    "nombre": "Vinicola Castillo de Consuegra, Scclm",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Consuegra",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "noblejas-vinedos-y-bodegas-munoz",
+    "nombre": "Viñedos y Bodegas Muñoz",
+    "razon_social": "Viñedos y Bodegas Muñoz, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Noblejas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Comercializadoras-en-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Con-Crianza-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Toledo"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "los-hinojosos-coop-del-campo-san-fernando",
+    "nombre": "Coop. del Campo San Fernando",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Los Hinojosos",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-guijarro-coop-dulce-nombre-de-jesus",
+    "nombre": "Coop. Dulce Nombre de Jesus",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Casas de Guijarro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "horcajo-de-santiago-coop-el-vitor",
+    "nombre": "Coop. el Vitor",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Horcajo de Santiago",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-de-los-llanos-coop-san-isidro-labrador",
+    "nombre": "Coop. San Isidro Labrador",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Santa María de los Llanos",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "mota-del-cuervo-ntra-sra-de-manjavacas-soc-coop",
+    "nombre": "Ntra.Sra. de Manjavacas Soc. Coop.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Mota del Cuervo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "santa-maria-de-los-llanos-s-a-t-2231-virgen-de-los-llanos",
+    "nombre": "S.A.T. 2231 Virgen de los Llanos",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Santa María de los Llanos",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "casas-de-fernando-alonso-vinos-molina-s-a-movinsa",
+    "nombre": "Vinos Molina, S.A. Movinsa",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Casas de Fernando Alonso",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2024/03/Bodegas-Elaboradoras-Ccuenca.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Cuenca"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-bodegas-mugata-n",
+    "nombre": "Bodegas Mugata N.",
+    "razon_social": "Bodegas Mugata N., S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "la-roda-bodega-roman-paladino",
+    "nombre": "Bodega Roman Paladino",
+    "razon_social": "Bodega Roman Paladino, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Roda",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-bodegas-ayuso",
+    "nombre": "Bodegas Ayuso",
+    "razon_social": "Bodegas Ayuso, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "la-roda-bodegas-celaya",
+    "nombre": "Bodegas Celaya",
+    "razon_social": "Bodegas Celaya, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Roda",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-bodegas-cesar-velasco",
+    "nombre": "Bodegas Cesar Velasco",
+    "razon_social": "Bodegas Cesar Velasco, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-bodegas-martinez-saez",
+    "nombre": "Bodegas Martinez Saez",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "la-roda-bodegas-morgante",
+    "nombre": "Bodegas Morgante",
+    "razon_social": "Bodegas Morgante, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Roda",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-castillo-aresan",
+    "nombre": "Castillo Aresan",
+    "razon_social": "Castillo Aresan, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villalgordo-del-jucar-coop-san-isidro",
+    "nombre": "Coop. San Isidro",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villalgordo del Júcar",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "la-roda-don-quijote-wines-s-l",
+    "nombre": "Don Quijote Wines.S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Roda",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-juan-ramon-lozano",
+    "nombre": "Juan Ramon Lozano",
+    "razon_social": "Juan Ramon Lozano, S.A.U.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "la-roda-la-remediadora-sdad-coop-de-clm",
+    "nombre": "La Remediadora Sdad.Coop. de CLM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Roda",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-manvi",
+    "nombre": "Manvi",
+    "razon_social": "Manvi, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "tarazona-de-la-mancha-sdad-coop-de-clm-del-campo-la-union-ab",
+    "nombre": "Sdad.Coop. de CLM del Campo la Union AB",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tarazona de la Mancha",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "la-roda-setabis-training",
+    "nombre": "Setabis Training",
+    "razon_social": "Setabis Training, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Roda",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "villarrobledo-vinicola-de-villarrobledo-s-c-l",
+    "nombre": "Vinicola de Villarrobledo, S.C.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarrobledo",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Comercializadora-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas comercializadoras del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/Crianza-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Albacete"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-bodegas-vidal-del-saz",
+    "nombre": "Bodegas Vidal del Saz",
+    "razon_social": "Bodegas Vidal del Saz, S.L.U.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      },
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "manzanares-felix-solis-manzanares",
+    "nombre": "FELIX SOLIS - Manzanares",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzanares",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Crianza-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas crianza del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "la-puebla-de-almoradiel-alcoholera-de-la-puebla",
+    "nombre": "Alcoholera de la Puebla",
+    "razon_social": "Alcoholera de la Puebla, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Puebla de Almoradiel",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-alcardete-bodegas-alcardet-ntra-sra-del-pilar-2",
+    "nombre": "Bodegas Alcardet - Ntra.Sra.del Pilar",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villanueva de Alcardete",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "corral-de-almaguer-bodegas-gallego-laporte",
+    "nombre": "Bodegas Gallego Laporte",
+    "razon_social": "Bodegas Gallego Laporte, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Corral de Almaguer",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "camunas-coop-la-fe",
+    "nombre": "Coop. la Fe",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Camuñas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "mora-coop-ntra-sra-de-la-antigua",
+    "nombre": "Coop. Ntra.Sra.de la Antigua",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Mora",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villatobas-coop-ntra-sra-de-la-asuncion",
+    "nombre": "Coop. Ntra.Sra.de la Asuncion",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villatobas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "miguel-esteban-coop-ntra-sra-del-carmen",
+    "nombre": "Coop. Ntra.Sra.del Carmen",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Miguel Esteban",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-villa-de-don-fadrique-coop-san-isidro-labrador",
+    "nombre": "Coop. San Isidro Labrador",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Villa de Don Fadrique",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "consuegra-coop-san-isidro-labrador",
+    "nombre": "Coop. San Isidro Labrador",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Consuegra",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "madridejos-coop-santo-cristo-del-prado",
+    "nombre": "Coop. Santo Cristo del Prado",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Madridejos",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villacanas-explotaciones-agricolas-hnos-raboso",
+    "nombre": "Explotaciones Agricolas Hnos.Raboso",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villacañas",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "el-toboso-finca-la-venta-de-don-quijote",
+    "nombre": "Finca la Venta de Don Quijote",
+    "razon_social": "Finca la Venta de Don Quijote, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "El Toboso",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-alcardete-hros-de-egido-y-de-la-torre",
+    "nombre": "Hros. de Egido y de la Torre",
+    "razon_social": "Hros. de Egido y de la Torre, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villanueva de Alcardete",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "corral-de-almaguer-ntra-sra-de-la-muela-y-la-paz",
+    "nombre": "Ntra.Sra.de la Muela y la Paz",
+    "razon_social": "Ntra.Sra.de la Muela y la Paz, S.COOP.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Corral de Almaguer",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "quintanar-de-la-orden-quintaplast-la-mancha",
+    "nombre": "Quintaplast la Mancha",
+    "razon_social": "Quintaplast la Mancha, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Quintanar de la Orden",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-villa-de-don-fadrique-s-a-t-147-don-fadrique",
+    "nombre": "S.A.T. 147 Don Fadrique",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Villa de Don Fadrique",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-villa-de-don-fadrique-s-a-t-7-536-monte-la-villa",
+    "nombre": "S.A.T. 7.536 Monte la Villa",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Villa de Don Fadrique",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "la-puebla-de-almoradiel-s-a-t-villalara",
+    "nombre": "S.A.T. Villalara",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "La Puebla de Almoradiel",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "consuegra-vinicola-castillo-de-consuegra",
+    "nombre": "Vinicola Castillo de Consuegra",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Consuegra",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/Elaboradoras-Toledo.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Toledo"
+      }
+    ]
+  },
+  {
+    "id": "socuellamos-s-a-t-juan-pablo-ii-6958",
+    "nombre": "S.A.T. Juan Pablo Ii 6958",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Socuéllamos",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "villarta-de-san-juan-francisco-isla",
+    "nombre": "Francisco Isla",
+    "razon_social": "Francisco Isla, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Villarta de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "tomelloso-glomol",
+    "nombre": "Glomol",
+    "razon_social": "Glomol, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Tomelloso",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "pedro-munoz-bodegas-san-isidro-de-pedro-munoz-2",
+    "nombre": "Bodegas San Isidro de Pedro Muñoz",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Pedro Muñoz",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "manzanares-bodegas-don-quijote",
+    "nombre": "Bodegas Don Quijote",
+    "razon_social": "Bodegas Don Quijote, S.A.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Manzanares",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "membrilla-galan-de-membrilla-bgas-rezuelo",
+    "nombre": "Galan de Membrilla-Bgas.Rezuelo",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Membrilla",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "granatula-de-calatrava-soc-coop-ntra-sra-loreto-y-zuqueca",
+    "nombre": "Soc.Coop.Ntra.Sra. Loreto y Zuqueca",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Granátula de Calatrava",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "campo-de-criptana-movialsa",
+    "nombre": "Movialsa",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Campo de Criptana",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "bolanos-de-calatrava-oleovinicola-campo-de-calatrava",
+    "nombre": "Oleovinicola Campo de Calatrava",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Bolaños de Calatrava",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "alcazar-de-san-juan-bodegas-mendieta",
+    "nombre": "Bodegas Mendieta",
+    "razon_social": "Bodegas Mendieta, S.L.",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Alcázar de San Juan",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "arenales-de-san-gregorio-virgen-de-las-vinas-bodega-y-almazara",
+    "nombre": "Virgen de las Viñas Bodega y Almazara",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Arenales de San Gregorio",
+    "provincia": "Ciudad Real",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2023/07/elaboradora-C.Real_.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Ciudad Real"
+      }
+    ]
+  },
+  {
+    "id": "minaya-santiago-el-mayor-s-coop-de-c-lm",
+    "nombre": "Santiago el Mayor, S.COOP. de C-LM",
+    "zonas": [
+      "la-mancha"
+    ],
+    "municipio": "Minaya",
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://lamanchawines.com/wp-content/uploads/2026/02/elaboradoras-Albacete.pdf",
+        "fecha": "2026-12-08",
+        "que": "registro de bodegas elaboradoras del Consejo Regulador, Albacete"
+      }
+    ]
   }
 ]
