@@ -1,0 +1,1309 @@
+[
+  {
+    "id": "sanlucar-de-barrameda-ac-wines-spirits",
+    "nombre": "AC Wines & Spirits",
+    "razon_social": "AC Wines & Spirits SL",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://acwines.es/bodega/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "trebujena-albarizas",
+    "nombre": "Albarizas",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Trebujena",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.vinosdealbarizas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "S.C.A. Vitivinícola Albarizas",
+    "direccion": "Avda. de Jerez s/n, 11560 Trebujena"
+  },
+  {
+    "id": "jerez-de-la-frontera-artisan-xeranthia",
+    "nombre": "Artisan Xeranthia",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Artisan Xeranthia Wines, S.L.U.",
+    "direccion": "C/Camino Cruz del Canto, nº 3 Pta. 7, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-xeres-sherry-bodega-conde-peraleja",
+    "nombre": "Bodega Conde Peraleja",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.gruposaltoalcielo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "chipiona-bodega-cooperativa-catolico-agricola-de-chipiona",
+    "nombre": "Bodega Cooperativa Católico Agricola de Chipiona",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "direccion": "Crta. Sanlúcar – Chipiona, 11550 Chipiona",
+    "municipio": "Chipiona",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://catolicoagricola.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodega-de-los-infantes-de-orleans-y-borbon",
+    "nombre": "Bodega de los Infantes de Orleans y Borbón",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegaorleansborbon.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodega de los Infantes de Orleans y Borbón S.A",
+    "direccion": "Calle Baños nº 1, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodega-diez-merito",
+    "nombre": "Bodega Diez Merito",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.diezmerito.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodega Díez Mérito s.l.",
+    "direccion": "C/Diego Fernández de Herrera,4, 11401 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodega-fernando-de-castilla",
+    "nombre": "Bodega Fernando de Castilla",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.fernandodecastilla.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Rey Fernando de Castilla S.L",
+    "direccion": "Calle Jardinillo 7-11, 11404 Jerez de la Frontera"
+  },
+  {
+    "id": "el-puerto-de-santa-maria-bodega-gonzalez-obregon",
+    "nombre": "Bodega González Obregón",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "El Puerto de Santa María",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-bodega-jose-y-miguel-martin",
+    "nombre": "Bodega Jose y Miguel Martin",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Jose y Miguel Martin, S.L.",
+    "direccion": "calle Cenizas, s/n, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodega-juan-garcia-jarana",
+    "nombre": "Bodega Juan García Jarana",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-xeres-sherry-bodega-manuel-aragon",
+    "nombre": "Bodega Manuel Aragón",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegamanuelaragon.com/es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Manuel Aragón Baizán S.L."
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-alonso",
+    "nombre": "Bodegas Alonso",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasalonso.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Alonso S.L.",
+    "direccion": "Calle Bolsa 114, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-alvaro-domecq",
+    "nombre": "Bodegas Álvaro Domecq",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.alvarodomecq.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Álvaro Domecq, S.L.",
+    "direccion": "Calle Madre de Dios ,s/n, 11401 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodega-san-francisco-javier",
+    "nombre": "Bodega San Francisco Javier",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas y Viñedos Balbaina S.L.",
+    "direccion": "C/ San Francisco Javier, 8, 11404 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-xeres-sherry-bodega-santa-petronila",
+    "nombre": "Bodega Santa Petronila",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.santapetronila.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-arfe",
+    "nombre": "Bodegas Arfe",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Arfe S.L.",
+    "direccion": "C/ Molino de Viento nº 12, 11401 Jerez de la Frontera"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-argueso",
+    "nombre": "Bodegas Argüeso",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://herederosdeargueso.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Herederos de Argüeso, S.A.",
+    "direccion": "Calle Mar 8, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-barbadillo",
+    "nombre": "Bodegas Barbadillo",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.barbadillo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Barbadillo SL",
+    "direccion": "Calle Luis Eguilaz 11, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-baron",
+    "nombre": "Bodegas Barón",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasbaron.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Barón S.A",
+    "direccion": "C/Molinillo 2 Y 3, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-barrero",
+    "nombre": "Bodegas Barrero",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasbarrero.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Barrero, S.A.U.",
+    "direccion": "Banda Playa, 76, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "chipiona-bodegas-cesar-l-florido-romero",
+    "nombre": "Bodegas Cesar L. Florido Romero",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Chipiona",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasflorido.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-delgado-zuleta",
+    "nombre": "Bodegas Delgado Zuleta",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.delgadozuleta.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Delgado Zuleta S.A.",
+    "direccion": "Avenida Rocío Jurado s/n., 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-del-rio",
+    "nombre": "Bodegas del Rio",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Angel del Rio e Hijos, SL",
+    "direccion": "Avda. de Huelva, S/N (Junto Astilleros), 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-dios-baco",
+    "nombre": "Bodegas Dios Baco",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasdiosbaco.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Dios Baco, S.L.",
+    "direccion": "C/ Tecnología A-14, 11407 Jerez de la Frontera"
+  },
+  {
+    "id": "rota-bodegas-el-gato",
+    "nombre": "Bodegas El Gato",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Rota",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegaselgato.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas El Gato S.L.",
+    "direccion": "Avda. de San Fernando, 40, 11520 Rota"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-elias-gonzalez-guzman",
+    "nombre": "Bodegas Elias Gonzalez Guzman",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.manzanillaelias.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-el-maestro-sierra",
+    "nombre": "Bodegas El Maestro Sierra",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.maestrosierra.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "el-puerto-de-santa-maria-bodegas-e-m-c-tres",
+    "nombre": "Bodegas E.M.C. Tres",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "El Puerto de Santa María",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Embotelladores, Manipuladores y Comercializadores Tres, S.L.",
+    "direccion": "calle Torno 27, 11500 El Puerto de Santa María"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-faustino-gonzalez",
+    "nombre": "Bodegas Faustino Gonzalez",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://bodegasfaustinogonzalez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Faustino Gonzalez S.L",
+    "direccion": "Calle Barja , 1, 11402 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-fundador",
+    "nombre": "Bodegas Fundador",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.brandyfundador.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "BODEGAS FUNDADOR S.L.",
+    "direccion": "C/ Puerta de Rota, s/n, 11403 Jerez de la Frontera"
+  },
+  {
+    "id": "el-puerto-de-santa-maria-bodegas-gutierrez-colosia",
+    "nombre": "Bodegas Gutierrez Colosia",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "El Puerto de Santa María",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.gutierrezcolosia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-hidalgo-la-gitana",
+    "nombre": "Bodegas Hidalgo-La Gitana",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.lagitana.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Hidalgo La Gitana, S.A.",
+    "direccion": "Calle Banda de la Playa, 42, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "chipiona-bodegas-jose-mellado-martin",
+    "nombre": "Bodegas José Mellado Martín",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Chipiona",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.moscateldechipiona.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas José Mellado Martín S.L.",
+    "direccion": "Crta. de Rota Km 2, 11550 Chipiona"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-juan-pinero",
+    "nombre": "Bodegas Juan Piñero",
+    "razon_social": "Bodegas Juan Piñero, S.L.",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "direccion": "C/Miguel Perez Leal, Ed. Los, 11540 Sanlúcar de Barrameda",
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasjuanpinero.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-la-cigarrera",
+    "nombre": "Bodegas La Cigarrera",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegaslacigarrera.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-luis-perez",
+    "nombre": "Bodegas Luis Pérez",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasluisperez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Tecnología y Desarrollo Agroalimentario S.L.",
+    "direccion": "Carretera del Calvario s/n KM 2.5, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-lustau",
+    "nombre": "Bodegas Lustau",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.lustau.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Emilio Lustau S.A",
+    "direccion": "C/ Arcos, 53., 11402 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-mercedes-marquez-gomez-e-hijos",
+    "nombre": "Bodegas Mercedes Márquez Gómez e Hijos",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "el-puerto-de-santa-maria-bodegas-osborne",
+    "nombre": "Bodegas Osborne",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "El Puerto de Santa María",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.osborne.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-portales-perez",
+    "nombre": "Bodegas Portales Pérez",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasportalesperez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Portales Pérez SL",
+    "direccion": "Carmen Viejo,30, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "jerez-xeres-sherry-bodegas-primitivo-collantes",
+    "nombre": "Bodegas Primitivo Collantes",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasprimitivocollantes.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Primitivo Collantes, S.A."
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-real-tesoro-valdespino-y-bodegas-la-guita",
+    "nombre": "Bodegas Real Tesoro & Valdespino y Bodegas La Guita",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.grupoestevez.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas José Estevez S.A.",
+    "direccion": "Carretera Nacional IV Km 640, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-romate",
+    "nombre": "Bodegas Romate",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.romate.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Sánchez Romate Hnos., S. A.",
+    "direccion": "Calle Lealas 26-30, 11403 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-serdio",
+    "nombre": "Bodegas Serdio",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "CELANOVA ASSET MANAGEMENT, S.L.",
+    "direccion": "Calle Muro - ,28, 11404 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-tio-pepe",
+    "nombre": "Bodegas Tio Pepe",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegastiopepe.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Gonzalez Byass S.A",
+    "direccion": "C/ Manuel Maria González, 12, 11400 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-tradicion",
+    "nombre": "Bodegas Tradición",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegastradicion.es/index.php/es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Tradición S.L.",
+    "direccion": "C/ Cordobeses, 3, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-xeres-sherry-bodegas-velez",
+    "nombre": "Bodegas Vélez",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Vélez, S.A."
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-williams-humbert",
+    "nombre": "Bodegas Williams & Humbert",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.williams-humbert.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Williams & Humbert, S.A.",
+    "direccion": "Ctra. Nacional IV, Km 641,75, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-bodegas-ximenez-spinola",
+    "nombre": "Bodegas Ximénez-Spínola",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.ximenezspinola.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Ximénez-Spínola S.L",
+    "direccion": "Ctra. Jerez-Las Tablas, Salida 21 Km. 1,5, 11408 Jerez de la Frontera"
+  },
+  {
+    "id": "sanlucar-de-barrameda-bodegas-yuste",
+    "nombre": "Bodegas Yuste",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegasyuste.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-cayetano-del-pino",
+    "nombre": "Cayetano del Pino",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://cayetanodelpino.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "CAYETANO DEL PINO Y CIA., S. A."
+  },
+  {
+    "id": "trebujena-cooperativa-agricola-virgen-de-palomares-s-c-a",
+    "nombre": "Cooperativa Agrícola Virgen de Palomares, S.C.A.",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "direccion": "Avda. de Sevilla, 82, 11560 Trebujena",
+    "municipio": "Trebujena",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-cooperativa-virgen-de-la-caridad",
+    "nombre": "Cooperativa Virgen de la Caridad",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "direccion": "Avenida Palmar de San Sebastian s/n, 11540 Sanlúcar de Barrameda",
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "sanlucar-de-barrameda-covisan-s-c-a",
+    "nombre": "Covisan, S.C.A.",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Sanlúcar de Barrameda",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegascovisan.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Cooperativa del Campo Vitivinícola Sanluqueña, S.C.A.",
+    "direccion": "Carretera Sanlúcar-Jerez, km. 1,3, 11540 Sanlúcar de Barrameda"
+  },
+  {
+    "id": "jerez-de-la-frontera-destiladores-y-bodegueros",
+    "nombre": "Destiladores y Bodegueros",
+    "razon_social": "Destiladores y Bodegueros, S.L.",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "direccion": "C/ Jardinillo Nº 4, 11404 Jerez de la Frontera",
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.destiladoresybodegueros.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-emilio-hidalgo",
+    "nombre": "Emilio Hidalgo",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.hidalgo.com/instalaciones.htm",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Emilio Hidalgo S.A",
+    "direccion": "C/ Clavel 29, 11402 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-galeria-del-jerez",
+    "nombre": "Galería del Jerez",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://galeriadeljerez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Bodegas Altanza, S.A.",
+    "direccion": "C/ Asta 2, 11404 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-de-la-frontera-nuestra-sra-de-las-angustias-covijerez",
+    "nombre": "Nuestra Sra. de las Angustias-Covijerez",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.covijerez.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "S.C.A. Nuestra Señora de las Angustias",
+    "direccion": "Ctra. N-IV km 638, 11407 Jerez de la Frontera"
+  },
+  {
+    "id": "jerez-xeres-sherry-sdad-coop-and-union-de-viticultores-chiclaneros",
+    "nombre": "Sdad. Coop. And. Unión de Viticultores Chiclaneros",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "web": "https://www.bodegacooperativa.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-vinariam",
+    "nombre": "Vinariam",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ]
+  },
+  {
+    "id": "jerez-de-la-frontera-vinedos-la-trinidad",
+    "nombre": "Viñedos La Trinidad",
+    "zonas": [
+      "jerez-xeres-sherry"
+    ],
+    "municipio": "Jerez de la Frontera",
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
+      }
+    ],
+    "razon_social": "Viñedos La Trinidad S.L.",
+    "direccion": "Carretera CA-3102, Km: 3,6, 11408 Jerez de la Frontera"
+  }
+]

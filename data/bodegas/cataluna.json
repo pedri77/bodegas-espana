@@ -1,0 +1,6615 @@
+[
+  {
+    "id": "llorenc-del-penedes-agricola-de-llorenc",
+    "nombre": "Agricola de Llorenç",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Llorenç del Penedès",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pau-d-ordal-albet-i-noya",
+    "nombre": "Albet i Noya",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pau d'Ordal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-del-penedes-alsina-sarda",
+    "nombre": "Alsina & Sardà",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Pla del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-anima-mundi",
+    "nombre": "Anima Mundi",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-aymar",
+    "nombre": "Aymar",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellví de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-blancher",
+    "nombre": "Blancher",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-esteve-sesrovires-bodegas-ca-n-estella",
+    "nombre": "Bodegas Ca n'Estella",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Esteve Sesrovires",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-bolet",
+    "nombre": "Bolet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellví de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-can-bas-domini-vinicola",
+    "nombre": "Can Bas Domini Vinícola",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-esteve-sesrovires-can-casals",
+    "nombre": "Can Casals",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Esteve Sesrovires",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-can-descregut",
+    "nombre": "Can Descregut",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobi del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "cabrera-d-anoia-can-feixes",
+    "nombre": "Can Feixes",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Cabrera d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-can-lleo-de-vilanoveta",
+    "nombre": "Can Lleó de Vilanoveta",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-can-quetu",
+    "nombre": "Can Quetu",
+    "razon_social": "Can Quetu, S.L.",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-can-rafols-dels-caus",
+    "nombre": "Can Ràfols dels Caus",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-montmell-can-sumoi",
+    "nombre": "Can Sumoi",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Montmell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-can-valles",
+    "nombre": "Can Vallès",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-joan-de-mediona-can-vich",
+    "nombre": "Can Vich",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Joan de Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "santa-fe-del-penedes-can-virgili",
+    "nombre": "Can Virgili",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Santa Fe del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-carles-de-lavern",
+    "nombre": "Carles de Lavern",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "ordal-casa-ravella",
+    "nombre": "Casa Ravella",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Ordal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-beguda-baixa-castell-d-age",
+    "nombre": "Castell d'Age",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Beguda Baixa",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pere-de-riudebitlles-castellroig",
+    "nombre": "Castellroig",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pere de Riudebitlles",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "moja-olerdola-cavas-hill",
+    "nombre": "Cavas Hill",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Moja - Olèrdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellet-i-la-gornal-cavas-lavernoya",
+    "nombre": "Cavas Lavernoya",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellet i la Gornal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-montmell-celler-can-marles",
+    "nombre": "Celler Can Marlès",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Montmell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "abrera-celler-can-morral-del-moli",
+    "nombre": "Celler Can Morral del Moli",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Abrera",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-celler-cooperatiu-la-granada",
+    "nombre": "Celler Cooperatiu La Granada",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-celler-credo",
+    "nombre": "Celler Credo",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-jaume-dels-domenys-celler-domenys",
+    "nombre": "Celler Domenys",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Jaume dels Domenys",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pau-d-ordal-celler-eudald-massana",
+    "nombre": "Celler Eudald Massana",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pau d'Ordal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-celler-familia-pedregosa-castelo",
+    "nombre": "Celler Familia Pedregosa Castelo",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "piera-celler-mas-del-vidre",
+    "nombre": "Celler Mas del Vidre",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Piera",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-celler-planas-albareda",
+    "nombre": "Celler Planas Albareda",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobi del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-rosanes-celler-ramon-canals",
+    "nombre": "Celler Ramon Canals",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellvi de Rosanes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "gelida-celler-viader",
+    "nombre": "Celler Viader",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Gelida",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-vendrell-cellers-avgvstvs-forvm",
+    "nombre": "Cellers Avgvstvs Forvm",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Vendrell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-cellers-maset",
+    "nombre": "Cellers Maset",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-colet",
+    "nombre": "Colet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-covides",
+    "nombre": "Covides",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellet-i-la-gornal-emendis",
+    "nombre": "Emendis",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellet i la Gornal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-familia-torres",
+    "nombre": "Família Torres",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-finca-espiells",
+    "nombre": "Finca Espiells",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-finca-la-font-de-jui",
+    "nombre": "Finca la Font de Jui",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "viladellops-finca-viladellops",
+    "nombre": "Finca Viladellops",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Viladellops",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-foresta",
+    "nombre": "Foresta",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-heretat-balta-de-cela",
+    "nombre": "Heretat Baltà de Cela",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-heretat-can-serra",
+    "nombre": "Heretat Can Serra",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-heretat-mestres",
+    "nombre": "Heretat Mestres",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-jean-leon",
+    "nombre": "Jean Leon",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-de-manlleu-joan-grill",
+    "nombre": "Joan Grill",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Pla de Manlleu",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-julia-bernet",
+    "nombre": "Julia Bernet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-la-xarmada",
+    "nombre": "La Xarmada",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "els-casots-subirats-llopart",
+    "nombre": "Llopart",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Els Casots - Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-llopart-guell",
+    "nombre": "Llopart Güell",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-loxarel",
+    "nombre": "Loxarel",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobi del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-mas-bertran",
+    "nombre": "Mas Bertran",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-mas-candi",
+    "nombre": "Mas Candí",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-mas-comtal",
+    "nombre": "Mas Comtal",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-mas-escorpi",
+    "nombre": "Mas Escorpí",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-mas-pujado",
+    "nombre": "Mas Pujadó",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "mediona-mas-rodo",
+    "nombre": "Mas Rodó",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-masia-ginebreda",
+    "nombre": "Masia Ginebreda",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-mastinell",
+    "nombre": "Mastinell",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-miquel-jane",
+    "nombre": "Miquel Jané",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-del-penedes-miquel-pons",
+    "nombre": "Miquel Pons",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Granada del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-mont-marcal",
+    "nombre": "Mont Marçal",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellví de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-mont-rubi",
+    "nombre": "Mont-Rubí",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-montpicolis",
+    "nombre": "MontPicolis",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobí del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-mulet-viticultors",
+    "nombre": "Mulet Viticultors",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-nadal",
+    "nombre": "Nadal",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-naveran",
+    "nombre": "Naveran",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marcal-oriol-rossell",
+    "nombre": "Oriol Rossell",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Marçal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-pardas",
+    "nombre": "Pardas",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-pinord",
+    "nombre": "Pinord",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-plana-d-en-jan",
+    "nombre": "Plana d'en Jan",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pere-de-ribes-puig-batet",
+    "nombre": "Puig-Batet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pere de Ribes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-rexach-baques",
+    "nombre": "Rexach Baqués",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-romagosa-torne",
+    "nombre": "Romagosa Torné",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-ros-marina-viticultors",
+    "nombre": "Ros Marina Viticultors",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-rubi",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-rovellats",
+    "nombre": "Rovellats",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-llorenc-d-hortons-sant-joannes",
+    "nombre": "Sant Joannes",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Llorenç d'Hortons",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-soler-jove",
+    "nombre": "Soler Jové",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-sumarroca",
+    "nombre": "Sumarroca",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-suriol",
+    "nombre": "Suriol",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-tarrida-i-sibil",
+    "nombre": "Tarrida i Sibil",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "gelida-torello",
+    "nombre": "Torelló",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Gelida",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pere-de-ribes-torre-del-veguer",
+    "nombre": "Torre del Veguer",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pere de Ribes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-torrens-moliner",
+    "nombre": "Torrens Moliner",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-trias-batlle",
+    "nombre": "Trias Batlle",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "olesa-de-bonesvalls-valldolina",
+    "nombre": "VallDolina",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Olesa de Bonesvalls",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-varias",
+    "nombre": "Varias",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-ventura-soler",
+    "nombre": "Ventura Soler",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-vilarnau",
+    "nombre": "Vilarnau",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "olerdola-vina-torreblanca",
+    "nombre": "Viña Torreblanca",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Olèrdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-vinares-1909",
+    "nombre": "Vinares 1909",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-vins-de-sinergia",
+    "nombre": "Vins de Sinèrgia",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-vins-per-estimar-el-vi",
+    "nombre": "Vins per Estimar el Vi",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-quinti-de-mediona-vinya-escude",
+    "nombre": "Vinya Escudé",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Quintí de Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "palau-saverdera-celler-mas-romeu",
+    "nombre": "Celler Mas Romeu",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "C/ Gregal, 1, 17495 Palau Saverdera",
+    "municipio": "Palau Saverdera",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellermasromeu.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/100-celler-mas-romeu.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/100-celler-mas-romeu.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "masarac-celler-pujol-cargol-masarac",
+    "nombre": "Celler Pujol Cargol Masarac",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "C/ Figueres, 2, 17763 Masarac",
+    "municipio": "Masarac",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerpujolcargol.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/148-celler-pujol-cargol-masarac.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/148-celler-pujol-cargol-masarac.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vilamaniscle-celler-mas-polit",
+    "nombre": "Celler Mas Pòlit",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Ctra. de Sant Quirze, s/núm., 17781 Vilamaniscle",
+    "municipio": "Vilamaniscle",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellermaspolit.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/149-celler-mas-polit.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/149-celler-mas-polit.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "calonge-celler-viniric",
+    "nombre": "Celler Viníric",
+    "zonas": [
+      "emporda"
+    ],
+    "municipio": "Calonge",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.viniric.cat/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/150-celler-viniric.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "begur-celler-esclanya",
+    "nombre": "Celler Esclanyà",
+    "zonas": [
+      "emporda"
+    ],
+    "municipio": "Begur",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.celleresclanya.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/165-celler-esclanya.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "pals-mas-geli",
+    "nombre": "Mas Geli",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Diseminat Barri Bernagar - Masos Pals, 5, 17256 Pals",
+    "municipio": "Pals",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masgelipals.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/179-mas-geli.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/179-mas-geli.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "mollet-de-peralada-tocat-de-l-ala",
+    "nombre": "Tocat de l'Ala",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "C/ de les Costes, s/n - Poligon 2 - parcel.la 181, 17752 Mollet de Peralada",
+    "municipio": "Mollet de Peralada",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.tocatdelala.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/185-tocat-de-lala.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/185-tocat-de-lala.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cadaques-celler-martin-faixo",
+    "nombre": "Celler Martín Faixó",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Mas Perafita. Ctra. de Cadaqués, s/n, 17480 Cadaqués",
+    "municipio": "Cadaqués",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.martinfaixo.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/54-celler-martin-faixo.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/54-celler-martin-faixo.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cantallops-vinyes-dels-aspres",
+    "nombre": "Vinyes dels Aspres",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Carrer Requesens, 7, 17708 Cantallops",
+    "municipio": "Cantallops",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vinyesdelsaspres.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/59-vinyes-dels-aspres.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/59-vinyes-dels-aspres.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-aldea-de-buscaros",
+    "nombre": "Aldea de Buscarós",
+    "zonas": [
+      "emporda"
+    ],
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/60-aldea-de-buscaros.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-celler-arche-pages",
+    "nombre": "Celler Arché Pagès",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Carrer Sant Climent, 31., 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerarchepages.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/62-celler-arche-pages.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/62-celler-arche-pages.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-celler-maria-pages",
+    "nombre": "Celler Marià Pagès",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Pujada, 6, 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellermpages.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/63-celler-maria-pages.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/63-celler-maria-pages.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-oliveda",
+    "nombre": "Oliveda",
+    "razon_social": "Oliveda, S.A.",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "La Roca, 3, 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.grupoliveda.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/65-oliveda-sa.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/65-oliveda-sa.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-oliver-conti",
+    "nombre": "Oliver Conti",
+    "razon_social": "Oliver Conti, S.L.",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Puignau, s/n, 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.oliverconti.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/66-oliver-conti-sl.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-pere-guardiola",
+    "nombre": "Pere Guardiola",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Ctra. GI-602, km 2,9, 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.pereguardiola.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/67-pere-guardiola.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/67-pere-guardiola.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capmany-vinyes-d-olivardots",
+    "nombre": "Vinyes d'Olivardots",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Paratge d'Olivardots, s/n, 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.olivardots.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/68-vinyes-dolivardots.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/68-vinyes-dolivardots.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cistella-mas-vida-celler",
+    "nombre": "Mas Vida Celler",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Afores, s/n, 17741 Cistella",
+    "municipio": "Cistella",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.bodegasmasvida.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/69-mas-vida-celler.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/69-mas-vida-celler.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "espolla-celler-cooperatiu-d-espolla",
+    "nombre": "Celler Cooperatiu d'Espolla",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Ctra. de Roses, s/n, 17753 Espolla",
+    "municipio": "Espolla",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerespolla.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/70-celler-cooperatiu-despolla.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/70-celler-cooperatiu-despolla.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "fonteta-celler-mas-anglada",
+    "nombre": "Celler Mas Anglada",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Camí de Fitor, s/n, 17110 Fonteta",
+    "municipio": "Fonteta",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masanglada.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/73-celler-mas-anglada.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/73-celler-mas-anglada.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "fonteta-celler-mas-patiras",
+    "nombre": "Celler Mas Patiràs",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Jardins de l’Empordà - Jardí botànic, 17110 Fonteta",
+    "municipio": "Fonteta",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/74-celler-mas-patiras.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/74-celler-mas-patiras.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "garriguella-bodegues-trobat",
+    "nombre": "Bodegues Trobat",
+    "zonas": [
+      "emporda"
+    ],
+    "municipio": "Garriguella",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.bodegastrobat.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/75-bodegues-trobat.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "garriguella-agricola-de-garriguella-i-rabos-sccl",
+    "nombre": "Agrícola de Garriguella i Rabós SCCL",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Carretera de Roses, s/n, 17780 Garriguella",
+    "municipio": "Garriguella",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/76-agricola-de-garriguella-i-rabos-sccl.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/76-agricola-de-garriguella-i-rabos-sccl.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "garriguella-masetplana",
+    "nombre": "Masetplana",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Paratge dels Pedreguers, s/n, 17780 Garriguella",
+    "municipio": "Garriguella",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masetplana.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/77-masetplana.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/77-masetplana.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "garriguella-mas-llunes",
+    "nombre": "Mas Llunes",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Ctra de Vilajuïga, s/n - Paratge El Pla, 17780 Garriguella",
+    "municipio": "Garriguella",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masllunes.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/78-mas-llunes.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/78-mas-llunes.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "mollet-de-peralada-lavinyeta",
+    "nombre": "*lavinyeta",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Carretera de Mollet a Masarac, 17752 Mollet de Peralada",
+    "municipio": "Mollet de Peralada",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.lavinyeta.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/80-lavinyeta.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/80-lavinyeta.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "mollet-de-peralada-roig-parals",
+    "nombre": "Roig Parals",
+    "zonas": [
+      "emporda"
+    ],
+    "municipio": "Mollet de Peralada",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.roigparals.cat/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/81-roig-parals.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "palamos-celler-brugarol",
+    "nombre": "Celler Brugarol",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Finca Bell-Lloc, 17230 Palamós",
+    "municipio": "Palamós",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.brugarol.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/84-celler-brugarol.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/84-celler-brugarol.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "pau-empordalia",
+    "nombre": "Empordàlia",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Carretera de Roses, s/n, 17494 Pau",
+    "municipio": "Pau",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.empordalia.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/85-empordalia.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/85-empordalia.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "peralada-perelada",
+    "nombre": "Perelada",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Paratge la Granja, s/n, 17491 Peralada",
+    "municipio": "Peralada",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.perelada.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/86-perelada.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/86-perelada.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "sant-climent-sescebes-celler-marti-fabra",
+    "nombre": "Celler Martí Fabra",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Vic, 26, 17751 Sant Climent Sescebes",
+    "municipio": "Sant Climent Sescebes",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellermartifabra.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/87-celler-marti-fabra.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/87-celler-marti-fabra.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "sant-climent-sescebes-terra-remota",
+    "nombre": "Terra Remota",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Els Tallats, km 6 carretera de Capmany GI 602, 17751 Sant Climent Sescebes",
+    "municipio": "Sant Climent Sescebes",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.terraremota.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/88-terra-remota.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/88-terra-remota.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-selva-de-mar-mas-estela",
+    "nombre": "Mas Estela",
+    "zonas": [
+      "emporda"
+    ],
+    "municipio": "La Selva de Mar",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masestela.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/89-mas-estela.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torrent-mas-oller",
+    "nombre": "Mas Oller",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Ctra. GI-652, km 0,235, 17123 Torrent",
+    "municipio": "Torrent",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masoller.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/90-mas-oller.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/90-mas-oller.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vilajuiga-espelt-viticultors",
+    "nombre": "Espelt Viticultors",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Mas Espelt, 17493 Vilajuïga",
+    "municipio": "Vilajuïga",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.espeltviticultors.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/92-espelt-viticultors.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/92-espelt-viticultors.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "vilamaniscle-av-bodeguers",
+    "nombre": "AV Bodeguers",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Baldiri, s/n, 17781 Vilamaniscle",
+    "municipio": "Vilamaniscle",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.avbodeguers.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/94-av-bodeguers.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/94-av-bodeguers.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cruilles-monells-i-sant-sadurni-de-l-heura-sota-els-angels",
+    "nombre": "Sota els Àngels",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Afores, s/n, 17116 Cruïlles, Monells i Sant Sadurní de l'Heura",
+    "municipio": "Cruïlles, Monells i Sant Sadurní de l'Heura",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.sotaelsangels.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/96-sota-els-angels.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/96-sota-els-angels.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "calonge-clos-d-agon",
+    "nombre": "Clos d'Agon",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "Camí del Mas Gil, 14, 17251 Calonge",
+    "municipio": "Calonge",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.closdagon.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/98-clos-dagon.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/98-clos-dagon.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "colera-celler-hugas-de-batlle",
+    "nombre": "Celler Hugas de Batlle",
+    "zonas": [
+      "emporda"
+    ],
+    "direccion": "C/ Francesc Rivera, 28-30, 17496 Colera",
+    "municipio": "Colera",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerhugasdebatlle.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doemporda.cat/ca/els-cellers/l/99-celler-hugas-de-batlle.html",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers/l/99-celler-hugas-de-batlle.html",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-adrets-del-priorat",
+    "nombre": "Adrets del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.adretsdelpriorat.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/adrets-del-priorat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-l-antic-magatzem",
+    "nombre": "Celler l'Antic Magatzem",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Plaça Catalunya, 3, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/adria-domenech-simo/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/adria-domenech-simo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-alicia-i-josep-viticultors",
+    "nombre": "Alicia i Josep Viticultors",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Carretera de Falset, T-740, KM 8.1, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://ajv.wine/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/alicia-i-josep-viticultors-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/alicia-i-josep-viticultors-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-alvarez-duran-priorat",
+    "nombre": "Alvarez Duran Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Av. Vidal i Barraquer, 2, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.alvarezduranpriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/alvarez-duran-priorat-slu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/alvarez-duran-priorat-slu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-alvaro-palacios",
+    "nombre": "Alvaro Palacios",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Polígon 6, Parcel·la 26, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://alvaropalacios.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/alvaro-palacios-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/alvaro-palacios-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-baixa-aretheal-priorat",
+    "nombre": "Aretheal Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Carrer Catalunya número 25, 43374 La Vilella Baixa",
+    "municipio": "La Vilella Baixa",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.arethealpriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/aretheal-priorat/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/aretheal-priorat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-arrels-del-priorat",
+    "nombre": "Arrels del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/arrels-del-priorat-scp/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-atavus-vines",
+    "nombre": "Atavus Vines",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://atavuspriorat.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/atavus-vines-s-l/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-celler-balaguer-i-cabre",
+    "nombre": "Celler Balaguer i Cabré",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ la Font, 8, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://cellerbalaguercabre.blogspot.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/balaguer-i-cabre-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/balaguer-i-cabre-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-balmaprat",
+    "nombre": "Celler BalmaPrat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Prat de la Riba, 7, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.balmaprat.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/balmaprat/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/balmaprat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-bodega-bravo-escos",
+    "nombre": "Bodega Bravo Escós",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Partida Plans - Polígon 4, parcel·la 116, 43737 Torroja del Priorat",
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.bodegabravoescospriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/bodega-bravo-escos-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/bodega-bravo-escos-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-bodegas-bg",
+    "nombre": "Bodegas BG",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. T-710, Km. 9,5, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.bodegasbg.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/bodegas-bg/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/bodegas-bg/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-alta-bodegas-mas-alta",
+    "nombre": "Bodegas Mas Alta",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. T-702, Km 16,8 - Vilella Baixa a Poboleda, 43375 La Vilella Alta",
+    "municipio": "La Vilella Alta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.bodegasmasalta.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/bodegas-mas-alta-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/bodegas-mas-alta-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-lloar-bodegas-y-vinedos-de-cal-grau",
+    "nombre": "Bodegas y Viñedos de Cal Grau",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. del Molar al Lloar, Km 10, 43736 El Lloar",
+    "municipio": "El Lloar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/bodegas-y-vinedos-cal-grau/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/bodegas-y-vinedos-cal-grau/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-buil-gine",
+    "nombre": "Buil & Giné",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. Gratallops-Vilella Baixa Km 11,5, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://builgine.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/buil-gine-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/buil-gine-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-celler-burgos-porta",
+    "nombre": "Celler Burgos Porta",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas Sinén, s/n, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://massinen.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/burgos-porta/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/burgos-porta/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-cal-batllet-celler-ripoll-sans",
+    "nombre": "Cal Batllet - Celler Ripoll Sans",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Baixada de la Consolació, 4, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.calbatllet.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cal-batllet-celler-ripoll-sans/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cal-batllet-celler-ripoll-sans/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-casa-gran-del-siurana",
+    "nombre": "Casa Gran del Siurana",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Pl. Sindicat, 1 - Edifici de la Cooperativa Agrícola, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.casagrandelsiurana.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/casa-gran-del-siurana-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/casa-gran-del-siurana-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-castelo-de-pedregosa",
+    "nombre": "Castelo de Pedregosa",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/castelo-de-pedregosa-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-celler-aixala-i-alcait",
+    "nombre": "Celler Aixalà i Alcait",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Balandra, 8, 43737 Torroja del Priorat",
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://pardelasses.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-aixala-alcait/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-aixala-alcait/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-ardevol-i-associats",
+    "nombre": "Celler Ardèvol i Associats",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Barceloneta, 14, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-ardevol-i-associats-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-ardevol-i-associats-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-cal-pla",
+    "nombre": "Celler Cal Pla",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Prat de la Riba, 1, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://cellercalpla.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-cal-pla-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-cal-pla-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-castellet",
+    "nombre": "Celler Castellet",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Font de Dalt, 11, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellercastellet.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-castellet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-castellet/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-celler-cecilio",
+    "nombre": "Celler Cecilio",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Piró, 28, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellercecilio.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-cecilio-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-cecilio-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-celler-cesca-vicent",
+    "nombre": "Celler Cesca Vicent",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. Gratallops-Vilella Baixa (T-710, Km 9,5), 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://cescavicent.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-cesca-vicent-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-cesca-vicent-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-lloar-celler-clos93",
+    "nombre": "Celler Clos93",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Nou, 26, 43737 El Lloar",
+    "municipio": "El Lloar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://clos93.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-clos-93-priorat-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-clos-93-priorat-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-celler-cristian-frances-breton",
+    "nombre": "Celler Cristian Francès Bretón",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-cristian-frances-breton/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-celler-crivelle-i-valls",
+    "nombre": "Celler Crivellé i Valls",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Nou, 65, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://crivelleivalls.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-crivelle-i-valls-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-crivelle-i-valls-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-de-l-encastell",
+    "nombre": "Celler de l'Encastell",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ del Castell, 4, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.roquers.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-de-lencastell/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-de-lencastell/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-celler-escoda-palleja",
+    "nombre": "Celler Escoda Pallejà",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Font, 16, 43737 Torroja del Priorat",
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://cellerescodapalleja.blogspot.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-escoda-palleja/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-escoda-palleja/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-familia-ninortiz",
+    "nombre": "Celler Familia NinOrtiz",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.familianinortiz.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-familia-nin-ortiz-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-celler-sedo-barcelo",
+    "nombre": "Celler Sedó Barceló",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Masets, 15, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.sedobarcelopriorat.info/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-familia-sedo-barcelo/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-familia-sedo-barcelo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-joan-simo",
+    "nombre": "Celler Joan Simó",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Onze de Setembre, 7, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerjoansimo.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-joan-simo-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-joan-simo-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-celler-jordi-domenech",
+    "nombre": "Celler Jordi Domènech",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Sant Jaume, 4, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerjordidomenech.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-jordi-domenech/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-jordi-domenech/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-baixa-celler-lo",
+    "nombre": "Celler Lo",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Catalunya, 25, 43374 La Vilella Baixa",
+    "municipio": "La Vilella Baixa",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://celler-lo.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-lo/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-lo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-celler-mas-de-les-pereres",
+    "nombre": "Celler Mas de les Pereres",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas de les Pereres, s/n, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.nunci.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-mas-de-les-pereres-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-mas-de-les-pereres-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-morera-de-montsant-mas-d-en-blei",
+    "nombre": "Mas d'en Blei",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas d'en Blei, s/n, 43361 La Morera de Montsant",
+    "municipio": "La Morera de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masdenblei.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-mas-den-blei/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-mas-den-blei/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-celler-mas-doix",
+    "nombre": "Celler Mas Doix",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. T-702, Km 4 - Partida \"Les Foreses”, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masdoix.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-mas-doix-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-mas-doix-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-morera-de-montsant-celler-pasanau",
+    "nombre": "Celler Pasanau",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ La Bassa, s/n, 43361 La Morera de Montsant",
+    "municipio": "La Morera de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerpasanau.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-pasanau/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-pasanau/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-cellers-grifoll-declara",
+    "nombre": "Cellers Grifoll Declara",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://cgrifolldeclara.com/ca/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-pol-grifoll-declara/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-celler-bartolome",
+    "nombre": "Celler Bartolomé",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Major, 23, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerbartolome.com/cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-rosa-ma-bartolome-vernet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-rosa-ma-bartolome-vernet/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-baixa-celler-sabate",
+    "nombre": "Celler Sabaté",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Nou, 6, 43374 La Vilella Baixa",
+    "municipio": "La Vilella Baixa",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellersabate.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-sabate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-sabate/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-celler-vall-llach",
+    "nombre": "Celler Vall Llach",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Pont, 9, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vallllach.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/celler-vall-llach/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-vall-llach/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-celler-xavier-artiol",
+    "nombre": "Celler Xavier Artiol",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/celler-xavier-artiol/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-cellers-capafons-osso-mas-de-masos",
+    "nombre": "Cellers Capafons-Ossó - Mas de Masos",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Camí Vell de Gratallops - Finca Masia Esplanes, s/n, 43730 Falset",
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://capafons-osso.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cellers-capafons-osso-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cellers-capafons-osso-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-alta-cartoixa-de-montsalvat",
+    "nombre": "Cartoixa de Montsalvat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Ereta, 10, 43375 La Vilella Alta",
+    "municipio": "La Vilella Alta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cartoixademontsalvat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cellers-de-la-cartoixa-de-montsalvat-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cellers-de-la-cartoixa-de-montsalvat-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "escaladei-cellers-scala-dei",
+    "nombre": "Cellers Scala Dei",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Rambla Cartoixa, s/n, 43379 Escaladei",
+    "municipio": "Escaladei",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://cellersdescaladei.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cellers-de-scala-dei-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cellers-de-scala-dei-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-cellers-melis",
+    "nombre": "Cellers Melis",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Bassa 9, baixos, 43737 Torroja del Priorat",
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://melispriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cellers-melis/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cellers-melis/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-cellers-sabate-franquet",
+    "nombre": "Cellers Sabaté Franquet",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ de l'Era, 25, 43737 Torroja del Priorat",
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerssabatefranquet.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cellers-sabate-franquet-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cellers-sabate-franquet-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-cellers-tane",
+    "nombre": "Cellers Tane",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas Borràs, s/n, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.tanevins.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cellers-tane/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cellers-tane/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-cims-de-porrera",
+    "nombre": "Cims de Porrera",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. de Torroja, s/n, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/cims-de-porrera/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/cims-de-porrera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-clos-berenguer",
+    "nombre": "Clos Berenguer",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. T-734 del Masroig, Km 8,3, 43736 El Molar",
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.closberenguer.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-berenguer-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-berenguer-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-de-l-obac",
+    "nombre": "Clos de l'Obac",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Camí Manyetes, s/n, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://obac.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-de-lobac/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-de-lobac/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-de-l-ona",
+    "nombre": "Clos de l'Ona",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ de l'Era, 5, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-de-lona/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-de-lona/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-clos-dominic",
+    "nombre": "Clos Dominic",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Prat de la Riba, 3, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://debrujasyvino.blogspot.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-dominic-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-dominic-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-figueras",
+    "nombre": "Clos Figueras",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ de la Font, 38, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.closfigueras.info/ca/home/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-figueras-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-figueras-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-i-terrasses",
+    "nombre": "Clos i Terrasses",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ de la Font, 1, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-i-terrasses/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-i-terrasses/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-mogador",
+    "nombre": "Clos Mogador",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Camí Manyetes, s/n, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.closmogador.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/clos-mogador-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-mogador-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-pachem",
+    "nombre": "Clos Pachem",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://clospachem.cat/ca/inici/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/clos-pachem/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-costers-del-priorat",
+    "nombre": "Costers del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.costersdelpriorat.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/costers-del-priorat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-de-muller",
+    "nombre": "De Muller",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas de les Puces, 43736 El Molar",
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://demuller.es/ca/inicio/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/de-muller-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/de-muller-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-celler-devinssi",
+    "nombre": "Celler Devinssi",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ dels Masets, 1, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://devinssi.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/devinssi-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/devinssi-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-domaines-magrez-espagne",
+    "nombre": "Domaines Magrez Espagne",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Pl. Catalunya, 5, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://bernard-magrez.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/domaines-magrez-espagne-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/domaines-magrez-espagne-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-clos-galena",
+    "nombre": "Clos Galena",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Camí de la Solana, s/n, 43736 El Molar",
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.closgalena.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/domini-de-la-cartoixa-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/domini-de-la-cartoixa-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-baixa-els-villusionistes",
+    "nombre": "Els Vil·lusionistes",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Freixinals, 15, 43374 La Vilella Baixa",
+    "municipio": "La Vilella Baixa",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://villusionistes.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/els-villusionistes/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/els-villusionistes/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-en-numeros-vermells",
+    "nombre": "En Números Vermells",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ de les Valls, 6, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/en-numeros-vermells/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/en-numeros-vermells/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-alta-estriacus",
+    "nombre": "Estriacus",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Afores, 2, 43375 La Vilella Alta",
+    "municipio": "La Vilella Alta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://estriacus.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/estriacus-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/estriacus-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-ferrer-bobet",
+    "nombre": "Ferrer Bobet",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. T-740 de Falset a Porrera, Km 6,5, 43730 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://ferrerbobet.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/ferrer-bobet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/ferrer-bobet/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-bodegas-toto-marques",
+    "nombre": "Bodegas Totó Marqués",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://totomarques.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/gason-expert-slu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-genium-celler",
+    "nombre": "Genium Celler",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Nou, 92, baixos, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://geniumceller.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/genium-celler-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/genium-celler-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-giol-porrera",
+    "nombre": "Giol Porrera",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.giolporrera.cat/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/giol-porrera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-gran-clos",
+    "nombre": "Gran Clos",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Montsant, 2, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://granclos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/gran-clos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/gran-clos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-gratavinum",
+    "nombre": "Gratavinum",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas d'en Serres, s/n - Antic camí de la Vilella Baixa al Lloar, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.gratavinum.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/gratavinum-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/gratavinum-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-celler-hidalgo-albert",
+    "nombre": "Celler Hidalgo Albert",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://hidalgoalbert.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/hidalgo-albert/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-clos-alkio",
+    "nombre": "Clos Alkio",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Saperes, 7, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://closalkio.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/https-closalkio-com/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/https-closalkio-com/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-morera-de-montsant-celler-joan-ametller",
+    "nombre": "Celler Joan Ametller",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Finca de Mas Mustardó, 43361 La Morera de Montsant",
+    "municipio": "La Morera de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://familiaametller.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/joan-ametller-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/joan-ametller-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-josep-grau-viticultor",
+    "nombre": "Josep Grau Viticultor",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Orient, 2, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.josepgrauviticultor.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/josep-grau-viticultors-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/josep-grau-viticultors-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-la-cassola-del-priorat",
+    "nombre": "La Cassola del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/la-cassola-del-priorat-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "escaladei-la-conreria-d-scala-dei",
+    "nombre": "La Conreria d'Scala Dei",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Mitja Galta, 32, 43379 Escaladei",
+    "municipio": "Escaladei",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vinslaconreria.com/index.php/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/la-conreria-dscala-dei-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/la-conreria-dscala-dei-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-alta-les-vinyes-forer-massard",
+    "nombre": "Les vinyes Forer Massard",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Afores 2, 43375 La Vilella Alta",
+    "municipio": "La Vilella Alta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vinyesforermassard.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/les-vinyes-forer-massard/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/les-vinyes-forer-massard/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-morera-de-montsant-maius-viticultors",
+    "nombre": "Maius Viticultors",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Finca Maius - Barranc de la Bruixa, Polígon 11, Parcel·la 16, 43361 La Morera de Montsant",
+    "municipio": "La Morera de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://maiusviticultors.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/maius-viticultors-scp/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/maius-viticultors-scp/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-marco-abella",
+    "nombre": "Marco Abella",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. de Porrera a Cornudella de Montsant, Km 0,7, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.marcoabella.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/marco-abella-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/marco-abella-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-mas-dels-estels",
+    "nombre": "Mas dels Estels",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. de Falset a Bellmunt del Priorat, Km 3,1, 43730 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/mas-dels-estels/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mas-dels-estels/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-mas-igneus",
+    "nombre": "Mas Igneus",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. T- 710, de Falset a La Vilella Baixa, Km 11,1, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masigneus.com/ca/mas-igneus-cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/mas-igneus/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mas-igneus/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-mas-la-mola",
+    "nombre": "Mas la Mola",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Major, 6, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.maslamola.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/mas-la-mola/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mas-la-mola/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-mas-martinet-assessoraments",
+    "nombre": "Mas Martinet Assessoraments",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Av. Vidal i Barraquer, 8, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/mas-martinet-assessoraments-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mas-martinet-assessoraments-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-mas-martinet-viticultors",
+    "nombre": "Mas Martinet Viticultors",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. Falset a Gratallops, Km 6, 43730 Falset",
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masmartinet.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/mas-martinet-viticultors-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mas-martinet-viticultors-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-morera-de-montsant-perinet",
+    "nombre": "Perinet",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas Perinet, s/n - Ctra. de Poboleda T-702, Km 1,6, 43361 La Morera de Montsant",
+    "municipio": "La Morera de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.perinetwinery.com/ca",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/mas-perinet-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mas-perinet-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-meritxell-palleja",
+    "nombre": "Meritxell Pallejà",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Piró, 10, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://nita.cat/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/meritxell-palleja-slu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/meritxell-palleja-slu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-merum-priorati",
+    "nombre": "Merum Priorati",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Carretera a Falset (T-740), Km 9,3, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.merumpriorati.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/merum-priorati-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/merum-priorati-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-miguel-caldentey-cabre",
+    "nombre": "Miguel Caldentey Cabré",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/miguel-caldentey-cabre/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-mussons",
+    "nombre": "Mussons",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.mussons.cat/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/mussons-vins-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-morera-de-montsant-celler-noguerals",
+    "nombre": "Celler Noguerals",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Finca Mas de l'Abella - Polígon 11, Parcel·la 63, 43361 La Morera de Montsant",
+    "municipio": "La Morera de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.noguerals.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/noguerals-scp/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/noguerals-scp/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-hodgkinson-mas-del-habanero",
+    "nombre": "Hodgkinson - Mas del Habanero",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/peters-plot-sl-hodgkinson-mas-del-habanero/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-celler-mas-blanc-pinord-priorat",
+    "nombre": "Celler Mas Blanc - Pinord - Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas Blanc - Ctra. Falset-Bellmunt, s/n, 43730 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.pinord.com/do-page/masblanc-doq-priorat/the-region/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/pinord-mas-blanc/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/pinord-mas-blanc/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-lloar-portal-del-priorat",
+    "nombre": "Portal del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Pista del Lloar a Bellmunt, 43736 El Lloar",
+    "municipio": "El Lloar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://portaldelpriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/portal-del-priorat-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/portal-del-priorat-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-alta-ritme-celler",
+    "nombre": "Ritme Celler",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Sindicat, s/n, 43375 La Vilella Alta",
+    "municipio": "La Vilella Alta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.ritmeceller.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/ritme-celler/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/ritme-celler/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-vilella-alta-roca-de-les-dotze",
+    "nombre": "Roca De Les Dotze",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "La Vilella Alta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://rocadelesdotze.cat/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/roca-de-les-dotze/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-celler-rotllan-torra",
+    "nombre": "Celler Rotllan Torra",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.rotllantorra.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/rotllan-terrones-sl-celler-rotllan-torra/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-sabate-i-mur-vinaters",
+    "nombre": "Sabaté i Mur Vinaters",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.sabateimur.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/sabate-i-mur-vinaters/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-sandra-doix-mora",
+    "nombre": "Sandra Doix Mora",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/sandra-doix-mora/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "porrera-sangenis-i-vaque",
+    "nombre": "Sangenís i Vaqué",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Plaça Catalunya, 3, 43739 Porrera",
+    "municipio": "Porrera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.sangenisivaque.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/sangenis-i-vaque/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/sangenis-i-vaque/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-sao-del-coster",
+    "nombre": "Saó del Coster",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ de les Valls, 28, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://saodelcoster.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/sao-del-coster/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/sao-del-coster/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-sola-classic",
+    "nombre": "Solà Clàssic",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Nou, 15, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.solaclassic.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/sola-classic/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/sola-classic/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-terra-del-priorat",
+    "nombre": "Terra del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://terradelpriorat.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/terra-del-priorat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "escaladei-terra-dominicata",
+    "nombre": "Terra Dominicata",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Mas del Tancat, s/n, 43379 Escaladei",
+    "municipio": "Escaladei",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.terradominicata.com/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/terra-dominicata-slu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/terra-dominicata-slu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-terres-de-vidalba",
+    "nombre": "Terres de Vidalba",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Partida Foreses, s/n, 43376 Poboleda",
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.terresdevidalba.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/terres-de-vidalba-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/terres-de-vidalba-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "torroja-del-priorat-terroir-al-limit",
+    "nombre": "Terroir al Límit",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Baixa Font, 12, 43737 Torroja del Priorat",
+    "municipio": "Torroja del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://terroir-al-limit.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/terroir-al-limit-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/terroir-al-limit-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-lloar-celler-familia-torres-priorat",
+    "nombre": "Celler Família Torres Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Finca \"La Solteta\", s/n, 43737 El Lloar",
+    "municipio": "El Lloar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.torres.es/ca/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/torres-priorat-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/torres-priorat-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-trossos-del-priorat",
+    "nombre": "Trossos del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Ctra. de Gratallops a la Vilella Baixa, Km 10,65, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.trossosdelpriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/trossos-del-priorat/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/trossos-del-priorat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "poboleda-cellers-unio",
+    "nombre": "Cellers Unió",
+    "zonas": [
+      "priorat"
+    ],
+    "municipio": "Poboleda",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellersunio.com/ca/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/unio-fruits-sccl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "gratallops-vinicola-del-priorat",
+    "nombre": "Vinícola del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "C/ Piró, s/n, 43737 Gratallops",
+    "municipio": "Gratallops",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://vinicoladelpriorat.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/vinicola-del-priorat-sccl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/vinicola-del-priorat-sccl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-viticultors-del-priorat",
+    "nombre": "Viticultors del Priorat",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Partida Palells, Mas Subirà, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.morlanda.com/index.php",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/viticultors-del-priorat-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/viticultors-del-priorat-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "bellmunt-del-priorat-mas-d-en-gil",
+    "nombre": "Mas d'en Gil",
+    "zonas": [
+      "priorat"
+    ],
+    "direccion": "Finca Mas d'en Gil, s/n, TP-7101, Km. 4, 43738 Bellmunt del Priorat",
+    "municipio": "Bellmunt del Priorat",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://masdengil.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.doqpriorat.org/es/bodegas/viticultors-mas-den-gil-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/viticultors-mas-den-gil-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  }
+]

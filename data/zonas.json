@@ -311,6 +311,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.itacyl.es/calidad-diferenciada/dop-e-igp/dop-igp-y-etg?provincia=&sector=72056",
+        "fecha": "2026-12-08",
+        "que": "listado de DOP e IGP del ITACyL"
       }
     ],
     "expediente_ue": "PDO-ES-02481",
@@ -3332,6 +3337,11 @@
         "url": "https://elvinodelaspiedras.es/?p=5645",
         "fecha": "2026-12-08",
         "que": "variedades más características: garnacha tinta, cariñena y macabeo (Consejo Regulador, 2020)"
+      },
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0043",
@@ -3342,6 +3352,10 @@
       "bodegas_no_embotelladoras": 12,
       "bodegas_embotelladoras": 14,
       "bodegas_inscritas": 26
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOP Cariñena",
+      "web": "https://carinenawines.com/"
     }
   },
   {
@@ -5716,6 +5730,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.itacyl.es/calidad-diferenciada/dop-e-igp/dop-igp-y-etg?provincia=&sector=72056",
+        "fecha": "2026-12-08",
+        "que": "listado de DOP e IGP del ITACyL"
       }
     ],
     "expediente_ue": "PDO-ES-02592",
@@ -6319,6 +6338,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.doemporda.cat/ca/els-cellers.html",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A1548",
@@ -6329,6 +6353,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 45,
       "bodegas_inscritas": 45
+    },
+    "consejo_regulador": {
+      "nombre": "Consell Regulador de la DO Empordà",
+      "web": "https://www.doemporda.cat/"
     }
   },
   {
@@ -7719,6 +7747,11 @@
         "url": "https://sherry.wine/sherry-wine/production/viticulture",
         "fecha": "2026-12-08",
         "que": "variedad principal: palomino; el listado del MAPA distingue palomino y palomino fino, y se marca esta última (Consejo Regulador)"
+      },
+      {
+        "url": "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas inscritas"
       }
     ],
     "expediente_ue": "PDO-ES-A1483",
@@ -7729,6 +7762,10 @@
       "bodegas_no_embotelladoras": 17,
       "bodegas_embotelladoras": 70,
       "bodegas_inscritas": 87
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de las DD.OO. Jerez-Xérès-Sherry, Manzanilla-Sanlúcar de Barrameda y Vinagre de Jerez",
+      "web": "https://www.sherry.wine/es"
     }
   },
   {
@@ -7860,6 +7897,11 @@
         "url": "https://jumilla.wine/variedades-uvas/",
         "fecha": "2026-12-08",
         "que": "variedad principal: monastrell, cerca del 70 % de las hectáreas (Consejo Regulador)"
+      },
+      {
+        "url": "https://jumilla.wine/nuestras-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0109",
@@ -7870,6 +7912,10 @@
       "bodegas_no_embotelladoras": 3,
       "bodegas_embotelladoras": 38,
       "bodegas_inscritas": 41
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOP Jumilla",
+      "web": "https://jumilla.wine/"
     }
   },
   {
@@ -9084,6 +9130,11 @@
         "url": "https://doleon.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "directorio de operadores certificados (03/07/2026)"
       }
     ],
     "expediente_ue": "PDO-ES-A0882",
@@ -10674,6 +10725,11 @@
         "url": "https://navarrawine.com/variedades-de-uva/",
         "fecha": "2026-12-08",
         "que": "variedades principales: garnacha, mayoritaria y emblemática, y tempranillo; juntas pasan del 50 % del viñedo (Consejo Regulador)"
+      },
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0127",
@@ -10684,6 +10740,10 @@
       "bodegas_no_embotelladoras": 5,
       "bodegas_embotelladoras": 78,
       "bodegas_inscritas": 83
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Navarra",
+      "web": "https://navarrawine.com/"
     }
   },
   {
@@ -11120,6 +11180,11 @@
         "url": "https://dopenedes.cat/en/dopenedes/",
         "fecha": "2026-12-08",
         "que": "variedad más significativa: xarel·lo (Consejo Regulador)"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores"
       }
     ],
     "expediente_ue": "PDO-ES-A1551",
@@ -11130,6 +11195,10 @@
       "bodegas_no_embotelladoras": 14,
       "bodegas_embotelladoras": 159,
       "bodegas_inscritas": 173
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Penedès",
+      "web": "https://dopenedes.cat/"
     }
   },
   {
@@ -11586,6 +11655,11 @@
         "url": "https://www.doqpriorat.org/es/variedades/",
         "fecha": "2026-12-08",
         "que": "variedades más destacadas: garnacha y cariñena (Consejo Regulador)"
+      },
+      {
+        "url": "https://www.doqpriorat.org/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A1560",
@@ -11596,6 +11670,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 115,
       "bodegas_inscritas": 115
+    },
+    "consejo_regulador": {
+      "nombre": "Consell Regulador de la DOQ Priorat",
+      "web": "https://www.doqpriorat.org/"
     }
   },
   {
@@ -14504,6 +14582,11 @@
         "url": "https://www.vinetur.com/es/pdf/107984/somontano-cierra-la-vendimia-con-mas-de-17-millones-de-kilos-de-uva.pdf",
         "fecha": "2026-12-08",
         "que": "variedades con más uva en la vendimia de 2026: chardonnay y cabernet sauvignon (prensa, con datos de la denominación; fuente secundaria)"
+      },
+      {
+        "url": "https://dosomontano.com/listado-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0534",
@@ -14514,6 +14597,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 27,
       "bodegas_inscritas": 27
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Somontano",
+      "web": "https://dosomontano.com/"
     }
   },
   {
@@ -15251,6 +15338,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0634",
@@ -15261,6 +15353,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 11,
       "bodegas_inscritas": 11
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Tierra del Vino de Zamora",
+      "web": "https://www.tierradelvino.net/"
     }
   },
   {
@@ -15727,6 +15823,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.itacyl.es/calidad-diferenciada/dop-e-igp/dop-igp-y-etg?provincia=&sector=72056",
+        "fecha": "2026-12-08",
+        "que": "listado de DOP e IGP del ITACyL"
       }
     ],
     "expediente_ue": "PDO-ES-02485",
@@ -16273,6 +16374,11 @@
         "url": "https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_Agri/Agri_2005_876_546_547.pdf",
         "fecha": "2026-12-08",
         "que": "la mayor parte del viñedo es airén y cencibel (revista Agricultura, 2005; dato antiguo)"
+      },
+      {
+        "url": "https://dovaldepenas.es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0051",
@@ -16283,6 +16389,10 @@
       "bodegas_no_embotelladoras": 1,
       "bodegas_embotelladoras": 11,
       "bodegas_inscritas": 12
+    },
+    "consejo_regulador": {
+      "nombre": "Asociación Interprofesional de la DO Valdepeñas",
+      "web": "https://dovaldepenas.es/"
     }
   },
   {
@@ -17284,6 +17394,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://vallesdebenavente.org/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0646",

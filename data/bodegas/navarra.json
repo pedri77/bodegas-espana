@@ -1,0 +1,459 @@
+[
+  {
+    "id": "navarra-bodega-de-sada",
+    "nombre": "Bodega de Sada",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://bodegadesada.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-de-sada/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-eslava",
+    "nombre": "Bodega Eslava",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegaeslava.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-eslava/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta",
+    "nombre": "Bodega Inurrieta",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegainurrieta.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-inurrieta/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Bodega la Cruz de Mañeru",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.vinobelardi.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-la-cruz-de-maneru/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder",
+    "nombre": "Bodega Ozalder",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.ozalder.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-ozalder/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Bodega Pago de Cirsus",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.pagodecirsus.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-pago-de-cirsus/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-san-cristobal",
+    "nombre": "Bodega San Cristóbal",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegasancristobal.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodega-san-cristobal/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Bodegas Castillo Monjardín",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.monjardin.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-castillo-monjardin/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas",
+    "nombre": "Bodegas Corellanas",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://bodegascorellanas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-corellanas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache",
+    "nombre": "Bodegas Irache",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.irache.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-irache/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Bodegas Malón de Echaide",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.malondeechaide.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-malon-de-echaide/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real",
+    "nombre": "Bodegas Marco Real",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegasmarcoreal.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-marco-real/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia",
+    "nombre": "Bodegas Olimpia",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegasolimpia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-olimpia/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Bodegas Pagos de Araiz",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://bodegaspagosdearaiz.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-pagos-de-araiz/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Bodegas Pagos de Obanos",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.pagosdeobanos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-pagos-de-obanos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-piedemonte",
+    "nombre": "Bodegas Piedemonte",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.piedemonte.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-piedemonte/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin",
+    "nombre": "Bodegas San Martín",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegasanmartin.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-san-martin/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos",
+    "nombre": "Bodegas Valcarlos",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.bodegasvalcarlos.com/es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-valcarlos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana",
+    "nombre": "Bodegas Viña Magaña",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.vinamagana.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/bodegas-vina-magana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella",
+    "nombre": "Doña Isabella",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.donaisabella.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/dona-isabella/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-finca-albret",
+    "nombre": "Finca Albret",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.fincaalbret.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/finca-albret/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-otazu",
+    "nombre": "Otazu",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.otazu.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/otazu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-unsi-wines",
+    "nombre": "Unsi Wines",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://www.unsiwines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/unsi-wines/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal Wines",
+    "razon_social": "Viña Zorzal Wines, S.A.",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://vinazorzalwines.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas/vina-zorzal-wines-s-a/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      }
+    ]
+  }
+]

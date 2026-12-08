@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "lascellas-abinasa",
+    "nombre": "Abinasa",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. N-240, km. 180, 22124 Lascellas",
+    "municipio": "Lascellas",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasabinasa.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/abinasa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/abinasa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "estadilla-aldahara",
+    "nombre": "Aldahara",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. Barbastro, 10, 22423 Estadilla",
+    "municipio": "Estadilla",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.aldahara.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/aldahara/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/aldahara/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "adahuesca-alodia",
+    "nombre": "Alodia",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. Adahuesca - Colungo, s/n, 22147 Adahuesca",
+    "municipio": "Adahuesca",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.alodia.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/alodia/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/alodia/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "laguarres-bal-d-isabena",
+    "nombre": "Bal d'Isábena",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. A-1605, km. 11,200, 22587 Laguarres",
+    "municipio": "Laguarres",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.baldisabena.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/bal-disabena/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/bal-disabena/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-batan-de-salas-de-beroz",
+    "nombre": "Batán de Salas - De Beroz",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Polígono Valle del Cinca, calle B, no 4, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.batandesalas.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/batan-de-salas-de-beroz/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/batan-de-salas-de-beroz/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-blecua",
+    "nombre": "Blecua",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. de Naval, km 3, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegablecua.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/blecua/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/blecua/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-chesa",
+    "nombre": "Chesa",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Autovía A-22, salida km. 57, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegaschesa.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/chesa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/chesa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "enate-dalcamp",
+    "nombre": "Dalcamp",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. A-138, km. 0,5, 22312 Enate",
+    "municipio": "Enate",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.castillodemonesma.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/dalcamp/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/dalcamp/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-el-grillo-y-la-luna",
+    "nombre": "El Grillo y la Luna",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. A-1226 de Barbastro a Berbegal, km. 2,5, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.elgrilloylaluna.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/el-grillo-y-la-luna/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/el-grillo-y-la-luna/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "salas-bajas-enate",
+    "nombre": "Enate",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Avda. de las Artes, 1, 22314 Salas Bajas",
+    "municipio": "Salas Bajas",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.enate.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/enate/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/enate/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-fabregas",
+    "nombre": "Fábregas",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "C/ Cerler, 3, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasfabregas.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/fabregas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/fabregas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "lascellas-idrias",
+    "nombre": "Idrias",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. Abiego, km. 0,2, 22124 Lascellas",
+    "municipio": "Lascellas",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.idrias.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/idrias/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/idrias/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "bespen-lasierra",
+    "nombre": "Lasierra",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "C/ Baja, 12, 22133 Bespén",
+    "municipio": "Bespén",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegaslasierra.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/la-sierra/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/la-sierra/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-laus",
+    "nombre": "Laus",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. N-240, km. 154,8, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegalaus.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/laus/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/laus/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castillazuelo-leo-nine-wines",
+    "nombre": "Leo&Niné Wines",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "A-1232, Km 6.5, 22313 Castillazuelo",
+    "municipio": "Castillazuelo",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://leoninewines.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/leonine-wines/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/leonine-wines/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-grado-mipanas",
+    "nombre": "Mipanas",
+    "zonas": [
+      "somontano"
+    ],
+    "municipio": "El Grado",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegamipanas.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/mipanas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ilche-monte-odina",
+    "nombre": "Monte Odina",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Monte Odina s/n, 22415 Ilche",
+    "municipio": "Ilche",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.monteodina.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/monte-odina/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/monte-odina/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ubiergo-obergo",
+    "nombre": "Obergo",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. La Puebla, km. 0,6, 22439 Ubiergo",
+    "municipio": "Ubiergo",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.obergo.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/obergo/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/obergo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ponzano-osca",
+    "nombre": "Osca",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "C/ La Iglesia, 1, 22124 Ponzano",
+    "municipio": "Ponzano",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasosca.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/osca/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/osca/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "enate-otto-bestue",
+    "nombre": "Otto Bestué",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. A-138, km. 0,5, 22312 Enate",
+    "municipio": "Enate",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://bodega-ottobestue.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/otto-bestue/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/otto-bestue/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-pirineos",
+    "nombre": "Pirineos",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. Barbastro a Naval, km. 3.5, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegapirineos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/pirineos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/pirineos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cofita-sers",
+    "nombre": "Sers",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Plaza Mayor, 7, 22417 Cofita",
+    "municipio": "Cofita",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegassers.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/sers/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/sers/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barbastro-sommos",
+    "nombre": "Sommos",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Ctra. N-240, Km. 155, 22300 Barbastro",
+    "municipio": "Barbastro",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasommos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/sommos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/sommos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "antillon-valdovinos",
+    "nombre": "Valdovinos",
+    "zonas": [
+      "somontano"
+    ],
+    "direccion": "Camino de la Almunia, s/n, 22133 Antillón",
+    "municipio": "Antillón",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegasvaldovinos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Visitas, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://dosomontano.com/bodega/valdovinos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dosomontano.com/bodega/valdovinos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-bodega-familia-navascues",
+    "nombre": "Bodega Familia Navascués",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "alfamen-bodegas-esteban-martin",
+    "nombre": "Bodegas Esteban Martín",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Alfamén",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-bodegas-luis-marin",
+    "nombre": "Bodegas Luis Marín",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "paniza-bodegas-paniza",
+    "nombre": "Bodegas Paniza",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Paniza",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-bodegas-san-valero",
+    "nombre": "Bodegas San Valero",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-bodem-bodegas",
+    "nombre": "Bodem Bodegas",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-care",
+    "nombre": "CARE",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-grandes-vinos",
+    "nombre": "Grandes Vinos",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "tosos-hacienda-molleda",
+    "nombre": "Hacienda Molleda",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Tosos",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "muel-heredad-anson",
+    "nombre": "Heredad Ansón",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Muel",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-ignacio-marin",
+    "nombre": "Ignacio Marín",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-libre-y-salvaje",
+    "nombre": "Libre y Salvaje",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-manuel-moneva",
+    "nombre": "Manuel Moneva",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-roberto-zazurca",
+    "nombre": "Roberto Zazurca",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-romeo-yrisarri",
+    "nombre": "Romeo Yrisarri",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-vinedos-y-bodegas-pablo",
+    "nombre": "Viñedos y Bodegas Pablo",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  }
+]
