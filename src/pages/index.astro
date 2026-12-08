@@ -25,7 +25,8 @@ const inscritasTotal = zonasPrincipales.reduce((s, z) => s + (z.cifras?.bodegas_
 const lista = [...porCcaa.entries()].sort((a, b) => a[0].localeCompare(b[0], 'es'));
 const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.some((z) => z.figura === f));
 const conImagen = new Set(zonasPrincipales.filter((z) => existsSync(join(process.cwd(), 'public/img/zonas', `${z.id}-m.webp`))).map((z) => z.id));
-const destacadas = zonasPrincipales.filter((z) => conImagen.has(z.id));
+// En portada, las doce zonas con paisaje que más bodegas tienen; el resto se ve en la tabla de zonas.
+const destacadas = zonasPrincipales.filter((z) => conImagen.has(z.id)).sort((a, b) => bodegasDeZona(b.id).length - bodegasDeZona(a.id).length).slice(0, 12);
 // --- España en cifras ---
 const PALETA = ['#c2415f', '#ebd27a', '#9fd8d0', '#f7b7ae', '#d08a3c', '#c9a0dc', '#6f8f5a', '#5a3d4c'];
 const contar = (lista, clave) => [...lista.reduce((m, x) => { for (const k of [].concat(clave(x) ?? [])) m.set(k, (m.get(k) ?? 0) + 1); return m; }, new Map())].sort((a, b) => b[1] - a[1]);
@@ -100,6 +101,7 @@ const uvasColor = contar(variedades, (v) => v.color).map(([c, n]) => ({ rotulo: 
           </li>
         ))}
       </ul>
+      {conImagen.size > destacadas.length && <a class="boton secundario" href={url('/zonas/')}>Ver las {conImagen.size} zonas con paisaje</a>}
     </section>
   )}
 
