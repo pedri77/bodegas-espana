@@ -1,0 +1,40 @@
+---
+// Racimo ilustrado, generado a partir del identificador de la variedad: cada uva tiene el suyo y siempre es el mismo.
+// Es una ilustración decorativa, no un retrato botánico: el color sigue al dato (tinta o blanca), la forma no.
+const { id, color, tam = 56 } = Astro.props;
+let h = 2166136261;
+for (const ch of String(id)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619) >>> 0; }
+const dado = (n) => { h = (Math.imul(h, 1664525) + 1013904223) >>> 0; return h % n; };
+const PALETA = color === 'tinta'
+  ? [['#8e2f52', '#c2415f'], ['#7a3a6b', '#b06aa0'], ['#6b2a44', '#a8415f'], ['#5e3560', '#9a5fa0']]
+  : [['#d9c463', '#f3e6a6'], ['#c5cf78', '#e6eeb0'], ['#e0b85a', '#f5dc9a'], ['#b9c98a', '#dfe9bd']];
+const [base, luz] = PALETA[dado(PALETA.length)];
+const PERFILES = [[2, 3, 4, 4, 3, 2, 1], [3, 4, 4, 3, 3, 2, 1], [2, 3, 3, 3, 2, 2, 1], [4, 4, 3, 3, 2, 1], [1, 3, 4, 5, 4, 2, 1]];
+const perfil = PERFILES[dado(PERFILES.length)];
+const r = 4.6 + dado(3) * 0.4;
+const paso = r * 1.55;
+const bayas = [];
+perfil.forEach((n, i) => {
+  for (let j = 0; j < n; j += 1) {
+    bayas.push({ x: 34 + (j - (n - 1) / 2) * r * 1.85 + (dado(5) - 2) * 0.35, y: 26 + i * paso + (dado(5) - 2) * 0.3 });
+  }
+});
+const lobulos = dado(2) ? 5 : 3;
+const hoja = Array.from({ length: lobulos * 2 }, (_, k) => {
+  const a = Math.PI * (0.95 + (k / (lobulos * 2 - 1)) * 1.1);
+  const rad = k % 2 === 0 ? 15 : 9;
+  return `${(19 + Math.cos(a) * rad).toFixed(1)},${(19 + Math.sin(a) * rad * 0.9).toFixed(1)}`;
+}).join(' ');
+const alto = Math.round(26 + (perfil.length - 1) * paso + r + 4);
+---
+<svg class="racimo" viewBox={`0 0 64 ${alto}`} width={tam} height={Math.round((tam * alto) / 64)} aria-hidden="true" focusable="false">
+  <polygon points={`19,19 ${hoja}`} fill="#6f8f5a" stroke="#4d6a3f" stroke-width="1" stroke-linejoin="round" />
+  <path d="M19 19 L9 12 M19 19 L19 6 M19 19 L29 11" stroke="#4d6a3f" stroke-width=".8" fill="none" stroke-linecap="round" />
+  <path d="M34 22 C34 14 31 10 26 6" stroke="#8a6a4a" stroke-width="2" fill="none" stroke-linecap="round" />
+  {bayas.map((b) => (
+    <>
+      <circle cx={b.x.toFixed(1)} cy={b.y.toFixed(1)} r={r} fill={base} stroke="#170d14" stroke-width=".8" />
+      <circle cx={(b.x - r * 0.3).toFixed(1)} cy={(b.y - r * 0.35).toFixed(1)} r={r * 0.28} fill={luz} opacity=".85" />
+    </>
+  ))}
+</svg>

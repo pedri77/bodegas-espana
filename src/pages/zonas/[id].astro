@@ -1,4 +1,5 @@
 ---
+import IconoVino from '../../components/IconoVino.astro';
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
@@ -106,7 +107,7 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
       <ul class="lista" id="vinos-zona">
         {vinos.map((v) => (
           <li class="vino-fila" data-tipo={v.tipo}>
-            <span class="nombre"><span class={`punto ${v.tipo}`}></span><span><strong>{v.nombre}</strong>{!v.verificado && <span class="mono"> · sin verificar</span>}<small><a href={url(`/bodegas/${v.bodega}/`)}>{bodegaPorId.get(v.bodega)?.nombre}</a></small></span></span>
+            <span class="nombre"><IconoVino tipo={v.tipo} /><span><strong>{v.nombre}</strong>{!v.verificado && <span class="mono"> · sin verificar</span>}<small><a href={url(`/bodegas/${v.bodega}/`)}>{bodegaPorId.get(v.bodega)?.nombre}</a></small></span></span>
             <span class="meta">
               {[TIPOS[v.tipo], crianzaDe(v), (v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'].join(' · ')}
               {(v.puntuaciones ?? []).length === 0 ? ' · Sin puntuación publicada' : v.puntuaciones.map((p) => <> · <a href={p.url}>{GUIAS[p.guia]} {p.puntos} ({p.anada})</a></>)}
