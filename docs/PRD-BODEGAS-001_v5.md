@@ -198,6 +198,23 @@ La calidad se expresa con cuatro ejes, siempre separados en pantalla:
 
 Privacidad: de los listados de bodegas se cargan nombre comercial, razón social de sociedades, web y marcas. No se cargan teléfonos, correos electrónicos ni personas de contacto, aunque el listado los publique. Un titular que figura solo como persona física en un registro no se carga. Si el Consejo lo presenta como bodega con ese nombre en su web, se carga el nombre pero no la dirección ni las coordenadas, porque pueden ser un domicilio. La dirección postal y las coordenadas solo se publican cuando el titular es una sociedad o una cooperativa, o cuando la bodega anuncia visitas en el directorio de su Consejo Regulador.
 
+### Criterios de carga de vinos y límites conocidos
+
+Reglas que se aplican al cargar vinos desde la web de una bodega o de un Consejo Regulador. Cada una nace de un caso real.
+
+| Regla | Caso que la motivó | Cómo queda en los datos |
+|---|---|---|
+| La mención de crianza no se deduce de la elaboración | Emilio Moro, Marqués de Riscal, José Pariente, Freixenet: la web describe barricas y lías, pero no dice si la etiqueta lleva «crianza» o «reserva» | `crianza: "sin-dato"`. Los meses de barrica solo van en `barrica_meses` si la bodega da la cifra |
+| «Genérico» o tipo certificado no es «joven» | Rioja («Genérico») y Ribeiro (tipos certificados) | `crianza: "sin-mencion"` |
+| Los porcentajes de uva son de una añada | Pago de Carraovejas publica una ficha por añada (2023 y 2021) y el corte cambia cada año | El porcentaje se carga y la fuente dice de qué añada es. El modelo no guarda la añada a nivel de vino |
+| La denominación no se asigna por la bodega sin avisar | Martín Códax: su página de vinos no indica la denominación de cada uno | Se asigna la zona de la bodega, con `verificado: false` y la advertencia en la fuente |
+| Si la fuente se contradice, el dato no se carga | Freixenet Brut Nature y Brut Rosé: la ficha da uvas incoherentes | `variedades: []` y la fuente lo explica |
+| Un vino sin denominación declarada no se carga | Rosado y dulce de José Pariente | No aparecen. Podrán entrar como `figura: "sin-ig"` o Vino de la Tierra cuando haya fuente |
+| Un tipo certificado no es una marca | Ribeiro: el Consejo certifica categorías por bodega | El nombre del vino es la categoría y la fuente lo advierte |
+| Estar en el directorio de un Consejo no equivale a tener certificado vigente | Bierzo: 6 de las 59 bodegas del directorio no figuran en el listado de operadores certificados de 05/11/2026 | Esas 6 van con `verificado: false`; las otras 53 citan el listado como segunda fuente |
+
+Acceso a las fuentes: antes de leer un sitio se comprueba su `robots.txt`. A 8 de diciembre de 2026, los 17 sitios usados para bodegas y vinos lo permiten (el del Consejo del Bierzo no publica `robots.txt`). Las webs que rechazan el acceso automático no se fuerzan: Toro, Protos, Pazo de Señoráns y Codorníu quedan sin leer.
+
 Reglas: cada registro guarda `fuentes[]` con URL y fecha; un dato sin fuente se marca `verificado: false` y la web lo señala.
 
 **Licencia (decidido en v2):** el conjunto de datos se publica bajo ODbL 1.0 y el código bajo MIT. Consecuencias:
