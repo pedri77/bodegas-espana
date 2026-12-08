@@ -1,0 +1,27 @@
+---
+// Mapa de las bodegas de una zona que tienen coordenadas, sobre las comunidades autónomas. Cada punto enlaza a su ficha.
+import { comunidades, fronteras } from '../lib/mapa.js';
+import puntos from '../lib/puntos.generado.json';
+import { url } from '../lib/datos.js';
+const { bodegas, rotulo } = Astro.props;
+const ps = bodegas.filter((b) => puntos[b.id]).map((b) => ({ b, x: puntos[b.id][0], y: puntos[b.id][1] }));
+const xs = ps.map((p) => p.x), ys = ps.map((p) => p.y);
+const lado = Math.max(40, (Math.max(...xs) - Math.min(...xs)) * 1.35, (Math.max(...ys) - Math.min(...ys)) * 1.35);
+const cx = (Math.max(...xs) + Math.min(...xs)) / 2, cy = (Math.max(...ys) + Math.min(...ys)) / 2;
+const caja = `${(cx - lado / 2).toFixed(1)} ${(cy - lado * 0.36).toFixed(1)} ${lado.toFixed(1)} ${(lado * 0.72).toFixed(1)}`;
+const r = lado / 110;
+---
+{ps.length >= 3 && (
+  <figure class="mapa-puntos">
+    <svg viewBox={caja} role="img" aria-label={`Mapa de ${ps.length} bodegas de ${rotulo}`}>
+      {comunidades.map((c) => <path d={c.d} class="suelo" />)}
+      <path d={fronteras} class="linde" style={`stroke-width:${(r * 0.5).toFixed(2)}`} />
+      {ps.map((p, i) => (
+        <a href={url(`/bodegas/${p.b.id}/`)} aria-label={p.b.nombre}>
+          <circle cx={p.x} cy={p.y} r={r} class="punto-mapa" style={`--i:${Math.min(i, 60)};stroke-width:${(r * 0.3).toFixed(2)}`}><title>{p.b.nombre}</title></circle>
+        </a>
+      ))}
+    </svg>
+    <figcaption class="mono">{ps.length} de {bodegas.length} bodegas tienen coordenadas · toca un punto para abrir su ficha · geometría: IGN, vía es-atlas</figcaption>
+  </figure>
+)}

@@ -2,6 +2,8 @@
 import IconoVino from '../../components/IconoVino.astro';
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
+import MapaPuntos from '../../components/MapaPuntos.astro';
+import GraficoBarras from '../../components/GraficoBarras.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
 import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, crianzaDe, lugarDe, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
 export function getStaticPaths() {
@@ -15,6 +17,10 @@ const vinos = vinosDeZona(z.id);
 const usos = z.variedades ?? [];
 const tintas = usos.filter((v) => v.color === 'tinta');
 const blancas = usos.filter((v) => v.color === 'blanca');
+const contar = (lista, clave) => [...lista.reduce((m, x) => (clave(x) ? m.set(clave(x), (m.get(clave(x)) ?? 0) + 1) : m), new Map())].sort((a, b) => b[1] - a[1]);
+const porTipo = contar(vinos, (v) => v.tipo).map(([t, n]) => ({ rotulo: TIPOS[t], valor: n, color: `var(--${t})` }));
+const porMunicipio = contar(bodegas, (b) => b.municipio);
+const municipios = porMunicipio.slice(0, 6).map(([m, n]) => ({ rotulo: m, valor: n }));
 const c = z.cifras;
 const inscritas = c?.bodegas_inscritas;
 const pct = inscritas ? Math.min(100, Math.round((bodegas.length / inscritas) * 100)) : null;
@@ -70,6 +76,17 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
       ))}
     </div>
   </section>
+
+  {(bodegas.length >= 5 || vinos.length >= 3) && (
+    <section class="bloque">
+      <h2>De un vistazo</h2>
+      <div class="graficos">
+        <MapaPuntos bodegas={bodegas} rotulo={z.nombre.split(' / ')[0]} />
+        {municipios.length >= 3 && <GraficoBarras titulo="Bodegas con ficha por municipio" filas={municipios} nota={porMunicipio.length > 6 ? `Los 6 primeros de ${porMunicipio.length} municipios` : null} />}
+        {vinos.length >= 3 && <GraficoBarras titulo="Vinos cargados por tipo" filas={porTipo} />}
+      </div>
+    </section>
+  )}
 
   <section class="bloque">
     <div class="cabecera-bloque">

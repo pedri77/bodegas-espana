@@ -1,5 +1,5 @@
 // Genera src/lib/mapa.generado.json: el mapa de comunidades autónomas ya proyectado.
-// Se ejecuta a mano (npm run mapa) solo si cambia la geometría; el resultado se guarda en el repositorio.
+// Se ejecuta a mano (npm run mapa) si cambia la geometría o las coordenadas de las bodegas; el resultado se guarda en el repositorio.
 // Geometría: es-atlas (Instituto Geográfico Nacional). Proyección: cónica conforme con Canarias en recuadro.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -41,4 +41,16 @@ const salida = {
   recuadroCanarias: redondear(proyeccion.getCompositionBorders()),
 };
 writeFileSync(join(raiz, 'src/lib/mapa.generado.json'), JSON.stringify(salida) + '\n');
+
+// Bodegas con coordenadas, proyectadas con la misma proyección: src/lib/puntos.generado.json → { id: [x, y] }
+import { readdirSync } from 'node:fs';
+const puntos = {};
+for (const f of readdirSync(join(raiz, 'data/bodegas')).filter((n) => n.endsWith('.json'))) {
+  for (const b of JSON.parse(readFileSync(join(raiz, 'data/bodegas', f), 'utf8'))) {
+    const p = Array.isArray(b.coordenadas) ? proyeccion(b.coordenadas) : null;
+    if (p) puntos[b.id] = [r(p[0]), r(p[1])];
+  }
+}
+writeFileSync(join(raiz, 'src/lib/puntos.generado.json'), JSON.stringify(puntos) + '\n');
+console.log(`Puntos generados: ${Object.keys(puntos).length} bodegas con coordenadas`);
 console.log(`Mapa generado: ${salida.comunidades.length} territorios, viewBox ${salida.viewBox}`);

@@ -455,5 +455,95 @@
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
     ]
+  },
+  {
+    "id": "navarra-bodegas-marques-de-montecierzo",
+    "nombre": "Bodegas Marqués de Montecierzo",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa",
+    "nombre": "Bodegas Ochoa",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi",
+    "nombre": "Bodegas Beramendi",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana",
+    "nombre": "Bodegas Príncipe de Viana",
+    "zonas": [
+      "navarra"
+    ],
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/bodegas-navarra/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
   }
 ]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ibias-senorio-de-ibias",
+    "nombre": "Señorío de Ibias",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Ibias",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "marcas": [
+      "Señorío de Ibias",
+      "Aroma de Ibias",
+      "Villa de Cecos",
+      "Valcecos"
+    ]
+  },
+  {
+    "id": "cangas-del-narcea-martinez-parrondo",
+    "nombre": "Martínez Parrondo",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Cangas del Narcea",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "marcas": [
+      "Martínez Parrondo",
+      "Martínez Parrondo Premium"
+    ]
+  },
+  {
+    "id": "cangas-del-narcea-bodega-las-danzas",
+    "nombre": "Bodega Las Danzas",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Cangas del Narcea",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "web": "https://www.bodegalasdanzas.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Bodega y Viñedos Las Danzas S.L.U.",
+    "marcas": [
+      "La Media Vuelta",
+      "Danza Prima"
+    ]
+  },
+  {
+    "id": "cangas-del-narcea-bodega-la-verdea-tc",
+    "nombre": "Bodega La Verdea TC",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Cangas del Narcea",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "web": "https://www.bodegaslaverdea.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "marcas": [
+      "Verdea",
+      "Verdea 620"
+    ]
+  },
+  {
+    "id": "cangas-del-narcea-monasterio-de-corias",
+    "nombre": "Monasterio de Corias",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Cangas del Narcea",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "web": "https://www.monasteriodecorias.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Vinos Cangas S.L.",
+    "marcas": [
+      "Monasterio de Corias",
+      "MC Pago del Narcea",
+      "MC Viña Grandiella",
+      "Carbayu",
+      "Forcon",
+      "Novicio",
+      "Escolinas",
+      "Guilfa",
+      "Valdemonje",
+      "Palacio de Merás",
+      "MC Finca La Zorrina",
+      "Tierra Astur",
+      "Ardaliz"
+    ]
+  },
+  {
+    "id": "ibias-siluvio-bodegas-y-vinedos",
+    "nombre": "Siluvio Bodegas y Viñedos",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Ibias",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "web": "https://www.siluvio.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Dominio de Ibias Clalalet S.L.",
+    "marcas": [
+      "Siluvio",
+      "Casona d´Ibias",
+      "Cachicán"
+    ]
+  },
+  {
+    "id": "ibias-vina-aurea",
+    "nombre": "Viña Áurea",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Ibias",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Viña Aurea S.L.",
+    "marcas": [
+      "Viña Áurea"
+    ]
+  },
+  {
+    "id": "cangas-del-narcea-bodega-musgon-y-5-mas",
+    "nombre": "Bodega Musgón y 5 más",
+    "zonas": [
+      "cangas"
+    ],
+    "municipio": "Cangas del Narcea",
+    "provincia": "Asturias",
+    "ccaa": "Principado de Asturias",
+    "web": "https://www.bodegachicote.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://docangas.es/las-bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio del Consejo Regulador; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ],
+    "razon_social": "Musgón y 5 más S.L.",
+    "marcas": [
+      "Picanzu",
+      "Raitán"
+    ]
+  }
+]

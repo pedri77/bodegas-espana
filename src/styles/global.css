@@ -143,3 +143,29 @@ th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--bor
 .tarjeta.con-racimo:hover .racimo { transform: rotate(-6deg) translateY(-2px); }
 .cabecera-uva { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
 .cabecera-uva > div { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+
+/* Gráficos y mapa de puntos de la zona */
+.graficos { display: flex; flex-wrap: wrap; gap: 32px 40px; align-items: flex-start; }
+.grafico { flex: 1 1 300px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+.grafico ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.grafico li { display: grid; grid-template-columns: minmax(90px, 34%) 1fr 4ch; gap: 10px; align-items: center; font-size: 15px; }
+.g-rotulo { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.g-pista { height: 12px; border-radius: 3px; background: var(--borde); overflow: hidden; }
+.g-barra { display: block; height: 100%; border-radius: 3px; background: var(--acento); transform-origin: left; animation: barra-crece .6s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 60ms); }
+@keyframes barra-crece { from { transform: scaleX(0); } }
+.g-valor { text-align: right; }
+.mapa-puntos { flex: 1.3 1 340px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.mapa-puntos svg { width: 100%; height: auto; display: block; border-radius: 8px; background: var(--superficie); border: 1px solid var(--borde); }
+.mapa-puntos .suelo { fill: #2b1924; } .mapa-puntos .linde { fill: none; stroke: var(--borde-fuerte); }
+.punto-mapa { fill: var(--tinto); stroke: var(--fondo); animation: region-entra .4s ease-out both; animation-delay: calc(var(--i, 0) * 12ms); transition: fill .15s; }
+.mapa-puntos a:hover .punto-mapa, .mapa-puntos a:focus-visible .punto-mapa { fill: var(--acento); }
+
+/* Paso entre páginas y entrada de tarjetas; solo en navegadores que lo admiten y sin «reducir movimiento» */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes tarjeta-entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .rejilla > li, .vino-card, .vino-fila { animation: tarjeta-entra linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+  }
+}
+@media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }

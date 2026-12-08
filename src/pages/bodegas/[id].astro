@@ -28,7 +28,7 @@ const esquema = {
 };
 const MADERA = new Set(['roble', 'crianza', 'reserva', 'gran-reserva']);
 ---
-<Base titulo={b.nombre} descripcion={`${b.nombre}, bodega de ${lugarDe(b)}: vinos, tipo, crianza y uvas.`}>
+<Base titulo={b.nombre} descripcion={`${b.nombre}, bodega de ${lugarDe(b) || b.ccaa}: vinos, tipo, crianza y uvas.`}>
   <script type="application/ld+json" set:html={JSON.stringify(esquema)} />
   <section class="hero">
     <div class="hero-texto">
@@ -37,7 +37,7 @@ const MADERA = new Set(['roble', 'crianza', 'reserva', 'gran-reserva']);
       <h1 class="h1-bodega">{b.nombre}</h1>
       {!b.verificado && <p class="aviso">Ficha sin verificar: algún dato no tiene fuente todavía.</p>}
       <dl class="datos">
-        <dt>Dónde</dt><dd>{b.direccion ?? b.municipio ?? 'Municipio sin dato'}{!(b.direccion ?? '').includes(b.provincia) && ` (${b.provincia})`}</dd>
+        <dt>Dónde</dt><dd>{b.direccion ?? b.municipio ?? 'Municipio sin dato'}{b.provincia && !(b.direccion ?? '').includes(b.provincia) && ` (${b.provincia})`}</dd>
         {b.fundacion && <><dt>Fundación</dt><dd>{b.fundacion}</dd></>}
         {b.visitas != null && <><dt>Visitas</dt><dd>{b.visitas ? 'Sí' : 'No'}</dd></>}
         {b.razon_social && <><dt>Razón social</dt><dd>{b.razon_social}</dd></>}
