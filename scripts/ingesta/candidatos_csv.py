@@ -72,6 +72,31 @@ for zona, fichero, fuente in (("cebreros", "cebreros.csv", "cebreros.b.html"), (
             b["municipio"] = m; puestos += 1
     print(f"{zona}: {puestos} municipios añadidos; siguen sin municipio: {[b['nombre'] for b in idx.values() if 'municipio' not in b]}")
 
+# Valles de Benavente, vinos de pago de Castilla y León y Valtiendas: mismo contraste, zona por fila
+ZONAS = {"DOP Valles de Benavente": "valles-de-benavente", "DOP Abadía Retuerta": "abadia-retuerta", "DOP Dehesa Peñalba": "dehesa-penalba", "DOP Urueña": "uruena", "DOP Valtiendas": "valtiendas"}
+for fichero, fuente, que in (("benavente.csv", "ben.html", "página de bodegas del Consejo Regulador"), ("pagos.csv", "pagos.html", "listado de DOP e IGP del ITACyL (Junta de Castilla y León)"), ("valtiendas.csv", "valt.html", "web del Consejo Regulador")):
+    if not (CSV / fichero).exists() or not (SRC / fuente).exists() or (SRC / fuente).stat().st_size < 500:
+        print(f"{fichero}: sin fuente descargada; no se carga nada"); continue
+    crudo = (SRC / fuente).read_text(encoding="utf-8", errors="ignore").lower()
+    T = texto(fuente)
+    n_ok = 0
+    for r in filas(fichero):
+        zona = ZONAS[r["zona"]]
+        if not palabras_en(r["nombre_comercial"], T):
+            print(f"  {fichero}, no está en la fuente:", r["nombre_comercial"]); continue
+        todas = [b for b in todas if not (zona in b["zonas"] and nucleo(b["nombre"]) == nucleo(r["nombre_comercial"]))]
+        municipio = r["municipio"].strip() if r["municipio"].strip() and k(r["municipio"]) in T else None
+        dominio = re.sub(r"^https?://|^www\.", "", r["web"].strip().lower()).strip("/")
+        nueva = c._ficha_simple(zona, r["nombre_comercial"].strip(), municipio, r["provincia"].strip(), r["url_fuente"].strip(), sitio=c.web(r["web"]) if dominio and dominio in crudo else None, que=que)
+        razon = r["razon_social"].strip()
+        if razon and razon != nueva["nombre"] and k(re.sub(r",? S\.[LA]\.$", "", razon)) in T:
+            nueva["razon_social"] = razon
+        marcas = [m.strip() for m in r["marcas"].split(";") if m.strip() and k(m) in T]
+        if marcas:
+            nueva["marcas"] = marcas
+        todas.append(nueva); n_ok += 1
+    print(f"{fichero}: {n_ok} bodegas")
+
 ids = [b["id"] for b in todas]
 assert len(ids) == len(set(ids)), [i for i in ids if ids.count(i) > 1]
 DESTINO.write_text(json.dumps(todas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

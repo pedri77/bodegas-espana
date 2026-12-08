@@ -1177,6 +1177,95 @@ def penedes(ruta):
     print(f"  no cargadas por ser el nombre y los dos apellidos de una persona: {len(fuera)} {fuera}")
 
 
+NOTA_LOCALIDAD = "; da la localidad, que puede ser un núcleo y no el municipio"
+
+
+def _cabecera(crudo):
+    return next((limpio(h) for h in re.findall(r"<h1[^>]*>(.*?)</h1>", crudo, flags=re.S) if limpio(h)), "")
+
+
+def priorat(carpeta):
+    """Fichas de doqpriorat.org/es/bodegas/ (urls.txt con la dirección de cada ficha, fNNN.html en el mismo orden)."""
+    urls = (Path(carpeta) / "urls.txt").read_text().split()
+    bodegas, fuera = [], []
+    for n, url in enumerate(urls, 1):
+        crudo = (Path(carpeta) / f"f{n:03d}.html").read_text(encoding="utf-8", errors="ignore")
+        L = texto_plano(crudo)
+        titulo = _cabecera(crudo)
+        if not titulo or "Información de la bodega" not in L:
+            fuera.append(url); continue
+        if _nombre_completo(titulo):
+            fuera.append(titulo); continue
+        I = L[L.index("Información de la bodega"):]
+        I = I[:I.index("Consell Regulador de la DOQ Priorat")] if "Consell Regulador de la DOQ Priorat" in I else I
+        dato = lambda k: next((I[i + 1] for i, x in enumerate(I[:-1]) if x == k), None)
+        visita = None
+        if "Visitas" in L:
+            v = L[L.index("Visitas") + 1]
+            if v not in ("Idiomas:", "Información de la bodega") and not re.search(r"\bno\b.*visit", v, flags=re.I):
+                visita = "Visitas, según la ficha del Consejo Regulador"
+        b = _ficha_simple("priorat", titulo, {"Vilella Baixa": "La Vilella Baixa"}.get(dato("Población:"), dato("Población:")), "Tarragona", url, calle=dato("Dirección:"), cp=dato("Código postal:"), sitio=web(dato("Web:")) if dato("Web:") else None,
+                          ccaa="Cataluña", visitas=visita, publica=bool(visita) and not _persona(titulo), que="ficha de bodega del Consejo Regulador" + NOTA_LOCALIDAD)
+        bodegas.append(b)
+    guardar("cataluna.json", bodegas, "priorat")
+    print(f"  no cargadas: {len(fuera)} {fuera}")
+
+
+def emporda(carpeta):
+    """Fichas de doemporda.cat/ca/els-cellers.html (urls.txt y fNNN.html en el mismo orden)."""
+    urls = (Path(carpeta) / "urls.txt").read_text().split()
+    bodegas, fuera = [], []
+    for n, url in enumerate(urls, 1):
+        crudo = (Path(carpeta) / f"f{n:03d}.html").read_text(encoding="utf-8", errors="ignore")
+        L = texto_plano(crudo)
+        titulo = _cabecera(crudo)
+        fin = L.index("Com arribar") if "Com arribar" in L else len(L)
+        i = next((k for k in range(fin - 1, -1, -1) if re.match(r"^(17\d{3}),\s*(.+)$", L[k])), None)
+        if not titulo or i is None or _nombre_completo(titulo):
+            fuera.append(titulo or url); continue
+        cp, localidad = re.match(r"^(17\d{3}),\s*(.+)$", L[i]).groups()
+        sitio = next((x for x in L[i + 1:fin] if re.match(r"^(https?://|www\.)\S+\.\S+$", x)), None)
+        visita = "Visitas, según la ficha del Consejo Regulador" if any(x in ("Preu:", "Idiomes:") for x in L[:i]) else None
+        b = _ficha_simple("emporda", titulo, localidad.strip(), "Girona", url, calle=L[i - 1] if i and not re.search(r"@|^\+?[\d ]{9,}$", L[i - 1]) else None, cp=cp,
+                          sitio=web(sitio) if sitio else None, ccaa="Cataluña", visitas=visita, publica=bool(visita) and not _persona(titulo),
+                          que="ficha de bodega del Consejo Regulador" + NOTA_LOCALIDAD)
+        bodegas.append(b)
+    guardar("cataluna.json", bodegas, "emporda")
+    print(f"  no cargadas: {len(fuera)} {fuera}")
+
+
+MUNICIPIOS_JEREZ = {"Jerez de la Frontera": "Cádiz", "Sanlúcar de Barrameda": "Cádiz", "El Puerto de Santa María": "Cádiz", "Chipiona": "Cádiz", "Trebujena": "Cádiz", "Rota": "Cádiz",
+                    "Chiclana de la Frontera": "Cádiz", "Puerto Real": "Cádiz", "Lebrija": "Sevilla"}
+
+
+def jerez(ruta):
+    """Listado de bodegas de sherry.wine (registros del Consejo Regulador, común a Jerez y a Manzanilla; aquí se asigna solo Jerez)."""
+    URL = "https://www.sherry.wine/es/vinos-de-jerez/bodegas/listado-bodegas"
+    L = texto_plano(Path(ruta).read_text(encoding="utf-8", errors="ignore"))
+    idx = [i for i, x in enumerate(L) if x == "Más Info"]
+    bodegas, fuera = [], []
+    for n, i in enumerate(idx):
+        titulo, razon = L[i - 2], L[i - 1]
+        fin = (idx[n + 1] - 2) if n + 1 < len(idx) else i + 6
+        B = L[i + 1:fin]
+        if len(B) < 3 or _nombre_completo(titulo):
+            fuera.append(titulo); continue
+        calle, lugar, postal = B[0], B[1], B[2]
+        municipio = next((m for m in MUNICIPIOS_JEREZ if m.lower() in lugar.lower() or m.lower().replace("el puerto", "puerto") in lugar.lower()), None)
+        cp = re.match(r"^(\d{5})\b", postal)
+        sitio = next((x for x in B[3:] if re.match(r"^(https?://)?[\w.-]+\.[a-z]{2,}(/\S*)?$", x) and "@" not in x), None)
+        nombre = (titulo.split(" / ")[0] if " / " in titulo else titulo).replace("AC WINES & SPIRITS SL", "AC Wines & Spirits SL")
+        b = _ficha_simple("jerez-xeres-sherry", nombre, municipio, MUNICIPIOS_JEREZ.get(municipio, "Cádiz"), URL, calle=None if "None" in calle else calle.strip(" ,"), cp=cp.group(1) if cp else None,
+                          sitio=web(sitio) if sitio else None, ccaa="Andalucía", que="listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una")
+        if razon != titulo and re.search(r"\b(S\.?\s?L\.?U?|S\.?\s?A\.?U?|S\.?\s?C\.?\s?A|S\.?\s?Coop)\b\.?", razon, flags=re.I) and "razon_social" not in b:
+            b["razon_social"] = razon
+            if cp and municipio and "None" not in calle and "direccion" not in b:
+                b["direccion"] = f"{calle.strip(' ,')}, {cp.group(1)} {municipio}"
+        bodegas.append(b)
+    guardar("andalucia.json", bodegas, "jerez-xeres-sherry")
+    print(f"  no cargadas: {len(fuera)} {fuera}")
+
+
 if __name__ == "__main__":
     {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
-     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes}[sys.argv[1]](sys.argv[2])
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes, "priorat": priorat, "emporda": emporda, "jerez": jerez}[sys.argv[1]](sys.argv[2])

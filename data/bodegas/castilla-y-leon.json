@@ -20292,5 +20292,154 @@
         "que": "página de bodegas del Consejo Regulador"
       }
     ]
+  },
+  {
+    "id": "fuente-encalada-bodegas-andrea-gutierrez",
+    "nombre": "Bodegas Andrea Gutiérrez",
+    "zonas": [
+      "valles-de-benavente"
+    ],
+    "municipio": "Fuente Encalada",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasandreagutierrez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vallesdebenavente.org/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ],
+    "marcas": [
+      "Valzuquino"
+    ]
+  },
+  {
+    "id": "benavente-bodegas-otero",
+    "nombre": "Bodegas Otero",
+    "zonas": [
+      "valles-de-benavente"
+    ],
+    "municipio": "Benavente",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasotero.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vallesdebenavente.org/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ],
+    "marcas": [
+      "Valleoscuro"
+    ]
+  },
+  {
+    "id": "brime-de-urz-bodegas-viriatus",
+    "nombre": "Bodegas Viriatus",
+    "zonas": [
+      "valles-de-benavente"
+    ],
+    "municipio": "Brime de Urz",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://bodegasviriatus.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vallesdebenavente.org/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santibanez-de-vidriales-bodegas-verdes",
+    "nombre": "Bodegas Verdes",
+    "zonas": [
+      "valles-de-benavente"
+    ],
+    "municipio": "Santibáñez de Vidriales",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasverdes.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vallesdebenavente.org/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sardon-de-duero-abadia-retuerta",
+    "nombre": "Abadía Retuerta",
+    "zonas": [
+      "abadia-retuerta"
+    ],
+    "municipio": "Sardón de Duero",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.abadia-retuerta.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.itacyl.es/calidad-diferenciada/dop-e-igp/dop-igp-y-etg?provincia=&sector=72056",
+        "fecha": "2026-12-08",
+        "que": "listado de DOP e IGP del ITACyL (Junta de Castilla y León)"
+      }
+    ],
+    "razon_social": "Abadía Retuerta, S.A."
+  },
+  {
+    "id": "villabanez-bodegas-vizar",
+    "nombre": "Bodegas Vizar",
+    "zonas": [
+      "dehesa-penalba"
+    ],
+    "municipio": "Villabáñez",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasvizar.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.itacyl.es/calidad-diferenciada/dop-e-igp/dop-igp-y-etg?provincia=&sector=72056",
+        "fecha": "2026-12-08",
+        "que": "listado de DOP e IGP del ITACyL (Junta de Castilla y León)"
+      }
+    ],
+    "razon_social": "Peñalba La Verde, S.L."
+  },
+  {
+    "id": "uruena-heredad-de-uruena",
+    "nombre": "Heredad de Urueña",
+    "zonas": [
+      "uruena"
+    ],
+    "municipio": "Urueña",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "web": "https://www.heredaduruena.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.itacyl.es/calidad-diferenciada/dop-e-igp/dop-igp-y-etg?provincia=&sector=72056",
+        "fecha": "2026-12-08",
+        "que": "listado de DOP e IGP del ITACyL (Junta de Castilla y León)"
+      }
+    ],
+    "razon_social": "Pago Heredad de Urueña, S.L."
   }
 ]
