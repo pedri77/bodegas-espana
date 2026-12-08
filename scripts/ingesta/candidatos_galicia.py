@@ -3,8 +3,8 @@
 Se ejecuta después de los cargadores de consejos.py (que sustituyen la zona entera).
 
 Uso: python3 -I scripts/ingesta/candidatos_galicia.py <dir_csv> <dir_fuentes>
-  dir_csv:     rias-baixas.csv, ribeiro.csv, valdeorras.csv, monterrei.csv, barbanza.csv (cabecera común de 11 columnas)
-  dir_fuentes: rb.txt (PDF de certificados de Rías Baixas pasado a texto), rib.html, val1.txt y val2.txt, mon.html, bar.txt
+  dir_csv:     rias-baixas.csv, ribeiro.csv, valdeorras.csv, monterrei.csv, barbanza.csv, betanzos.csv, morrazo.csv, valdomino.csv (cabecera común de 11 columnas)
+  dir_fuentes: rb.txt (PDF de certificados de Rías Baixas pasado a texto), rib.html, val1.txt y val2.txt, mon.html, bar.txt, bet.txt, mor.txt (+ areeiros.html), vmo.txt
 Regla: solo entra el nombre (o la razón social) que aparece en la fuente; el municipio, solo si también aparece. Sin dirección.
 """
 import csv, glob, html, json, re, sys, unicodedata
@@ -22,7 +22,10 @@ ZONAS = [("rias-baixas.csv", ["rb.txt"], "rias-baixas", "figura en el listado de
          ("ribeiro.csv", ["rib.html"], "ribeiro", "directorio de bodegas y colleiteiros del Consejo Regulador"),
          ("valdeorras.csv", ["val1.txt", "val2.txt"], "valdeorras", "listado de bodegas y listado de certificados del Consejo Regulador"),
          ("monterrei.csv", ["mon.html"], "monterrei", "directorio de bodegas del Consejo Regulador"),
-         ("barbanza.csv", ["bar.txt"], "barbanza-e-iria", "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)")]
+         ("barbanza.csv", ["bar.txt"], "barbanza-e-iria", "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"),
+         ("betanzos.csv", ["bet.txt"], "betanzos", "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"),
+         ("morrazo.csv", ["mor.txt", "areeiros.html"], "ribeiras-do-morrazo", "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"),
+         ("valdomino.csv", ["vmo.txt"], "valle-del-mino-ourense", "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)")]
 
 todas = json.loads(DESTINO.read_text(encoding="utf-8"))
 otros = {b["id"] for f in glob.glob(str(c.RAIZ / "data/bodegas/*.json")) if Path(f) != DESTINO for b in json.loads(Path(f).read_text(encoding="utf-8"))}

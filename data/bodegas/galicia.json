@@ -9311,5 +9311,204 @@
       }
     ],
     "razon_social": "Cazapitas, SL"
+  },
+  {
+    "id": "betanzos-adegas-lorenzo-bescansa",
+    "nombre": "Adegas Lorenzo Bescansa",
+    "zonas": [
+      "betanzos"
+    ],
+    "municipio": "Betanzos",
+    "provincia": "A Coruña",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/IXP-Betanzos_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Adegas Lorenzo Bescansa, SLU"
+  },
+  {
+    "id": "paderne-casa-beade",
+    "nombre": "Casa Beade",
+    "zonas": [
+      "betanzos"
+    ],
+    "municipio": "Paderne",
+    "provincia": "A Coruña",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/IXP-Betanzos_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Casa Beade, SL"
+  },
+  {
+    "id": "bergondo-pagos-de-brigante",
+    "nombre": "Pagos de Brigante",
+    "zonas": [
+      "betanzos"
+    ],
+    "municipio": "Bergondo",
+    "provincia": "A Coruña",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/IXP-Betanzos_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Pagos de Brigante, SL"
+  },
+  {
+    "id": "marin-adega-ardan",
+    "nombre": "Adega Ardán",
+    "zonas": [
+      "ribeiras-do-morrazo"
+    ],
+    "municipio": "Marín",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Adega Ardán, SL"
+  },
+  {
+    "id": "moana-bodegas-costas-de-exportacion",
+    "nombre": "Bodegas Costas de Exportación",
+    "zonas": [
+      "ribeiras-do-morrazo"
+    ],
+    "municipio": "Moaña",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Bodegas Costas de Exportación, SL"
+  },
+  {
+    "id": "vilaboa-os-areeiros",
+    "nombre": "Os Areeiros",
+    "zonas": [
+      "ribeiras-do-morrazo"
+    ],
+    "municipio": "Vilaboa",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Enoturismo Marse SL"
+  },
+  {
+    "id": "poio-mercedarios-monasterio-san-juan-de-poio",
+    "nombre": "Mercedarios Monasterio San Juan de Poio",
+    "zonas": [
+      "ribeiras-do-morrazo"
+    ],
+    "municipio": "Poio",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ]
+  },
+  {
+    "id": "redondela-100-polas",
+    "nombre": "100 Polas",
+    "zonas": [
+      "ribeiras-do-morrazo"
+    ],
+    "municipio": "Redondela",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "100 Polas, SL"
+  },
+  {
+    "id": "redondela-videiras-no-mar",
+    "nombre": "Videiras No Mar",
+    "zonas": [
+      "ribeiras-do-morrazo"
+    ],
+    "municipio": "Redondela",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Ribeiras%20do%20Morrazo_operadoras%20certificadas_1.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Videiras No Mar SL"
+  },
+  {
+    "id": "amoeiro-adega-terras-mancas",
+    "nombre": "Adega Terras Mancas",
+    "zonas": [
+      "valle-del-mino-ourense"
+    ],
+    "municipio": "Amoeiro",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Val%20do%20Mi%C3%B1o%20Ourense_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Adega Terras Mancas SL"
   }
 ]
