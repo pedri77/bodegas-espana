@@ -2,8 +2,8 @@
 
 Web pública y estática con las zonas vinícolas de España, sus bodegas y sus vinos. Datos abiertos, con fuente en cada registro.
 
-- Documento de producto: [`docs/PRD-BODEGAS-001_v4.md`](docs/PRD-BODEGAS-001_v4.md)
-- Esquema de datos: [`schema/bodegas.schema.v4.json`](schema/bodegas.schema.v4.json)
+- Documento de producto: [`docs/PRD-BODEGAS-001_v5.md`](docs/PRD-BODEGAS-001_v5.md)
+- Esquema de datos: [`schema/bodegas.schema.v5.json`](schema/bodegas.schema.v5.json)
 
 ## Puesta en marcha
 
@@ -35,7 +35,7 @@ data/
   variedades.json            uvas y sinónimos
   bodegas/<ccaa>.json        bodegas por comunidad
   vinos/<zona>.json          vinos por zona (sin-zona.json para los que no tienen)
-schema/bodegas.schema.v4.json
+schema/bodegas.schema.v5.json
 scripts/validar-datos.mjs
 src/lib/datos.js             carga e índices
 src/pages/                   index, zonas, variedades, bodegas, calidad, datos
@@ -91,7 +91,8 @@ Pasos 1 a 4 del plan hechos: repositorio, registro oficial, DO Uclés y diseño 
 - Zonas: las 149 del registro del MAPA (106 DOP y 43 IGP, actualizado a 2 de julio de 2026), más 10 subzonas curadas a mano.
 - Variedades: 192, con sinónimos por comunidad y su relación con cada zona (documento del MAPA de 9 de julio de 2026).
 - Cifras oficiales en 100 de las 106 DOP (campaña 2023/2024): suman 4.362 bodegas inscritas, que es el objetivo de cobertura. Las 6 DOP restantes no traen datos en el informe.
-- Bodegas: las cuatro de la DO Uclés (Fontana, Soledad, Finca La Estacada y La Estación), con 16 vinos en listas parciales, enlaces de compra y experiencias con fuente.
+- Bodegas: 49 con ficha. Uclés completa (4, con 16 vinos, enlaces de compra y experiencias) y Vinos de Madrid completa (45, en ficha básica: dirección, web y marcas, del listado oficial del Consejo Regulador).
+- Las bodegas de Madrid se recargan con `scripts/ingesta/vinos_de_madrid.py` a partir de la memoria anual del Consejo.
 
 Límites conocidos de los datos:
 

@@ -10,6 +10,12 @@ const { b } = Astro.props;
 const vinos = vinosDeBodega(b.id);
 const zonasB = (b.zonas ?? []).map((z) => zonaPorId.get(z)).filter(Boolean);
 const principal = zonasB[0];
+const padre = principal?.zona_padre ? zonaPorId.get(principal.zona_padre) : null;
+const etiqueta = (z) => {
+  const p = z.zona_padre ? zonaPorId.get(z.zona_padre) : null;
+  if (p) return `${p.figura} ${p.nombre} · subzona ${z.nombre}`;
+  return `${z.figura === 'VT' ? 'Vino de la Tierra de' : z.figura} ${z.nombre}`;
+};
 const vecinas = principal ? bodegasDeZona(principal.id).filter((x) => x.id !== b.id) : [];
 const corregir = `${REPO}/issues/new?template=corregir-ficha.yml&title=${encodeURIComponent('Corregir: ' + b.nombre)}`;
 const dominio = b.web ? b.web.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') : null;
@@ -23,8 +29,8 @@ const esquema = {
   <script type="application/ld+json" set:html={JSON.stringify(esquema)} />
   <section class="hero">
     <div class="hero-texto">
-      <p class="mono migas"><a href={url('/zonas/')}>Zonas</a> / {principal ? <a href={url(`/zonas/${principal.id}/`)}>{principal.nombre}</a> : 'Sin indicación geográfica'} / {b.nombre}</p>
-      <p class="mono eyebrow">{zonasB.length ? zonasB.map((z) => `${z.figura === 'VT' ? 'Vino de la Tierra de' : z.figura} ${z.nombre}`).join(' · ') : 'Sin indicación geográfica'}</p>
+      <p class="mono migas"><a href={url('/zonas/')}>Zonas</a> / {padre && <><a href={url(`/zonas/${padre.id}/`)}>{padre.nombre}</a> / </>}{principal ? <a href={url(`/zonas/${principal.id}/`)}>{principal.nombre}</a> : 'Sin indicación geográfica'} / {b.nombre}</p>
+      <p class="mono eyebrow">{zonasB.length ? zonasB.map(etiqueta).join(' · ') : 'Sin indicación geográfica'}</p>
       <h1 class="h1-bodega">{b.nombre}</h1>
       {!b.verificado && <p class="aviso">Ficha sin verificar: algún dato no tiene fuente todavía.</p>}
       <dl class="datos">
@@ -32,6 +38,7 @@ const esquema = {
         {b.fundacion && <><dt>Fundación</dt><dd>{b.fundacion}</dd></>}
         {b.visitas != null && <><dt>Visitas</dt><dd>{b.visitas ? 'Sí' : 'No'}</dd></>}
         {b.razon_social && <><dt>Razón social</dt><dd>{b.razon_social}</dd></>}
+        {b.marcas?.length > 0 && <><dt>Marcas</dt><dd>{b.marcas.join(', ')}</dd></>}
       </dl>
       <div class="acciones">
         {b.web && <a class="boton" href={b.web}>{dominio}</a>}

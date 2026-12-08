@@ -24,7 +24,7 @@ export function GET() {
       n: b.nombre,
       d: `${b.municipio}, ${b.provincia}`,
       u: `bodegas/${b.id}/`,
-      k: limpiar([b.nombre, b.razon_social ?? '', b.municipio, b.provincia, b.ccaa, ...(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre ?? ''), ...tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t])].join(' ')),
+      k: limpiar([b.nombre, b.razon_social ?? '', ...(b.marcas ?? []), b.municipio, b.provincia, b.ccaa, ...(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre ?? ''), ...tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t])].join(' ')),
     })),
     ...vinos.map((v) => ({
       t: 'Vino',

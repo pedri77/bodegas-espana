@@ -86,7 +86,7 @@ export const figuraDeVino = (v) =>
   v.zona ? `${v.figura} ${zonaPorId.get(v.zona)?.nombre ?? ''}`.trim() : v.verificado ? FIGURAS[v.figura] : 'Figura sin confirmar';
 export const NIVEL = { basico: 1, medio: 2, completo: 3 };
 export const FALTA = {
-  basico: 'faltan vinos, coordenadas y puntuaciones',
+  basico: 'faltan vinos, experiencias y puntuaciones',
   medio: 'faltan el catálogo completo y las puntuaciones',
   completo: 'catálogo y datos completos',
 };

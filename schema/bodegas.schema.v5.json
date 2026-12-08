@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pedri77.github.io/bodegas-espana/schema/bodegas.schema.v4.json",
-  "title": "Bodegas de España · modelo de datos v4",
+  "$id": "https://pedri77.github.io/bodegas-espana/schema/bodegas.schema.v5.json",
+  "title": "Bodegas de España · modelo de datos v5",
   "type": "object",
   "properties": {
     "meta": {
@@ -421,6 +421,13 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/experiencia"
+          }
+        },
+        "marcas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
           }
         }
       },

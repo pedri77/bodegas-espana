@@ -1,0 +1,1228 @@
+[
+  {
+    "id": "aranjuez-el-regajal",
+    "nombre": "El Regajal",
+    "razon_social": "Compañía Garip Regajal, S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Antigua Ctra. de Andalucía, N-IV, km 50,5, 28300 Aranjuez",
+    "municipio": "Aranjuez",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.elregajal.es/",
+    "marcas": [
+      "El Regajal Selección Especial",
+      "Las Retamas de El Regajal"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "arganda-del-rey-vinicola-de-arganda",
+    "nombre": "Vinícola de Arganda",
+    "razon_social": "Vinícola de Arganda Sdad. Coop. Madrileña",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Camino de San Martín de la Vega, 16, 28500 Arganda del Rey",
+    "municipio": "Arganda del Rey",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.vinicoladearganda.com/",
+    "marcas": [
+      "Y Volarás",
+      "Sin Razón",
+      "De Palabra",
+      "Entre Silencios",
+      "Siempre Contigo",
+      "En tus labios",
+      "En tus manos",
+      "En tu mirada"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "belmonte-de-tajo-bodega-ecologica-andres-morate",
+    "nombre": "Bodega Ecológica Andrés Morate",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Cº. Del Horcajuelo, s/n, 28390 Belmonte de Tajo",
+    "municipio": "Belmonte de Tajo",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.andresmorate.com/",
+    "marcas": [
+      "Viña Bosquera",
+      "Esther"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "belmonte-de-tajo-san-isidro-de-belmonte",
+    "nombre": "San Isidro de Belmonte",
+    "razon_social": "San Isidro de Belmonte Sdad. Coop.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Avda. Felipe Serrano, 9, 28390 Belmonte de Tajo",
+    "municipio": "Belmonte de Tajo",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "Cerravin"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "colmenar-de-oreja-bodega-jesus-diaz-e-hijos",
+    "nombre": "Bodega Jesús Díaz e Hijos",
+    "razon_social": "Hnos. Díaz Ocaña, C.B.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Convento, 38, 28380 Colmenar de Oreja",
+    "municipio": "Colmenar de Oreja",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasjesusdiazehijos.com/",
+    "marcas": [
+      "Jesús Díaz e Hijos",
+      "Altos de Colmenar"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "colmenar-de-oreja-bodegas-figueroa",
+    "nombre": "Bodegas Figueroa",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Convento, 19, 28380 Colmenar de Oreja",
+    "municipio": "Colmenar de Oreja",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasfigueroa.es/",
+    "marcas": [
+      "Figueroa",
+      "Figueroa Dolce",
+      "Figueroa uno",
+      "Señorío de Zafra",
+      "Originem"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "colmenar-de-oreja-bodegas-y-vinedos-peral",
+    "nombre": "Bodegas y Viñedos Peral",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Bajada de las Monjas, 4, 28380 Colmenar de Oreja",
+    "municipio": "Colmenar de Oreja",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasperal.es/",
+    "marcas": [
+      "Peral",
+      "Menina"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "colmenar-de-oreja-bodegas-y-vinedos-pedro-garcia",
+    "nombre": "Bodegas y Viñedos Pedro García",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Soledad, 10, 28380 Colmenar de Oreja",
+    "municipio": "Colmenar de Oreja",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.byvpedrogarcia.com/",
+    "marcas": [
+      "Pedro García",
+      "Isla de San Pedro",
+      "La Romera",
+      "Femme"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "chinchon-bodega-cinco-leguas",
+    "nombre": "Bodega Cinco Leguas",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "C/ Pozo de las nieves, 5, 28370 Chinchón",
+    "municipio": "Chinchón",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegascincoleguas.es/",
+    "marcas": [
+      "La Maldición",
+      "Rompecepas"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "chinchon-bodega-cooperativa-san-roque",
+    "nombre": "Bodega Cooperativa San Roque",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Sociedad de Cosecheros, 1, 28370 Chinchón",
+    "municipio": "Chinchón",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "Viña Galindo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "chinchon-bodega-del-nero",
+    "nombre": "Bodega del Nero",
+    "razon_social": "Bodega del Nero S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Don Ramiro Ortiz de Zárate, 6, 28370 Chinchón",
+    "municipio": "Chinchón",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegadelnero.com/",
+    "marcas": [
+      "Neri",
+      "Valdeliceda",
+      "Trapisondero",
+      "Trajín"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "chinchon-bodegas-senorio-de-val-azul",
+    "nombre": "Bodegas Señorío de Val Azul",
+    "razon_social": "Señorío de Val Azul, S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Urb. Valgrande 37, 28370 Chinchón",
+    "municipio": "Chinchón",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.valazul.com/",
+    "marcas": [
+      "Val Azul Saborea Madrid",
+      "Val Azul",
+      "Fabio"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "morata-de-tajuna-bodegas-licinia",
+    "nombre": "Bodegas Licinia",
+    "razon_social": "Bodegas Licinia, S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Soledad, 11, 28530 Morata de Tajuña",
+    "municipio": "Morata de Tajuña",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.liciniawines.com/",
+    "marcas": [
+      "Licinia"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "morata-de-tajuna-bodegas-muss",
+    "nombre": "Bodegas Muss",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Isabelo de la Torre 26, 28530 Morata de Tajuña",
+    "municipio": "Morata de Tajuña",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.liciniawines.com/",
+    "marcas": [
+      "MUSS"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nuevo-baztan-bodega-cuarto-lote",
+    "nombre": "Bodega Cuarto Lote",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Travesía José de Churriguera, 1, 28514 Nuevo Baztán",
+    "municipio": "Nuevo Baztán",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegacuartolote.com/",
+    "marcas": [
+      "Cuarto Lote",
+      "Arrabal del Conjuro",
+      "Bálsamo de fierabrás"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tielmes-bodegas-tagonius",
+    "nombre": "Bodegas Tagonius",
+    "razon_social": "Tagonius, S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Carretera de Tielmes a Carabaña Km 4,4, 28550 Tielmes",
+    "municipio": "Tielmes",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.tagonius.com/",
+    "marcas": [
+      "Tagonius",
+      "Puente de Tielmes",
+      "Señorío de Tajuña"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "titulcia-vina-bayona",
+    "nombre": "Viña Bayona",
+    "razon_social": "S.A.T. Nº 008 Viña Bayona",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Grande, 28, 28359 Titulcia",
+    "municipio": "Titulcia",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.vinabayona.com/",
+    "marcas": [
+      "Viña Bayona"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valdelaguna-bodegas-pablo-morate",
+    "nombre": "Bodegas Pablo Morate",
+    "razon_social": "Bodegas Pablo Morate S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Avda. España, 32-34, 28391 Valdelaguna",
+    "municipio": "Valdelaguna",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasmorate.com/",
+    "marcas": [
+      "Señorío de Morate",
+      "Arate",
+      "Viña Chozo",
+      "Pablo Morate"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valdilecha-cooperativa-del-campo-san-isidro",
+    "nombre": "Cooperativa del Campo San Isidro",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Alcalá, 55-57, 28511 Valdilecha",
+    "municipio": "Valdilecha",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "Viña Pabán"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villaconejos-vinos-laguna",
+    "nombre": "Vinos Laguna",
+    "razon_social": "V. y A. Laguna, S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Illescas, 5, 28360 Villaconejos",
+    "municipio": "Villaconejos",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.lagunamadrid.com/",
+    "marcas": [
+      "Unnis",
+      "Alma de Valdeguerra",
+      "Exun",
+      "La Intrusa de Malasaña",
+      "Valdeguerra"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villarejo-de-salvanes-recespana",
+    "nombre": "Recespaña",
+    "razon_social": "Recespaña, S. Coop.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "Calle Valdelaguna sn, 28590 Villarejo de Salvanés",
+    "municipio": "Villarejo de Salvanés",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "Castillo de Salvanés",
+      "Salvanés Fusión"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villarejo-de-salvanes-vinos-jeromin",
+    "nombre": "Vinos Jeromín",
+    "razon_social": "Vinos Jeromín, S.L.",
+    "zonas": [
+      "vinos-de-madrid--arganda"
+    ],
+    "direccion": "San José, 8, 28590 Villarejo de Salvanés",
+    "municipio": "Villarejo de Salvanés",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.vinosjeromin.com/",
+    "marcas": [
+      "Félix Martínez García Fraile",
+      "Manu",
+      "Grego",
+      "Puerta del Sol",
+      "Dos de Mayo",
+      "Puerta de Alcalá",
+      "Puerta Cerrada",
+      "Vega Madroño",
+      "Puerta del Angel",
+      "Puerta de Hierro",
+      "Puerta Bonita",
+      "G-5",
+      "Purita Dynamita",
+      "Purificación",
+      "Abantos",
+      "La Maliciosa",
+      "Siete Picos"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "aldea-del-fresno-a-pie-de-tierra",
+    "nombre": "A Pie de Tierra",
+    "razon_social": "A Dos Manos Vignerons, C.B.",
+    "zonas": [
+      "vinos-de-madrid--navalcarnero"
+    ],
+    "direccion": "Finca Navayuncosa, 28620 Aldea del Fresno",
+    "municipio": "Aldea del Fresno",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.apiedetierra.com/",
+    "marcas": [
+      "A dos manos",
+      "Fuerza Bruta"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "aldea-del-fresno-marques-de-grinon-family-estates",
+    "nombre": "Marqués de Griñón Family Estates",
+    "razon_social": "Pagos de Familia Marqués de Griñón, S.A.",
+    "zonas": [
+      "vinos-de-madrid--navalcarnero"
+    ],
+    "direccion": "Finca El Rincón, 28620 Aldea del Fresno",
+    "municipio": "Aldea del Fresno",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.pagosdefamilia.com/",
+    "marcas": [
+      "El Rincón",
+      "Las Garnachas de El Rincón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "navalcarnero-bodega-andres-diaz",
+    "nombre": "Bodega Andrés Díaz",
+    "zonas": [
+      "vinos-de-madrid--navalcarnero"
+    ],
+    "direccion": "Palencia, 32, 28600 Navalcarnero",
+    "municipio": "Navalcarnero",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasandresdiaz.com/",
+    "marcas": [
+      "d’Ório",
+      "Herbarum"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "navalcarnero-bodegas-munoz-martin",
+    "nombre": "Bodegas Muñoz Martín",
+    "razon_social": "Muñoz Martín C.B.",
+    "zonas": [
+      "vinos-de-madrid--navalcarnero"
+    ],
+    "direccion": "De la Iglesia 4, 28600 Navalcarnero",
+    "municipio": "Navalcarnero",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasmunozmartin.com/",
+    "marcas": [
+      "Viña Jesusa",
+      "Pecado Original",
+      "Sedro",
+      "Esto es Vida"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cadalso-de-los-vidrios-bodega-aumesquet-garrido",
+    "nombre": "Bodega Aumesquet Garrido",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Antiguo Cº de Almorox Pol. 13 Parc. 42, 28640 Cadalso de los Vidrios",
+    "municipio": "Cadalso de los Vidrios",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.fincamariscalas.com/",
+    "marcas": [
+      "Finca Mariscalas"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cadalso-de-los-vidrios-bodega-cooperativa-cristo-del-humilladero",
+    "nombre": "Bodega Cooperativa Cristo del Humilladero",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Avenida de la Constitución, s/n, 28640 Cadalso de los Vidrios",
+    "municipio": "Cadalso de los Vidrios",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.vinosdecadalsoygredos.com/",
+    "marcas": [
+      "Joyuelo",
+      "Nigromante",
+      "Vidrios",
+      "Vitreo",
+      "Plenilunio",
+      "Antropomorfo",
+      "Trinos",
+      "El soplón de vidrios",
+      "Al sitio de matarratones",
+      "Azogue",
+      "Cadalfarum",
+      "Murgaño",
+      "Sapos y culebras",
+      "El ladrón de sueños"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cadalso-de-los-vidrios-bodega-miguel-santiago",
+    "nombre": "Bodega Miguel Santiago",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Ronda de Madrid, 17, 28640 Cadalso de los Vidrios",
+    "municipio": "Cadalso de los Vidrios",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "Alto de Valdehornos",
+      "Cabrito",
+      "Marino"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cadalso-de-los-vidrios-comando-g",
+    "nombre": "Comando G",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Avda. de la Constitución, 23, 28640 Cadalso de los Vidrios",
+    "municipio": "Cadalso de los Vidrios",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "La Bruja de rozas",
+      "Las Umbrías",
+      "El Hombre Bala",
+      "La Mujer Cañón",
+      "Rozas primer",
+      "Reina de los deseos",
+      "Laderas del Tiétar",
+      "Granito de Cadalso",
+      "Agrícola de Cadalso"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cadalso-de-los-vidrios-4-monos-viticultores",
+    "nombre": "4 Monos Viticultores",
+    "razon_social": "4 Monos Viticultores S.L.",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Ronda de la Sangre, 19, 28640 Cadalso de los Vidrios",
+    "municipio": "Cadalso de los Vidrios",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "4 monos gr-10",
+      "4 monos Cien Lanzas",
+      "4 monos Aguja del Fraile",
+      "4 monos Tierra de Luna",
+      "4 monos Danza del viento Molino Quemado",
+      "4 monos Danza del Viento La Isilla",
+      "4 monos Danza del Viento Albillo Real",
+      "4 monos Albillo Real"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cenicientos-bodega-ecologica-luis-saavedra",
+    "nombre": "Bodega Ecológica Luis Saavedra",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Carretera de Escalona, 5, 28650 Cenicientos",
+    "municipio": "Cenicientos",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegasaavedra.com/",
+    "marcas": [
+      "Corucho",
+      "Luis Saavedra",
+      "Flor del amanecer",
+      "Chotis",
+      "Chulo",
+      "100&Cientos"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cenicientos-san-esteban-protomartir",
+    "nombre": "San Esteban Protomártir",
+    "razon_social": "S.A.T. Nº 1.431 San Esteban Protomártir",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Avda. Claudio Sanchez Albornoz, 6, 28650 Cenicientos",
+    "municipio": "Cenicientos",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegacenicientos.com/",
+    "marcas": [
+      "Piedra Escrita (rosado y Tinto)",
+      "Tabalón (blanco)"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "navas-del-rey-bodega-familia-cardena",
+    "nombre": "Bodega Familia Cardeña",
+    "razon_social": "Bodega Familia Cardeña, S.L.",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Paseo Castillo Enrique IV, 1, 28695 Navas del Rey",
+    "municipio": "Navas del Rey",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.vinosypureza.com/",
+    "marcas": [
+      "Pureza"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pelayos-de-la-presa-bodega-maranones",
+    "nombre": "Bodega Marañones",
+    "razon_social": "Bodega Marañones S.L.",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Avda. Marcial Llorente, 69 Naves B y C, 28696 Pelayos de la Presa",
+    "municipio": "Pelayos de la Presa",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegamaranones.com/",
+    "marcas": [
+      "Picarana",
+      "30.000 maravedíes",
+      "Peña Caballera",
+      "Piesdescalzos",
+      "Marañones"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pelayos-de-la-presa-ca-di-mat",
+    "nombre": "Ca' di Mat",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "C/ Hilero, 7, 28696 Pelayos de la Presa",
+    "municipio": "Pelayos de la Presa",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.cadimat.wine/",
+    "marcas": [
+      "Fuente de los Huertos",
+      "Los Peros",
+      "Valautín"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-martin-de-valdeiglesias-bodega-bernabeleva",
+    "nombre": "Bodega Bernabeleva",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Finca El Tablazo, Ctra. N-403, km 81,6, 28680 San Martín de Valdeiglesias",
+    "municipio": "San Martín de Valdeiglesias",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bernabeleva.com/",
+    "marcas": [
+      "Cantocuerdas",
+      "Navaherreros",
+      "Manchomuelas",
+      "Arroyo del Tórtolas",
+      "Carril del Rey",
+      "Viña Bonita"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-martin-de-valdeiglesias-bodegas-y-vinedos-valleyglesias",
+    "nombre": "Bodegas y Viñedos Valleyglesias",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Camino Fuente de los Huertos s/n, 28680 San Martín de Valdeiglesias",
+    "municipio": "San Martín de Valdeiglesias",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.valleyglesias.com/",
+    "marcas": [
+      "La Pájara",
+      "A2",
+      "A3",
+      "Los Tres Grandes (tinto, blanco y rosado)",
+      "Senderos Sierra de Gredos",
+      "Garnacha Rock"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-martin-de-valdeiglesias-bodegas-don-alvaro-de-luna",
+    "nombre": "Bodegas Don Álvaro de Luna",
+    "razon_social": "S.A.T. Nº 2.906 Bodegas Don Álvaro de Luna",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Ctra. de Ávila, s/n, 28680 San Martín de Valdeiglesias",
+    "municipio": "San Martín de Valdeiglesias",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "marcas": [
+      "Novuss",
+      "Tres Veredas"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-martin-de-valdeiglesias-las-moradas-de-san-martin",
+    "nombre": "Las Moradas de San Martín",
+    "razon_social": "Viñedos de San Martín, S.L.",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "Pago de los Castillejos, Ctra. M-541, km 4,7, 28680 San Martín de Valdeiglesias",
+    "municipio": "San Martín de Valdeiglesias",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.lasmoradasdesanmartin.es/",
+    "marcas": [
+      "Albillo Real",
+      "Senda",
+      "Initio",
+      "La Sabina",
+      "Libro Once – Las Luces"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "san-martin-de-valdeiglesias-bodega-y-vinedos-tierra-calma",
+    "nombre": "Bodega y Viñedos Tierra Calma",
+    "razon_social": "Konexia S.L.",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "C/ Carpinteros 2, 28680 San Martín de Valdeiglesias",
+    "municipio": "San Martín de Valdeiglesias",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.tierracalma.com/",
+    "marcas": [
+      "Tierra Calma La Nava",
+      "Tierra Calma Las Cabreras",
+      "Tierra Calma Las Afiladeras",
+      "Tierra Calma Cyster",
+      "Tierra Calma VS",
+      "Tierra Calma Albillo Real",
+      "Tierra Calma Rosé"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villa-del-prado-bodegas-nueva-valverde",
+    "nombre": "Bodegas Nueva Valverde",
+    "razon_social": "Bodegas Nueva Valverde, S.A.",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "municipio": "Villa del Prado",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.tejoneras.com/",
+    "marcas": [
+      "750",
+      "Tejoneras Alta Selección"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villa-del-prado-bodega-virgen-de-la-poveda",
+    "nombre": "Bodega Virgen de la Poveda",
+    "razon_social": "S.A.T. Nº 1.679 Bodega Virgen de la Poveda",
+    "zonas": [
+      "vinos-de-madrid--san-martin-de-valdeiglesias"
+    ],
+    "direccion": "C/ Méntrida, 20, 28630 Villa del Prado",
+    "municipio": "Villa del Prado",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.bodegavirgendelapoveda.es/",
+    "marcas": [
+      "Aceña",
+      "Alfamín",
+      "Olivita Pérez"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-tinta-castiza",
+    "nombre": "Tinta Castiza",
+    "zonas": [
+      "vinos-de-madrid--el-molar"
+    ],
+    "direccion": "Fuente Toro, S/N, 28710 El Molar",
+    "municipio": "El Molar",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.tintacastiza.com/",
+    "marcas": [
+      "Tinta Castiza",
+      "En cero coma",
+      "Molaracha"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "venturada-bodegas-vina-bardela",
+    "nombre": "Bodegas Viña Bardela",
+    "zonas": [
+      "vinos-de-madrid--el-molar"
+    ],
+    "direccion": "C/ De las Eras, 1, 28729 Venturada",
+    "municipio": "Venturada",
+    "provincia": "Madrid",
+    "ccaa": "Comunidad de Madrid",
+    "web": "https://www.vinabardela.com/",
+    "marcas": [
+      "Viña Bardela",
+      "Sierra Norte",
+      "Sacasueños",
+      "Molindayus",
+      "El Diablito"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdemadrid.es/wp-content/uploads/2024/11/memoria-2023-min-41-80.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
+      }
+    ]
+  }
+]
