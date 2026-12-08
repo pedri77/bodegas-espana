@@ -22,6 +22,8 @@
 | Rías Baixas (133), Ribeiro (88) y Valdeorras (35), con las cinco subzonas de Rías Baixas | 423 bodegas con ficha, un 9,7 % de las 4.362 |
 | Ribeira Sacra (59, con sus cinco subzonas) y Toro (63, de un asistente de IA y sin verificar) | 545 bodegas con ficha, un 12,5 % de las 4.362 |
 | Rioja (553), Ribera del Duero (283), La Mancha (185) y Cava (142), con subzonas de Rioja y Cava | 1.704 bodegas con ficha, un 39 % de las 4.362 |
+| 983 vinos de Rioja y uvas principales en 29 zonas | 1.131 vinos en total |
+| Nueva mención de crianza `sin-mencion` | La categoría «Genérico» de Rioja no equivale a «joven»: es vino sin mención de envejecimiento |
 | Una bodega inscrita en dos denominaciones tiene una sola ficha con varias zonas | La ingesta añade la zona a la ficha existente en vez de duplicarla |
 | Dirección y coordenadas también en bodegas que anuncian visitas en el directorio de su Consejo | Son establecimientos abiertos al público; el resto sigue la regla de sociedades y cooperativas |
 | El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
