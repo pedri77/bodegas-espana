@@ -51,6 +51,11 @@ for (const f of readdirSync(join(raiz, 'data/bodegas')).filter((n) => n.endsWith
     if (p) puntos[b.id] = [r(p[0]), r(p[1])];
   }
 }
+// Centro de cada zona, con la clave «zona:<id>»
+for (const z of JSON.parse(readFileSync(join(raiz, 'data/zonas.json'), 'utf8'))) {
+  const p = Array.isArray(z.centro) ? proyeccion(z.centro) : null;
+  if (p) puntos[`zona:${z.id}`] = [r(p[0]), r(p[1])];
+}
 writeFileSync(join(raiz, 'src/lib/puntos.generado.json'), JSON.stringify(puntos) + '\n');
-console.log(`Puntos generados: ${Object.keys(puntos).length} bodegas con coordenadas`);
+console.log(`Puntos generados: ${Object.keys(puntos).length} (bodegas con coordenadas y centros de zona)`);
 console.log(`Mapa generado: ${salida.comunidades.length} territorios, viewBox ${salida.viewBox}`);

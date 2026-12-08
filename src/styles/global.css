@@ -190,3 +190,26 @@ a.g-rotulo { color: var(--texto); }
 .imagen-zona img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--borde); }
 .leyenda .mono { white-space: nowrap; }
 @media (max-width: 520px) { .donut-cuerpo { justify-content: center; } .leyenda { flex-basis: 100%; } }
+
+/* Mapa de situación real, paisajes y lista de bodegas */
+.mapa-lugar { flex: 1 1 320px; min-width: 0; max-width: 520px; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.mapa-lugar svg { width: 100%; height: auto; display: block; }
+.mapa-lugar .suelo { stroke: none; transition: fill .6s ease-out; }
+.js .mapa-lugar.anima:not(.en-vista) .suelo { fill: #2b1924; }
+.mapa-lugar .linde { fill: none; stroke: var(--fondo); stroke-width: 1.2; stroke-linejoin: round; }
+.mapa-lugar .recuadro { fill: none; stroke: var(--borde-fuerte); stroke-dasharray: 3 3; }
+.marca-lugar .halo { fill: none; stroke: var(--acento); stroke-width: 1.5; opacity: .6; transform-box: fill-box; transform-origin: center; animation: pulso 2.4s ease-out infinite; }
+.marca-lugar .centro { fill: var(--acento); stroke: var(--fondo); stroke-width: 2; }
+.marca-lugar text { fill: var(--texto); font-family: 'IBM Plex Mono', ui-monospace, monospace; font-size: 15px; paint-order: stroke; stroke: rgba(23, 13, 20, .7); stroke-width: 4px; }
+@keyframes pulso { from { transform: scale(.4); opacity: .9; } to { transform: scale(1.5); opacity: 0; } }
+.paisajes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.paisajes a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding-bottom: 14px; border-radius: 8px; overflow: hidden; background: var(--superficie); border: 1px solid var(--borde); color: var(--texto); text-decoration: none; }
+.paisajes img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; transition: transform .5s ease-out; }
+.paisajes a:hover img { transform: scale(1.05); }
+.paisajes a > span, .paisajes a > strong { padding: 0 14px; }
+.paisajes strong { font-stretch: 75%; font-weight: 800; font-size: 24px; text-transform: uppercase; line-height: 1.05; }
+.paisajes a > span:last-child { font-size: 15px; color: var(--texto-2); }
+.buscador-lista { display: grid; grid-template-columns: 1fr; gap: 8px; max-width: 560px; }
+.buscador-lista input, .buscador-lista select { height: 48px; padding: 0 14px; border-radius: 6px; border: 1px solid var(--borde-fuerte); background: var(--superficie); color: var(--texto); font: inherit; width: 100%; }
+#lista-bodegas > li { content-visibility: auto; contain-intrinsic-size: auto 170px; }
+#mas-bodegas { align-self: flex-start; }

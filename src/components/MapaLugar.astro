@@ -1,0 +1,25 @@
+---
+// España con sus comunidades: resalta las de la ficha y, si hay coordenadas, marca el punto. Sustituye al contorno simplificado.
+import { comunidades, fronteras, recuadroCanarias, viewBox } from '../lib/mapa.js';
+import puntos from '../lib/puntos.generado.json';
+const { clave, ccaa = [], rotulo, tonos } = Astro.props;
+const p = clave ? puntos[clave] : null;
+const marcadas = new Set(ccaa);
+const nivel = (nombre) => (tonos ? tonos.get(nombre) ?? 0 : marcadas.has(nombre) ? 3 : 0);
+const izquierda = p && p[0] > 560;
+---
+<figure class="mapa-lugar anima">
+  <svg viewBox={viewBox} role="img" aria-label={`${rotulo}: situación en España (${ccaa.join(', ')})`}>
+    {comunidades.map((c) => <path d={c.d} class={`suelo tono-${nivel(c.nombre)}`}>{tonos && tonos.get(c.nombre) > 0 && <title>{c.nombre}: {tonos.get(c.nombre)} zonas</title>}</path>)}
+    <path d={fronteras} class="linde" />
+    <path d={recuadroCanarias} class="recuadro" />
+    {p && (
+      <g class="marca-lugar">
+        <circle cx={p[0]} cy={p[1]} r="16" class="halo" />
+        <circle cx={p[0]} cy={p[1]} r="5.5" class="centro" />
+        <text x={izquierda ? p[0] - 22 : p[0] + 22} y={p[1] + 5} text-anchor={izquierda ? 'end' : 'start'}>{rotulo}</text>
+      </g>
+    )}
+  </svg>
+  <figcaption class="mono"><slot>{p ? 'Situación' : 'Comunidad resaltada; sin coordenadas'} · geometría: IGN, vía es-atlas</slot></figcaption>
+</figure>
