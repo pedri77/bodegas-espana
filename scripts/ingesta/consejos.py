@@ -1269,6 +1269,21 @@ def jerez(ruta):
     print(f"  no cargadas: {len(fuera)} {fuera}")
 
 
+def montsant(ruta):
+    """Texto «Nombre|Localidad» sacado con el navegador del directorio de domontsant.com (solo se pinta con JavaScript)."""
+    URL = "https://www.domontsant.com/directori-de-cellers/"
+    bodegas, fuera = [], []
+    for l in Path(ruta).read_text(encoding="utf-8").splitlines():
+        if "|" not in l:
+            continue
+        titulo, localidad = (x.strip() for x in l.split("|", 1))
+        if _nombre_completo(titulo):
+            fuera.append(titulo); continue
+        bodegas.append(_ficha_simple("montsant", titulo, localidad, "Tarragona", URL, ccaa="Cataluña", que="directorio de bodegas del Consejo Regulador, leído con navegador" + NOTA_LOCALIDAD))
+    guardar("cataluna.json", bodegas, "montsant")
+    print(f"  no cargadas: {len(fuera)} {fuera}")
+
+
 if __name__ == "__main__":
     {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
-     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes, "priorat": priorat, "emporda": emporda, "jerez": jerez}[sys.argv[1]](sys.argv[2])
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes, "priorat": priorat, "emporda": emporda, "jerez": jerez, "montsant": montsant}[sys.argv[1]](sys.argv[2])

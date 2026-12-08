@@ -6611,5 +6611,936 @@
         "que": "ficha de bodega del Consejo Regulador; da la localidad, que puede ser un núcleo y no el municipio"
       }
     ]
+  },
+  {
+    "id": "marca-acustic-celler",
+    "nombre": "Acústic Celler",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Marçà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "ulldemolins-agricola-ulldemolins",
+    "nombre": "Agrícola Ulldemolins",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Ulldemolins",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-alfredo-arribas",
+    "nombre": "Alfredo Arribas",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-bell-cros",
+    "nombre": "Bell Cros",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "darmos-celler-aibar",
+    "nombre": "Celler Aibar",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Darmós",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "darmos-celler-anguera-domenech",
+    "nombre": "Celler Anguera Domènech",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Darmós",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "darmos-celler-cairats",
+    "nombre": "Celler Cairats",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Darmós",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-celler-cal-besso",
+    "nombre": "Celler Cal Bessó",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Els Guiamets",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-serra-d-almos-celler-cedo-anguera",
+    "nombre": "Celler Cedó Anguera",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "La Serra d'Almos",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "marca-celler-clos-mesorah",
+    "nombre": "Celler Clos Mesorah",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Marçà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-celler-comunica",
+    "nombre": "Celler Comunica",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-celler-cooperatiu-de-cornudella",
+    "nombre": "Celler Cooperatiu de Cornudella",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-celler-cooperatiu-el-molar",
+    "nombre": "Celler Cooperatiu El Molar",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capcanes-celler-de-capcanes",
+    "nombre": "Celler de Capçanes",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Capçanes",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-celler-de-l-era-mas-de-les-moreres",
+    "nombre": "Celler de l'Era - Mas de les Moreres",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "marca-celler-dosterras",
+    "nombre": "Celler Dosterras",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Marçà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-celler-gritelles",
+    "nombre": "Celler Gritelles",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-celler-la-placeta",
+    "nombre": "Celler La Placeta",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Els Guiamets",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-celler-laurona",
+    "nombre": "Celler Laurona",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cabaces-celler-mas-de-les-vinyes",
+    "nombre": "Celler Mas de les Vinyes",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cabacés",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-masroig-celler-masroig",
+    "nombre": "Celler Masroig",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "El Masroig",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-celler-noguerals",
+    "nombre": "Celler Noguerals",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-celler-pascona",
+    "nombre": "Celler Pascona",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-celler-ronadelles",
+    "nombre": "Celler Ronadelles",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "ulldemolins-celler-serra-major",
+    "nombre": "Celler Serra Major",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Ulldemolins",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "marca-celler-vendrell-rived",
+    "nombre": "Celler Vendrell Rived",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Marçà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-molar-cellers-can-blau",
+    "nombre": "Cellers Can Blau",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "El Molar",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "pradell-de-la-teixeta-cellers-sant-rafel",
+    "nombre": "Cellers Sant Rafel",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Pradell de la Teixeta",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-cellers-unio",
+    "nombre": "Cellers Unió",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Els Guiamets",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-cingles-blaus",
+    "nombre": "Cingles Blaus",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-clos-maria",
+    "nombre": "Clos Maria",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-figuera-clos-mogador",
+    "nombre": "Clos Mogador",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "La Figuera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-masroig-coca-i-fito",
+    "nombre": "Coca i Fitó",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "El Masroig",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "cornudella-de-montsant-companyia-viticola-sileo",
+    "nombre": "Companyia Vitícola Sileo",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Cornudella de Montsant",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-cooperativa-falset-marca",
+    "nombre": "Cooperativa Falset Marçà",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-el-vi-dels-20",
+    "nombre": "El Vi dels 20",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-estones-vins",
+    "nombre": "Estones Vins",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capcanes-josep-grau-viticultor",
+    "nombre": "Josep Grau Viticultor",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Capçanes",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-masroig-mas-de-l-abundancia",
+    "nombre": "Mas de l'Abundància",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "El Masroig",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "el-masroig-orto-vins",
+    "nombre": "Orto Vins",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "El Masroig",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-serra-i-barcelo",
+    "nombre": "Serra i Barceló",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Els Guiamets",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-spectacle-vins",
+    "nombre": "Spectacle Vins",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-terra-de-vinyaters",
+    "nombre": "Terra de Vinyaters",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "darmos-terravinyada",
+    "nombre": "Terravinyada",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Darmós",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "marca-terroir-sense-fronteres",
+    "nombre": "Terroir Sense Fronteres",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Marçà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "falset-venus-la-universal",
+    "nombre": "Venus La Universal",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Falset",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "la-figuera-venus-la-universal-sindicat-la-figuera",
+    "nombre": "Venus La Universal - Sindicat La Figuera",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "La Figuera",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "marca-vinas-del-montsant",
+    "nombre": "Viñas del Montsant",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Marçà",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
+  },
+  {
+    "id": "capcanes-vinyes-domenech",
+    "nombre": "Vinyes Domènech",
+    "zonas": [
+      "montsant"
+    ],
+    "municipio": "Capçanes",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domontsant.com/directori-de-cellers/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio"
+      }
+    ]
   }
 ]

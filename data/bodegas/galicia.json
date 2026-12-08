@@ -8799,5 +8799,517 @@
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
     ]
+  },
+  {
+    "id": "meis-adegas-terras-de-asorei",
+    "nombre": "Adegas Terras De Asorei",
+    "zonas": [
+      "rias-baixas"
+    ],
+    "municipio": "Meis",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      }
+    ],
+    "razon_social": "Adegas Terras de Asorei, S.L."
+  },
+  {
+    "id": "sanxenxo-balbina",
+    "nombre": "Balbina",
+    "zonas": [
+      "rias-baixas"
+    ],
+    "municipio": "Sanxenxo",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      }
+    ],
+    "razon_social": "Balbina, S.L."
+  },
+  {
+    "id": "gondomar-bodega-pentecostes",
+    "nombre": "Bodega Pentecostes",
+    "zonas": [
+      "rias-baixas"
+    ],
+    "municipio": "Gondomar",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      }
+    ],
+    "razon_social": "Bodega Pentecostes, S.L."
+  },
+  {
+    "id": "ribadumia-chan-de-rosas-y-vinedos",
+    "nombre": "Chan De Rosas Y Viñedos",
+    "zonas": [
+      "rias-baixas"
+    ],
+    "municipio": "Ribadumia",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      }
+    ],
+    "razon_social": "Chan de Rosas y Viñedos, S.L."
+  },
+  {
+    "id": "meano-miguel-torres",
+    "nombre": "Miguel Torres",
+    "zonas": [
+      "rias-baixas"
+    ],
+    "municipio": "Meaño",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      }
+    ],
+    "razon_social": "Miguel Torres,S.A."
+  },
+  {
+    "id": "meano-terras-de-mareas-do-nordes",
+    "nombre": "Terras De Mareas Do Nordes",
+    "zonas": [
+      "rias-baixas"
+    ],
+    "municipio": "Meaño",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/wp-content/uploads/2026/07/Listado-certificados-con-fechas-emision-a-02.07.2026.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el listado de bodegas certificadas del Consejo Regulador (02/07/2026)"
+      }
+    ],
+    "razon_social": "Terras de Mareas Do Nordes, S.L."
+  },
+  {
+    "id": "ribeiro-bodegas-grm",
+    "nombre": "Bodegas GRM",
+    "zonas": [
+      "ribeiro"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas y colleiteiros del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ribeiro-adega-o-veleiro",
+    "nombre": "Adega O Veleiro",
+    "zonas": [
+      "ribeiro"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas y colleiteiros del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ribeiro-herdeiros-de-avelino-lorenzo",
+    "nombre": "Herdeiros de Avelino Lorenzo",
+    "razon_social": "Herdeiros de Avelino Lorenzo, S.C.",
+    "zonas": [
+      "ribeiro"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas y colleiteiros del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "o-bolo-compania-de-vinos-telmo-rodriguez",
+    "nombre": "Compañía de Vinos Telmo Rodríguez",
+    "zonas": [
+      "valdeorras"
+    ],
+    "municipio": "O Bolo",
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas y listado de certificados del Consejo Regulador"
+      }
+    ],
+    "razon_social": "Compañía de Vinos Telmo Rodríguez, S.L."
+  },
+  {
+    "id": "valdeorras-cova-da-xabreira",
+    "nombre": "Cova da Xabreira",
+    "zonas": [
+      "valdeorras"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas y listado de certificados del Consejo Regulador"
+      }
+    ],
+    "razon_social": "Cova da Xabreira, S.L.U."
+  },
+  {
+    "id": "valdeorras-import-export-iberica-dael",
+    "nombre": "Import Export Iberica Dael",
+    "zonas": [
+      "valdeorras"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas y listado de certificados del Consejo Regulador"
+      }
+    ],
+    "razon_social": "Import Export Iberica Dael, S.L."
+  },
+  {
+    "id": "valdeorras-terrina",
+    "nombre": "Terriña",
+    "zonas": [
+      "valdeorras"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas y listado de certificados del Consejo Regulador"
+      }
+    ],
+    "razon_social": "Terriña, S.L."
+  },
+  {
+    "id": "monterrei-bodega-couto-mixto",
+    "nombre": "Bodega Couto Mixto",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-daniel-fdez",
+    "nombre": "Bodega Daniel Fdez.",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-father-1943",
+    "nombre": "Bodega Father 1943",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-quinta-da-muradella",
+    "nombre": "Bodega Quinta da Muradella",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-quinta-soutullo",
+    "nombre": "Bodega Quinta Soutullo",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-serra-de-alen",
+    "nombre": "Bodega Serra de Alén",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-tapias-marinan",
+    "nombre": "Bodega Tapias Mariñán",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-triay",
+    "nombre": "Bodega Triay",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-valderello",
+    "nombre": "Bodega Valderello",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "monterrei-bodega-vinos-lara",
+    "nombre": "Bodega Vinos Lara",
+    "zonas": [
+      "monterrei"
+    ],
+    "provincia": "Ourense",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.domonterrei.wine/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "a-pobra-do-caraminal-adega-entre-os-rios",
+    "nombre": "Adega Entre Os Ríos",
+    "zonas": [
+      "barbanza-e-iria"
+    ],
+    "municipio": "A Pobra do Caramiñal",
+    "provincia": "A Coruña",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Adega Entre Os Ríos, SL"
+  },
+  {
+    "id": "boiro-bodegas-calidade-antonio-saborido-lopez",
+    "nombre": "Bodegas Calidade Antonio Saborido López",
+    "zonas": [
+      "barbanza-e-iria"
+    ],
+    "municipio": "Boiro",
+    "provincia": "A Coruña",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Bodegas Calidade Antonio Saborido López, SL"
+  },
+  {
+    "id": "valga-bodegas-castellum-augusti",
+    "nombre": "Bodegas Castellum Augusti",
+    "zonas": [
+      "barbanza-e-iria"
+    ],
+    "municipio": "Valga",
+    "provincia": "Pontevedra",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Bodegas Castellum Augusti SL"
+  },
+  {
+    "id": "rianxo-cazapitas",
+    "nombre": "Cazapitas",
+    "zonas": [
+      "barbanza-e-iria"
+    ],
+    "municipio": "Rianxo",
+    "provincia": "A Coruña",
+    "ccaa": "Galicia",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://agacal.xunta.gal/sites/default/files/IXP%20Barbanza%20e%20Iria_operadoras%20certificadas.pdf",
+        "fecha": "2026-12-08",
+        "que": "operadoras certificadas de la IXP (Agacal, Xunta de Galicia)"
+      }
+    ],
+    "razon_social": "Cazapitas, SL"
   }
 ]

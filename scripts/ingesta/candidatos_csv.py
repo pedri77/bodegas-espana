@@ -74,7 +74,7 @@ for zona, fichero, fuente in (("cebreros", "cebreros.csv", "cebreros.b.html"), (
 
 # Valles de Benavente, vinos de pago de Castilla y León y Valtiendas: mismo contraste, zona por fila
 ZONAS = {"DOP Valles de Benavente": "valles-de-benavente", "DOP Abadía Retuerta": "abadia-retuerta", "DOP Dehesa Peñalba": "dehesa-penalba", "DOP Urueña": "uruena", "DOP Valtiendas": "valtiendas"}
-for fichero, fuente, que in (("benavente.csv", "ben.html", "página de bodegas del Consejo Regulador"), ("pagos.csv", "pagos.html", "listado de DOP e IGP del ITACyL (Junta de Castilla y León)"), ("valtiendas.csv", "valt.html", "web del Consejo Regulador")):
+for fichero, fuente, que in (("benavente.csv", "ben.html", "página de bodegas del Consejo Regulador"), ("pagos.csv", "pagos.html", "listado de DOP e IGP del ITACyL (Junta de Castilla y León)"), ("valtiendas.csv", "valt.html", "web del Consejo Regulador, leída con navegador")):
     if not (CSV / fichero).exists() or not (SRC / fuente).exists() or (SRC / fuente).stat().st_size < 500:
         print(f"{fichero}: sin fuente descargada; no se carga nada"); continue
     crudo = (SRC / fuente).read_text(encoding="utf-8", errors="ignore").lower()
