@@ -9093,6 +9093,11 @@
         "url": "https://doleon.es/bodegas/",
         "fecha": "2026-12-08",
         "que": "directorio de bodegas"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "directorio de operadores certificados (03/07/2026)"
       }
     ],
     "expediente_ue": "PDO-ES-A0882",
@@ -15278,6 +15283,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0634",
@@ -15288,6 +15298,10 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 11,
       "bodegas_inscritas": 11
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Tierra del Vino de Zamora",
+      "web": "https://www.tierradelvino.net/"
     }
   },
   {

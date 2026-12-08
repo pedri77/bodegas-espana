@@ -17380,6 +17380,11 @@
         "url": "https://doleon.es/bodega-cooperativa-los-oteros/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17420,6 +17425,11 @@
         "url": "https://doleon.es/bodegas-belote/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17440,6 +17450,11 @@
         "url": "https://doleon.es/bodegas-margon/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17459,6 +17474,11 @@
         "url": "https://doleon.es/bodegas-pincerna/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17479,6 +17499,11 @@
         "url": "https://doleon.es/bodegas-pobladura/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17519,6 +17544,11 @@
         "url": "https://doleon.es/bodegas-vitalis/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17539,6 +17569,11 @@
         "url": "https://doleon.es/bodegas-y-vinedos-raul-perez-s-l/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
       }
     ]
   },
@@ -17653,7 +17688,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
       }
-    ]
+    ],
+    "municipio": "Navahondilla"
   },
   {
     "id": "villanueva-de-avila-comando-g",
@@ -17690,7 +17726,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
       }
-    ]
+    ],
+    "municipio": "El Tiemblo"
   },
   {
     "id": "navaluenga-domaine-dexaie",
@@ -17727,7 +17764,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
       }
-    ]
+    ],
+    "municipio": "El Barraco"
   },
   {
     "id": "san-esteban-del-valle-bodega-el-callejon",
@@ -17878,7 +17916,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
       }
-    ]
+    ],
+    "municipio": "Cebreros"
   },
   {
     "id": "navandrinal-bodega-nietos-de-senora-maria",
@@ -18010,440 +18049,6 @@
         "url": "https://dopcebreros.com/bodega/vinadores-de-gredos-cebreros",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador: nombre y municipio"
-      }
-    ]
-  },
-  {
-    "id": "perena-de-la-ribera-al-pie-del-abismo",
-    "nombre": "Al pie del Abismo",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Pereña de la Ribera",
-    "provincia": "Salamanca",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Al pie del Abismo",
-      "Tinto crianza"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/al-pie-del-abismo/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-bodega-frontio",
-    "nombre": "Bodega Frontio",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Corneo",
-      "Deldoma",
-      "Bébeme",
-      "Arbusto",
-      "Follaco",
-      "Rocoso",
-      "Puesta en Chus",
-      "Una Más",
-      "Rød"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/bodega-frontio/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fornillos-de-fermoselle-bodega-la-setera",
-    "nombre": "Bodega La Setera",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fornillos de Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "La Setera",
-      "Blanco",
-      "La Setera",
-      "Tinto Joven",
-      "La Setera",
-      "Tinto Crianza",
-      "La Setera",
-      "Selección Especial",
-      "La Setera Tinto Tinaja",
-      "Varietal Crianza"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/bodega-la-setera/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-bodega-y-vinedos-bruneo",
-    "nombre": "Bodega y Viñedos Bruneo",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Bruneo",
-      "Bruñal",
-      "Bruneo",
-      "Juan García",
-      "Bruneo",
-      "Malvasía"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/bodega-y-vinedos-bruneo/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "perena-de-la-ribera-bodegas-de-perena",
-    "nombre": "Bodegas de Pereña",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Pereña de la Ribera",
-    "provincia": "Salamanca",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Abadengo",
-      "Gran Abadengo",
-      "Bruñal"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/bodegas-de-perena/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villarino-de-los-aires-bodegas-vina-romana",
-    "nombre": "Bodegas Viña Romana",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Villarino de los Aires",
-    "provincia": "Salamanca",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Solar de la VICTORIA",
-      "Heredad del viejo IMPERIO",
-      "WINNER Premium",
-      "Heredad del viejo IMPERIO homenaje selección",
-      "BOTÓN Real",
-      "Pedidos en el teléfono principal,",
-      "por email o en la propia bodega."
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/bodegas-vina-romana/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-bodega-cooperativa-virgen-de-la-bandera",
-    "nombre": "Bodega Cooperativa Virgen de La Bandera",
-    "zonas": [
-      "arribes"
-    ],
-    "direccion": "Avda. General Franco, 24, 49220 Fermoselle",
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Viña Borbón",
-      "Borbón Joven",
-      "Fincón"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/cooperativa-virgen-de-la-bandera/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "villarino-de-los-aires-dominio-de-gallo",
-    "nombre": "Dominio de Gallo",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Villarino de los Aires",
-    "provincia": "Salamanca",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "AÚN..."
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/dominio-de-gallo/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-durius",
-    "nombre": "Durius",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Hacienda Zorita",
-      "Durius"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/durius/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "formariz-de-sayago-el-hato-y-el-garabato",
-    "nombre": "El Hato y El Garabato",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "/ Formariz de Sayago",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Sin Blanca",
-      "Buena Jera",
-      "Otro Cuento",
-      "La Xefa"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/el-hato-y-el-garabato/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-mansion-garrido",
-    "nombre": "Mansión GARRIDO",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Mansión Garrido",
-      "Tinto"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/mansion-garrido/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-pardal-y-punto",
-    "nombre": "Pardal y Punto",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Salsipuedes",
-      "Sabaria y punto"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/pardal-y-punto/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-pascual-fernandez-frontera-natural",
-    "nombre": "Pascual Fernández. Frontera Natural",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Siete Peldaños",
-      "Bruñal",
-      "Siete Peldaños",
-      "Doña Blanca (Puesta en Cruz)",
-      "Siete Peldaños",
-      "Malvasía",
-      "Siete Peldaños barrica",
-      "(Malvasía)"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/pascual-fernandez/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-pastrana",
-    "nombre": "Pastrana",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Paraje de los Bancales"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/pastrana/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-zamora-quinta-de-mil",
-    "nombre": "Quinta de mil",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle. ( Zamora )",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Quinta de Mil",
-      "Malvasía",
-      "Quinta de Mil",
-      "Puesta en Cruz",
-      "Quinta de Mil",
-      "Juan García",
-      "Quinta de Mil",
-      "Bruñal",
-      "Quinta de Mil",
-      "Juan García Rosé"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/quinta-de-mil/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "ahigal-de-los-aceiteros-quinta-las-velas",
-    "nombre": "Quinta las Velas",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Ahigal de los Aceiteros",
-    "provincia": "Salamanca",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Quinta las Velas",
-      "Crianza Bruñal",
-      "Quinta las Velas",
-      "Crianza Tempranillo"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/quinta-las-velas/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "fermoselle-valperdiz",
-    "nombre": "Valperdiz",
-    "zonas": [
-      "arribes"
-    ],
-    "municipio": "Fermoselle",
-    "provincia": "Zamora",
-    "ccaa": "Castilla y León",
-    "marcas": [
-      "Olvido",
-      "Tinto"
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://doarribes.es/valperdiz/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   },
@@ -18660,7 +18265,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
       }
-    ]
+    ],
+    "municipio": "Cigales"
   },
   {
     "id": "mucientes-bodega-traslanzas",
@@ -19197,7 +18803,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
       }
-    ]
+    ],
+    "municipio": "Cubillas de Santa Marta"
   },
   {
     "id": "covarrubias-bodega-covarrubias",
@@ -19707,6 +19314,982 @@
         "url": "https://arlanza.org/bodegas-y-productores/",
         "fecha": "2026-12-08",
         "que": "listado de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "perena-de-la-ribera-al-pie-del-abismo",
+    "nombre": "Al pie del Abismo",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Pereña de la Ribera",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Al pie del Abismo",
+      "Tinto crianza"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/al-pie-del-abismo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "corporario-aldeadavila-de-la-ribera-arribes-del-duero",
+    "nombre": "Arribes del Duero",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Corporario (Aldeadavila de la Ribera)",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Arribes de Vettonia",
+      "Hechanza Real",
+      "El Secreto del Vetton",
+      "Pagos de Vallilera"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/arribes-del-duero/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-bodega-frontio",
+    "nombre": "Bodega Frontio",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Corneo",
+      "Deldoma",
+      "Bébeme",
+      "Arbusto",
+      "Follaco",
+      "Rocoso",
+      "Puesta en Chus",
+      "Una Más",
+      "Rød"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodega-frontio/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fornillos-de-fermoselle-bodega-la-setera",
+    "nombre": "Bodega La Setera",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fornillos de Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "La Setera",
+      "Blanco",
+      "La Setera",
+      "Tinto Joven",
+      "La Setera",
+      "Tinto Crianza",
+      "La Setera",
+      "Selección Especial",
+      "La Setera Tinto Tinaja",
+      "Varietal Crianza"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodega-la-setera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-bodega-y-vinedos-bruneo",
+    "nombre": "Bodega y Viñedos Bruneo",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Bruneo",
+      "Bruñal",
+      "Bruneo",
+      "Juan García",
+      "Bruneo",
+      "Malvasía"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodega-y-vinedos-bruneo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "perena-de-la-ribera-bodegas-de-perena",
+    "nombre": "Bodegas de Pereña",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Pereña de la Ribera",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Abadengo",
+      "Gran Abadengo",
+      "Bruñal"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodegas-de-perena/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villarino-de-los-aires-bodegas-vina-romana",
+    "nombre": "Bodegas Viña Romana",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Villarino de los Aires",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Solar de la VICTORIA",
+      "Heredad del viejo IMPERIO",
+      "WINNER Premium",
+      "Heredad del viejo IMPERIO homenaje selección",
+      "BOTÓN Real",
+      "Pedidos en el teléfono principal,",
+      "por email o en la propia bodega."
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/bodegas-vina-romana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-bodega-cooperativa-virgen-de-la-bandera",
+    "nombre": "Bodega Cooperativa Virgen de La Bandera",
+    "zonas": [
+      "arribes"
+    ],
+    "direccion": "Avda. General Franco, 24, 49220 Fermoselle",
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Viña Borbón",
+      "Borbón Joven",
+      "Fincón"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/cooperativa-virgen-de-la-bandera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villarino-de-los-aires-dominio-de-gallo",
+    "nombre": "Dominio de Gallo",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Villarino de los Aires",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "AÚN..."
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/dominio-de-gallo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-fregeneda-dominio-del-noveno",
+    "nombre": "Dominio del Noveno",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "La Fregeneda",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Lobato",
+      "Blanco",
+      "Lobato",
+      "Tinto",
+      "Sinérgico",
+      "Tinto",
+      "Sinérgico",
+      "TBlanco"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/dominio-del-noveno/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-durius",
+    "nombre": "Durius",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Hacienda Zorita",
+      "Durius"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/durius/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "formariz-de-sayago-el-hato-y-el-garabato",
+    "nombre": "El Hato y El Garabato",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "/ Formariz de Sayago",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Sin Blanca",
+      "Buena Jera",
+      "Otro Cuento",
+      "La Xefa"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/el-hato-y-el-garabato/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-mansion-garrido",
+    "nombre": "Mansión GARRIDO",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Mansión Garrido",
+      "Tinto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/mansion-garrido/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-pardal-y-punto",
+    "nombre": "Pardal y Punto",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Salsipuedes",
+      "Sabaria y punto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/pardal-y-punto/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-pascual-fernandez-frontera-natural",
+    "nombre": "Pascual Fernández. Frontera Natural",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Siete Peldaños",
+      "Bruñal",
+      "Siete Peldaños",
+      "Doña Blanca (Puesta en Cruz)",
+      "Siete Peldaños",
+      "Malvasía",
+      "Siete Peldaños barrica",
+      "(Malvasía)"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/pascual-fernandez/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-pastrana",
+    "nombre": "Pastrana",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Paraje de los Bancales"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/pastrana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-zamora-quinta-de-mil",
+    "nombre": "Quinta de mil",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle. ( Zamora )",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Quinta de Mil",
+      "Malvasía",
+      "Quinta de Mil",
+      "Puesta en Cruz",
+      "Quinta de Mil",
+      "Juan García",
+      "Quinta de Mil",
+      "Bruñal",
+      "Quinta de Mil",
+      "Juan García Rosé"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/quinta-de-mil/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ahigal-de-los-aceiteros-quinta-las-velas",
+    "nombre": "Quinta las Velas",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Ahigal de los Aceiteros",
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Quinta las Velas",
+      "Crianza Bruñal",
+      "Quinta las Velas",
+      "Crianza Tempranillo"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/quinta-las-velas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "fermoselle-valperdiz",
+    "nombre": "Valperdiz",
+    "zonas": [
+      "arribes"
+    ],
+    "municipio": "Fermoselle",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "marcas": [
+      "Olvido",
+      "Tinto"
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doarribes.es/valperdiz/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "valderas-sdad-coop-vino-de-la-ribera-del-cea",
+    "nombre": "Sdad. Coop. Vino de la Ribera del Cea",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valderas",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "valdevimbre-coop-valdevimbre",
+    "nombre": "Coop. Valdevimbre",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valdevimbre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ]
+  },
+  {
+    "id": "valdevimbre-pardevalles",
+    "nombre": "Pardevalles",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valdevimbre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Pardevalles S.L."
+  },
+  {
+    "id": "la-baneza-la-hacienda-la-baneza",
+    "nombre": "La Hacienda La Bañeza",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "La Bañeza",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "La Hacienda La Bañeza S.L."
+  },
+  {
+    "id": "leon-senorio-de-los-arcos",
+    "nombre": "Señorío de los Arcos",
+    "zonas": [
+      "leon"
+    ],
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Señorío de los Arcos S.L."
+  },
+  {
+    "id": "leon-bodegas-vinos-de-leon",
+    "nombre": "Bodegas Vinos de Leon",
+    "zonas": [
+      "leon"
+    ],
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Bodegas Vinos de Leon S.A."
+  },
+  {
+    "id": "mayorga-meoriga-bodegas-y-vinedos",
+    "nombre": "Meóriga Bodegas y Viñedos",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Mayorga",
+    "provincia": "Valladolid",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Meóriga Bodegas y Viñedos S.L."
+  },
+  {
+    "id": "gordoncillo-gordonzello",
+    "nombre": "Gordonzello",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Gordoncillo",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Gordonzello S.A."
+  },
+  {
+    "id": "leon-bodega-solotero",
+    "nombre": "Bodega Solotero",
+    "zonas": [
+      "leon"
+    ],
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Bodega Solotero S.L."
+  },
+  {
+    "id": "leon-vinicola-valmadrigal",
+    "nombre": "Vinícola Valmadrigal",
+    "zonas": [
+      "leon"
+    ],
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Vinícola Valmadrigal S.L."
+  },
+  {
+    "id": "ardon-bodega-laosa",
+    "nombre": "Bodega Laosa",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Ardón",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Bodega Laosa SL"
+  },
+  {
+    "id": "leon-cepas-leonesas",
+    "nombre": "Cepas Leonesas",
+    "zonas": [
+      "leon"
+    ],
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Cepas Leonesas, S.L."
+  },
+  {
+    "id": "valdevimbre-el-sueno-de-las-alforjas",
+    "nombre": "El Sueño de las Alforjas",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valdevimbre",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "El Sueño de las Alforjas S.L."
+  },
+  {
+    "id": "valencia-de-don-juan-bodegas-jagatas",
+    "nombre": "Bodegas Jagatas",
+    "zonas": [
+      "leon"
+    ],
+    "municipio": "Valencia de Don Juan",
+    "provincia": "León",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doleon.es/wp-content/uploads/2025/07/Directorio-de-operadores-certificados-D.O.-Leon-03.07.26.pdf",
+        "fecha": "2026-12-08",
+        "que": "figura en el directorio de operadores certificados del Consejo Regulador (03/07/2026)"
+      }
+    ],
+    "razon_social": "Bodegas Jagatas, S.L."
+  },
+  {
+    "id": "coreses-bodega-vinas-zamoranas",
+    "nombre": "Bodega Viñas Zamoranas",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Coreses",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.hotel-convento.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cabanas-de-sayago-bodegas-teso-blanco",
+    "nombre": "Bodegas Teso Blanco",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Cabañas de Sayago",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-campean-bodegas-el-soto",
+    "nombre": "Bodegas El Soto",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Villanueva de Campeán",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegaselsoto.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villamor-de-los-escuderos-bodegas-y-vinedos-senorio-de-bocos",
+    "nombre": "Bodegas y Viñedos Señorío de Bocos",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Villamor de los Escuderos",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.senoriodebocos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "villanueva-de-campean-vinas-del-cenit",
+    "nombre": "Viñas del Cénit",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Villanueva de Campeán",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegascenit.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "moraleja-del-vino-bodega-jarreno",
+    "nombre": "Bodega Jarreño",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Moraleja del Vino",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "zamora-bodegas-valcabadino",
+    "nombre": "Bodegas Valcabadino",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Zamora",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.bodegasvalcabadino.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "corrales-del-vino-bodega-vina-ver",
+    "nombre": "Bodega Viña Ver",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Corrales del Vino",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "web": "https://www.vinaver.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tierra-del-vino-de-zamora-bodega-castillo-del-buen-amor",
+    "nombre": "Bodega Castillo del Buen Amor",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "provincia": "Salamanca",
+    "ccaa": "Castilla y León",
+    "web": "https://www.buenamor.net/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "benegiles-bodegas-y-vinedos-sotero-pintado",
+    "nombre": "Bodegas y Viñedos Sotero Pintado",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Benegiles",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cabanas-de-sayago-bodega-dominio-sexmil",
+    "nombre": "Bodega Dominio Sexmil",
+    "zonas": [
+      "tierra-del-vino-de-zamora"
+    ],
+    "municipio": "Cabañas de Sayago",
+    "provincia": "Zamora",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.tierradelvino.net/?page_id=51",
+        "fecha": "2026-12-08",
+        "que": "página de bodegas del Consejo Regulador"
       }
     ]
   }
