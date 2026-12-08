@@ -1,0 +1,125 @@
+---
+import Base from '../../layouts/Base.astro';
+import MapaSituacion from '../../components/MapaSituacion.astro';
+import FiltroTipo from '../../components/FiltroTipo.astro';
+import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
+export function getStaticPaths() {
+  return zonas.map((z) => ({ params: { id: z.id }, props: { z } }));
+}
+const { z } = Astro.props;
+const padre = z.zona_padre ? zonaPorId.get(z.zona_padre) : null;
+const subzonas = subzonasDe(z.id);
+const bodegas = bodegasDeZona(z.id);
+const vinos = vinosDeZona(z.id);
+const usos = z.variedades ?? [];
+const tintas = usos.filter((v) => v.color === 'tinta');
+const blancas = usos.filter((v) => v.color === 'blanca');
+const c = z.cifras;
+const inscritas = c?.bodegas_inscritas;
+const pct = inscritas ? Math.min(100, Math.round((bodegas.length / inscritas) * 100)) : null;
+const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` : '', z.consejo_regulador?.municipio ? `Consejo Regulador en ${z.consejo_regulador.municipio}.` : '', z.tipos_vino?.length ? `Elabora ${z.tipos_vino.map((t) => TIPOS[t].toLowerCase()).join(', ')}.` : ''].filter(Boolean).join(' ');
+---
+<Base titulo={z.nombre} descripcion={`${z.nombre}: ${FIGURAS[z.figura]} de ${z.ccaa.join(', ')}. Uvas, subzonas, bodegas y vinos.`}>
+  <section class="hero">
+    <div class="hero-texto">
+      <p class="mono migas"><a href={url('/zonas/')}>Zonas</a> / {z.ccaa[0]}{z.ccaa.length > 1 && ' y otras'} / {padre && <><a href={url(`/zonas/${padre.id}/`)}>{padre.nombre}</a> / </>}{z.nombre.split(' / ')[0]}</p>
+      <p class="mono eyebrow">{FIGURAS[z.figura]} · {z.sello_ue}{z.expediente_ue && ` · ${z.expediente_ue}`}</p>
+      <h1 class="h1-zona">{z.nombre.split(' / ')[0]}</h1>
+      {z.nombre.includes(' / ') && <p class="suave">Nombre oficial: {z.nombre}</p>}
+      <p class="suave">{FIGURAS[z.figura]} de {z.ccaa.join(', ')}. {lugar}</p>
+      {!z.verificado && <p class="aviso">Ficha sin verificar: algún dato no tiene fuente todavía.</p>}
+      <dl class="cifras">
+        {inscritas != null && <div class="cifra"><dt>Bodegas inscritas</dt><dd>{numero(inscritas)}</dd></div>}
+        {c?.hectareas != null && <div class="cifra"><dt>Hectáreas</dt><dd>{numero(c.hectareas)}</dd></div>}
+        {c?.viticultores != null && <div class="cifra"><dt>Viticultores</dt><dd>{numero(c.viticultores)}</dd></div>}
+        {usos.length > 0 && <div class="cifra"><dt>Uvas autorizadas</dt><dd>{usos.length}</dd></div>}
+      </dl>
+      {c && <p class="mono">Cifras del MAPA · campaña {c.campana}</p>}
+    </div>
+    <MapaSituacion lon={z.centro?.[0]} lat={z.centro?.[1]} rotulo={z.nombre.split(' / ')[0]} />
+  </section>
+
+  {subzonas.length > 0 && (
+    <section class="bloque">
+      <h2>Subzonas</h2>
+      <ul class="rejilla">
+        {subzonas.map((s) => (
+          <li><a class="tarjeta" href={url(`/zonas/${s.id}/`)}><strong>{s.nombre}</strong><span>{(s.variedades ?? []).map(nombreVariedad).join(', ') || 'Uvas por cargar'}</span></a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="bloque">
+    <h2>Uvas</h2>
+    {usos.length === 0 && <p class="aviso">Variedades por cargar.</p>}
+    {usos.length > 0 && !usos.some((v) => v.rol === 'principal') && <p class="suave">Lista de uvas autorizadas. Falta marcar cuáles son las principales.</p>}
+    <div class="columnas">
+      {[['tintas', tintas], ['blancas', blancas]].map(([rotulo, lista]) => lista.length > 0 && (
+        <div>
+          <p class="mono">{lista.length} {rotulo}</p>
+          <ul class="chips">
+            {lista.map((v) => (
+              <li><a class={`chip ${v.rol === 'principal' ? `principal ${v.color}` : ''}`} href={url(`/variedades/${v.variedad}/`)}>
+                {v.rol !== 'principal' && <span class={`punto ${v.color}`}></span>}{nombreVariedad(v)}{v.rol === 'principal' && ' · principal'}
+              </a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="bloque">
+    <div class="cabecera-bloque">
+      <h2>Bodegas</h2>
+      {inscritas != null && inscritas > 0 && (
+        <div class="cobertura">
+          <p class="mono">{numero(bodegas.length)} de {numero(inscritas)} inscritas tienen ficha</p>
+          <div class="barra" role="img" aria-label={`Cobertura: ${pct} %`}><span style={`width:${pct}%`}></span></div>
+        </div>
+      )}
+    </div>
+    {bodegas.length === 0
+      ? <p class="aviso">Todavía no hay bodegas cargadas en esta zona.</p>
+      : <ul class="rejilla">{bodegas.map((b) => {
+          const n = vinosDeBodega(b.id).length;
+          return (
+            <li><a class="tarjeta" href={url(`/bodegas/${b.id}/`)}>
+              <span class="mono">{b.municipio}, {b.provincia}</span>
+              <strong>{b.nombre}</strong>
+              <span>{n === 0 ? 'Vinos por cargar' : n === 1 ? '1 vino cargado' : `${n} vinos cargados`}</span>
+              <span class={`pildora ${b.detalle !== 'basico' ? 'destacada' : ''}`}>{DETALLES[b.detalle]}</span>
+            </a></li>
+          );
+        })}</ul>}
+  </section>
+
+  {vinos.length > 0 && (
+    <section class="bloque">
+      <div class="pila">
+        <h2>Vinos de la zona</h2>
+        <p class="suave">Listas parciales: son los vinos con fuente pública encontrados hasta hoy, no el catálogo de cada bodega.</p>
+      </div>
+      <FiltroTipo tipos={vinos.map((v) => v.tipo)} objetivo="vinos-zona" />
+      <ul class="lista" id="vinos-zona">
+        {vinos.map((v) => (
+          <li class="vino-fila" data-tipo={v.tipo}>
+            <span class="nombre"><span class={`punto ${v.tipo}`}></span><span><strong>{v.nombre}</strong>{!v.verificado && <span class="mono"> · sin verificar</span>}<small><a href={url(`/bodegas/${v.bodega}/`)}>{bodegaPorId.get(v.bodega)?.nombre}</a></small></span></span>
+            <span class="meta">
+              {[TIPOS[v.tipo], CRIANZAS[v.crianza], (v.variedades ?? []).map((x) => variedadPorId.get(x.variedad)?.nombre ?? x.variedad).join(', ') || 'Uvas sin dato'].join(' · ')}
+              {(v.puntuaciones ?? []).length === 0 ? ' · Sin puntuación publicada' : v.puntuaciones.map((p) => <> · <a href={p.url}>{GUIAS[p.guia]} {p.puntos} ({p.anada})</a></>)}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {z.fuentes?.length > 0 && (
+    <section class="bloque">
+      <h2>Fuentes</h2>
+      <ul class="fuentes">{z.fuentes.map((f) => <li><a href={f.url}>{nombreFuente(f)}</a>{f.que && `: ${f.que}`} · consultada el {f.fecha}</li>)}</ul>
+    </section>
+  )}
+</Base>

@@ -1,0 +1,26 @@
+---
+// Chips que filtran por tipo de vino los elementos [data-tipo] del contenedor indicado.
+import { TIPOS } from '../lib/datos.js';
+const { tipos, objetivo } = Astro.props;
+const lista = [...new Set(tipos)];
+---
+{lista.length > 1 && (
+  <div class="filtro" data-filtro={objetivo}>
+    <button type="button" class="chip chip-btn" aria-pressed="true" data-valor="todos"><span class="punto" style="background:var(--texto)"></span>Todos</button>
+    {lista.map((t) => <button type="button" class="chip chip-btn" aria-pressed="false" data-valor={t}><span class={`punto ${t}`}></span>{TIPOS[t]}</button>)}
+  </div>
+)}
+<script>
+  for (const grupo of document.querySelectorAll('[data-filtro]')) {
+    const destino = document.getElementById(grupo.dataset.filtro);
+    if (!destino) continue;
+    grupo.addEventListener('click', (e) => {
+      const boton = e.target.closest('button[data-valor]');
+      if (!boton) return;
+      for (const b of grupo.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === boton));
+      for (const el of destino.querySelectorAll('[data-tipo]')) {
+        el.hidden = boton.dataset.valor !== 'todos' && el.dataset.tipo !== boton.dataset.valor;
+      }
+    });
+  }
+</script>

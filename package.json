@@ -1,0 +1,27 @@
+{
+  "name": "bodegas-espana",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "validar": "node scripts/validar-datos.mjs",
+    "build": "npm run validar && astro build",
+    "preview": "astro preview",
+    "mapa": "node scripts/generar-mapa.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "es-atlas": "^0.6.0",
+    "topojson-client": "^3.1.0",
+    "d3-geo": "^3.1.2",
+    "d3-composite-projections": "^2.0.0"
+  }
+}

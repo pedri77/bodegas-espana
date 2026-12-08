@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { zonasPrincipales, subzonasDe, FIGURAS, url } from '../../lib/datos.js';
+---
+<Base titulo="Zonas">
+  <section>
+    <h1>Zonas</h1>
+    <p class="suave">Índice alfabético de denominaciones de origen y vinos de la tierra, con sus subzonas.</p>
+    <ul class="lista">
+      {zonasPrincipales.map((z) => (
+        <li>
+          <span><a href={url(`/zonas/${z.id}/`)}>{z.nombre}</a> · {FIGURAS[z.figura]}</span>
+          <span class="suave">{z.ccaa.join(', ')}{subzonasDe(z.id).length > 0 && ` · ${subzonasDe(z.id).length} subzonas`}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

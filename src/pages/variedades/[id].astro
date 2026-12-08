@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import { variedades, zonasDeVariedad, FIGURAS, url } from '../../lib/datos.js';
+export function getStaticPaths() {
+  return variedades.map((v) => ({ params: { id: v.id }, props: { v } }));
+}
+const { v } = Astro.props;
+const usos = zonasDeVariedad(v.id);
+const principal = usos.filter((u) => u.uso.rol === 'principal');
+const autorizada = usos.filter((u) => u.uso.rol === 'autorizada');
+---
+<Base titulo={v.nombre} descripcion={`${v.nombre}, uva ${v.color}: sinónimos y zonas de España donde se cultiva.`}>
+  <section>
+    <p class="mono">Uva {v.color}</p>
+    <h1>{v.nombre}</h1>
+    {v.sinonimos?.length > 0 && (
+      <dl class="datos">
+        {v.sinonimos.map((s) => <><dt>{s.nombre}</dt><dd>{s.ambito ?? ''}</dd></>)}
+      </dl>
+    )}
+  </section>
+  {[['Uva principal en', principal], ['Autorizada en', autorizada]].map(([rotulo, lista]) => lista.length > 0 && (
+    <section>
+      <h2>{rotulo}</h2>
+      <ul class="rejilla">
+        {lista.map(({ zona, uso }) => (
+          <li><a class="tarjeta" href={url(`/zonas/${zona.id}/`)}><span class="mono">{FIGURAS[zona.figura]}</span><strong>{zona.nombre}</strong>{uso.nombre_local && <span>Aquí se llama {uso.nombre_local}</span>}</a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+  {usos.length === 0 && <p class="aviso">Todavía no hay zonas cargadas con esta variedad.</p>}
+</Base>

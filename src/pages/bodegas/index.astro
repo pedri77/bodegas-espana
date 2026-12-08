@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { bodegas, vinosDeBodega, zonaPorId, DETALLES, url } from '../../lib/datos.js';
+---
+<Base titulo="Bodegas">
+  <section>
+    <h1>Bodegas</h1>
+    <p class="suave">{bodegas.length === 1 ? 'Una bodega cargada por ahora.' : `${bodegas.length} bodegas cargadas por ahora.`} La carga avanza zona a zona.</p>
+    <ul class="rejilla">
+      {bodegas.map((b) => (
+        <li>
+          <a class="tarjeta" href={url(`/bodegas/${b.id}/`)}>
+            <span class="mono">{(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre).join(' · ') || 'Sin indicación geográfica'}</span>
+            <strong>{b.nombre}</strong>
+            <span>{b.municipio}, {b.provincia}</span>
+            <span>{vinosDeBodega(b.id).length} vinos · {DETALLES[b.detalle]}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

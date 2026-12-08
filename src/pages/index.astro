@@ -1,0 +1,164 @@
+---
+import Base from '../layouts/Base.astro';
+import { zonas, variedades, bodegas, vinos, zonasPrincipales, subzonasDe, bodegasDeZona, FIGURAS, numero, url } from '../lib/datos.js';
+import { comunidades, fronteras, recuadroCanarias, viewBox } from '../lib/mapa.js';
+
+const porCcaa = new Map(comunidades.filter((c) => c.interactiva).map((c) => [c.nombre, { zonas: 0, inscritas: 0 }]));
+for (const z of zonasPrincipales) {
+  for (const c of z.ccaa) {
+    const g = porCcaa.get(c);
+    if (g) { g.zonas += 1; if (z.ccaa.length === 1) g.inscritas += z.cifras?.bodegas_inscritas ?? 0; }
+  }
+}
+const maximo = Math.max(...[...porCcaa.values()].map((g) => g.zonas));
+const tono = (n) => (n === 0 ? 0 : 1 + Math.min(3, Math.floor((n / maximo) * 4)));
+const inscritasTotal = zonasPrincipales.reduce((s, z) => s + (z.cifras?.bodegas_inscritas ?? 0), 0);
+const lista = [...porCcaa.entries()].sort((a, b) => a[0].localeCompare(b[0], 'es'));
+const figuras = ['DOCa', 'DO', 'VP', 'VC', 'VT'].filter((f) => zonasPrincipales.some((z) => z.figura === f));
+---
+<Base>
+  <section class="hero portada">
+    <div class="hero-texto">
+      <p class="mono">Registro oficial completo · MAPA, 2 de julio de 2026</p>
+      <h1 class="h1-bodega">Todas las bodegas de España</h1>
+      <p class="suave">Cada zona con sus uvas, cada bodega con sus vinos, y cada dato con su fuente.</p>
+      <div class="buscador" data-base={url('/')}>
+        <label class="mono" for="q">Busca una zona, una uva, una bodega o un vino</label>
+        <input id="q" type="search" autocomplete="off" placeholder="Ej.: Godello, Tarancón, Cencibel, Uclés…" aria-controls="resultados" />
+        <ul id="resultados" class="resultados" hidden></ul>
+        <p id="estado-busqueda" class="mono" role="status"></p>
+      </div>
+      <dl class="cifras">
+        <div class="cifra"><dt>Zonas oficiales</dt><dd>{zonasPrincipales.length}</dd></div>
+        <div class="cifra"><dt>Variedades</dt><dd>{variedades.length}</dd></div>
+        <div class="cifra"><dt>Bodegas inscritas en DOP</dt><dd>{numero(inscritasTotal)}</dd></div>
+        <div class="cifra"><dt>Bodegas con ficha</dt><dd>{numero(bodegas.length)}</dd></div>
+      </dl>
+    </div>
+    <figure class="mapa-espana">
+      <svg viewBox={viewBox} aria-hidden="true" id="mapa">
+        {comunidades.map((c) => (
+          <path d={c.d} class={c.interactiva ? `region tono-${tono(porCcaa.get(c.nombre).zonas)}` : 'region inerte'} data-ccaa={c.interactiva ? c.nombre : undefined}>
+            {c.interactiva && <title>{c.nombre}: {porCcaa.get(c.nombre).zonas} zonas</title>}
+          </path>
+        ))}
+        <path d={fronteras} class="fronteras" />
+        <path d={recuadroCanarias} class="recuadro" />
+        {comunidades.filter((c) => c.interactiva).map((c) => <text x={c.cx} y={c.cy + 4} class="recuento" data-ccaa={c.nombre}>{porCcaa.get(c.nombre).zonas}</text>)}
+      </svg>
+      <figcaption class="mono">Número de zonas por comunidad · toca una para filtrar · geometría: IGN, vía es-atlas</figcaption>
+    </figure>
+  </section>
+
+  <section class="bloque" id="zonas">
+    <div class="cabecera-bloque">
+      <h2 id="titulo-zonas">Zonas de España</h2>
+      <p class="mono" id="resumen-zonas" role="status">{zonasPrincipales.length} zonas</p>
+    </div>
+    <div class="filtro" id="filtro-ccaa" role="group" aria-label="Filtrar por comunidad">
+      <button type="button" class="chip chip-btn" aria-pressed="true" data-ccaa="">Toda España</button>
+      {lista.map(([nombre, g]) => <button type="button" class="chip chip-btn" aria-pressed="false" data-ccaa={nombre} data-inscritas={g.inscritas}>{nombre} · {g.zonas}</button>)}
+    </div>
+    <div class="filtro" id="filtro-figura" role="group" aria-label="Filtrar por figura de calidad">
+      <button type="button" class="chip chip-btn" aria-pressed="true" data-figura="">Todas las figuras</button>
+      {figuras.map((f) => <button type="button" class="chip chip-btn" aria-pressed="false" data-figura={f}>{FIGURAS[f]}</button>)}
+    </div>
+    <ul class="rejilla" id="lista-zonas">
+      {zonasPrincipales.map((z) => {
+        const n = bodegasDeZona(z.id).length;
+        const sub = subzonasDe(z.id).length;
+        return (
+          <li data-ccaa={z.ccaa.join('|')} data-figura={z.figura}>
+            <a class="tarjeta" href={url(`/zonas/${z.id}/`)}>
+              <span class="mono">{FIGURAS[z.figura]} · {z.ccaa.length > 2 ? `${z.ccaa.length} comunidades` : z.ccaa.join(' y ')}</span>
+              <strong>{z.nombre.split(' / ')[0]}</strong>
+              <span>{[z.cifras?.bodegas_inscritas != null ? `${numero(z.cifras.bodegas_inscritas)} bodegas inscritas` : null, `${(z.variedades ?? []).length} uvas`, sub ? `${sub} subzonas` : null].filter(Boolean).join(' · ')}</span>
+              {n > 0 && <span class="pildora destacada">{n === 1 ? '1 bodega con ficha' : `${n} bodegas con ficha`}</span>}
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+</Base>
+
+<script>
+  // --- Filtro por comunidad y figura ---
+  const estado = { ccaa: '', figura: '' };
+  const tarjetas = [...document.querySelectorAll('#lista-zonas > li')];
+  const regiones = [...document.querySelectorAll('#mapa [data-ccaa]')];
+  const chipsCcaa = [...document.querySelectorAll('#filtro-ccaa button')];
+  const chipsFigura = [...document.querySelectorAll('#filtro-figura button')];
+  const titulo = document.getElementById('titulo-zonas');
+  const resumen = document.getElementById('resumen-zonas');
+
+  function aplicar() {
+    let visibles = 0;
+    for (const li of tarjetas) {
+      const ok = (!estado.ccaa || li.dataset.ccaa.split('|').includes(estado.ccaa)) && (!estado.figura || li.dataset.figura === estado.figura);
+      li.hidden = !ok;
+      if (ok) visibles += 1;
+    }
+    for (const b of chipsCcaa) b.setAttribute('aria-pressed', String(b.dataset.ccaa === estado.ccaa));
+    for (const b of chipsFigura) b.setAttribute('aria-pressed', String(b.dataset.figura === estado.figura));
+    for (const r of regiones) r.classList.toggle('activa', r.dataset.ccaa === estado.ccaa);
+    document.getElementById('mapa').classList.toggle('con-seleccion', Boolean(estado.ccaa));
+    titulo.textContent = estado.ccaa ? `Zonas de ${estado.ccaa}` : 'Zonas de España';
+    resumen.textContent = visibles === 1 ? '1 zona' : `${visibles} zonas`;
+  }
+  document.getElementById('filtro-ccaa').addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (b) { estado.ccaa = b.dataset.ccaa; aplicar(); }
+  });
+  document.getElementById('filtro-figura').addEventListener('click', (e) => {
+    const b = e.target.closest('button');
+    if (b) { estado.figura = b.dataset.figura; aplicar(); }
+  });
+  for (const r of regiones.filter((x) => x.classList.contains('region'))) {
+    r.addEventListener('click', () => {
+      estado.ccaa = estado.ccaa === r.dataset.ccaa ? '' : r.dataset.ccaa;
+      aplicar();
+      document.getElementById('zonas').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+    });
+  }
+
+  // --- Buscador ---
+  const caja = document.querySelector('.buscador');
+  const entrada = document.getElementById('q');
+  const salida = document.getElementById('resultados');
+  const aviso = document.getElementById('estado-busqueda');
+  const limpiar = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  let indice = null;
+  let cargando = null;
+  const cargar = () => (cargando ??= fetch(caja.dataset.base + 'buscar.json').then((r) => r.json()).then((d) => (indice = d)).catch(() => { cargando = null; aviso.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.'; }));
+  const ORDEN = { Zona: 0, Subzona: 1, Uva: 2, Bodega: 3, Vino: 4 };
+
+  function buscar() {
+    const q = limpiar(entrada.value);
+    salida.replaceChildren();
+    if (!q || !indice) { salida.hidden = true; aviso.textContent = ''; return; }
+    const palabras = q.split(' ');
+    const hallados = indice
+      .filter((e) => palabras.every((p) => e.k.includes(p)))
+      .sort((a, b) => Number(!limpiar(a.n).startsWith(q)) - Number(!limpiar(b.n).startsWith(q)) || ORDEN[a.t] - ORDEN[b.t] || a.n.localeCompare(b.n, 'es'));
+    for (const e of hallados.slice(0, 10)) {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = caja.dataset.base + e.u;
+      const tipo = document.createElement('span');
+      tipo.className = 'mono';
+      tipo.textContent = e.t;
+      const nombre = document.createElement('strong');
+      nombre.textContent = e.n;
+      const detalle = document.createElement('span');
+      detalle.textContent = e.d;
+      a.append(tipo, nombre, detalle);
+      li.append(a);
+      salida.append(li);
+    }
+    salida.hidden = hallados.length === 0;
+    aviso.textContent = hallados.length === 0 ? 'Sin resultados. Prueba con otro nombre o con menos palabras.' : hallados.length > 10 ? `10 de ${hallados.length} resultados` : hallados.length === 1 ? '1 resultado' : `${hallados.length} resultados`;
+  }
+  entrada.addEventListener('focus', cargar, { once: true });
+  entrada.addEventListener('input', () => cargar().then(buscar));
+</script>

@@ -1,0 +1,24 @@
+name: Corregir una ficha
+description: Avisa de un dato erróneo o que falta en una zona, bodega o vino.
+labels: [datos]
+body:
+  - type: input
+    id: ficha
+    attributes:
+      label: Ficha
+      description: Nombre o URL de la zona, bodega o vino.
+    validations:
+      required: true
+  - type: textarea
+    id: cambio
+    attributes:
+      label: Qué hay que cambiar
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente
+      description: URL pública donde se puede comprobar el dato.
+    validations:
+      required: true

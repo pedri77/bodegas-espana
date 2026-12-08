@@ -1,0 +1,128 @@
+[
+  {
+    "id": "tarancon-finca-la-estacada",
+    "nombre": "Finca La Estacada",
+    "razon_social": "Bodegas Finca La Estacada, S.L.",
+    "zonas": [
+      "ucles",
+      "castilla"
+    ],
+    "direccion": "Ctra. N-400, km 103, 16400 Tarancón",
+    "municipio": "Tarancón",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "coordenadas": [
+      -3.0,
+      40.002
+    ],
+    "web": "https://www.fincalaestacada.com/",
+    "fundacion": 2001,
+    "visitas": true,
+    "detalle": "medio",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.alimarket.es/alimentacion/empresa/432198/bodegas-finca-la-estacada--s-l-",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://en.www.turismocastillalamancha.es/de-vinos/bodegas-finca-la-estacada-7559",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.winetourism.com/es/bodega/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://guiapenin.wine/en-finca-la-estacada",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Bodegas Fontana",
+    "razon_social": "Bodegas y Viñedos Fontana",
+    "zonas": [
+      "ucles"
+    ],
+    "direccion": "C/ Extramuros s/n, 16411 Fuente de Pedro Naharro",
+    "municipio": "Fuente de Pedro Naharro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://www.bodegasfontana.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinetur.com/2022021467896/una-ruta-enologica-por-la-do-ucles.html",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://vinosdecastillalamancha.es/bodegas/bodegas-do-ucles/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://vinosdeucles.es/nosotros/",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodega-soledad",
+    "nombre": "Bodega Soledad",
+    "razon_social": "Bodegas La Soledad Soc. Coop.",
+    "zonas": [
+      "ucles"
+    ],
+    "direccion": "Av. de la Constitución, 56, 16411 Fuente de Pedro Naharro",
+    "municipio": "Fuente de Pedro Naharro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "fundacion": 1958,
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinetur.com/2022021467896/una-ruta-enologica-por-la-do-ucles.html",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://vinosdecastillalamancha.es/bodegas/bodegas-do-ucles/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://vinosdeucles.es/nosotros/",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "santa-cruz-de-la-zarza-bodegas-la-estacion",
+    "nombre": "Bodegas La Estación",
+    "razon_social": "Bodegas La Estación Soc. Coop.",
+    "zonas": [
+      "ucles"
+    ],
+    "direccion": "Avda. Castilla-La Mancha, 38, 45379 Santa Cruz de la Zarza",
+    "municipio": "Santa Cruz de la Zarza",
+    "provincia": "Toledo",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinetur.com/2022021467896/una-ruta-enologica-por-la-do-ucles.html",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://vinosdecastillalamancha.es/bodegas/bodegas-do-ucles/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinoseleccion.com/blog/vinos/denominacion-origen-ucles/",
+        "fecha": "2026-12-08"
+      }
+    ]
+  }
+]

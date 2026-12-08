@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { meta, REPO } from '../lib/datos.js';
+---
+<Base titulo="Datos y licencia">
+  <section>
+    <h1>Datos y licencia</h1>
+    <p class="suave">Los datos de esta web son abiertos y viven en el repositorio, en la carpeta <code>data/</code>. Cada registro guarda sus fuentes y la fecha de consulta.</p>
+    <dl class="datos">
+      <dt>Licencia de datos</dt><dd><a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a></dd>
+      <dt>Licencia de código</dt><dd>MIT</dd>
+      <dt>Atribución</dt><dd>{meta.atribucion.join(' · ')}</dd>
+      <dt>Repositorio</dt><dd><a href={REPO}>{REPO.replace('https://', '')}</a></dd>
+    </dl>
+    <p class="suave">Si reutilizas la base, cítala y publica tus mejoras con la misma licencia.</p>
+  </section>
+</Base>

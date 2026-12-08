@@ -1,0 +1,28 @@
+[
+  {
+    "id": "tarancon-finca-la-estacada--chardonnay-sauvignon-blanc",
+    "bodega": "tarancon-finca-la-estacada",
+    "nombre": "Finca La Estacada Chardonnay-Sauvignon Blanc",
+    "zona": null,
+    "figura": "sin-ig",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://www.vinetur.com/es/pdf/94466/fin-de-semana-de-relax-y-vino-en-finca-la-estacada.pdf",
+        "fecha": "2026-12-08"
+      }
+    ]
+  }
+]

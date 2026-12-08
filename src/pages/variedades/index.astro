@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { variedades, zonasDeVariedad, url } from '../../lib/datos.js';
+---
+<Base titulo="Variedades">
+  <section>
+    <h1>Variedades</h1>
+    <p class="suave">Cada uva con sus nombres locales y las zonas donde se trabaja.</p>
+    <ul class="rejilla">
+      {variedades.map((v) => (
+        <li>
+          <a class="tarjeta" href={url(`/variedades/${v.id}/`)}>
+            <span class="mono"><span class={`punto ${v.color}`} style="display:inline-block;margin-right:8px"></span>{v.color}</span>
+            <strong>{v.nombre}</strong>
+            {v.sinonimos?.length > 0 && <span>{v.sinonimos.map((s) => s.nombre).join(', ')}</span>}
+            <span>{zonasDeVariedad(v.id).length} zonas</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

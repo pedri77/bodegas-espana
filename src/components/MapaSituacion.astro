@@ -1,0 +1,20 @@
+---
+// Mapa de situación con contorno simplificado. Se sustituirá por geometría oficial cuando exista data/geo/.
+const { lon, lat, rotulo } = Astro.props;
+const visible = typeof lon === 'number' && typeof lat === 'number' && lon >= -9.5 && lon <= 4.6 && lat >= 35.9 && lat <= 44;
+const x = Math.round((lon + 9.5) * 40);
+const y = Math.round((44 - lat) * 52);
+const izquierda = x > 400;
+---
+{visible && (
+  <figure class="mapa">
+    <svg viewBox="0 0 580 440" role="img" aria-label={`Situación de ${rotulo} en España`}>
+      <path d="M9 57L44 31L72 11L98 23L154 23L228 28L262 33L309 33L324 49L352 60L408 68L438 73L460 83L507 82L512 88L508 112L467 136L430 151L415 172L380 209L367 237L389 274L361 294L352 331L340 334L317 343L292 379L282 373L239 379L203 379L185 390L166 409L156 416L128 389L126 375L102 354L84 354L80 335L100 302L88 289L102 260L80 226L104 213L108 190L108 156L132 125L118 107L92 110L54 113L52 99L25 111L30 94L16 73Z" fill="#2B1924" stroke="#6B4A5B" stroke-width="1.5" stroke-linejoin="round" />
+      <g fill="#2B1924" stroke="#6B4A5B" stroke-width="1.5"><ellipse cx="500" cy="229" rx="16" ry="11" /><ellipse cx="544" cy="211" rx="9" ry="4" /><ellipse cx="436" cy="261" rx="6" ry="7" /></g>
+      <circle cx={x} cy={y} r="22" fill="none" stroke="#E8607A" stroke-width="1.5" opacity=".5" />
+      <circle cx={x} cy={y} r="7" fill="#E8607A" stroke="#170D14" stroke-width="2" />
+      <text x={izquierda ? x - 30 : x + 30} y={y + 5} text-anchor={izquierda ? 'end' : 'start'} fill="#F4ECE7" font-family="IBM Plex Mono, monospace" font-size="13">{rotulo}</text>
+    </svg>
+    <figcaption class="mono">Contorno simplificado · posición aproximada</figcaption>
+  </figure>
+)}

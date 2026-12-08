@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "agudelo",
+    "nombre": "Agudelo",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Chenin Blanc",
+        "ambito": "Aragón, Cataluña, Galicia"
+      }
+    ]
+  },
+  {
+    "id": "airen",
+    "nombre": "Airén",
+    "color": "blanca"
+  },
+  {
+    "id": "alarije",
+    "nombre": "Alarije",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Malvasía Riojana",
+        "ambito": "Aragón, Navarra, País Vasco, La Rioja, Comunitat Valenciana"
+      },
+      {
+        "nombre": "Rojal",
+        "ambito": "Aragón, Castilla y León"
+      },
+      {
+        "nombre": "Subirat Parent",
+        "ambito": "Cataluña, Extremadura, Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "albarin-blanco",
+    "nombre": "Albarín Blanco",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Branco Lexítimo",
+        "ambito": "Galicia"
+      }
+    ]
+  },
+  {
+    "id": "albarino",
+    "nombre": "Albariño",
+    "color": "blanca"
+  },
+  {
+    "id": "albilla-do-avia",
+    "nombre": "Albilla do Avia",
+    "color": "blanca"
+  },
+  {
+    "id": "albillo-criollo",
+    "nombre": "Albillo Criollo",
+    "color": "blanca"
+  },
+  {
+    "id": "albillo-dorado",
+    "nombre": "Albillo Dorado",
+    "color": "blanca"
+  },
+  {
+    "id": "albillo-mayor",
+    "nombre": "Albillo Mayor",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Turruntés",
+        "ambito": "Navarra, País Vasco, La Rioja"
+      }
+    ]
+  },
+  {
+    "id": "albillo-real",
+    "nombre": "Albillo Real",
+    "color": "blanca"
+  },
+  {
+    "id": "alcanon",
+    "nombre": "Alcañón",
+    "color": "blanca"
+  },
+  {
+    "id": "antao-vaz",
+    "nombre": "Antáo Vaz",
+    "color": "blanca"
+  },
+  {
+    "id": "arinto",
+    "nombre": "Arinto",
+    "color": "blanca"
+  },
+  {
+    "id": "bastardo-blanco",
+    "nombre": "Bastardo Blanco",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Baboso Blanco",
+        "ambito": "Canarias"
+      }
+    ]
+  },
+  {
+    "id": "bastardo-negro",
+    "nombre": "Bastardo Negro",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Puesto Mayor",
+        "ambito": "Castilla y León"
+      }
+    ]
+  },
+  {
+    "id": "beba",
+    "nombre": "Beba",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Eva",
+        "ambito": "Extremadura"
+      }
+    ]
+  },
+  {
+    "id": "bermejuela",
+    "nombre": "Bermejuela",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Marmajuelo",
+        "ambito": "Canarias"
+      }
+    ]
+  },
+  {
+    "id": "blanca-de-monterrei",
+    "nombre": "Blanca de Monterrei",
+    "color": "blanca"
+  },
+  {
+    "id": "blanca-gordal",
+    "nombre": "Blanca Gordal",
+    "color": "blanca"
+  },
+  {
+    "id": "blauer-limberger",
+    "nombre": "Blauer Limberger",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Blaufránkisch",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Lemberger",
+        "ambito": "Andalucía"
+      }
+    ]
+  },
+  {
+    "id": "bobal",
+    "nombre": "Bobal",
+    "color": "tinta"
+  },
+  {
+    "id": "bonicaire",
+    "nombre": "Bonicaire",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Embolicaire",
+        "ambito": "Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "borba",
+    "nombre": "Borba",
+    "color": "blanca"
+  },
+  {
+    "id": "brancellao",
+    "nombre": "Brancellao",
+    "color": "tinta"
+  },
+  {
+    "id": "breval",
+    "nombre": "Breval",
+    "color": "blanca"
+  },
+  {
+    "id": "brunal",
+    "nombre": "Bruñal",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Albarín Tinto",
+        "ambito": "Asturias, Castilla y León, Extremadura, Galicia"
+      },
+      {
+        "nombre": "Baboso Negro",
+        "ambito": "Canarias"
+      },
+      {
+        "nombre": "Baboso Tinto",
+        "ambito": "Extremadura"
+      }
+    ]
+  },
+  {
+    "id": "burrablanca",
+    "nombre": "Burrablanca",
+    "color": "blanca"
+  },
+  {
+    "id": "cabernet-franc",
+    "nombre": "Cabernet Franc",
+    "color": "tinta"
+  },
+  {
+    "id": "cabernet-sauvignon",
+    "nombre": "Cabernet Sauvignon",
+    "color": "tinta"
+  },
+  {
+    "id": "caino-blanco",
+    "nombre": "Caíño Blanco",
+    "color": "blanca"
+  },
+  {
+    "id": "caino-bravo",
+    "nombre": "Caíño Bravo",
+    "color": "tinta"
+  },
+  {
+    "id": "caino-longo",
+    "nombre": "Caíño Longo",
+    "color": "tinta"
+  },
+  {
+    "id": "caino-tinto",
+    "nombre": "Caíño Tinto",
+    "color": "tinta"
+  },
+  {
+    "id": "caladoc",
+    "nombre": "Caladoc",
+    "color": "tinta"
+  },
+  {
+    "id": "callet",
+    "nombre": "Callet",
+    "color": "tinta"
+  },
+  {
+    "id": "carinena-blanca",
+    "nombre": "Cariñena Blanca",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Carignan blanc",
+        "ambito": "Aragón, Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "carinena-gris",
+    "nombre": "Cariñena Gris",
+    "color": "tinta"
+  },
+  {
+    "id": "carrasquin",
+    "nombre": "Carrasquín",
+    "color": "tinta"
+  },
+  {
+    "id": "castanal",
+    "nombre": "Castañal",
+    "color": "tinta"
+  },
+  {
+    "id": "castelao",
+    "nombre": "Casteláo",
+    "color": "tinta"
+  },
+  {
+    "id": "castellana-negra",
+    "nombre": "Castellana Negra",
+    "color": "tinta"
+  },
+  {
+    "id": "cayetana-blanca",
+    "nombre": "Cayetana Blanca",
+    "color": "blanca"
+  },
+  {
+    "id": "cenicienta",
+    "nombre": "Cenicienta",
+    "color": "tinta"
+  },
+  {
+    "id": "chardonnay",
+    "nombre": "Chardonnay",
+    "color": "blanca"
+  },
+  {
+    "id": "colombard",
+    "nombre": "Colombard",
+    "color": "blanca"
+  },
+  {
+    "id": "coloraillo",
+    "nombre": "Coloraillo",
+    "color": "tinta"
+  },
+  {
+    "id": "derechero",
+    "nombre": "Derechero",
+    "color": "tinta"
+  },
+  {
+    "id": "dona-blanca",
+    "nombre": "Doña Blanca",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Malvasía Castellana",
+        "ambito": "Castilla y León, País Vasco"
+      },
+      {
+        "nombre": "Cigüente",
+        "ambito": "Extremadura"
+      },
+      {
+        "nombre": "Dona Branca",
+        "ambito": "Galicia"
+      }
+    ]
+  },
+  {
+    "id": "doradilla",
+    "nombre": "Doradilla",
+    "color": "blanca"
+  },
+  {
+    "id": "escursac",
+    "nombre": "Escursac",
+    "color": "tinta"
+  },
+  {
+    "id": "espadeiro",
+    "nombre": "Espadeiro",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Torneiro",
+        "ambito": "Galicia"
+      }
+    ]
+  },
+  {
+    "id": "espero-de-gall",
+    "nombre": "Esperó de Gall",
+    "color": "tinta"
+  },
+  {
+    "id": "estaladina",
+    "nombre": "Estaladiña",
+    "color": "tinta"
+  },
+  {
+    "id": "fernao-pires",
+    "nombre": "Fernáo Pires",
+    "color": "blanca"
+  },
+  {
+    "id": "ferron",
+    "nombre": "Ferrón",
+    "color": "tinta"
+  },
+  {
+    "id": "fogoneu",
+    "nombre": "Fogoneu",
+    "color": "tinta"
+  },
+  {
+    "id": "folie-blanche",
+    "nombre": "Folie Blanche",
+    "color": "blanca"
+  },
+  {
+    "id": "forastera-blanca",
+    "nombre": "Forastera Blanca",
+    "color": "blanca"
+  },
+  {
+    "id": "forcada",
+    "nombre": "Forcada",
+    "color": "blanca"
+  },
+  {
+    "id": "forcallat-blanca",
+    "nombre": "Forcallat Blanca",
+    "color": "blanca"
+  },
+  {
+    "id": "forcallat-tinta",
+    "nombre": "Forcallat Tinta",
+    "color": "tinta"
+  },
+  {
+    "id": "gajo-arroba",
+    "nombre": "Gajo Arroba",
+    "color": "tinta"
+  },
+  {
+    "id": "garnacha-blanca",
+    "nombre": "Garnacha Blanca",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Lladoner Blanco",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Lledoner Blanc",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "garnacha-peluda",
+    "nombre": "Garnacha Peluda",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Lledoner Pelut",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "garnacha-roja",
+    "nombre": "Garnacha Roja",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Garnacha Gris",
+        "ambito": "Aragón, Castilla y León, Cataluña, Navarra"
+      }
+    ]
+  },
+  {
+    "id": "garnacha-tinta",
+    "nombre": "Garnacha Tinta",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Lladoner",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Lledoner",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Gironet",
+        "ambito": "Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "garnacha-tintorera",
+    "nombre": "Garnacha Tintorera",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Negral",
+        "ambito": "Comunidad de Madrid"
+      }
+    ]
+  },
+  {
+    "id": "garrido-fino",
+    "nombre": "Garrido Fino",
+    "color": "blanca"
+  },
+  {
+    "id": "garro",
+    "nombre": "Garro",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Mandón",
+        "ambito": "Castilla y León"
+      },
+      {
+        "nombre": "Mando",
+        "ambito": "Cataluña, Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "gewurztraminer",
+    "nombre": "Gewürztraminer",
+    "color": "blanca"
+  },
+  {
+    "id": "giro-negre",
+    "nombre": "Giró Negre",
+    "color": "tinta"
+  },
+  {
+    "id": "giro-ros",
+    "nombre": "Giró Ros",
+    "color": "blanca"
+  },
+  {
+    "id": "godello",
+    "nombre": "Godello",
+    "color": "blanca"
+  },
+  {
+    "id": "gonfaus",
+    "nombre": "Gonfaus",
+    "color": "tinta"
+  },
+  {
+    "id": "gorgollassa",
+    "nombre": "Gorgollassa",
+    "color": "tinta"
+  },
+  {
+    "id": "graciano",
+    "nombre": "Graciano",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Tinta Miúda",
+        "ambito": "Extremadura"
+      }
+    ]
+  },
+  {
+    "id": "gran-negro",
+    "nombre": "Gran Negro",
+    "color": "tinta"
+  },
+  {
+    "id": "gros-manseng",
+    "nombre": "Gros Manseng",
+    "color": "blanca"
+  },
+  {
+    "id": "gual",
+    "nombre": "Gual",
+    "color": "blanca"
+  },
+  {
+    "id": "hondarrabi-beltza",
+    "nombre": "Hondarrabi Beltza",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Ondarrabi Beltza",
+        "ambito": "País Vasco, Cantabria"
+      }
+    ]
+  },
+  {
+    "id": "hondarrabi-zuri",
+    "nombre": "Hondarrabi Zuri",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Ondarrabi Zuri",
+        "ambito": "País Vasco, Cantabria"
+      }
+    ]
+  },
+  {
+    "id": "incrocio-manzoni",
+    "nombre": "Incrocio Manzoni",
+    "color": "blanca"
+  },
+  {
+    "id": "jaen-tinto",
+    "nombre": "Jaén Tinto",
+    "color": "tinta"
+  },
+  {
+    "id": "juan-garcia",
+    "nombre": "Juan García",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Mouratón",
+        "ambito": "Castilla y León, Galicia"
+      }
+    ]
+  },
+  {
+    "id": "lado",
+    "nombre": "Lado",
+    "color": "blanca"
+  },
+  {
+    "id": "lairen",
+    "nombre": "Lairen",
+    "color": "blanca"
+  },
+  {
+    "id": "listan-blanco-de-canarias",
+    "nombre": "Listán Blanco de Canarias",
+    "color": "blanca"
+  },
+  {
+    "id": "listan-del-condado",
+    "nombre": "Listán del Condado",
+    "color": "blanca"
+  },
+  {
+    "id": "listan-negro",
+    "nombre": "Listán Negro",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Almuñeco",
+        "ambito": "Canarias"
+      }
+    ]
+  },
+  {
+    "id": "listan-prieto",
+    "nombre": "Listán Prieto",
+    "color": "tinta"
+  },
+  {
+    "id": "loureira",
+    "nombre": "Loureira",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Loureiro Blanco",
+        "ambito": "Galicia"
+      },
+      {
+        "nombre": "Marqués",
+        "ambito": "Galicia"
+      }
+    ]
+  },
+  {
+    "id": "loureiro-tinto",
+    "nombre": "Loureiro Tinto",
+    "color": "tinta"
+  },
+  {
+    "id": "macabeo",
+    "nombre": "Macabeo",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Viura",
+        "ambito": "Andalucía, Aragón, Illes Balears, Castilla y León, Castilla-La Mancha, Cataluña, Extremadura, Galicia, Comunidad de Madrid, Región de Murcia, Navarra, País Vasco, La Rioja, Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "malbec",
+    "nombre": "Malbec",
+    "color": "tinta"
+  },
+  {
+    "id": "malvar",
+    "nombre": "Malvar",
+    "color": "blanca"
+  },
+  {
+    "id": "malvasia-aromatica",
+    "nombre": "Malvasía Aromática",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Malvasía de Banyalbufar",
+        "ambito": "Illes Balears"
+      },
+      {
+        "nombre": "Malvasía de Sitges",
+        "ambito": "Cataluña, Región de Murcia"
+      }
+    ]
+  },
+  {
+    "id": "malvasia-rosada",
+    "nombre": "Malvasía Rosada",
+    "color": "tinta"
+  },
+  {
+    "id": "malvasia-volcanica",
+    "nombre": "Malvasía Volcánica",
+    "color": "blanca"
+  },
+  {
+    "id": "manto-negro",
+    "nombre": "Manto Negro",
+    "color": "tinta"
+  },
+  {
+    "id": "marselan",
+    "nombre": "Marselán",
+    "color": "tinta"
+  },
+  {
+    "id": "maturana-blanca",
+    "nombre": "Maturana Blanca",
+    "color": "blanca"
+  },
+  {
+    "id": "maturana-tinta",
+    "nombre": "Maturana Tinta",
+    "color": "tinta"
+  },
+  {
+    "id": "mazuela",
+    "nombre": "Mazuela",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Cariñena",
+        "ambito": "Aragón, Castilla-La Mancha, Cataluña"
+      },
+      {
+        "nombre": "Samsó",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Mazuelo",
+        "ambito": "Navarra, País Vasco, La Rioja"
+      }
+    ]
+  },
+  {
+    "id": "melonera",
+    "nombre": "Melonera",
+    "color": "tinta"
+  },
+  {
+    "id": "mencia",
+    "nombre": "Mencía",
+    "color": "tinta"
+  },
+  {
+    "id": "merenzao",
+    "nombre": "Merenzao",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Verdejo Negro",
+        "ambito": "Asturias"
+      },
+      {
+        "nombre": "Bastardillo Chico",
+        "ambito": "Castilla y León"
+      },
+      {
+        "nombre": "Negro Saurí",
+        "ambito": "Castilla y León"
+      },
+      {
+        "nombre": "Tintilla",
+        "ambito": "Canarias"
+      },
+      {
+        "nombre": "María Ordoña",
+        "ambito": "Galicia"
+      },
+      {
+        "nombre": "Maturana Tinta",
+        "ambito": "Navarra, País Vasco, La Rioja"
+      }
+    ]
+  },
+  {
+    "id": "merlot",
+    "nombre": "Merlot",
+    "color": "tinta"
+  },
+  {
+    "id": "merseguera",
+    "nombre": "Merseguera",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Sumoll Blanco",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Exquitsagos",
+        "ambito": "Comunitat Valenciana"
+      },
+      {
+        "nombre": "Verdosilla",
+        "ambito": "Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "miguel-del-arco",
+    "nombre": "Miguel del Arco",
+    "color": "tinta"
+  },
+  {
+    "id": "molinera",
+    "nombre": "Molinera",
+    "color": "tinta"
+  },
+  {
+    "id": "moll",
+    "nombre": "Moll",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Pensal Blanca",
+        "ambito": "Illes Balears"
+      },
+      {
+        "nombre": "Prensal",
+        "ambito": "Illes Balears"
+      }
+    ]
+  },
+  {
+    "id": "mollar-cano",
+    "nombre": "Mollar Cano",
+    "color": "tinta"
+  },
+  {
+    "id": "monastrell",
+    "nombre": "Monastrell",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Mataró",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Mourvedre",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "moneu",
+    "nombre": "Moneu",
+    "color": "tinta"
+  },
+  {
+    "id": "montua",
+    "nombre": "Montúa",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Chelva",
+        "ambito": "Andalucía, Castilla y León, Castilla-La Mancha, Extremadura"
+      },
+      {
+        "nombre": "Eva de los Santos",
+        "ambito": "Extremadura"
+      }
+    ]
+  },
+  {
+    "id": "moravia-agria",
+    "nombre": "Moravia Agria",
+    "color": "tinta"
+  },
+  {
+    "id": "moravia-dulce",
+    "nombre": "Moravia Dulce",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Crudijera",
+        "ambito": "Castilla-La Mancha, Región de Murcia, Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "morenillo",
+    "nombre": "Morenillo",
+    "color": "tinta"
+  },
+  {
+    "id": "moribel",
+    "nombre": "Moribel",
+    "color": "tinta"
+  },
+  {
+    "id": "morisca",
+    "nombre": "Morisca",
+    "color": "tinta"
+  },
+  {
+    "id": "moristel",
+    "nombre": "Moristel",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Juan Ibáñez",
+        "ambito": "Aragón"
+      },
+      {
+        "nombre": "Concejón",
+        "ambito": "Aragón"
+      }
+    ]
+  },
+  {
+    "id": "moscatel-de-alejandria",
+    "nombre": "Moscatel de Alejandría",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Moscatel de Málaga",
+        "ambito": "Andalucía, Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "moscatel-de-grano-menudo",
+    "nombre": "Moscatel de Grano Menudo",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Moscatel Morisco",
+        "ambito": "Andalucía"
+      }
+    ]
+  },
+  {
+    "id": "moscatel-negro",
+    "nombre": "Moscatel Negro",
+    "color": "tinta"
+  },
+  {
+    "id": "negramoll",
+    "nombre": "Negramoll",
+    "color": "tinta"
+  },
+  {
+    "id": "oneca",
+    "nombre": "Oneca",
+    "color": "blanca"
+  },
+  {
+    "id": "palomino",
+    "nombre": "Palomino",
+    "color": "blanca"
+  },
+  {
+    "id": "palomino-fino",
+    "nombre": "Palomino Fino",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Listán Blanco",
+        "ambito": "Andalucía"
+      }
+    ]
+  },
+  {
+    "id": "pardillo",
+    "nombre": "Pardillo",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Marisancho",
+        "ambito": "Castilla-La Mancha"
+      }
+    ]
+  },
+  {
+    "id": "pardina",
+    "nombre": "Pardina",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Baladí",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Baladí Verdejo",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Calagraño",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Jaén Blanco",
+        "ambito": "Andalucía, Castilla-La Mancha, Extremadura, Comunidad de Madrid"
+      },
+      {
+        "nombre": "Robal",
+        "ambito": "Aragón"
+      }
+    ]
+  },
+  {
+    "id": "parellada",
+    "nombre": "Parellada",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Montonec",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Montonega",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "parraleta",
+    "nombre": "Parraleta",
+    "color": "tinta"
+  },
+  {
+    "id": "pedral",
+    "nombre": "Pedral",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Dozal",
+        "ambito": "Galicia"
+      }
+    ]
+  },
+  {
+    "id": "pedro-ximenez",
+    "nombre": "Pedro Ximénez",
+    "color": "blanca"
+  },
+  {
+    "id": "perruno",
+    "nombre": "Perruno",
+    "color": "blanca"
+  },
+  {
+    "id": "petit-courbu",
+    "nombre": "Petit Courbu",
+    "color": "blanca"
+  },
+  {
+    "id": "petit-manseng",
+    "nombre": "Petit Manseng",
+    "color": "blanca"
+  },
+  {
+    "id": "petit-verdot",
+    "nombre": "Petit Verdot",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Picapoll Blanco",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "picapoll-blanco",
+    "nombre": "Picapoll Blanco",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Extra",
+        "ambito": "Asturias"
+      }
+    ]
+  },
+  {
+    "id": "picapoll-negro",
+    "nombre": "Picapoll Negro",
+    "color": "tinta"
+  },
+  {
+    "id": "pinot-noir",
+    "nombre": "Pinot Noir",
+    "color": "tinta"
+  },
+  {
+    "id": "pirene",
+    "nombre": "Pirene",
+    "color": "tinta"
+  },
+  {
+    "id": "planta-fina-de-pedralba",
+    "nombre": "Planta Fina de Pedralba",
+    "color": "blanca"
+  },
+  {
+    "id": "planta-nova",
+    "nombre": "Planta Nova",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Tardana",
+        "ambito": "Castilla-La Mancha, Comunitat Valenciana"
+      }
+    ]
+  },
+  {
+    "id": "prieto-picudo",
+    "nombre": "Prieto Picudo",
+    "color": "tinta"
+  },
+  {
+    "id": "querol",
+    "nombre": "Querol",
+    "color": "tinta"
+  },
+  {
+    "id": "rabigato",
+    "nombre": "Rabigato",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Puesta en Cruz",
+        "ambito": "Castilla y León"
+      }
+    ]
+  },
+  {
+    "id": "ratino-gallega",
+    "nombre": "Ratiño Gallega",
+    "color": "blanca"
+  },
+  {
+    "id": "riesling",
+    "nombre": "Riesling",
+    "color": "blanca"
+  },
+  {
+    "id": "rojal-tinta",
+    "nombre": "Rojal Tinta",
+    "color": "tinta"
+  },
+  {
+    "id": "rome",
+    "nombre": "Rome",
+    "color": "blanca"
+  },
+  {
+    "id": "ruby-cabernet",
+    "nombre": "Ruby Cabernet",
+    "color": "tinta"
+  },
+  {
+    "id": "rufete",
+    "nombre": "Rufete",
+    "color": "tinta"
+  },
+  {
+    "id": "rufete-serrano-blanco",
+    "nombre": "Rufete Serrano Blanco",
+    "color": "blanca"
+  },
+  {
+    "id": "sabro",
+    "nombre": "Sabro",
+    "color": "blanca"
+  },
+  {
+    "id": "sauvignon-blanc",
+    "nombre": "Sauvignon Blanc",
+    "color": "blanca"
+  },
+  {
+    "id": "semillon",
+    "nombre": "Semillon",
+    "color": "blanca"
+  },
+  {
+    "id": "souson",
+    "nombre": "Sousón",
+    "color": "tinta"
+  },
+  {
+    "id": "sumoll-tinto",
+    "nombre": "Sumoll Tinto",
+    "color": "tinta"
+  },
+  {
+    "id": "syrah",
+    "nombre": "Syrah",
+    "color": "tinta"
+  },
+  {
+    "id": "tempranillo",
+    "nombre": "Tempranillo",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Cencibel",
+        "ambito": "Aragón, Castilla-La Mancha, Extremadura, Comunidad de Madrid, Región de Murcia, Comunitat Valenciana"
+      },
+      {
+        "nombre": "Tinto Fino",
+        "ambito": "Castilla y León, Extremadura, Comunidad de Madrid, Comunitat Valenciana"
+      },
+      {
+        "nombre": "Tinta del País",
+        "ambito": "Castilla y León"
+      },
+      {
+        "nombre": "Tinta de Toro",
+        "ambito": "Castilla y León, Cantabria"
+      },
+      {
+        "nombre": "Ull de Llebre",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "tempranillo-blanco",
+    "nombre": "Tempranillo blanco",
+    "color": "blanca"
+  },
+  {
+    "id": "tijonera",
+    "nombre": "Tijonera",
+    "color": "tinta"
+  },
+  {
+    "id": "tintilla",
+    "nombre": "Tintilla",
+    "color": "tinta"
+  },
+  {
+    "id": "tintilla-de-rota",
+    "nombre": "Tintilla de Rota",
+    "color": "tinta"
+  },
+  {
+    "id": "tinto-de-la-pampana-blanca",
+    "nombre": "Tinto de la Pámpana Blanca",
+    "color": "tinta"
+  },
+  {
+    "id": "tinto-fragoso",
+    "nombre": "Tinto Fragoso",
+    "color": "tinta"
+  },
+  {
+    "id": "tinto-jeromo",
+    "nombre": "Tinto Jeromo",
+    "color": "tinta"
+  },
+  {
+    "id": "tinto-velasco",
+    "nombre": "Tinto Velasco",
+    "color": "tinta",
+    "sinonimos": [
+      {
+        "nombre": "Frasco",
+        "ambito": "Andalucía, Castilla-La Mancha"
+      },
+      {
+        "nombre": "Blasco",
+        "ambito": "Andalucía"
+      }
+    ]
+  },
+  {
+    "id": "torrontes",
+    "nombre": "Torrontés",
+    "color": "blanca"
+  },
+  {
+    "id": "tortosi",
+    "nombre": "Tortosí",
+    "color": "blanca"
+  },
+  {
+    "id": "touriga-nacional",
+    "nombre": "Touriga Nacional",
+    "color": "tinta"
+  },
+  {
+    "id": "treixadura",
+    "nombre": "Treixadura",
+    "color": "blanca"
+  },
+  {
+    "id": "trepat",
+    "nombre": "Trepat",
+    "color": "tinta"
+  },
+  {
+    "id": "trincadeira",
+    "nombre": "Trincadeira",
+    "color": "tinta"
+  },
+  {
+    "id": "trobat",
+    "nombre": "Trobat",
+    "color": "tinta"
+  },
+  {
+    "id": "valenci-blanco",
+    "nombre": "Valencí Blanco",
+    "color": "blanca"
+  },
+  {
+    "id": "valenci-tinto",
+    "nombre": "Valencí Tinto",
+    "color": "tinta"
+  },
+  {
+    "id": "verdejo",
+    "nombre": "Verdejo",
+    "color": "blanca"
+  },
+  {
+    "id": "verdejo-negro",
+    "nombre": "Verdejo Negro",
+    "color": "tinta"
+  },
+  {
+    "id": "verdello",
+    "nombre": "Verdello",
+    "color": "blanca"
+  },
+  {
+    "id": "verdil",
+    "nombre": "Verdil",
+    "color": "blanca"
+  },
+  {
+    "id": "verdoncho",
+    "nombre": "Verdoncho",
+    "color": "blanca"
+  },
+  {
+    "id": "vermentino",
+    "nombre": "Vermentino",
+    "color": "blanca"
+  },
+  {
+    "id": "vidadillo",
+    "nombre": "Vidadillo",
+    "color": "tinta"
+  },
+  {
+    "id": "vijariego-blanco",
+    "nombre": "Vijariego Blanco",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Bigiriego",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Vigiriego",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Vigiriega",
+        "ambito": "Andalucía"
+      },
+      {
+        "nombre": "Diego",
+        "ambito": "Canarias"
+      }
+    ]
+  },
+  {
+    "id": "vijariego-negro",
+    "nombre": "Vijariego Negro",
+    "color": "tinta"
+  },
+  {
+    "id": "vinyater",
+    "nombre": "Vinyater",
+    "color": "blanca"
+  },
+  {
+    "id": "viognier",
+    "nombre": "Viognier",
+    "color": "blanca"
+  },
+  {
+    "id": "xarello",
+    "nombre": "Xarello",
+    "color": "blanca",
+    "sinonimos": [
+      {
+        "nombre": "Cartoixa",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Pansal",
+        "ambito": "Cataluña"
+      },
+      {
+        "nombre": "Pansa Blanca",
+        "ambito": "Cataluña"
+      }
+    ]
+  },
+  {
+    "id": "xarello-rosado",
+    "nombre": "Xarello rosado",
+    "color": "tinta"
+  },
+  {
+    "id": "zalema",
+    "nombre": "Zalema",
+    "color": "blanca"
+  }
+]

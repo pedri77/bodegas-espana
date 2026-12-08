@@ -1,0 +1,91 @@
+// Carga de datos en tiempo de build. Toda página lee de aquí.
+import meta from '../../data/meta.json';
+import zonasRaw from '../../data/zonas.json';
+import variedadesRaw from '../../data/variedades.json';
+
+const juntar = (mods) => Object.keys(mods).sort().flatMap((k) => mods[k].default);
+const bodegasRaw = juntar(import.meta.glob('../../data/bodegas/*.json', { eager: true }));
+const vinosRaw = juntar(import.meta.glob('../../data/vinos/*.json', { eager: true }));
+
+const porNombre = (a, b) => a.nombre.localeCompare(b.nombre, 'es');
+
+export { meta };
+export const zonas = [...zonasRaw].sort(porNombre);
+export const variedades = [...variedadesRaw].sort(porNombre);
+export const bodegas = [...bodegasRaw].sort(porNombre);
+export const vinos = [...vinosRaw].sort(porNombre);
+
+const indice = (lista) => new Map(lista.map((x) => [x.id, x]));
+export const zonaPorId = indice(zonas);
+export const variedadPorId = indice(variedades);
+export const bodegaPorId = indice(bodegas);
+
+export const zonasPrincipales = zonas.filter((z) => !z.zona_padre);
+export const subzonasDe = (id) => zonas.filter((z) => z.zona_padre === id);
+export const bodegasDeZona = (id) => {
+  const propias = new Set([id, ...subzonasDe(id).map((s) => s.id)]);
+  return bodegas.filter((b) => (b.zonas ?? []).some((z) => propias.has(z)));
+};
+export const vinosDeBodega = (id) => vinos.filter((v) => v.bodega === id);
+export const zonasDeVariedad = (id) =>
+  zonas
+    .map((z) => ({ zona: z, uso: (z.variedades ?? []).find((v) => v.variedad === id) }))
+    .filter((x) => x.uso);
+
+export const zonasPorCcaa = () => {
+  const grupos = new Map();
+  for (const z of zonasPrincipales) {
+    for (const c of z.ccaa) {
+      if (!grupos.has(c)) grupos.set(c, []);
+      grupos.get(c).push(z);
+    }
+  }
+  return [...grupos.entries()].sort((a, b) => a[0].localeCompare(b[0], 'es'));
+};
+
+export const FIGURAS = {
+  VP: 'Vino de Pago',
+  DOCa: 'Denominación de Origen Calificada',
+  DO: 'Denominación de Origen',
+  VC: 'Vino de Calidad',
+  VT: 'Vino de la Tierra',
+  subzona: 'Subzona',
+  'sin-ig': 'Sin indicación geográfica',
+};
+export const TIPOS = {
+  tinto: 'Tinto', blanco: 'Blanco', rosado: 'Rosado',
+  espumoso: 'Espumoso', generoso: 'Generoso', dulce: 'Dulce',
+};
+export const CRIANZAS = {
+  joven: 'Joven', roble: 'Roble', crianza: 'Crianza', reserva: 'Reserva',
+  'gran-reserva': 'Gran Reserva', otra: 'Otra crianza', 'sin-dato': 'Crianza sin dato',
+};
+export const GUIAS = { parker: 'Parker', penin: 'Peñín' };
+export const DETALLES = { basico: 'Ficha básica', medio: 'Ficha media', completo: 'Ficha completa' };
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+export const url = (ruta = '/') => `${base}${ruta.startsWith('/') ? ruta : '/' + ruta}`;
+export const nombreVariedad = (uso) => {
+  const v = variedadPorId.get(uso.variedad);
+  const nombre = v ? v.nombre : uso.variedad;
+  return uso.nombre_local && uso.nombre_local !== nombre ? `${uso.nombre_local} (${nombre})` : nombre;
+};
+export const REPO = 'https://github.com/pedri77/bodegas-espana';
+
+export const numero = (n, decimales = 0) =>
+  new Intl.NumberFormat('es-ES', { useGrouping: 'always', maximumFractionDigits: decimales }).format(n);
+export const vinosDeZona = (id) => {
+  const propias = new Set([id, ...subzonasDe(id).map((s) => s.id)]);
+  return vinos.filter((v) => v.zona && propias.has(v.zona));
+};
+export const nombreFuente = (f) => {
+  try { return new URL(f.url).hostname.replace(/^www\./, ''); } catch { return f.url; }
+};
+export const figuraDeVino = (v) =>
+  v.zona ? `${v.figura} ${zonaPorId.get(v.zona)?.nombre ?? ''}`.trim() : v.verificado ? FIGURAS[v.figura] : 'Figura sin confirmar';
+export const NIVEL = { basico: 1, medio: 2, completo: 3 };
+export const FALTA = {
+  basico: 'faltan vinos, coordenadas y puntuaciones',
+  medio: 'faltan el catálogo completo y las puntuaciones',
+  completo: 'catálogo y datos completos',
+};

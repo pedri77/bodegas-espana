@@ -1,0 +1,241 @@
+[
+  {
+    "id": "tarancon-finca-la-estacada--6-meses-en-barrica",
+    "bodega": "tarancon-finca-la-estacada",
+    "nombre": "Finca La Estacada 6 Meses en Barrica",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://directory.bottlebooks.me/en/producers/bodegas-finca-la-estacada,Pw0Knrgr",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "tarancon-finca-la-estacada--12-meses-en-barrica",
+    "bodega": "tarancon-finca-la-estacada",
+    "nombre": "Finca La Estacada 12 Meses en Barrica",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.encopadebalon.com/en/products/finca-la-estacada-12-meses-2022",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "tarancon-finca-la-estacada--syrah-merlot",
+    "bodega": "tarancon-finca-la-estacada",
+    "nombre": "Finca La Estacada Syrah Merlot",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.elcorteingles.es/supermercado/marcas/finca-la-estacada/",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "tarancon-finca-la-estacada--varietales",
+    "bodega": "tarancon-finca-la-estacada",
+    "nombre": "Finca La Estacada Varietales",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": false,
+    "fuentes": [
+      {
+        "url": "https://encopadebalon.com/en/products/finca-la-estacada-varietales-2018",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--cuvee-celadon",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Fontana Cuvée Celadón",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeucles.es/la-d-o-ucles-brinda-por-el-vino-y-por-el-territorio-en-el-dia-vino-d-o/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodegas-fontana--cuvee-cobalto",
+    "bodega": "fuente-de-pedro-naharro-bodegas-fontana",
+    "nombre": "Fontana Cuvée Cobalto",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeucles.es/la-d-o-ucles-brinda-por-el-vino-y-por-el-territorio-en-el-dia-vino-d-o/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodega-soledad--solmayor-blanco",
+    "bodega": "fuente-de-pedro-naharro-bodega-soledad",
+    "nombre": "Solmayor Blanco",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-dato",
+    "variedades": [
+      {
+        "variedad": "verdejo"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeucles.es/la-d-o-ucles-brinda-por-el-vino-y-por-el-territorio-en-el-dia-vino-d-o/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "fuente-de-pedro-naharro-bodega-soledad--solmayor-crianza",
+    "bodega": "fuente-de-pedro-naharro-bodega-soledad",
+    "nombre": "Solmayor Crianza",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeucles.es/la-d-o-ucles-brinda-por-el-vino-y-por-el-territorio-en-el-dia-vino-d-o/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "tarancon-finca-la-estacada--blanco-fermentado-en-barrica",
+    "bodega": "tarancon-finca-la-estacada",
+    "nombre": "La Estacada Blanco Fermentado en Barrica",
+    "zona": "ucles",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeucles.es/la-d-o-ucles-brinda-por-el-vino-y-por-el-territorio-en-el-dia-vino-d-o/",
+        "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.vinetur.com/20260512100521/ucles-brinda-en-el-monasterio-por-el-vino-y-el-territorio.html",
+        "fecha": "2026-12-08"
+      }
+    ]
+  }
+]

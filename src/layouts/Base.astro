@@ -1,0 +1,37 @@
+---
+import '../styles/global.css';
+import { url, meta, REPO } from '../lib/datos.js';
+const { titulo, descripcion = 'Zonas vinícolas, bodegas y vinos de España, con datos abiertos y fuente en cada ficha.' } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} · Bodegas de España` : 'Bodegas de España';
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="contenedor">
+      <header class="cabecera">
+        <a class="marca" href={url('/')}>Bodegas de España</a>
+        <nav class="nav" aria-label="Principal">
+          <a href={url('/zonas/')}>Zonas</a>
+          <a href={url('/variedades/')}>Variedades</a>
+          <a href={url('/bodegas/')}>Bodegas</a>
+          <a href={url('/calidad/')}>Calidad</a>
+          <a href={url('/datos/')}>Datos</a>
+        </nav>
+      </header>
+      <main><slot /></main>
+      <footer class="pie">
+        <p>Datos bajo licencia {meta.licencia}. {meta.atribucion.join(' · ')}.</p>
+        <p><a href={REPO}>Código y datos en GitHub</a> · <a href={`${REPO}/issues/new/choose`}>Corregir un dato</a></p>
+      </footer>
+    </div>
+  </body>
+</html>
