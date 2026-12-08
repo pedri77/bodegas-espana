@@ -4418,8 +4418,25 @@
       "País Vasco"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
     "variedades": [
+      {
+        "variedad": "macabeo",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "parellada",
+        "rol": "principal",
+        "color": "blanca"
+      },
+      {
+        "variedad": "xarello",
+        "rol": "principal",
+        "color": "blanca"
+      },
       {
         "variedad": "alarije",
         "rol": "autorizada",
@@ -4436,19 +4453,9 @@
         "color": "tinta"
       },
       {
-        "variedad": "macabeo",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
         "variedad": "monastrell",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "parellada",
-        "rol": "autorizada",
-        "color": "blanca"
       },
       {
         "variedad": "pinot-noir",
@@ -4459,11 +4466,6 @@
         "variedad": "trepat",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "xarello",
-        "rol": "autorizada",
-        "color": "blanca"
       }
     ],
     "verificado": true,
@@ -4482,6 +4484,16 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
+      },
+      {
+        "url": "https://www.cava.wine/es/origen/variedades-de-uva-autorizadas/",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: las tres más plantadas en la superficie inscrita"
       }
     ],
     "expediente_ue": "PDO-ES-A0735",
@@ -4492,6 +4504,11 @@
       "bodegas_no_embotelladoras": 143,
       "bodegas_embotelladoras": 200,
       "bodegas_inscritas": 343
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador del Cava",
+      "web": "https://www.cava.wine/",
+      "municipio": "Vilafranca del Penedès"
     }
   },
   {
@@ -8035,12 +8052,23 @@
       "Castilla-La Mancha"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "blanco",
+      "tinto",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [
       {
         "variedad": "airen",
-        "rol": "autorizada",
+        "rol": "principal",
         "color": "blanca"
+      },
+      {
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Cencibel"
       },
       {
         "variedad": "albarino",
@@ -8163,11 +8191,6 @@
         "color": "tinta"
       },
       {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
-      },
-      {
         "variedad": "torrontes",
         "rol": "autorizada",
         "color": "blanca"
@@ -8199,6 +8222,16 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://lamanchawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "listados de bodegas por provincia y registro (PDF)"
+      },
+      {
+        "url": "https://lamanchawines.com/uvas-2/",
+        "fecha": "2026-12-08",
+        "que": "variedades destacadas por el Consejo Regulador: airén y cencibel"
       }
     ],
     "expediente_ue": "PDO-ES-A0045",
@@ -8209,6 +8242,11 @@
       "bodegas_no_embotelladoras": 95,
       "bodegas_embotelladoras": 114,
       "bodegas_inscritas": 209
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO La Mancha",
+      "web": "https://lamanchawines.com/",
+      "municipio": "Alcázar de San Juan"
     }
   },
   {
@@ -12219,15 +12257,25 @@
       "Castilla y León"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "rosado",
+      "blanco"
+    ],
     "variedades": [
       {
-        "variedad": "alarije",
-        "rol": "autorizada",
+        "variedad": "albillo-mayor",
+        "rol": "principal",
         "color": "blanca"
       },
       {
-        "variedad": "albillo-mayor",
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta",
+        "nombre_local": "Tinta del País / Tinto Fino"
+      },
+      {
+        "variedad": "alarije",
         "rol": "autorizada",
         "color": "blanca"
       },
@@ -12265,11 +12313,6 @@
         "variedad": "monastrell",
         "rol": "autorizada",
         "color": "tinta"
-      },
-      {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
       }
     ],
     "verificado": true,
@@ -12288,6 +12331,16 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.riberadelduero.es/bodegas/resultados",
+        "fecha": "2026-12-08",
+        "que": "listado de bodegas"
+      },
+      {
+        "url": "https://www.riberadelduero.es/la-do-ribera-del-duero/variedades-de-uva",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: tempranillo (tinta) y albillo mayor (blanca)"
       }
     ],
     "expediente_ue": "PDO-ES-A0626",
@@ -12298,6 +12351,11 @@
       "bodegas_no_embotelladoras": 25,
       "bodegas_embotelladoras": 224,
       "bodegas_inscritas": 249
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Ribera del Duero",
+      "web": "https://www.riberadelduero.es/",
+      "municipio": "Roa"
     }
   },
   {
@@ -13164,8 +13222,24 @@
       "Navarra"
     ],
     "provincias": [],
-    "tipos_vino": [],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
     "variedades": [
+      {
+        "variedad": "macabeo",
+        "rol": "principal",
+        "color": "blanca",
+        "nombre_local": "Viura"
+      },
+      {
+        "variedad": "tempranillo",
+        "rol": "principal",
+        "color": "tinta"
+      },
       {
         "variedad": "alarije",
         "rol": "autorizada",
@@ -13192,11 +13266,6 @@
         "color": "tinta"
       },
       {
-        "variedad": "macabeo",
-        "rol": "autorizada",
-        "color": "blanca"
-      },
-      {
         "variedad": "maturana-blanca",
         "rol": "autorizada",
         "color": "blanca"
@@ -13215,11 +13284,6 @@
         "variedad": "sauvignon-blanc",
         "rol": "autorizada",
         "color": "blanca"
-      },
-      {
-        "variedad": "tempranillo",
-        "rol": "autorizada",
-        "color": "tinta"
       },
       {
         "variedad": "tempranillo-blanco",
@@ -13253,6 +13317,16 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://riojawine.com/es/bodegas-rioja/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
+      },
+      {
+        "url": "https://riojawine.com/es/doca-rioja/variedades-de-uva/",
+        "fecha": "2026-12-08",
+        "que": "variedades principales: tempranillo ocupa la mayor parte de la plantación y viura predomina entre las blancas"
       }
     ],
     "expediente_ue": "PDO-ES-A0117",
@@ -13263,6 +13337,11 @@
       "bodegas_no_embotelladoras": 165,
       "bodegas_embotelladoras": 587,
       "bodegas_inscritas": 752
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOCa Rioja",
+      "web": "https://riojawine.com/",
+      "municipio": "Logroño"
     }
   },
   {
@@ -18097,6 +18176,189 @@
         "url": "https://ribeirasacra.org/subzona-ribeiras-sil/es",
         "fecha": "2026-12-08",
         "que": "subzona y bodegas inscritas, Consello Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rioja--rioja-alta",
+    "nombre": "Rioja Alta",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rioja",
+    "ccaa": [
+      "La Rioja",
+      "Castilla y León"
+    ],
+    "provincias": [
+      "La Rioja",
+      "Burgos"
+    ],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riojawine.com/es/bodegas-rioja/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en el directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rioja--rioja-alavesa",
+    "nombre": "Rioja Alavesa",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rioja",
+    "ccaa": [
+      "País Vasco"
+    ],
+    "provincias": [
+      "Álava"
+    ],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riojawine.com/es/bodegas-rioja/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en el directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rioja--rioja-oriental",
+    "nombre": "Rioja Oriental",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rioja",
+    "ccaa": [
+      "La Rioja",
+      "Navarra"
+    ],
+    "provincias": [
+      "La Rioja",
+      "Navarra"
+    ],
+    "tipos_vino": [
+      "tinto",
+      "blanco",
+      "rosado",
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://riojawine.com/es/bodegas-rioja/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en el directorio de bodegas del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cava--comtats-de-barcelona",
+    "nombre": "Comtats de Barcelona",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "cava",
+    "ccaa": [
+      "Cataluña"
+    ],
+    "provincias": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en las fichas de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cava--valle-del-ebro",
+    "nombre": "Valle del Ebro",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "cava",
+    "ccaa": [
+      "Aragón",
+      "La Rioja",
+      "Navarra",
+      "País Vasco"
+    ],
+    "provincias": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en las fichas de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cava--vinedos-de-almendralejo",
+    "nombre": "Viñedos de Almendralejo",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "cava",
+    "ccaa": [
+      "Extremadura"
+    ],
+    "provincias": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en las fichas de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "cava--altos-de-levante",
+    "nombre": "Altos de Levante",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "cava",
+    "ccaa": [
+      "Comunitat Valenciana"
+    ],
+    "provincias": [],
+    "tipos_vino": [
+      "espumoso"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "zona de producción en las fichas de bodega del Consejo Regulador"
       }
     ]
   }

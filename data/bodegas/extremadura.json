@@ -84,7 +84,8 @@
     "id": "almendralejo-bodegas-oran",
     "nombre": "Bodegas Orán",
     "zonas": [
-      "ribera-del-guadiana--tierra-de-barros"
+      "ribera-del-guadiana--tierra-de-barros",
+      "cava--vinedos-de-almendralejo"
     ],
     "direccion": "Ctra Arroyo San Serván, 6, 06200 Almendralejo, Badajoz",
     "municipio": "Almendralejo",
@@ -97,6 +98,11 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-oran/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-oran-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   },
@@ -166,7 +172,8 @@
     "id": "almendralejo-bodegas-romale",
     "nombre": "Bodegas Romale",
     "zonas": [
-      "ribera-del-guadiana--tierra-de-barros"
+      "ribera-del-guadiana--tierra-de-barros",
+      "cava--vinedos-de-almendralejo"
     ],
     "direccion": "C/ Mecánica Parcela 6 Manzana D, 06200, Almendralejo",
     "municipio": "Almendralejo",
@@ -179,6 +186,11 @@
         "url": "https://riberadelguadiana.eu/bodegas/bodegas-romale/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-romale/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   },

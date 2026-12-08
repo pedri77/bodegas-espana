@@ -53,6 +53,23 @@ def guardar(fichero, bodegas, zonas_prefijo):
     viejas = {b["id"]: b for b in previas}
     ajenas = [b for b in previas if not any(z.startswith(zonas_prefijo) for z in b.get("zonas", []))]
     vistos = set(b["id"] for b in ajenas)
+    # una bodega que ya tiene ficha en otro fichero (inscrita en dos denominaciones) no se duplica: se le añade la zona
+    otras = {}
+    for f in sorted((RAIZ / "data/bodegas").glob("*.json")):
+        if f.name != fichero:
+            otras[f] = json.loads(f.read_text(encoding="utf-8"))
+    propias = []
+    for b in bodegas:
+        casa = next(((f, x) for f, lista in otras.items() for x in lista if x["id"] == b["id"]), None)
+        if casa:
+            f, x = casa
+            x["zonas"] += [z for z in b["zonas"] if z not in x["zonas"]]
+            x["fuentes"] += [q for q in b["fuentes"] if q["url"] not in [y["url"] for y in x["fuentes"]]]
+            f.write_text(json.dumps(otras[f], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print(f"  {b['id']}: ya tenía ficha en {f.name}; se le añade la zona")
+        else:
+            propias.append(b)
+    bodegas = propias
     for b in bodegas:
         base, n = b["id"], 2
         while b["id"] in vistos:
@@ -60,6 +77,10 @@ def guardar(fichero, bodegas, zonas_prefijo):
         vistos.add(b["id"])
         v = viejas.get(b["id"])
         if v:
+            extra = [z for z in v.get("zonas", []) if not z.startswith(zonas_prefijo) and z not in b["zonas"]]
+            if extra:
+                b["zonas"] += extra
+                b["fuentes"] += [q for q in v.get("fuentes", []) if q["url"] not in [y["url"] for y in b["fuentes"]]]
             for k in CONSERVAR:
                 if k in v and k not in b:
                     b[k] = v[k]
@@ -507,5 +528,275 @@ def toro(ruta):
     guardar("castilla-y-leon.json", bodegas, "toro")
 
 
+# ---------------------------------------------------------------- Rioja
+SUB_RIOJA = {"Rioja Alta": "rioja-alta", "Rioja Alavesa": "rioja-alavesa", "Rioja Oriental": "rioja-oriental"}
+CCAA_RIOJA = {"La Rioja": "La Rioja", "Álava": "País Vasco", "Navarra": "Navarra", "Burgos": "Castilla y León"}
+CP_RIOJA = {"26": "La Rioja", "01": "Álava", "31": "Navarra", "09": "Burgos"}
+EXP_RIOJA = {
+    "visita": ("Visitas a bodegas con degustación", "Visitas o actividades de viñedo", "Visitas exclusivas VIP"),
+    "cata": ("Catas / Degustaciones de vinos", "Cursos de cata", "Catas / Degustaciones de otros productos"),
+    "restaurante": ("Restaurante", "Restaurante abierto al público", "Comidas bajo petición", "Wine bar"),
+    "alojamiento": ("Hotel", "Alojamiento en bodega"),
+    "tienda": ("Tienda",),
+    "eventos": ("Eventos y reuniones de empresa", "Eventos familiares (bodas, bautizos,...)", "Conciertos", "Exposiciones"),
+}
+MINUSCULAS = ("de", "del", "la", "las", "los", "y", "e", "el", "en")
+
+
+def titulo_si_mayusculas(n):
+    if n.isupper() and len(n) > 4:
+        n = " ".join(p.lower() if p.lower() in MINUSCULAS and i else p.capitalize() for i, p in enumerate(n.split()))
+    return n
+
+
+def uri(u):
+    u = (u or "").strip()
+    return u if re.fullmatch(r"https?://[A-Za-z0-9.-]+\.[a-z]{2,}(/[\w./%~+?=&#-]*)?", u) else None
+
+
+def rioja(ruta):
+    """JSON del directorio de bodegas del Consejo Regulador (variable dcWineryData de riojawine.com/es/bodegas-rioja/)."""
+    bodegas, cuenta = [], {}
+    for x in json.loads(Path(ruta).read_text(encoding="utf-8")):
+        nombre, razon = nombre_y_razon(titulo_si_mayusculas(limpio(x["name"])))
+        cp = (x.get("cp") or "").strip().zfill(5) if (x.get("cp") or "").strip().isdigit() else None
+        provincia = x.get("province") or CP_RIOJA.get((cp or "")[:2])
+        if not nombre or provincia not in CCAA_RIOJA:
+            print("  descartada:", x["name"], "|", x.get("province"), cp); continue
+        municipio = limpio(x.get("city") or "") or None
+        sub = SUB_RIOJA.get(x.get("zone_name"))
+        fuente = {"url": x["permalink"], "fecha": FECHA}
+        etiquetas = [a for k in ("visit-types", "facilities") for a in x["attributes"].get(k, [])]
+        exps = []
+        for tipo, claves in EXP_RIOJA.items():
+            hay = [e for e in dict.fromkeys(etiquetas) if e in claves]
+            if hay:
+                e = {"tipo": tipo, "detalle": "; ".join(hay)}
+                if tipo == "visita" and uri(x.get("url_visits")):
+                    e["reserva_url"] = uri(x["url_visits"])
+                e["fuentes"] = [fuente]
+                exps.append(e)
+        b = {"id": f"{slug(municipio or 'rioja')}-{slug(nombre)}", "nombre": nombre}
+        if razon:
+            b["razon_social"] = razon
+        b["zonas"] = [f"rioja--{sub}" if sub else "rioja"]
+        # dirección y coordenadas: solo sociedades, cooperativas o bodegas que anuncian visitas en el directorio
+        publica = ES_SOCIEDAD(razon, nombre) or bool(exps)
+        calle = limpio(x.get("address") or "")
+        if publica and calle and municipio:
+            b["direccion"] = re.sub(r",\s*España$", "", calle)
+        if municipio:
+            b["municipio"] = municipio
+        b.update(provincia=provincia, ccaa=CCAA_RIOJA[provincia])
+        try:
+            lat, lon = float(x["lat"]), float(x["lng"])
+            if publica and 41.8 < lat < 42.8 and -3.3 < lon < -1.5:
+                b["coordenadas"] = [round(lon, 5), round(lat, 5)]
+        except (TypeError, ValueError):
+            pass
+        if web(x.get("url") or ""):
+            b["web"] = web(x["url"])
+        if exps:
+            b["visitas"] = any(e["tipo"] == "visita" for e in exps)
+            b["experiencias"] = exps
+        b.update(detalle="basico", verificado=True, fuentes=[dict(fuente, que="ficha del directorio de bodegas del Consejo Regulador" + (f"; zona {x['zone_name']}" if sub else ""))])
+        bodegas.append(b)
+        cuenta[x.get("zone_name")] = cuenta.get(x.get("zone_name"), 0) + 1
+    guardar("rioja.json", bodegas, "rioja")
+    print(f"  por zona: {cuenta}")
+    print(f"  con municipio: {sum(1 for b in bodegas if 'municipio' in b)}, con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, con coordenadas: {sum(1 for b in bodegas if 'coordenadas' in b)}, con experiencias: {sum(1 for b in bodegas if 'experiencias' in b)}")
+
+
+# ---------------------------------------------------------------- Ribera del Duero
+EXP_RIBERA = {
+    "visita": ("Visita guiada",), "cata": ("Sala de catas", "Curso de cata"), "restaurante": ("Alojamiento y restaurante",),
+    "alojamiento": ("Alojamiento y restaurante",), "tienda": ("Tienda",), "eventos": ("Celebraciones", "Reuniones", "Conferencias", "Exposiciones"),
+}
+PROV_RIBERA = ("Burgos", "Valladolid", "Soria", "Segovia")
+NO_BODEGA = re.compile(r"^(prueba\d*|my updated title|consejo regulador.*)$", re.I)
+NOMBRE_PILA = r"^(asunci[oó]n|david|mercedes|alejandro|carlos|jes[uú]s|jorge|jos[eé]|juan|mar[ií]a|rafael|ra[uú]l|antonio|francisco|manuel|pedro|luis|miguel|[aá]ngel|javier|fernando|pablo|ana|carmen)\b"
+SOCIEDAD_O_BODEGA = r"\b(S\.?\s?L\.?U?|S\.?\s?A\.?U?|S\.?\s?C\.?L?|S\.?\s?COOP|SDAD|COOP|C\.?B|S\.?A\.?T|SLL)\b\.?|bodega|viñ|vin[oí]|pago|dominio|hacienda|finca|cepa|wine|lagar|celler|cava"
+
+
+def capital(t):
+    """Pasa a tipo título un texto en mayúsculas, sin tocar las siglas de la forma jurídica."""
+    if not t.isupper():
+        return t
+    def palabra(p, i):
+        if re.fullmatch(r"(S\.?L\.?U?\.?|S\.?A\.?[UT]?\.?|S\.?C\.?L?\.?|C\.?B\.?|SLL|SCEC|S\.?COOP\.?|C-?LM|CLM|AB),?", p):
+            return p
+        if p.lower() in MINUSCULAS and i:
+            return p.lower()
+        return re.sub(r"[^\W\d_]+", lambda m: m.group(0).lower() if m.group(0).lower() in MINUSCULAS and m.start() else m.group(0).capitalize(), p)
+    return " ".join(palabra(p, i) for i, p in enumerate(t.split()))
+
+
+def bloque_postal(L, desde, hasta):
+    """Devuelve (calle, cp, municipio, provincia) del bloque de líneas que sigue a 'desde'."""
+    if desde not in L:
+        return None
+    i = L.index(desde)
+    B = []
+    for l in L[i + 1:i + 9]:
+        if l in hasta or l.endswith(":"):
+            break
+        B.append(l)
+    k = next((n for n, l in enumerate(B) if re.fullmatch(r"\d{5}", l)), None)
+    if k is None or len(B) < k + 3 or B[k + 2] not in PROV_RIBERA:
+        return None
+    return (" ".join(B[:k]) or None, B[k], capital(B[k + 1]), B[k + 2])
+
+
+def ribera_del_duero(carpeta):
+    BASE = "https://www.riberadelduero.es/bodegas/"
+    bodegas, fuera = [], []
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.html"))):
+        t = Path(f).read_text(encoding="utf-8", errors="ignore")
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
+        titulo = limpio(h1.group(1)).rstrip(". ") if h1 else ""
+        if not titulo or NO_BODEGA.match(titulo):
+            fuera.append(f"{titulo or Path(f).stem} (no es una bodega)"); continue
+        if not re.search(SOCIEDAD_O_BODEGA, titulo, flags=re.I) and re.search(NOMBRE_PILA, titulo, flags=re.I):
+            fuera.append("titular persona física"); continue
+        nombre, razon = nombre_y_razon(capital(titulo))
+        L = texto_plano(t)
+        contacto = bloque_postal(L, "Dirección y contacto", ("Marcas", "Datos de la sociedad"))
+        social = bloque_postal(L, "Datos de la sociedad", ("Servicios",))
+        calle, cp, municipio, provincia = contacto or social or (None, None, None, None)
+        marcas = []
+        if "Marcas" in L and "Datos de la sociedad" in L:
+            marcas = [m for m in L[L.index("Marcas") + 1:L.index("Datos de la sociedad")] if len(m) < 60]
+        w = re.search(r"Web:\s*</[^>]+>\s*(?:<[^>]+>\s*)*<a [^>]*href=\"([^\"]+)\"", t)
+        sitio = web(w.group(1)) if w else None
+        servicios = []
+        if "Servicios" in L:
+            i = len(L) - 1 - L[::-1].index("Servicios")
+            for x in L[i + 1:i + 40]:
+                if x.startswith("(Informaci") or x == "Navegación principal":
+                    break
+                servicios.append(x)
+        fuente = {"url": BASE + Path(f).stem, "fecha": FECHA}
+        exps = []
+        for tipo, claves in EXP_RIBERA.items():
+            hay = [x for x in servicios if x in claves]
+            if hay:
+                exps.append({"tipo": tipo, "detalle": "; ".join(hay) + " (información aportada por la bodega)", "fuentes": [fuente]})
+        b = {"id": f"{slug(municipio or 'ribera-del-duero')}-{slug(nombre)}", "nombre": nombre}
+        if razon:
+            b["razon_social"] = razon
+        b["zonas"] = ["ribera-del-duero"]
+        if contacto and calle and (ES_SOCIEDAD(razon, nombre) or exps):
+            b["direccion"] = f"{capital(calle)}, {cp} {municipio}"
+        if municipio:
+            b["municipio"] = municipio
+        b.update(provincia=provincia or "Burgos", ccaa="Castilla y León")
+        if sitio:
+            b["web"] = sitio
+        if exps:
+            b["visitas"] = any(e["tipo"] == "visita" for e in exps)
+            b["experiencias"] = exps
+        if marcas:
+            b["marcas"] = marcas
+        b.update(detalle="basico", verificado=True, fuentes=[dict(fuente, que="ficha de bodega del Consejo Regulador")])
+        if not provincia:
+            fuera.append(f"{nombre} (sin dirección en la ficha)"); continue
+        bodegas.append(b)
+    guardar("castilla-y-leon.json", bodegas, "ribera-del-duero")
+    import collections
+    print(f"  no cargadas: {len(fuera)} {dict(collections.Counter(re.sub(r'^.*\((.*)\)$', r'\1', x) for x in fuera))}")
+    print(f"  por provincia: {dict(collections.Counter(b['provincia'] for b in bodegas))}")
+    print(f"  con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, con marcas: {sum(1 for b in bodegas if 'marcas' in b)}, con experiencias: {sum(1 for b in bodegas if 'experiencias' in b)}")
+
+
+# ---------------------------------------------------------------- Cava
+SUB_CAVA = {"COMTATS DE BARCELONA": "comtats-de-barcelona", "VALLE DEL EBRO": "valle-del-ebro", "VIÑEDOS DE ALMENDRALEJO": "vinedos-de-almendralejo", "ALTOS DE LEVANTE": "altos-de-levante"}
+CP_CAVA = {"08": ("Barcelona", "Cataluña"), "43": ("Tarragona", "Cataluña"), "25": ("Lleida", "Cataluña"), "17": ("Girona", "Cataluña"), "50": ("Zaragoza", "Aragón"),
+           "46": ("Valencia", "Comunitat Valenciana"), "06": ("Badajoz", "Extremadura"), "26": ("La Rioja", "La Rioja"), "31": ("Navarra", "Navarra"), "01": ("Álava", "País Vasco"), "09": ("Burgos", "Castilla y León")}
+
+
+def cava(carpeta):
+    BASE = "https://www.cava.wine/es/bodegas/"
+    bodegas, fuera, cuenta = [], [], {}
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.html"))):
+        t = Path(f).read_text(encoding="utf-8", errors="ignore")
+        L = texto_plano(t)
+        if "Contacto" not in L or "Las Bodegas de la D.O. Cava" not in L:
+            fuera.append(Path(f).stem); continue
+        i, j = L.index("Contacto"), L.index("Las Bodegas de la D.O. Cava")
+        B = L[i + 1:j]
+        cp = next((x for x in B if re.fullmatch(r"\d{5}", x)), None)
+        zi = next((n for n, l in enumerate(L[:i]) if l in SUB_CAVA), None)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
+        titulo = limpio(h1.group(1)) if h1 else (L[zi + 1] if zi is not None else "")
+        if not titulo or not cp or cp[:2] not in CP_CAVA:
+            fuera.append(Path(f).stem); continue
+        nombre, razon = nombre_y_razon(capital(titulo))
+        k = B.index(cp)
+        municipio = B[k - 1] if k >= 1 else None
+        calle = B[k - 2] if k >= 2 and "@" not in B[k - 2] and not re.match(r"^(www\.|http|\+?\d[\d ]+$)", B[k - 2]) else None
+        sitio = next((web(x) for x in B if re.match(r"^(www\.|https?://)", x)), None)
+        sub = SUB_CAVA[L[zi]] if zi is not None else None
+        provincia, ccaa = CP_CAVA[cp[:2]]
+        fuente = {"url": BASE + Path(f).stem + "/", "fecha": FECHA}
+        exps = []
+        if "Enoturismo" in L[zi or 0:i]:
+            exps.append({"tipo": "visita", "detalle": "Enoturismo, según la ficha del Consejo Regulador", "fuentes": [fuente]})
+        if "Tienda Online" in L[zi or 0:i]:
+            exps.append({"tipo": "tienda", "detalle": "Tienda en línea", "fuentes": [fuente]})
+        b = {"id": f"{slug(municipio or 'cava')}-{slug(nombre)}", "nombre": nombre}
+        if razon:
+            b["razon_social"] = razon
+        b["zonas"] = [f"cava--{sub}" if sub else "cava"]
+        if calle and municipio and (ES_SOCIEDAD(razon, nombre) or exps):
+            b["direccion"] = f"{calle}, {cp} {municipio}"
+        if municipio:
+            b["municipio"] = municipio
+        b.update(provincia=provincia, ccaa=ccaa)
+        if sitio:
+            b["web"] = sitio
+        if exps:
+            b["visitas"] = any(e["tipo"] == "visita" for e in exps)
+            b["experiencias"] = exps
+        b.update(detalle="basico", verificado=True, fuentes=[dict(fuente, que="ficha de bodega del Consejo Regulador")])
+        bodegas.append(b)
+        cuenta[sub] = cuenta.get(sub, 0) + 1
+    guardar("cava.json", bodegas, "cava")
+    print(f"  no cargadas: {fuera}; por zona: {cuenta}")
+    print(f"  con web: {sum(1 for b in bodegas if 'web' in b)}, con dirección: {sum(1 for b in bodegas if 'direccion' in b)}, visitables: {sum(1 for b in bodegas if b.get('visitas'))}")
+
+
+# ---------------------------------------------------------------- La Mancha
+def la_mancha(carpeta):
+    """Listados en PDF del Consejo Regulador por provincia y registro (elaboradoras, crianza, comercializadoras), pasados a texto con pdftotext -layout."""
+    PROV = {"albacete": "Albacete", "real": "Ciudad Real", "cuenca": "Cuenca", "toledo": "Toledo"}
+    REG = {"elabor": "elaboradoras", "crianza": "crianza", "comercializ": "comercializadoras"}
+    vistas, fuera = {}, 0
+    for f in sorted(glob.glob(str(Path(carpeta) / "*.txt"))):
+        stem = Path(f).stem
+        provincia = next(v for k, v in PROV.items() if k in stem.lower())
+        registro = next(v for k, v in REG.items() if k in stem.lower())
+        url = next(u for u in re.findall(r"https://lamanchawines.com/wp-content/uploads/[^\"]+\.pdf", (Path(carpeta).parent / "mancha.html").read_text(errors="ignore")) if u.endswith("/" + stem + ".pdf"))
+        for linea in Path(f).read_text(encoding="utf-8").splitlines():
+            c = [x.strip() for x in re.split(r"\s{2,}", linea.strip()) if x.strip()]
+            if len(c) < 2 or c[0].startswith("Nombre comercial") or "@" in c[0] or "@" in c[1] or re.fullmatch(r"[\d ]+", c[1]):
+                continue
+            titulo, poblacion = c[0], c[1]
+            poblacion = re.sub(r"^(.*), (La|El|Los|Las)$", r"\2 \1", poblacion)
+            titulo = re.sub(r"^(.*?,\s?S\.?[LA]\.?U?\.?)-.*$", r"\1", titulo).rstrip(" ,")  # el PDF corta la cola de algunos nombres
+            if not re.search(SOCIEDAD_O_BODEGA + r"|cooperativa|vin[ií]cola", titulo, flags=re.I) and re.search(NOMBRE_PILA, titulo, flags=re.I):
+                fuera += 1; continue
+            nombre, razon = nombre_y_razon(capital(titulo))
+            clave = (slug(titulo), slug(poblacion))
+            b = vistas.setdefault(clave, {"id": f"{slug(poblacion)}-{slug(nombre)}", "nombre": nombre, **({"razon_social": capital(titulo)} if razon else {}), "zonas": ["la-mancha"],
+                                          "municipio": poblacion, "provincia": provincia, "ccaa": "Castilla-La Mancha", "detalle": "basico", "verificado": True, "fuentes": []})
+            if not any(x["url"] == url for x in b["fuentes"]):
+                b["fuentes"].append({"url": url, "fecha": FECHA, "que": f"registro de bodegas {registro} del Consejo Regulador, {provincia}"})
+    bodegas = list(vistas.values())
+    guardar("castilla-la-mancha.json", bodegas, "la-mancha")
+    import collections
+    print(f"  líneas a nombre de una persona física, no cargadas: {fuera}; por provincia: {dict(collections.Counter(b['provincia'] for b in bodegas))}")
+
+
 if __name__ == "__main__":
-    {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro}[sys.argv[1]](sys.argv[2])
+    {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha}[sys.argv[1]](sys.argv[2])

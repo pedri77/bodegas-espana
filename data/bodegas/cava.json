@@ -1,0 +1,5013 @@
+[
+  {
+    "id": "nulles-adernats-vinicola-de-nulles",
+    "nombre": "ADERNATS - Vinícola de Nulles",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ Estació, s/n, 43887 Nulles",
+    "municipio": "Nulles",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.adernats.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/adernats-vinicola-de-nulles/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/adernats-vinicola-de-nulles/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/adernats-vinicola-de-nulles/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "llorenc-del-penedes-agricola-i-seccio-de-credit-de-llorenc-del-penedes-sccl",
+    "nombre": "Agrícola I Secció de Crèdit de Llorenç del Penedès,Sccl",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Llorenç del Penedès",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.coopllorenc.cat/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/agricola-i-seccio-de-credit-de-llorenc-del-penedessccl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "alella-art-laieta-d-alta-alella",
+    "nombre": "ART LAIETÀ d'Alta Alella",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Camí Baix de Tiana, s/n, 08328 Alella",
+    "municipio": "Alella",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.artlaieta.wine/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/art-laieta-dalta-alella/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/art-laieta-dalta-alella/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/art-laieta-dalta-alella/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-artcava",
+    "nombre": "Artcava",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Can Batlle, 08793 Avinyonet del Penedès",
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.artcava.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/artcava/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/artcava/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/artcava/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-avinyo",
+    "nombre": "Avinyó",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "MASIA CAN FONTANALS, 08793 Avinyonet del Penedès",
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.avinyo.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/avinyo/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/avinyo/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santa-fe-del-penedes-baldus-jane-santacana",
+    "nombre": "Baldús Jané Santacana",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Finca Baldús, 9 -Plaça de les Alzines, 08792 Santa Fe del Penedès",
+    "municipio": "Santa Fe del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.janesantacana.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/baldus-jane-santacana/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/baldus-jane-santacana/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/baldus-jane-santacana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-batllori",
+    "nombre": "Batllori",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Els Casots s/n, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.fincabatllori.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/batllori/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/batllori/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/batllori/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-bertha",
+    "nombre": "Bertha",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carretera de Sant Sadurní a Vilafranca km. 2,4, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bertha/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bertha/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bertha/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-blancher-capdevila-pujol",
+    "nombre": "Blancher Capdevila Pujol",
+    "razon_social": "Blancher Capdevila Pujol S.A",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Plaça Pont Roma, Edifici Blancher, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.blancher.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/blancher-capdevila-pujol-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/blancher-capdevila-pujol-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/blancher-capdevila-pujol-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-bodega-san-valero",
+    "nombre": "Bodega San Valero",
+    "zonas": [
+      "cava--valle-del-ebro"
+    ],
+    "direccion": "Carretera nacional 330 km 450, 50400 Cariñena",
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.sanvalero.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "solivella-bodega-sanstrave",
+    "nombre": "Bodega Sanstravé",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ DE LA CONCA 10, 43412 Solivella",
+    "municipio": "Solivella",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.sanstrave.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodega-sanstrave/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodega-sanstrave/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodega-sanstrave/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-del-penedes-bodegas-capita-vidal",
+    "nombre": "Bodegas Capità Vidal",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Ctra C-15, Vilafranca-Igualada km, 21, 08733 El Pla del Penedès",
+    "municipio": "El Pla del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.capitavidal.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-capita-vidal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-capita-vidal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-capita-vidal/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-bodegas-dehesa-de-arriba-grupo-martinez-paiva",
+    "nombre": "Bodegas Dehesa de Arriba (Grupo Martínez Paiva)",
+    "zonas": [
+      "cava--vinedos-de-almendralejo"
+    ],
+    "direccion": "Calle Cabezo Gordo S/N, 06200 Almendralejo",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "web": "https://www.bodegasmartinezpaiva.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-dehesa-de-arriba-grupo-martinez-paiva/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-dehesa-de-arriba-grupo-martinez-paiva/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-dehesa-de-arriba-grupo-martinez-paiva/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "oyon-bodegas-faustino",
+    "nombre": "Bodegas Faustino",
+    "razon_social": "Bodegas Faustino, SL",
+    "zonas": [
+      "cava--valle-del-ebro"
+    ],
+    "direccion": "Carretera de Logroño, s/n, 01320 Oyón",
+    "municipio": "Oyón",
+    "provincia": "Álava",
+    "ccaa": "País Vasco",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-hispanosuizas",
+    "nombre": "Bodegas Hispanosuizas",
+    "razon_social": "Bodegas Hispanosuizas S.L.",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "CTRA. NACIONAL 322 KM 451,2, 46357 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ainzon-bodegas-langa",
+    "nombre": "Bodegas Langa",
+    "zonas": [
+      "cava"
+    ],
+    "direccion": "CTRA. N-II, KM. 241,700, 50300 Ainzón",
+    "municipio": "Ainzón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.bodegas-langa.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-langa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-langa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "ainzon-bodegas-monasterio-de-veruela",
+    "nombre": "Bodegas Monasterio de Veruela",
+    "zonas": [
+      "cava--valle-del-ebro"
+    ],
+    "direccion": "BODEGAS BAJAS S/N, 50570 Ainzón",
+    "municipio": "Ainzón",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-monasterio-de-veruela/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-monasterio-de-veruela/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-monasterio-de-veruela/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-bodegas-pinord",
+    "nombre": "Bodegas Pinord",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CARRER DOCTOR PASTEUR 6, 08720 Vilafranca del Penedès",
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.pinord.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-pinord/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-pinord/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-bodegas-torre-oria",
+    "nombre": "Bodegas Torre Oria",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ],
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "visitas": true
+  },
+  {
+    "id": "garriguella-bodegas-trobat",
+    "nombre": "Bodegas Trobat",
+    "razon_social": "Bodegas Trobat S.A",
+    "zonas": [
+      "cava"
+    ],
+    "direccion": "C/CASTELLO,10, 17780 Garriguella",
+    "municipio": "Garriguella",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.bodegastrobat.com/es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-trobat-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-trobat-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-trobat-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-esteve-sesrovires-bodegues-ca-n-estella",
+    "nombre": "Bodegues Ca n'Estella",
+    "razon_social": "Bodegues Ca n'Estella S.L.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Ca n'Estella s/n, 08635 Sant Esteve Sesrovires",
+    "municipio": "Sant Esteve Sesrovires",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.fincacanestella.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegues-ca-nestella-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegues-ca-nestella-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegues-ca-nestella-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-bodegues-sumarroca",
+    "nombre": "Bodegues Sumarroca",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Molí Coloma. Barri el Rebato s/n, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.sumarroca.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegues-sumarroca/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegues-sumarroca/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegues-sumarroca/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-bolet-organic-wines-cavas",
+    "nombre": "Bolet Organic Wines & Cavas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "FINCA MAS LLUET s/n, 08732 Castellvi de la Marca",
+    "municipio": "Castellvi de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavasbolet.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bolet-organic-wines-cavas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bolet-organic-wines-cavas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/bolet-organic-wines-cavas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-buti-masana",
+    "nombre": "Buti Masana",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carrer Tinent Coronel Sagués, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.butimasana.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/buti-masana/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/buti-masana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-quinti-de-mediona-can-sala",
+    "nombre": "Can Sala",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "PONENT 1, 08777 Sant Quintí de Mediona",
+    "municipio": "Sant Quintí de Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.ferrerwines.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/can-sala/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/can-sala/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/can-sala/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-canals-casanovas",
+    "nombre": "Canals Casanovas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Canals Casanovas, s/n Lavern, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/canals-casanovas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/canals-casanovas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/canals-casanovas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-canals-domingo",
+    "nombre": "Canals & Domingo",
+    "razon_social": "Canals & Domingo, S.L.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Cami Casetes Mir s/n, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.canalsdomingo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/canals-domingo-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-canals-munne",
+    "nombre": "Canals & Munne",
+    "razon_social": "Canals & Munne SL.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Plaça Pau Casals, 6, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.canalsimunne.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/canals-munne-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/canals-munne-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/canals-munne-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-del-penedes-canals-nadal",
+    "nombre": "Canals Nadal",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Ponent, 2, 08733 El Pla del Penedès",
+    "municipio": "El Pla del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/canals-nadal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/canals-nadal/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-carol-valles",
+    "nombre": "Carol Vallès",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Can Parellada s/n, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cellerscarol.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/carol-valles/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/carol-valles/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/carol-valles/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-casa-ravella",
+    "nombre": "Casa Ravella",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Casa Ravella, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.casaravella.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/casa-ravella/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/casa-ravella/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-llorenc-d-hortons-castell-d-age",
+    "nombre": "Castell D'Age",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Llorenç d’Hortons",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/castell-dage/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vila-rodona-castell-d-or",
+    "nombre": "Castell d'Or",
+    "zonas": [
+      "cava"
+    ],
+    "direccion": "Ctra. de Santes Creus, 43814 Vila-rodona",
+    "municipio": "Vila-rodona",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.castelldor.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/castell-dor/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/castell-dor/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/castell-dor/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-castelo-de-pedregosa",
+    "nombre": "Castelo de Pedregosa",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Ctra. BP-2151 Km 10,5, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.castelodepedregosa.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/castelo-de-pedregosa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/castelo-de-pedregosa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/castelo-de-pedregosa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-cava-almirall",
+    "nombre": "Cava Almirall",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.almirallcava.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-almirall/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-cava-berdie",
+    "nombre": "Cava Berdié",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "LES CONILLERES 1, 08732 Castellvi de la Marca",
+    "municipio": "Castellvi de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavaberdie.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-berdie/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-berdie/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-berdie/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-cava-el-mas-ferrer",
+    "nombre": "Cava el Mas Ferrer",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "SANT SEBASTIA 25 CA L´AVI, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-el-mas-ferrer/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-el-mas-ferrer/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-el-mas-ferrer/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-cava-esmel",
+    "nombre": "Cava Esmel",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/Alacant, 21, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.familiaesmel.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-esmel/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-esmel/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-cava-hotel-mastinell",
+    "nombre": "Cava & Hotel Mastinell",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CTRA. VILAFRANCA A SANT MARTI SARROCA, KM. 0,5, 08720 Vilafranca del Penedès",
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.mastinell.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-hotel-mastinell/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-hotel-mastinell/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-hotel-mastinell/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-cava-josep-m-ferret-guasch",
+    "nombre": "Cava Josep M. Ferret Guasch",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "BARRI L'ALZINAR, 68, 08736 Font-Rubí",
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.ferretguasch.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-josep-m-ferret-guasch/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-josep-m-ferret-guasch/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-josep-m-ferret-guasch/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "nulles-cava-magrinya-calaf",
+    "nombre": "Cava Magrinyà Calaf",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Nulles",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.magrinyacalaf.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-magrinya-calaf/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-cava-miquel-pons",
+    "nombre": "Cava Miquel Pons",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Baix Llobregat, 5, 08792 La Granada",
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavamiquelpons.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-miquel-pons/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-miquel-pons/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "olerdola-cava-torreblanca-grimau",
+    "nombre": "Cava Torreblanca Grimau",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Torreblanca S/N, 08734 Olérdola",
+    "municipio": "Olérdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavatorreblanca.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-torreblanca-grimau/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-torreblanca-grimau/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-cava-varias",
+    "nombre": "Cava Varias",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Plaça Manuel Raventós, 8, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavavarias.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-varias/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cava-varias/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cava-varias/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "olerdola-cavas-hill",
+    "nombre": "Cavas Hill",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Bonavista, 2, 08734 Olérdola",
+    "municipio": "Olérdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavashill.es/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cavas-hill/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cavas-hill/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-cavas-marevia",
+    "nombre": "Cavas Marevia",
+    "razon_social": "Cavas Marevia, S.L.U",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "C/ Construcción 74- P.I. El Romeral, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.cavasmarevia.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cavas-marevia-slu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cavas-marevia-slu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "odena-caves-bohigas",
+    "nombre": "Caves Bohigas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "FINCA CAN MACIÀ S/N, 08711 Odena",
+    "municipio": "Odena",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.fermibohigas.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-bohigas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-bohigas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-bohigas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-caves-naveran",
+    "nombre": "Caves Naveran",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "MASIA CAN PARELLADA, SANT MARTI SADEVESA, 08775 Torrelavit",
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.naveran.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-naveran/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-naveran/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-caves-planas-albareda",
+    "nombre": "Caves Planas Albareda",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Vilobí del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.planasalbareda.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-planas-albareda/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-caves-romagosa-torne",
+    "nombre": "Caves Romagosa Torné",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Barri De La Serra De Baix 24, 08731 Sant Martí Sarroca",
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.romagosatorne.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-caves-soler-jove",
+    "nombre": "Caves Soler Jové",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.solerjove.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-soler-jove/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-caves-ventura-soler",
+    "nombre": "Caves Ventura Soler",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CINTURÓ CIRCUMVAL·LACIÓ, KM 0,5, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-caves-vilarnau",
+    "nombre": "Caves Vilarnau",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CTRA ESPIELLS KM 1,4, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vilarnau.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pira-celler-carles-andreu",
+    "nombre": "Celler Carles Andreu",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "c/ Sant Sebastià 19, 43423 Pira",
+    "municipio": "Pira",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavandreu.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-carles-andreu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/celler-carles-andreu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "artes-celler-cooperatiu-d-artes-artium",
+    "nombre": "Celler Cooperatiu d'Artés (ARTIUM)",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/Rocafort,44, 08271 Artés",
+    "municipio": "Artés",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavesartium.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-cooperatiu-dartes-artium/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-cooperatiu-dartes-artium/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/celler-cooperatiu-dartes-artium/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-celler-eudald-massana",
+    "nombre": "Celler Eudald Massana",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Finca El Maset s/n, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.massananoya.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-quinti-de-mediona-celler-jordi-lluch-vinya-escude",
+    "nombre": "Celler Jordi Lluch - Vinya Escudé",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Barrio Les Casetes 1, 08777 Sant Quintí de Mediona",
+    "municipio": "Sant Quintí de Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vinyaescude.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-jordi-lluch-vinya-escude/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-jordi-lluch-vinya-escude/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/celler-jordi-lluch-vinya-escude/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-del-penedes-celler-parato",
+    "nombre": "Celler Parató",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Can Respall de Renardes s/n, 08733 El Pla del Penedès",
+    "municipio": "El Pla del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.parato.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-parato/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-parato/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/celler-parato/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-celler-vell-cava",
+    "nombre": "Celler Vell Cava",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Partida Mas Solanes, s/n, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-vell-cava/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/celler-vell-cava/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/celler-vell-cava/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-del-penedes-cellers-alsina-sl-alsina-sarda",
+    "nombre": "Cellers Alsina SL Alsina & Sardà",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "El Pla del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cellers-alsina-sl-alsina-sarda/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-chozas-carrascal",
+    "nombre": "Chozas Carrascal",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "San Antonio de Requena, Valencia, 46390 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/chozas-carrascal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/chozas-carrascal/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/chozas-carrascal/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-codorniu",
+    "nombre": "Codorníu",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Avda Jaume Codorníu s/n, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.visitascodorniu.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/codorniu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/codorniu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/codorniu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-conde-de-valicourt",
+    "nombre": "Conde de Valicourt",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.condedevalicourt.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/conde-de-valicourt/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-covides-sccl",
+    "nombre": "Covides Sccl",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "FINCA PRUNAMALA, CTRA DE VILAFRANCA-ST SADURNI KM 1, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.covides.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/covides-sccl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/covides-sccl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/covides-sccl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-cusco-berga",
+    "nombre": "Cuscó Berga",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/Esplugues, 7, 08793 Avinyonet del Penedès",
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cusco-berga/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/cusco-berga/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/cusco-berga/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-jaume-dels-domenys-domenio-wines-by-cellers-domenys",
+    "nombre": "Domenio Wines by Cellers Domenys",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carrer Prat de la Riba, 18, 43713 Sant Jaume dels Domenys",
+    "municipio": "Sant Jaume dels Domenys",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.domeniowines.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/domenio-wines-by-cellers-domenys/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/domenio-wines-by-cellers-domenys/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/domenio-wines-by-cellers-domenys/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-domingo-jove-marti",
+    "nombre": "Domingo Jové Martí",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/domingo-jove-marti/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-dominio-de-la-vega",
+    "nombre": "Dominio de la Vega",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "CTRA. MADRID-VALENCIA, KM 270, 46390 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-el-xamfra",
+    "nombre": "El Xamfrà",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/el-xamfra/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-escola-agraria-de-viticultura-i-enologia-merce-rossell-i-domenech",
+    "nombre": "Escola Agrària de Viticultura i Enologia Mercè Rossell i Domènech",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Barri Espiells s/n, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.escolaespiells.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/escola-agraria-de-viticultura-i-enologia-merce-rossell-i-domenech/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/escola-agraria-de-viticultura-i-enologia-merce-rossell-i-domenech/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-ferre-i-catasus",
+    "nombre": "Ferré i Catasús",
+    "razon_social": "Ferré i Catasús S.L.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carretera Sant Sadurní km 8, 08792 La Granada",
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.ferreicatasus.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/ferre-i-catasus-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/ferre-i-catasus-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/ferre-i-catasus-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-finca-san-blas",
+    "nombre": "Finca San Blas",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "Partida de San Blas s/n Camino del Duende, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/finca-san-blas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/finca-san-blas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/finca-san-blas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "aranda-de-duero-finca-torremilanos-bodegas-penalba-lopez",
+    "nombre": "Finca Torremilanos (Bodegas Peñalba López)",
+    "zonas": [
+      "cava"
+    ],
+    "direccion": "Finca Torremilanos, 09400 Aranda de Duero",
+    "municipio": "Aranda de Duero",
+    "provincia": "Burgos",
+    "ccaa": "Castilla y León",
+    "web": "https://www.torremilanos.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/finca-torremilanos-bodegas-penalba-lopez/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/finca-torremilanos-bodegas-penalba-lopez/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/finca-torremilanos-bodegas-penalba-lopez/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "olerdola-finca-valldosera",
+    "nombre": "Finca Valldosera",
+    "razon_social": "Finca Valldosera, S.A.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Les Garrigues, S/N. Can Trabal, 08734 Olérdola",
+    "municipio": "Olérdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.fincavalldosera.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/finca-valldosera-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/finca-valldosera-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-fonpinet",
+    "nombre": "Fonpinet",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Joan Maragall, 14, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.fonpinet.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/fonpinet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/fonpinet/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "capmany-freixa-rigau",
+    "nombre": "Freixa Rigau",
+    "razon_social": "Freixa Rigau, S.A.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ SANTA LLÚCIA 15, 17750 Capmany",
+    "municipio": "Capmany",
+    "provincia": "Girona",
+    "ccaa": "Cataluña",
+    "web": "https://www.grupoliveda.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/freixa-rigau-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/freixa-rigau-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-freixenet",
+    "nombre": "Freixenet",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ Joan Sala, 2, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.freixenet.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/freixenet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/freixenet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/freixenet/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "bonastre-gatell-wines",
+    "nombre": "Gatell Wines",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "FINCA MAS GATELL, 43884 Bonastre",
+    "municipio": "Bonastre",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavagatell.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/gatell-wines/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/gatell-wines/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/gatell-wines/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "artes-gibert",
+    "nombre": "Gibert",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "c/DOCTOR FERRER SOLERVICENS, Nº 10, 08271 Artés",
+    "municipio": "Artés",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/gibert/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/gibert/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "puigdalber-giro-del-gorner",
+    "nombre": "Giró del Gorner",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Finca Giró del Gorner s/n, 08797 Puigdalber",
+    "municipio": "Puigdalber",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.girodelgorner.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/giro-del-gorner/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/giro-del-gorner/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/giro-del-gorner/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "santa-fe-del-penedes-giro-ribot",
+    "nombre": "Giró Ribot",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Finca el Pont s/n, 08792 Santa Fe del Penedès",
+    "municipio": "Santa Fe del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.giroribot.es/es",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/giro-ribot/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/giro-ribot/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/giro-ribot/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-guilera",
+    "nombre": "Guilera",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Ca l'Artigas, s/n., 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/guilera/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/guilera/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/guilera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-vendrell-jane-ventura",
+    "nombre": "Jane Ventura",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CARRETERA CALAFELL, 2, 43700 El Vendrell",
+    "municipio": "El Vendrell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/jane-ventura/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/jane-ventura/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-jaume-giro-i-giro",
+    "nombre": "Jaume Giró I Giró",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "c/ MONTANER I OLLER, 5, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavagiro.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/jaume-giro-i-giro/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/jaume-giro-i-giro/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/jaume-giro-i-giro/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilanova-i-la-geltru-jaume-serra",
+    "nombre": "Jaume Serra",
+    "zonas": [
+      "cava"
+    ],
+    "direccion": "Ctra.Vilanova i la Geltrú a Vilafranca del Penedés, km 2,5, 08800 Vilanova i la Geltrú",
+    "municipio": "Vilanova i la Geltrú",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/jaume-serra/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/jaume-serra/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/jaume-serra/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-joan-sarda",
+    "nombre": "Joan Sardà",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carretera de Vilafranca - Sant Jaume dels Domenys, Km.8,1, 08732 Castellvi de la Marca",
+    "municipio": "Castellvi de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/joan-sarda/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/joan-sarda/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torrelles-de-foix-josep-masachs",
+    "nombre": "Josep Masachs",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Torrelles de Foix",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.josepmasachs.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/josep-masachs/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellet-i-la-gornal-lacrima-baccus",
+    "nombre": "Lacrima Baccus",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "FINCA LA PORXADA S/N, 08729 Castellet i la Gornal",
+    "municipio": "Castellet i la Gornal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.lacrimabaccus.com/contacto/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/lacrima-baccus/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/lacrima-baccus/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-llagrima-d-or",
+    "nombre": "Llagrima D'Or",
+    "razon_social": "Llagrima D'Or SLU",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Passeig Baríton Maties Ferret, 29, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/llagrima-dor-slu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/llagrima-dor-slu/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/llagrima-dor-slu/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-lopez-morenas",
+    "nombre": "López Morenas",
+    "razon_social": "López Morenas S.L.",
+    "zonas": [
+      "cava--vinedos-de-almendralejo"
+    ],
+    "direccion": "Calle Uva Chardonnay, 06200 Almendralejo",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "web": "https://www.bodegaslopezmorenas.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/lopez-morenas-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/lopez-morenas-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-ludens",
+    "nombre": "Ludens",
+    "razon_social": "Ludens S.A",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "MASIA GRABUACH, 08736 Font-Rubí",
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/ludens-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/ludens-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "mendavia-mainegra",
+    "nombre": "Mainegra",
+    "zonas": [
+      "cava--valle-del-ebro"
+    ],
+    "direccion": "Calle Primicia, 2, 31587 Mendavia",
+    "municipio": "Mendavia",
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/mainegra/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/mainegra/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-maria-casanovas",
+    "nombre": "Maria Casanovas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/maria-casanovas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-maria-oliver-porti",
+    "nombre": "Maria Oliver Portí",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/maria-oliver-porti/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-maria-rigol-ordi",
+    "nombre": "Maria Rigol Ordi",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.mariarigolordi.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/maria-rigol-ordi/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-marques-de-la-concordia-family-of-wines",
+    "nombre": "Marques de la Concordia Family Of Wines",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.marquesdelaconcordia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/marques-de-la-concordia-family-of-wines/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-marti-grau-viticultors",
+    "nombre": "Martí Grau Viticultors",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Cal Xic Andreu s/n Barri La Bleda, 08731 Sant Martí Sarroca",
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.martigrau.net/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/marti-grau-viticultors/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/marti-grau-viticultors/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/marti-grau-viticultors/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "puigdalber-mas-codina",
+    "nombre": "Mas Codina",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Puigdalber",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/mas-codina/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-mascaro",
+    "nombre": "Mascaro",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Casal, 9, 08720 Vilafranca del Penedès",
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.mascaro.es/caves-i-espirituosos/cava/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/mascaro/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/mascaro/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-maset",
+    "nombre": "Maset",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carretera C-15 Vilafranca a Igualada Km 19, 08792 La Granada",
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.masetexport.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/maset/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/maset/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-masia-pere-rius",
+    "nombre": "Masia Pere Rius",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Barri Pedrés, 12 (Masia Pere Rius), 08732 Castellvi de la Marca",
+    "municipio": "Castellvi de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/masia-pere-rius/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/masia-pere-rius/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-masolive",
+    "nombre": "Masolive",
+    "razon_social": "Masolive S.A.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Plaça Pont Romà, 17, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cavamasolive.com/es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/masolive-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-mata-i-coloma",
+    "nombre": "Mata I Coloma",
+    "razon_social": "Mata I Coloma SL",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CARRETERA ST. BOI - LA LLACUNA Km. 10,07, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/mata-i-coloma-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-mestres",
+    "nombre": "Mestres",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Plaça Ajuntament, 8, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.mestres.es/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/mestres/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/mestres/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-moli-parellada",
+    "nombre": "Molí Parellada",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Molí Parellada, s/n, 08775 Torrelavit",
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.moliparellada.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/moli-parellada/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/moli-parellada/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-monastell",
+    "nombre": "Monastell",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carrer Girona 30, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.monastell.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/monastell/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/monastell/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-mont-marcal-vinicola",
+    "nombre": "Mont Marçal Vinicola",
+    "razon_social": "Mont Marçal Vinicola S.A.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "FINCA MANLLEU S/N, 08732 Castellvi de la Marca",
+    "municipio": "Castellvi de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.mont-marcal.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/mont-marcal-vinicola-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "begues-montau-de-sadurni",
+    "nombre": "Montau de Sadurní",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Can Sadurní, S/N, 08859 Begues",
+    "municipio": "Begues",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.montaudesadurni.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/montau-de-sadurni/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/montau-de-sadurni/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/montau-de-sadurni/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-montesanco",
+    "nombre": "Montesanco",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "CV 460- Ctra Utiel -Los Isidros Km 7, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "web": "https://www.montesanco.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/montesanco/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/montesanco/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/montesanco/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-montesquius",
+    "nombre": "Montesquius",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Rambla de la Generalitat, 1, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/montesquius/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/montesquius/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/montesquius/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "subirats-oliver-viticultors",
+    "nombre": "Oliver Viticultors",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Cal Xic-Can Batista-, 08739 Subirats",
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.oliverviticultors.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/oliver-viticultors/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/oliver-viticultors/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-oriol-rossell",
+    "nombre": "Oriol Rossell",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Propietat Can Cassanyes, 08732 Castellvi de la Marca",
+    "municipio": "Castellvi de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/oriol-rossell/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/oriol-rossell/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "piera-pages-entrena",
+    "nombre": "Pagès Entrena",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "CTRA. DE PIERA A SANT SADURNI, KM. 10,300, 08784 Piera",
+    "municipio": "Piera",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pages-entrena/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pages-entrena/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/pages-entrena/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "requena-pago-de-tharsys",
+    "nombre": "Pago de Tharsys",
+    "zonas": [
+      "cava--altos-de-levante"
+    ],
+    "direccion": "Carretera N-III km 274, 46340 Requena",
+    "municipio": "Requena",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pago-de-tharsys/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pago-de-tharsys/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/pago-de-tharsys/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-pares-balta",
+    "nombre": "Parés Baltà",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Masia Can Baltà, s/n, 08796 Pacs del Penedès",
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pares-balta/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pares-balta/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/pares-balta/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-parxet",
+    "nombre": "Parxet",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "BV-2429, Km 23, 08793 Avinyonet del Penedès",
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.glevaestates.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/parxet/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/parxet/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-pere-ventura",
+    "nombre": "Pere Ventura",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Crtra. Vilafranca km. 0.4, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/pere-ventura/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/pere-ventura/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-perelada",
+    "nombre": "Perelada",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.perelada.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/perelada/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "barcelona-privat",
+    "nombre": "Privat",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Barcelona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/privat/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-rosanes-ramon-canals-canals",
+    "nombre": "Ramon Canals Canals",
+    "razon_social": "Ramon Canals Canals S.A.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Avinguda Mare de Déu de Montserrat 9, 08769 Castellvi de Rosanes",
+    "municipio": "Castellvi de Rosanes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.ramoncanals.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/ramon-canals-canals-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/ramon-canals-canals-sa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/ramon-canals-canals-sa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "masquefa-raventos-rosell",
+    "nombre": "Raventós Rosell",
+    "razon_social": "Raventós Rosell, S.L.",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Ctra. BV-2241 Km. 6,5, 08783 Masquefa",
+    "municipio": "Masquefa",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.raventos-rosell.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/raventos-rosell-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/raventos-rosell-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/raventos-rosell-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-rimarts-cava",
+    "nombre": "Rimarts Cava",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.rimarts.net/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/rimarts-cava/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-esteve-sesrovires-roger-goulart",
+    "nombre": "Roger Goulart",
+    "razon_social": "Roger Goulart, S.A.U",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ MAJOR Nº6, 08635 Sant Esteve Sesrovires",
+    "municipio": "Sant Esteve Sesrovires",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/roger-goulart-sau/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/roger-goulart-sau/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-rosmas",
+    "nombre": "Rosmas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Torrent de les Solanes, 17 baixos, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/rosmas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/rosmas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "alella-roura",
+    "nombre": "Roura",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Alella",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/roura/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-rovellats-cava",
+    "nombre": "Rovellats Cava",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Barri la Bleda, 08731 Sant Martí Sarroca",
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.rovellats.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-segura-viudas",
+    "nombre": "Segura Viudas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carretera de St. Sadurni d'Anoia a St. Pere de Riudebitlles, km 5, 08775 Torrelavit",
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/segura-viudas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/segura-viudas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/segura-viudas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-sola-raventos",
+    "nombre": "Solà Raventós",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ Industria 38, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/sola-raventos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/sola-raventos/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/sola-raventos/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "piera-torrens-moliner",
+    "nombre": "Torrens Moliner",
+    "razon_social": "Torrens Moliner SL",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Ctera. Sant Sadurni a PIERA Km 10,5, 08784 Piera",
+    "municipio": "Piera",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/torrens-moliner-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/torrens-moliner-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-torres-prunera",
+    "nombre": "Torres Prunera",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "C/ Doctor Pasteur, 22, 08720 Vilafranca del Penedès",
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.torresprunera.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/torres-prunera/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/torres-prunera/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-u-mes-u",
+    "nombre": "U Mes U",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.umesu.wine/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/u-mes-u/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-vallformosa",
+    "nombre": "Vallformosa",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "La Sala, 45, 08735 Vilobí del Penedès",
+    "municipio": "Vilobí del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vallformosa.com/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vallformosa/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/vallformosa/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "almendralejo-via-de-la-plata",
+    "nombre": "Via de la Plata",
+    "razon_social": "Via de la Plata, S. L.",
+    "zonas": [
+      "cava--vinedos-de-almendralejo"
+    ],
+    "direccion": "C/ ZUGASTI, 9, 06200 Almendralejo",
+    "municipio": "Almendralejo",
+    "provincia": "Badajoz",
+    "ccaa": "Extremadura",
+    "web": "https://www.bodegasviadelaplata.es/",
+    "visitas": false,
+    "experiencias": [
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/via-de-la-plata-s-l/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/via-de-la-plata-s-l/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-vins-el-cep",
+    "nombre": "Vins el Cep",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Can Llopart de les Alzines s/n, 08770 Sant Sadurní d’Anoia",
+    "municipio": "Sant Sadurní d’Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.vinselcep.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vins-el-cep/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vins-el-cep/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/vins-el-cep/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-vins-i-caves-joan-segura-pujadas",
+    "nombre": "Vins i Caves Joan Segura Pujadas",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Carrer de Joan i Jaume Ràfols, 4, 08775 Torrelavit",
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vins-i-caves-joan-segura-pujadas/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/vins-i-caves-joan-segura-pujadas/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-vins-i-caves-pere-olivella-galimany",
+    "nombre": "Vins I Caves Pere Olivella Galimany",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "MASIA CAN PERE DEL MASET, S/N, 08736 Font-Rubí",
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "web": "https://www.olivellagalimany.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vins-i-caves-pere-olivella-galimany/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/vins-i-caves-pere-olivella-galimany/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "sarral-vins-i-caves-portell",
+    "nombre": "Vins I Caves Portell",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "AV. DE LA CONCA, 33, 43424 Sarral",
+    "municipio": "Sarral",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "web": "https://www.cava-portell.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vins-i-caves-portell/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/vins-i-caves-portell/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "montferri-vives-ambros",
+    "nombre": "Vives Ambròs",
+    "zonas": [
+      "cava--comtats-de-barcelona"
+    ],
+    "direccion": "Major, 39, 43812 Montferri",
+    "municipio": "Montferri",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vives-ambros/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/vives-ambros/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.cava.wine/es/bodegas/vives-ambros/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      }
+    ]
+  }
+]
