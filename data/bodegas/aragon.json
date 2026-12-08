@@ -800,5 +800,309 @@
         "que": "ficha de bodega del Consejo Regulador"
       }
     ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-bodega-familia-navascues",
+    "nombre": "Bodega Familia Navascués",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "alfamen-bodegas-esteban-martin",
+    "nombre": "Bodegas Esteban Martín",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Alfamén",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-bodegas-luis-marin",
+    "nombre": "Bodegas Luis Marín",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "paniza-bodegas-paniza",
+    "nombre": "Bodegas Paniza",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Paniza",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-bodegas-san-valero",
+    "nombre": "Bodegas San Valero",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-bodem-bodegas",
+    "nombre": "Bodem Bodegas",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-care",
+    "nombre": "CARE",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-grandes-vinos",
+    "nombre": "Grandes Vinos",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "tosos-hacienda-molleda",
+    "nombre": "Hacienda Molleda",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Tosos",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "muel-heredad-anson",
+    "nombre": "Heredad Ansón",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Muel",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-ignacio-marin",
+    "nombre": "Ignacio Marín",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-libre-y-salvaje",
+    "nombre": "Libre y Salvaje",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-manuel-moneva",
+    "nombre": "Manuel Moneva",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-roberto-zazurca",
+    "nombre": "Roberto Zazurca",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "carinena-romeo-yrisarri",
+    "nombre": "Romeo Yrisarri",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Cariñena",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
+  },
+  {
+    "id": "almonacid-de-la-sierra-vinedos-y-bodegas-pablo",
+    "nombre": "Viñedos y Bodegas Pablo",
+    "zonas": [
+      "carinena"
+    ],
+    "municipio": "Almonacid de la Sierra",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas del Consejo Regulador, leído con navegador"
+      }
+    ]
   }
 ]

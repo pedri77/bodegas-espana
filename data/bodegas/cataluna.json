@@ -1,0 +1,1884 @@
+[
+  {
+    "id": "llorenc-del-penedes-agricola-de-llorenc",
+    "nombre": "Agricola de Llorenç",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Llorenç del Penedès",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pau-d-ordal-albet-i-noya",
+    "nombre": "Albet i Noya",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pau d'Ordal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-del-penedes-alsina-sarda",
+    "nombre": "Alsina & Sardà",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Pla del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-anima-mundi",
+    "nombre": "Anima Mundi",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-aymar",
+    "nombre": "Aymar",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellví de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-blancher",
+    "nombre": "Blancher",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-esteve-sesrovires-bodegas-ca-n-estella",
+    "nombre": "Bodegas Ca n'Estella",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Esteve Sesrovires",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-bolet",
+    "nombre": "Bolet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellví de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-can-bas-domini-vinicola",
+    "nombre": "Can Bas Domini Vinícola",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-esteve-sesrovires-can-casals",
+    "nombre": "Can Casals",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Esteve Sesrovires",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-can-descregut",
+    "nombre": "Can Descregut",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobi del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "cabrera-d-anoia-can-feixes",
+    "nombre": "Can Feixes",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Cabrera d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-can-lleo-de-vilanoveta",
+    "nombre": "Can Lleó de Vilanoveta",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-can-quetu",
+    "nombre": "Can Quetu",
+    "razon_social": "Can Quetu, S.L.",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-can-rafols-dels-caus",
+    "nombre": "Can Ràfols dels Caus",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-montmell-can-sumoi",
+    "nombre": "Can Sumoi",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Montmell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-can-valles",
+    "nombre": "Can Vallès",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-joan-de-mediona-can-vich",
+    "nombre": "Can Vich",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Joan de Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "santa-fe-del-penedes-can-virgili",
+    "nombre": "Can Virgili",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Santa Fe del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-carles-de-lavern",
+    "nombre": "Carles de Lavern",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "ordal-casa-ravella",
+    "nombre": "Casa Ravella",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Ordal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-beguda-baixa-castell-d-age",
+    "nombre": "Castell d'Age",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Beguda Baixa",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pere-de-riudebitlles-castellroig",
+    "nombre": "Castellroig",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pere de Riudebitlles",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "moja-olerdola-cavas-hill",
+    "nombre": "Cavas Hill",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Moja - Olèrdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellet-i-la-gornal-cavas-lavernoya",
+    "nombre": "Cavas Lavernoya",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellet i la Gornal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-montmell-celler-can-marles",
+    "nombre": "Celler Can Marlès",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Montmell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "abrera-celler-can-morral-del-moli",
+    "nombre": "Celler Can Morral del Moli",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Abrera",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-celler-cooperatiu-la-granada",
+    "nombre": "Celler Cooperatiu La Granada",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-celler-credo",
+    "nombre": "Celler Credo",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-jaume-dels-domenys-celler-domenys",
+    "nombre": "Celler Domenys",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Jaume dels Domenys",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pau-d-ordal-celler-eudald-massana",
+    "nombre": "Celler Eudald Massana",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pau d'Ordal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-celler-familia-pedregosa-castelo",
+    "nombre": "Celler Familia Pedregosa Castelo",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "piera-celler-mas-del-vidre",
+    "nombre": "Celler Mas del Vidre",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Piera",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-celler-planas-albareda",
+    "nombre": "Celler Planas Albareda",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobi del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-rosanes-celler-ramon-canals",
+    "nombre": "Celler Ramon Canals",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellvi de Rosanes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "gelida-celler-viader",
+    "nombre": "Celler Viader",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Gelida",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-vendrell-cellers-avgvstvs-forvm",
+    "nombre": "Cellers Avgvstvs Forvm",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Vendrell",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-cellers-maset",
+    "nombre": "Cellers Maset",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Granada",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-colet",
+    "nombre": "Colet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-covides",
+    "nombre": "Covides",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellet-i-la-gornal-emendis",
+    "nombre": "Emendis",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellet i la Gornal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-familia-torres",
+    "nombre": "Família Torres",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-finca-espiells",
+    "nombre": "Finca Espiells",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-finca-la-font-de-jui",
+    "nombre": "Finca la Font de Jui",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "viladellops-finca-viladellops",
+    "nombre": "Finca Viladellops",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Viladellops",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-foresta",
+    "nombre": "Foresta",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-heretat-balta-de-cela",
+    "nombre": "Heretat Baltà de Cela",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-heretat-can-serra",
+    "nombre": "Heretat Can Serra",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-heretat-mestres",
+    "nombre": "Heretat Mestres",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-jean-leon",
+    "nombre": "Jean Leon",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "el-pla-de-manlleu-joan-grill",
+    "nombre": "Joan Grill",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "El Pla de Manlleu",
+    "provincia": "Tarragona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-julia-bernet",
+    "nombre": "Julia Bernet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-la-xarmada",
+    "nombre": "La Xarmada",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "els-casots-subirats-llopart",
+    "nombre": "Llopart",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Els Casots - Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-llopart-guell",
+    "nombre": "Llopart Güell",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-loxarel",
+    "nombre": "Loxarel",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobi del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-mas-bertran",
+    "nombre": "Mas Bertran",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-mas-candi",
+    "nombre": "Mas Candí",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "avinyonet-del-penedes-mas-comtal",
+    "nombre": "Mas Comtal",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Avinyonet del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-mas-escorpi",
+    "nombre": "Mas Escorpí",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-mas-pujado",
+    "nombre": "Mas Pujadó",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "mediona-mas-rodo",
+    "nombre": "Mas Rodó",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-masia-ginebreda",
+    "nombre": "Masia Ginebreda",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-mastinell",
+    "nombre": "Mastinell",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-miquel-jane",
+    "nombre": "Miquel Jané",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "la-granada-del-penedes-miquel-pons",
+    "nombre": "Miquel Pons",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "La Granada del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "castellvi-de-la-marca-mont-marcal",
+    "nombre": "Mont Marçal",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Castellví de la Marca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-mont-rubi",
+    "nombre": "Mont-Rubí",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilobi-del-penedes-montpicolis",
+    "nombre": "MontPicolis",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilobí del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-mulet-viticultors",
+    "nombre": "Mulet Viticultors",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-nadal",
+    "nombre": "Nadal",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-naveran",
+    "nombre": "Naveran",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marcal-oriol-rossell",
+    "nombre": "Oriol Rossell",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Marçal",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "torrelavit-pardas",
+    "nombre": "Pardas",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Torrelavit",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-pinord",
+    "nombre": "Pinord",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "pacs-del-penedes-plana-d-en-jan",
+    "nombre": "Plana d'en Jan",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Pacs del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pere-de-ribes-puig-batet",
+    "nombre": "Puig-Batet",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pere de Ribes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-rexach-baques",
+    "nombre": "Rexach Baqués",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-romagosa-torne",
+    "nombre": "Romagosa Torné",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "guardiola-de-font-rubi-ros-marina-viticultors",
+    "nombre": "Ros Marina Viticultors",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Guardiola de Font-rubi",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-marti-sarroca-rovellats",
+    "nombre": "Rovellats",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Martí Sarroca",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-llorenc-d-hortons-sant-joannes",
+    "nombre": "Sant Joannes",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Llorenç d'Hortons",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-soler-jove",
+    "nombre": "Soler Jové",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "subirats-sumarroca",
+    "nombre": "Sumarroca",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Subirats",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-suriol",
+    "nombre": "Suriol",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-tarrida-i-sibil",
+    "nombre": "Tarrida i Sibil",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "gelida-torello",
+    "nombre": "Torelló",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Gelida",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-pere-de-ribes-torre-del-veguer",
+    "nombre": "Torre del Veguer",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Pere de Ribes",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-torrens-moliner",
+    "nombre": "Torrens Moliner",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-trias-batlle",
+    "nombre": "Trias Batlle",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "olesa-de-bonesvalls-valldolina",
+    "nombre": "VallDolina",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Olesa de Bonesvalls",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-varias",
+    "nombre": "Varias",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-ventura-soler",
+    "nombre": "Ventura Soler",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-vilarnau",
+    "nombre": "Vilarnau",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "olerdola-vina-torreblanca",
+    "nombre": "Viña Torreblanca",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Olèrdola",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "font-rubi-vinares-1909",
+    "nombre": "Vinares 1909",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Font-Rubí",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "vilafranca-del-penedes-vins-de-sinergia",
+    "nombre": "Vins de Sinèrgia",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Vilafranca del Penedès",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-sadurni-d-anoia-vins-per-estimar-el-vi",
+    "nombre": "Vins per Estimar el Vi",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Sadurní d'Anoia",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  },
+  {
+    "id": "sant-quinti-de-mediona-vinya-escude",
+    "nombre": "Vinya Escudé",
+    "zonas": [
+      "penedes"
+    ],
+    "municipio": "Sant Quintí de Mediona",
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
+      }
+    ]
+  }
+]

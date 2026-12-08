@@ -277,7 +277,8 @@
     "id": "subirats-bertha",
     "nombre": "Bertha",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Carretera de Sant Sadurní a Vilafranca km. 2,4, 08739 Subirats",
     "municipio": "Subirats",
@@ -313,6 +314,11 @@
         "url": "https://www.cava.wine/es/bodegas/bertha/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -453,7 +459,8 @@
     "id": "el-pla-del-penedes-bodegas-capita-vidal",
     "nombre": "Bodegas Capità Vidal",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Ctra C-15, Vilafranca-Igualada km, 21, 08733 El Pla del Penedès",
     "municipio": "El Pla del Penedès",
@@ -490,6 +497,11 @@
         "url": "https://www.cava.wine/es/bodegas/bodegas-capita-vidal/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -1094,7 +1106,8 @@
     "nombre": "Canals & Munne",
     "razon_social": "Canals & Munne SL.",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Plaça Pau Casals, 6, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -1131,6 +1144,11 @@
         "url": "https://www.cava.wine/es/bodegas/canals-munne-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -1268,7 +1286,8 @@
     "id": "vila-rodona-castell-d-or",
     "nombre": "Castell d'Or",
     "zonas": [
-      "cava"
+      "cava",
+      "penedes"
     ],
     "direccion": "Ctra. de Santes Creus, 43814 Vila-rodona",
     "municipio": "Vila-rodona",
@@ -1305,6 +1324,11 @@
         "url": "https://www.cava.wine/es/bodegas/castell-dor/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -2201,7 +2225,8 @@
     "id": "el-pla-del-penedes-celler-parato",
     "nombre": "Celler Parató",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Can Respall de Renardes s/n, 08733 El Pla del Penedès",
     "municipio": "El Pla del Penedès",
@@ -2238,6 +2263,11 @@
         "url": "https://www.cava.wine/es/bodegas/celler-parato/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -2661,7 +2691,8 @@
     "nombre": "Ferré i Catasús",
     "razon_social": "Ferré i Catasús S.L.",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Carretera Sant Sadurní km 8, 08792 La Granada",
     "municipio": "La Granada",
@@ -2698,6 +2729,11 @@
         "url": "https://www.cava.wine/es/bodegas/ferre-i-catasus-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3017,7 +3053,8 @@
     "id": "puigdalber-giro-del-gorner",
     "nombre": "Giró del Gorner",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Finca Giró del Gorner s/n, 08797 Puigdalber",
     "municipio": "Puigdalber",
@@ -3054,6 +3091,11 @@
         "url": "https://www.cava.wine/es/bodegas/giro-del-gorner/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3061,7 +3103,8 @@
     "id": "santa-fe-del-penedes-giro-ribot",
     "nombre": "Giró Ribot",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Finca el Pont s/n, 08792 Santa Fe del Penedès",
     "municipio": "Santa Fe del Penedès",
@@ -3098,6 +3141,11 @@
         "url": "https://www.cava.wine/es/bodegas/giro-ribot/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3148,7 +3196,8 @@
     "id": "el-vendrell-jane-ventura",
     "nombre": "Jane Ventura",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "CARRETERA CALAFELL, 2, 43700 El Vendrell",
     "municipio": "El Vendrell",
@@ -3174,6 +3223,11 @@
         "url": "https://www.cava.wine/es/bodegas/jane-ventura/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3225,7 +3279,8 @@
     "id": "vilanova-i-la-geltru-jaume-serra",
     "nombre": "Jaume Serra",
     "zonas": [
-      "cava"
+      "cava",
+      "penedes"
     ],
     "direccion": "Ctra.Vilanova i la Geltrú a Vilafranca del Penedés, km 2,5, 08800 Vilanova i la Geltrú",
     "municipio": "Vilanova i la Geltrú",
@@ -3261,6 +3316,11 @@
         "url": "https://www.cava.wine/es/bodegas/jaume-serra/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3268,7 +3328,8 @@
     "id": "castellvi-de-la-marca-joan-sarda",
     "nombre": "Joan Sardà",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Carretera de Vilafranca - Sant Jaume dels Domenys, Km.8,1, 08732 Castellvi de la Marca",
     "municipio": "Castellvi de la Marca",
@@ -3294,6 +3355,11 @@
         "url": "https://www.cava.wine/es/bodegas/joan-sarda/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3301,7 +3367,8 @@
     "id": "torrelles-de-foix-josep-masachs",
     "nombre": "Josep Masachs",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "municipio": "Torrelles de Foix",
     "provincia": "Barcelona",
@@ -3314,6 +3381,11 @@
         "url": "https://www.cava.wine/es/bodegas/josep-masachs/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3356,7 +3428,8 @@
     "nombre": "Llagrima D'Or",
     "razon_social": "Llagrima D'Or SLU",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Passeig Baríton Maties Ferret, 29, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -3392,6 +3465,11 @@
         "url": "https://www.cava.wine/es/bodegas/llagrima-dor-slu/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3579,7 +3657,8 @@
     "id": "sant-marti-sarroca-marti-grau-viticultors",
     "nombre": "Martí Grau Viticultors",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Masia Cal Xic Andreu s/n Barri La Bleda, 08731 Sant Martí Sarroca",
     "municipio": "Sant Martí Sarroca",
@@ -3616,6 +3695,11 @@
         "url": "https://www.cava.wine/es/bodegas/marti-grau-viticultors/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3623,7 +3707,8 @@
     "id": "puigdalber-mas-codina",
     "nombre": "Mas Codina",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "municipio": "Puigdalber",
     "provincia": "Barcelona",
@@ -3635,6 +3720,11 @@
         "url": "https://www.cava.wine/es/bodegas/mas-codina/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3642,7 +3732,8 @@
     "id": "vilafranca-del-penedes-mascaro",
     "nombre": "Mascaro",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Casal, 9, 08720 Vilafranca del Penedès",
     "municipio": "Vilafranca del Penedès",
@@ -3669,6 +3760,11 @@
         "url": "https://www.cava.wine/es/bodegas/mascaro/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3766,7 +3862,8 @@
     "nombre": "Mata I Coloma",
     "razon_social": "Mata I Coloma SL",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "CARRETERA ST. BOI - LA LLACUNA Km. 10,07, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -3779,6 +3876,11 @@
         "url": "https://www.cava.wine/es/bodegas/mata-i-coloma-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3820,7 +3922,8 @@
     "id": "torrelavit-moli-parellada",
     "nombre": "Molí Parellada",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Molí Parellada, s/n, 08775 Torrelavit",
     "municipio": "Torrelavit",
@@ -3847,6 +3950,11 @@
         "url": "https://www.cava.wine/es/bodegas/moli-parellada/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3910,7 +4018,8 @@
     "id": "begues-montau-de-sadurni",
     "nombre": "Montau de Sadurní",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Masia Can Sadurní, S/N, 08859 Begues",
     "municipio": "Begues",
@@ -3947,6 +4056,11 @@
         "url": "https://www.cava.wine/es/bodegas/montau-de-sadurni/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -3998,7 +4112,8 @@
     "id": "sant-sadurni-d-anoia-montesquius",
     "nombre": "Montesquius",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Rambla de la Generalitat, 1, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -4034,6 +4149,11 @@
         "url": "https://www.cava.wine/es/bodegas/montesquius/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4041,7 +4161,8 @@
     "id": "subirats-oliver-viticultors",
     "nombre": "Oliver Viticultors",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Masia Cal Xic-Can Batista-, 08739 Subirats",
     "municipio": "Subirats",
@@ -4068,6 +4189,11 @@
         "url": "https://www.cava.wine/es/bodegas/oliver-viticultors/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4108,7 +4234,8 @@
     "id": "piera-pages-entrena",
     "nombre": "Pagès Entrena",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "CTRA. DE PIERA A SANT SADURNI, KM. 10,300, 08784 Piera",
     "municipio": "Piera",
@@ -4144,6 +4271,11 @@
         "url": "https://www.cava.wine/es/bodegas/pages-entrena/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4194,7 +4326,8 @@
     "id": "pacs-del-penedes-pares-balta",
     "nombre": "Parés Baltà",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Masia Can Baltà, s/n, 08796 Pacs del Penedès",
     "municipio": "Pacs del Penedès",
@@ -4230,6 +4363,11 @@
         "url": "https://www.cava.wine/es/bodegas/pares-balta/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4271,7 +4409,8 @@
     "id": "sant-sadurni-d-anoia-pere-ventura",
     "nombre": "Pere Ventura",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Crtra. Vilafranca km. 0.4, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -4297,6 +4436,11 @@
         "url": "https://www.cava.wine/es/bodegas/pere-ventura/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4389,7 +4533,8 @@
     "nombre": "Raventós Rosell",
     "razon_social": "Raventós Rosell, S.L.",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Ctra. BV-2241 Km. 6,5, 08783 Masquefa",
     "municipio": "Masquefa",
@@ -4426,6 +4571,11 @@
         "url": "https://www.cava.wine/es/bodegas/raventos-rosell-sl/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4737,7 +4887,8 @@
     "id": "font-rubi-u-mes-u",
     "nombre": "U Mes U",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "municipio": "Font-Rubí",
     "provincia": "Barcelona",
@@ -4750,6 +4901,11 @@
         "url": "https://www.cava.wine/es/bodegas/u-mes-u/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4757,7 +4913,8 @@
     "id": "vilobi-del-penedes-vallformosa",
     "nombre": "Vallformosa",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "La Sala, 45, 08735 Vilobí del Penedès",
     "municipio": "Vilobí del Penedès",
@@ -4784,6 +4941,11 @@
         "url": "https://www.cava.wine/es/bodegas/vallformosa/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },
@@ -4826,7 +4988,8 @@
     "id": "sant-sadurni-d-anoia-vins-el-cep",
     "nombre": "Vins el Cep",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "penedes"
     ],
     "direccion": "Can Llopart de les Alzines s/n, 08770 Sant Sadurní d’Anoia",
     "municipio": "Sant Sadurní d’Anoia",
@@ -4863,6 +5026,11 @@
         "url": "https://www.cava.wine/es/bodegas/vins-el-cep/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella"
       }
     ]
   },

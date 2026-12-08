@@ -3332,6 +3332,11 @@
         "url": "https://elvinodelaspiedras.es/?p=5645",
         "fecha": "2026-12-08",
         "que": "variedades más características: garnacha tinta, cariñena y macabeo (Consejo Regulador, 2020)"
+      },
+      {
+        "url": "https://carinenawines.com/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A0043",
@@ -3342,6 +3347,10 @@
       "bodegas_no_embotelladoras": 12,
       "bodegas_embotelladoras": 14,
       "bodegas_inscritas": 26
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DOP Cariñena",
+      "web": "https://carinenawines.com/"
     }
   },
   {
@@ -11143,6 +11152,11 @@
         "url": "https://dopenedes.cat/en/dopenedes/",
         "fecha": "2026-12-08",
         "que": "variedad más significativa: xarel·lo (Consejo Regulador)"
+      },
+      {
+        "url": "https://dopenedes.cat/es/bodegas/",
+        "fecha": "2026-12-08",
+        "que": "directorio de productores"
       }
     ],
     "expediente_ue": "PDO-ES-A1551",
@@ -11153,6 +11167,10 @@
       "bodegas_no_embotelladoras": 14,
       "bodegas_embotelladoras": 159,
       "bodegas_inscritas": 173
+    },
+    "consejo_regulador": {
+      "nombre": "Consejo Regulador de la DO Penedès",
+      "web": "https://dopenedes.cat/"
     }
   },
   {

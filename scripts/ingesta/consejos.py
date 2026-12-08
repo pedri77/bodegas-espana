@@ -1129,6 +1129,54 @@ def valdepenas(carpeta):
     print(f"  no cargadas: {fuera}")
 
 
+# ---------------------------------------------------------------- Cariñena
+def carinena(ruta):
+    """Texto «Nombre|Municipio» copiado de carinenawines.com/bodegas/ con el navegador: el listado se pinta con JavaScript."""
+    URL = "https://carinenawines.com/bodegas/"
+    bodegas, fuera = [], []
+    for l in Path(ruta).read_text(encoding="utf-8").splitlines():
+        if "|" not in l:
+            continue
+        titulo, municipio = (x.strip() for x in l.split("|", 1))
+        if _nombre_completo(titulo):
+            fuera.append(titulo); continue
+        nombre = titulo
+        b = _ficha_simple("carinena", nombre, municipio, "Zaragoza", URL, ccaa="Aragón", que="directorio de bodegas del Consejo Regulador, leído con navegador")
+        if titulo == "CARE":
+            b["nombre"], b["id"] = "CARE", f"{slug(municipio)}-care"
+        bodegas.append(b)
+    guardar("aragon.json", bodegas, "carinena")
+    print(f"  no cargadas por ser el nombre y los dos apellidos de una persona: {len(fuera)}")
+
+
+# ---------------------------------------------------------------- Penedès
+PILA_AMPLIA = r"^(francisco|manuel|roberto|ignacio|romeo|jos[eé]|juan|pedro|luis|antonio|jaume|joan|josep|pere|miquel|julia|f[eè]lix|agust[ií]|oriol|ramon|carles)\b"
+TARRAGONA_PENEDES = ("Llorenç del Penedès", "El Vendrell", "Santa Oliva", "El Montmell", "Sant Jaume dels Domenys", "Vila-rodona", "El Pla de Manlleu")
+
+
+def _nombre_completo(t):
+    """Nombre de pila y dos apellidos, sin palabra comercial: se trata como persona. «Nombre Apellido» se deja como nombre comercial."""
+    partes = [x for x in t.split() if x.lower() not in ("i", "y", "de", "del", "la")]
+    return len(partes) >= 3 and bool(re.search(PILA_AMPLIA, t, flags=re.I)) and not re.search(SOCIEDAD_O_BODEGA + r"|viticultors|vins|mas\b|can\b|heretat|fam[ií]lia", t, flags=re.I)
+
+
+def penedes(ruta):
+    """Texto «Nombre|Localidad» copiado de dopenedes.cat/es/bodegas/ con el navegador (el sitio no responde a peticiones directas)."""
+    URL = "https://dopenedes.cat/es/bodegas/"
+    bodegas, fuera = [], []
+    for l in Path(ruta).read_text(encoding="utf-8").splitlines():
+        if "|" not in l:
+            continue
+        titulo, localidad = (x.strip() for x in l.split("|", 1))
+        if _nombre_completo(titulo):
+            fuera.append(titulo); continue
+        b = _ficha_simple("penedes", titulo, localidad, "Tarragona" if localidad in TARRAGONA_PENEDES else "Barcelona", URL, ccaa="Cataluña",
+                          que="directorio de productores del Consejo Regulador, leído con navegador; da la localidad, que puede ser un núcleo y no el municipio, y la provincia se asigna por ella")
+        bodegas.append(b)
+    guardar("cataluna.json", bodegas, "penedes")
+    print(f"  no cargadas por ser el nombre y los dos apellidos de una persona: {len(fuera)} {fuera}")
+
+
 if __name__ == "__main__":
     {"rueda": rueda, "monterrei": monterrei, "guadiana": guadiana, "valdeorras": valdeorras, "ribeiro": ribeiro, "rias-baixas": rias_baixas, "ribeira-sacra": ribeira_sacra, "toro": toro, "rioja": rioja,
-     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas}[sys.argv[1]](sys.argv[2])
+     "ribera-del-duero": ribera_del_duero, "cava": cava, "la-mancha": la_mancha, "rueda-fichas": rueda_fichas, "bierzo": bierzo, "arlanza": arlanza, "cigales": cigales, "leon": leon, "cebreros": cebreros, "arribes": arribes, "somontano": somontano, "jumilla": jumilla, "navarra": navarra, "valdepenas": valdepenas, "carinena": carinena, "penedes": penedes}[sys.argv[1]](sys.argv[2])
