@@ -105,6 +105,8 @@ export const faltaDe = (b) => {
   const lista = falta.length > 1 ? `${falta.slice(0, -1).join(', ')} y ${falta.at(-1)}` : falta[0];
   return `${falta.length === 1 && falta[0] === 'el catálogo completo' ? 'falta' : 'faltan'} ${lista}`;
 };
+// Lugar de una bodega: municipio y provincia, o solo provincia si el municipio no consta.
+export const lugarDe = (b) => [b.municipio, b.provincia].filter(Boolean).join(', ');
 export const NIVEL = { basico: 1, medio: 2, completo: 3 };
 export const FALTA = {
   basico: 'faltan vinos, experiencias y puntuaciones',

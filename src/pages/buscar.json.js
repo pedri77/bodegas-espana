@@ -1,5 +1,5 @@
 // Índice de búsqueda generado en el build. Lo consume el buscador de la portada.
-import { zonas, variedades, bodegas, vinos, zonaPorId, bodegaPorId, variedadPorId, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS } from '../lib/datos.js';
+import { zonas, variedades, bodegas, vinos, zonaPorId, bodegaPorId, variedadPorId, tiposDeExperiencia, lugarDe, EXPERIENCIAS, FIGURAS, TIPOS } from '../lib/datos.js';
 
 const limpiar = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9ñ ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
@@ -22,9 +22,9 @@ export function GET() {
     ...bodegas.map((b) => ({
       t: 'Bodega',
       n: b.nombre,
-      d: `${b.municipio}, ${b.provincia}`,
+      d: lugarDe(b),
       u: `bodegas/${b.id}/`,
-      k: limpiar([b.nombre, b.razon_social ?? '', ...(b.marcas ?? []), b.municipio, b.provincia, b.ccaa, ...(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre ?? ''), ...tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t])].join(' ')),
+      k: limpiar([b.nombre, b.razon_social ?? '', ...(b.marcas ?? []), b.municipio ?? '', b.provincia, b.ccaa, ...(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre ?? ''), ...tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t])].join(' ')),
     })),
     ...vinos.map((v) => ({
       t: 'Vino',

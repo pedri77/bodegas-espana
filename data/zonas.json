@@ -11543,6 +11543,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://doriasbaixas.com/bodega/",
+        "fecha": "2026-12-08",
+        "que": "fichas de 173 bodegas"
       }
     ],
     "expediente_ue": "PDO-ES-A1119",
@@ -11553,7 +11558,138 @@
       "bodegas_no_embotelladoras": 2,
       "bodegas_embotelladoras": 175,
       "bodegas_inscritas": 177
+    },
+    "consejo_regulador": {
+      "nombre": "Consello Regulador da DO Rías Baixas",
+      "web": "https://doriasbaixas.com/",
+      "municipio": "Pontevedra"
     }
+  },
+  {
+    "id": "rias-baixas--condado-do-tea",
+    "nombre": "Condado do Tea",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rias-baixas",
+    "ccaa": [
+      "Galicia"
+    ],
+    "provincias": [
+      "Pontevedra"
+    ],
+    "tipos_vino": [
+      "blanco"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/bodega/",
+        "fecha": "2026-12-08",
+        "que": "subzonas de producción en el buscador de bodegas del Consello Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rias-baixas--o-rosal",
+    "nombre": "O Rosal",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rias-baixas",
+    "ccaa": [
+      "Galicia"
+    ],
+    "provincias": [
+      "Pontevedra"
+    ],
+    "tipos_vino": [
+      "blanco"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/bodega/",
+        "fecha": "2026-12-08",
+        "que": "subzonas de producción en el buscador de bodegas del Consello Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rias-baixas--ribeira-do-ulla",
+    "nombre": "Ribeira do Ulla",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rias-baixas",
+    "ccaa": [
+      "Galicia"
+    ],
+    "provincias": [
+      "Pontevedra",
+      "A Coruña"
+    ],
+    "tipos_vino": [
+      "blanco"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/bodega/",
+        "fecha": "2026-12-08",
+        "que": "subzonas de producción en el buscador de bodegas del Consello Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rias-baixas--soutomaior",
+    "nombre": "Soutomaior",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rias-baixas",
+    "ccaa": [
+      "Galicia"
+    ],
+    "provincias": [
+      "Pontevedra"
+    ],
+    "tipos_vino": [
+      "blanco"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/bodega/",
+        "fecha": "2026-12-08",
+        "que": "subzonas de producción en el buscador de bodegas del Consello Regulador"
+      }
+    ]
+  },
+  {
+    "id": "rias-baixas--val-do-salnes",
+    "nombre": "Val do Salnés",
+    "figura": "subzona",
+    "sello_ue": "DOP",
+    "zona_padre": "rias-baixas",
+    "ccaa": [
+      "Galicia"
+    ],
+    "provincias": [
+      "Pontevedra"
+    ],
+    "tipos_vino": [
+      "blanco"
+    ],
+    "variedades": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doriasbaixas.com/bodega/",
+        "fecha": "2026-12-08",
+        "que": "subzonas de producción en el buscador de bodegas del Consello Regulador"
+      }
+    ]
   },
   {
     "id": "ribeira-sacra",
@@ -11958,6 +12094,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://www.ribeiro.wine/es/bodegas-y-colleiteiros",
+        "fecha": "2026-12-08",
+        "que": "fichas de 88 bodegas y colleiteiros"
       }
     ],
     "expediente_ue": "PDO-ES-A1123",
@@ -11968,6 +12109,11 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 88,
       "bodegas_inscritas": 88
+    },
+    "consejo_regulador": {
+      "nombre": "Consello Regulador da DO Ribeiro",
+      "web": "https://www.ribeiro.wine/",
+      "municipio": "Ribadavia"
     }
   },
   {
@@ -15734,6 +15880,11 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr:2a49b727-24c9-4d11-aec6-3a6f44dc3b9e/Informe%20DOPs%202023_2024.pdf",
         "fecha": "2026-12-08",
         "que": "bodegas, superficie y viticultores, campaña 2023/2024"
+      },
+      {
+        "url": "https://dovaldeorras.gal/wp-content/uploads/2024/10/Listado-Bodegas-D.O.-Valdeorras-1.pdf",
+        "fecha": "2026-12-08",
+        "que": "listado de 42 bodegas inscritas"
       }
     ],
     "expediente_ue": "PDO-ES-A1132",
@@ -15744,6 +15895,11 @@
       "bodegas_no_embotelladoras": 0,
       "bodegas_embotelladoras": 41,
       "bodegas_inscritas": 41
+    },
+    "consejo_regulador": {
+      "nombre": "Consello Regulador da DO Valdeorras",
+      "web": "https://dovaldeorras.gal/",
+      "municipio": "Vilamartín de Valdeorras"
     }
   },
   {

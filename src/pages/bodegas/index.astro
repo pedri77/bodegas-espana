@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { bodegas, vinosDeBodega, zonaPorId, tiposDeExperiencia, DETALLES, EXPERIENCIAS, url } from '../../lib/datos.js';
+import { bodegas, vinosDeBodega, zonaPorId, tiposDeExperiencia, lugarDe, DETALLES, EXPERIENCIAS, url } from '../../lib/datos.js';
 const tipos = Object.keys(EXPERIENCIAS).filter((t) => bodegas.some((b) => tiposDeExperiencia(b).includes(t)));
 ---
 <Base titulo="Bodegas">
@@ -20,7 +20,7 @@ const tipos = Object.keys(EXPERIENCIAS).filter((t) => bodegas.some((b) => tiposD
           <a class="tarjeta" href={url(`/bodegas/${b.id}/`)}>
             <span class="mono">{(b.zonas ?? []).map((z) => zonaPorId.get(z)?.nombre).join(' · ') || 'Sin indicación geográfica'}</span>
             <strong>{b.nombre}</strong>
-            <span>{b.municipio}, {b.provincia}</span>
+            <span>{lugarDe(b)}</span>
             <span>{vinosDeBodega(b.id).length} vinos · {DETALLES[b.detalle]}</span>
             {tiposDeExperiencia(b).length > 0 && <span>{tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t]).join(' · ')}</span>}
           </a>

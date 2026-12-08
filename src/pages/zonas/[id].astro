@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import MapaSituacion from '../../components/MapaSituacion.astro';
 import FiltroTipo from '../../components/FiltroTipo.astro';
-import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, crianzaDe, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
+import { zonas, zonaPorId, subzonasDe, bodegasDeZona, vinosDeZona, vinosDeBodega, bodegaPorId, variedadPorId, nombreVariedad, nombreFuente, numero, crianzaDe, lugarDe, tiposDeExperiencia, EXPERIENCIAS, FIGURAS, TIPOS, CRIANZAS, GUIAS, DETALLES, url } from '../../lib/datos.js';
 export function getStaticPaths() {
   return zonas.map((z) => ({ params: { id: z.id }, props: { z } }));
 }
@@ -86,7 +86,7 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
           const n = vinosDeBodega(b.id).length;
           return (
             <li><a class="tarjeta" href={url(`/bodegas/${b.id}/`)}>
-              <span class="mono">{b.municipio}, {b.provincia}</span>
+              <span class="mono">{lugarDe(b)}</span>
               <strong>{b.nombre}</strong>
               <span>{n === 0 ? 'Vinos por cargar' : n === 1 ? '1 vino cargado' : `${n} vinos cargados`}</span>
               {tiposDeExperiencia(b).length > 0 && <span>{tiposDeExperiencia(b).map((t) => EXPERIENCIAS[t]).join(' · ')}</span>}

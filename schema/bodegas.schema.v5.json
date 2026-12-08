@@ -344,7 +344,6 @@
       "required": [
         "id",
         "nombre",
-        "municipio",
         "provincia",
         "ccaa",
         "detalle"
