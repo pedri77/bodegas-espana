@@ -20441,5 +20441,176 @@
       }
     ],
     "razon_social": "Pago Heredad de Urueña, S.L."
+  },
+  {
+    "id": "fuentiduena-centaura",
+    "nombre": "Centaura",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Fuentidueña",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "valtiendas-finca-cardaba",
+    "nombre": "Finca Cárdaba",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Valtiendas",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "sacramenia-gonzalez-fischer",
+    "nombre": "González Fischer",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Sacramenia",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "navalilla-navaltallar",
+    "nombre": "Navaltallar",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Navalilla",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "navalilla-pago-el-almendro",
+    "nombre": "Pago el Almendro",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Navalilla",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "valtiendas-ribera-del-duraton",
+    "nombre": "Ribera del Duratón",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Valtiendas",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "valtiendas-vagal",
+    "nombre": "Vagal",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Valtiendas",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "sacramenia-valmenia",
+    "nombre": "Valmenia",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Sacramenia",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
+  },
+  {
+    "id": "sacramenia-zarraguilla",
+    "nombre": "Zarraguilla",
+    "zonas": [
+      "valtiendas"
+    ],
+    "municipio": "Sacramenia",
+    "provincia": "Segovia",
+    "ccaa": "Castilla y León",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopvaltiendas.com/",
+        "fecha": "2026-12-08",
+        "que": "web del Consejo Regulador, leída con navegador"
+      }
+    ]
   }
 ]
