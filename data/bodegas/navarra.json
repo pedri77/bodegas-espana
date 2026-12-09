@@ -121,9 +121,19 @@
         "url": "https://boe.gob.es/boe/dias/2014/05/26/pdfs/BOE-A-2014-5518.pdf",
         "fecha": "2026-12-09",
         "que": "orden foral de reconocimiento del vino de pago, notificada a Bodegas Pago de Cirsus, S.L."
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "municipio": "Ablitas"
+    "municipio": "Ablitas",
+    "coordenadas": [
+      -1.58763,
+      41.963
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarra-bodega-san-cristobal",
@@ -204,9 +214,19 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/prado_de_irache_2025_11_06.pdf",
         "fecha": "2026-12-09",
         "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Ayegui"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "municipio": "Ayegui"
+    "municipio": "Ayegui",
+    "coordenadas": [
+      -2.04792,
+      42.64818
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarra-bodegas-malon-de-echaide",
@@ -588,7 +608,17 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pago_de_arinzano_2026_02_05.pdf",
         "fecha": "2026-12-09",
         "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Aberin"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -1.98875,
+      42.61466
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

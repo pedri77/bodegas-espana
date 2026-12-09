@@ -431,7 +431,8 @@
     "nombre": "Bodegas y Viñedos Illana",
     "razon_social": "Bodegas y Viñedos Illana, S.L.",
     "zonas": [
-      "la-mancha"
+      "la-mancha",
+      "ribera-del-jucar"
     ],
     "municipio": "Pozoamargo",
     "provincia": "Cuenca",
@@ -458,6 +459,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/illana/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
       }
     ],
     "coordenadas": [
@@ -876,7 +882,8 @@
     "nombre": "Dominio de Punctum",
     "razon_social": "Dominio de Punctum, S.L.",
     "zonas": [
-      "la-mancha"
+      "la-mancha",
+      "ribera-del-jucar"
     ],
     "municipio": "Las Pedroñeras",
     "provincia": "Cuenca",
@@ -903,6 +910,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/dominio-de-punctum/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ],
     "coordenadas": [
@@ -8511,8 +8523,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-09",
         "que": "listado de vinos de pago de Castilla-La Mancha"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -2.63531,
+      40.15901
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "manzanares-pago-casa-del-blanco",
@@ -8535,8 +8557,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-09",
         "que": "listado de vinos de pago de Castilla-La Mancha"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.37605,
+      39.02797
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "ciudad-real-pago-el-vicario",
@@ -8559,8 +8591,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-09",
         "que": "listado de vinos de pago de Castilla-La Mancha"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.97361,
+      38.97178
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "argamasilla-de-alba-pago-los-cerrillos",
@@ -8583,8 +8625,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-09",
         "que": "listado de vinos de pago de Castilla-La Mancha"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.05162,
+      39.07701
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "malagon-pago-florentino",
@@ -8607,8 +8659,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-09",
         "que": "listado de vinos de pago de Castilla-La Mancha"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.98466,
+      39.21301
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "retuerta-del-bullaque-pago-vallegarcia",
@@ -8631,8 +8693,18 @@
         "url": "https://www.turismocastillalamancha.es/es/enogastronomia/vinos/d-o--vinos-de-pago-de-castilla-la-mancha",
         "fecha": "2026-12-09",
         "que": "listado de vinos de pago de Castilla-La Mancha"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.25154,
+      39.42895
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "cogolludo-pago-rio-negro",
@@ -8650,8 +8722,18 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/rio_negro_2024_11_21.pdf",
         "fecha": "2026-12-09",
         "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Cogolludo"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.12754,
+      40.93902
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "anchuras-finca-valle-del-rosalejo",
@@ -8674,8 +8756,221 @@
         "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp/",
         "fecha": "2026-12-09",
         "que": "ficha del MAPA: órgano de gestión y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "web": "https://eldoze.com/"
+    "web": "https://eldoze.com/",
+    "coordenadas": [
+      -4.84145,
+      39.45652
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "casas-de-haro-bodega-vega-moragona",
+    "nombre": "Bodega Vega Moragona",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Casas de Haro",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/vega-moragona/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.26173,
+      39.2947
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pozoamargo-casa-gualda",
+    "nombre": "Casa Gualda",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Pozoamargo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/casa-gualda/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.19421,
+      39.33234
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pozoamargo-bodega-las-calzadas",
+    "nombre": "Bodega Las Calzadas",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Pozoamargo",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/las-calzadas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.19421,
+      39.33234
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "casas-de-benitez-bodega-san-gines",
+    "nombre": "Bodega San Ginés",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Casas de Benítez",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/san-gines/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.11301,
+      39.30343
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "casas-de-fernando-alonso-bodegas-purisima-concepcion",
+    "nombre": "Bodegas Purísima Concepción",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Casas de Fernando Alonso",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/purisima-concepcion/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.32828,
+      39.3487
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "sisante-sociedad-cooperativa-nuestro-padre-jesus-nazareno",
+    "nombre": "Sociedad Cooperativa Nuestro padre Jesús Nazareno",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Sisante",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/cooperativa-jesus-nazareno/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.16807,
+      39.40284
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "casas-de-benitez-vinedos-y-bodega-de-la-ribera",
+    "nombre": "Viñedos y bodega de la Ribera",
+    "zonas": [
+      "ribera-del-jucar"
+    ],
+    "municipio": "Casas de Benítez",
+    "provincia": "Cuenca",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosriberadeljucar.com/bodegas/vinedos-bodega-ribera/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -2.11301,
+      39.30343
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

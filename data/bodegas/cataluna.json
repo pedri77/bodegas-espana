@@ -12639,7 +12639,8 @@
     "id": "cataluna-bodegas-costers-del-sio",
     "nombre": "Bodegas Costers del Sió",
     "zonas": [
-      "cataluna"
+      "cataluna",
+      "costers-del-segre"
     ],
     "ccaa": "Cataluña",
     "detalle": "basico",
@@ -12649,6 +12650,11 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/costers-del-sio",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ],
     "razon_social": "Bodegas Costers del Sió, SL"
@@ -12801,7 +12807,8 @@
     "id": "cataluna-celler-de-les-aus",
     "nombre": "Celler de les Aus",
     "zonas": [
-      "cataluna"
+      "cataluna",
+      "alella"
     ],
     "ccaa": "Cataluña",
     "detalle": "basico",
@@ -12811,6 +12818,11 @@
         "url": "https://docat.cat/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "https://doalella.com/es/celler-de-les-aus/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ],
     "razon_social": "Celler de les Aus, SCP"
@@ -13802,6 +13814,780 @@
         "url": "https://dopladebages.com/els-cellers/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      }
+    ]
+  },
+  {
+    "id": "alella-can-reon",
+    "nombre": "Can Reon",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/can-reon/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-bouquet-d-alella",
+    "nombre": "Bouquet d'Alella",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/bouquet-dalella/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-art-laieta",
+    "nombre": "Art Laieta",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/art-laieta/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-quim-batlle",
+    "nombre": "Quim Batlle",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/quim-batlle/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-can-matons",
+    "nombre": "Can Matons",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/can-matons/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-celler-marfil",
+    "nombre": "Celler Marfil",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/celler-marfil/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-can-roda",
+    "nombre": "Can Roda",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/can-roda/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-alice",
+    "nombre": "Alice",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/alice/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-celler-testuan",
+    "nombre": "Celler Testuan",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/celler-testuan/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-senorio-del-libano",
+    "nombre": "Señorío del Líbano",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/senorio-del-libano/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "alella-masia-coll-de-canyet",
+    "nombre": "Masia Coll de Canyet",
+    "zonas": [
+      "alella"
+    ],
+    "provincia": "Barcelona",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doalella.com/es/masia-coll-de-canyet/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-analec",
+    "nombre": "Analec",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/analec",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-antoni-giribet",
+    "nombre": "Antoni Giribet",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/antoni-giribet",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-batlliu-de-sort",
+    "nombre": "Batlliu de Sort",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/batlliu-de-sort",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cal-cabo-celler",
+    "nombre": "Cal Cabo Celler",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/cal-cabo-celler",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-carviresa",
+    "nombre": "Carviresa",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/carviresa",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-d-encus",
+    "nombre": "Castell d'Encús",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/castell-dencus",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-del-remei",
+    "nombre": "Castell del Remei",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/castell-del-remei",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-boldu-viticultors",
+    "nombre": "Celler Boldú Viticultors",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/celler-boldu-viticultors",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-de-sanui",
+    "nombre": "Celler de Sanui",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/celler-de-sanui",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-del-montsec",
+    "nombre": "Celler del Montsec",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/celler-del-montsec",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-el-vinyer",
+    "nombre": "Celler El Vinyer",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/celler-el-vinyer",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-mas-ramoneda",
+    "nombre": "Celler Mas Ramoneda",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/celler-mas-ramoneda",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-petit-duran",
+    "nombre": "Celler Petit Duran",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/celler-petit-duran",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins",
+    "nombre": "Cercavins",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/cercavins",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cervoles-celler",
+    "nombre": "Cérvoles Celler",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/cervoles-celler",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/clos-pons",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "L'Olivera cooperativa",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/lolivera-cooperativa",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-lagravera",
+    "nombre": "Lagravera",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/lagravera",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-blanch-i-jove",
+    "nombre": "Mas Blanch i Jové",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/mas-blanch-i-jove",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-d-en-roy",
+    "nombre": "Mas d’en Roy",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/mas-den-roy",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-matallonga",
+    "nombre": "Matallonga",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/matallonga",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-monestir-del-tallat",
+    "nombre": "Monestir del Tallat",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/monestir-del-tallat",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-purgatori",
+    "nombre": "Purgatori",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/purgatori",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat",
+    "nombre": "Raimat",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/raimat",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-salvado-alexandre",
+    "nombre": "Salvadó Alexandre",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/salvado-alexandre",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-solana-roivert",
+    "nombre": "Solana Roivert",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/solana-roivert",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-terrer-de-pallars",
+    "nombre": "Terrer de Pallars",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/terrer-de-pallars",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-tomas-cusine",
+    "nombre": "Tomàs Cusiné",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/tomas-cusine",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vall-de-baldomar",
+    "nombre": "Vall de Baldomar",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/vall-de-baldomar",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vila-corona",
+    "nombre": "Vila Corona",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/vila-corona",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vinya-els-vilars",
+    "nombre": "Vinya Els Vilars",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/vinya-els-vilars",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vinya-l-hereu-de-sero",
+    "nombre": "Vinya l'Hereu de Seró",
+    "zonas": [
+      "costers-del-segre"
+    ],
+    "provincia": "Lleida",
+    "ccaa": "Cataluña",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/ca/cellers/vinya-lhereu-de-sero",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ]
   }

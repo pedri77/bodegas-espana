@@ -530,5 +530,803 @@
       }
     ],
     "razon_social": "Fiquinineo S.L."
+  },
+  {
+    "id": "abona-bodega-contiempo",
+    "nombre": "Bodega Contiempo",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas",
+    "nombre": "Risco de las Vegas",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento",
+    "nombre": "Bodega Vento",
+    "zonas": [
+      "abona"
+    ],
+    "municipio": "Las Zocas",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      }
+    ]
+  },
+  {
+    "id": "abona-laja-blanca",
+    "nombre": "Laja Blanca",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ],
+    "razon_social": "Laja Blanca S.L."
+  },
+  {
+    "id": "abona-altos-de-trevejos",
+    "nombre": "Altos de Trevejos",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ],
+    "razon_social": "Altos de Trevejos S.L."
+  },
+  {
+    "id": "abona-lagar-de-chasna",
+    "nombre": "Lagar de Chasna",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ],
+    "razon_social": "Lagar de Chasna S.L."
+  },
+  {
+    "id": "abona-jottocar",
+    "nombre": "Jottocar",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ],
+    "razon_social": "Jottocar S.L."
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra",
+    "nombre": "Eugenio Reverón Sierra",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ],
+    "razon_social": "Eugenio Reverón Sierra S.L."
+  },
+  {
+    "id": "abona-mesur",
+    "nombre": "Mesur",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ],
+    "razon_social": "Mesur S.L."
+  },
+  {
+    "id": "abona-vina-arese",
+    "nombre": "Viña Arese",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Sociedad Cooperativa Agrícola San Miguel",
+    "zonas": [
+      "abona"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Sociedad Cooperativa Cumbres de Abona",
+    "zonas": [
+      "abona"
+    ],
+    "municipio": "Arico",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.5038,
+      28.19239
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "valle-de-guimar-bodega-la-vera",
+    "nombre": "Bodega La Vera",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-la-vera/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-guimar-bodega-el-silencio",
+    "nombre": "Bodega el Silencio",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-el-silencio/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-guimar-bodegas-vina-gomez",
+    "nombre": "Bodegas Viña Gómez",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodegas-vina-gomez/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "arafo-bodega-comarcal-valle-de-guimar",
+    "nombre": "Bodega comarcal Valle de Güímar",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Arafo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-comarcal-valle-de-guimar/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.43229,
+      28.35127
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "arafo-bodega-hermanos-mesa",
+    "nombre": "Bodega Hermanos Mesa",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Arafo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-hermanos-mesa/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.43229,
+      28.35127
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "arafo-bodega-vina-herzas",
+    "nombre": "Bodega Viña Herzas",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Arafo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-vina-herzas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.43229,
+      28.35127
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "guimar-bodega-tempus",
+    "nombre": "Bodega Tempus",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Güimar",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-tempus/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.43272,
+      28.29606
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "candelaria-bodega-calius",
+    "nombre": "Bodega Calius",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Candelaria",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-calius-candido-hernandez-pio/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.39171,
+      28.38223
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "candelaria-bodegas-el-rebusco",
+    "nombre": "Bodegas El rebusco",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Candelaria",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodegas-el-rebusco/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.39171,
+      28.38223
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "guimar-bodegas-prodiflora",
+    "nombre": "Bodegas Prodiflora",
+    "zonas": [
+      "valle-de-guimar"
+    ],
+    "municipio": "Güimar",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodegas-prodiflora/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.43272,
+      28.29606
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "valle-de-la-orotava-bodegas-arautava",
+    "nombre": "Bodegas Arautava",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-el-penitente/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-juan-dios",
+    "nombre": "Bodega Juan Dios",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-juan-dios/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-la-araucaria",
+    "nombre": "Bodega La Araucaria",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-araucaria/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-la-haya",
+    "nombre": "Bodega La Haya",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-la-haya/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-la-suertita",
+    "nombre": "Bodega La Suertita",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-la-suertita/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-murcal",
+    "nombre": "Bodega Murcal",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-murcal/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-300-lios-volcanic-grapes",
+    "nombre": "Bodega 300 Líos VOLCANIC GRAPES",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-300-lios-volcanic-grapes/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-quinta-san-antonio",
+    "nombre": "Bodega Quinta San Antonio",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-quinta-san-antonio/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-secadero",
+    "nombre": "Bodega Secadero",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-secadero/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-suertes-del-marques",
+    "nombre": "Bodega Suertes del Marqués",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-suertes-marques/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-tafuriaste",
+    "nombre": "Bodega Tafuriaste",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-tafuriaste/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-valleoro",
+    "nombre": "Bodega Valleoro",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-valleoro/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-volcan-de-caramujo",
+    "nombre": "Bodega Volcán de Caramujo",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-volcan-caramujo/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-la-vinita",
+    "nombre": "Bodega La Viñita",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-la-vinita/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-illada",
+    "nombre": "Bodega Illada",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-illada/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
+  },
+  {
+    "id": "la-perdoma-bodega-finca-maranuela",
+    "nombre": "Bodega Finca Marañuela",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "municipio": "La Perdoma",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-finca-maranuela/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      }
+    ]
+  },
+  {
+    "id": "valle-de-la-orotava-bodega-las-galanas",
+    "nombre": "Bodega Las Galanas",
+    "zonas": [
+      "valle-de-la-orotava"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-las-galanas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      }
+    ]
   }
 ]

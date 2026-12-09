@@ -6002,7 +6002,8 @@
     "id": "alella-roura",
     "nombre": "Roura",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "alella"
     ],
     "municipio": "Alella",
     "provincia": "Barcelona",
@@ -6019,6 +6020,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://doalella.com/es/bodegas-roura/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ],
     "coordenadas": [
