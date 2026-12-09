@@ -1026,7 +1026,8 @@
     "id": "valle-de-la-orotava-bodegas-arautava",
     "nombre": "Bodegas Arautava",
     "zonas": [
-      "valle-de-la-orotava"
+      "valle-de-la-orotava",
+      "islas-canarias"
     ],
     "provincia": "Santa Cruz de Tenerife",
     "ccaa": "Canarias",
@@ -1037,6 +1038,11 @@
         "url": "https://dovalleorotava.com/bodega/bodega-el-penitente/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://www.canarywine.com/es/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
       }
     ]
   },
@@ -1328,5 +1334,1370 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ]
+  },
+  {
+    "id": "la-orotava-bodegas-tajinaste",
+    "nombre": "Bodegas Tajinaste",
+    "zonas": [
+      "islas-canarias"
+    ],
+    "municipio": "La Orotava",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://bodegastajinaste.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.canarywine.com/es/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-guancha-bodegas-vinatigo",
+    "nombre": "Bodegas Viñátigo",
+    "zonas": [
+      "islas-canarias"
+    ],
+    "municipio": "La Guancha",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegasvinatigo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.canarywine.com/es/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.64542,
+      28.3513
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-guancha-bodega-vina-zanata",
+    "nombre": "Bodega Viña Zanata",
+    "zonas": [
+      "islas-canarias"
+    ],
+    "municipio": "La Guancha",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.zanata.net/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.canarywine.com/es/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.64542,
+      28.3513
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "icod-de-los-vinos-vina-engracia",
+    "nombre": "Viña Engracia",
+    "zonas": [
+      "islas-canarias"
+    ],
+    "municipio": "Icod de los Vinos",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.canarywine.com/es/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.69403,
+      28.33175
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "el-sauzal-bodegas-monje",
+    "nombre": "Bodegas Monje",
+    "zonas": [
+      "islas-canarias"
+    ],
+    "municipio": "El Sauzal",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://bodegasmonje.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.canarywine.com/es/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.42208,
+      28.45392
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tegueste-bodega-ambora",
+    "nombre": "Bodega Ambora",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tegueste",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.33735,
+      28.51997
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "el-sauzal-bodega-crater",
+    "nombre": "Bodega Cráter",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "El Sauzal",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.craterbodegas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.42208,
+      28.45392
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-cuevas-de-lino",
+    "nombre": "Bodega Cuevas de Lino",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-cercado",
+    "nombre": "Bodega El Cercado",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tacoronte",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.40003,
+      28.48053
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-bodega-el-mocanero",
+    "nombre": "Bodega El Mocanero",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tacoronte",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegaelmocanero.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.40003,
+      28.48053
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "Bodega Guayonge",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-hacienda-de-acentejo",
+    "nombre": "Hacienda de Acentejo",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.haciendadeacentejo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Bodega Insulares Tenerife",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegasinsularestenerife.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      }
+    ],
+    "razon_social": "Bodegas Insulares Tenerife, S.A."
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-la-baldesa",
+    "nombre": "Bodega La Baldesa",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.baldesa.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      }
+    ]
+  },
+  {
+    "id": "el-rosario-bodega-la-hijuela",
+    "nombre": "Bodega La Hijuela",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "El Rosario",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.35901,
+      28.4307
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tegueste-bodega-la-isleta",
+    "nombre": "Bodega La Isleta",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tegueste",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.laisleta.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.33735,
+      28.51997
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "el-sauzal-bodega-linaje-del-pago",
+    "nombre": "Bodega Linaje del Pago",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "El Sauzal",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.linajedelpago.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.42208,
+      28.45392
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tegueste-bodega-llano-el-pino",
+    "nombre": "Bodega Llano El Pino",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tegueste",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.33735,
+      28.51997
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-loher",
+    "nombre": "Bodega Loher",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "La Victoria de Acentejo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.44719,
+      28.41886
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-bodega-mallar-de-los-trazos",
+    "nombre": "Bodega Mallar de los Trazos",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "San Cristóbal de La Laguna",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.32579,
+      28.50957
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tegueste-bodega-marba",
+    "nombre": "Bodega Marba",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tegueste",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegasmarba.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.33735,
+      28.51997
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Bodega Presas Ocampo",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tacoronte",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.presasocampo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.40003,
+      28.48053
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-riaba",
+    "nombre": "Bodega Riaba",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "La Victoria de Acentejo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.riaba.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.44719,
+      28.41886
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-bodega-tierra-fundida",
+    "nombre": "Bodega Tierra Fundida",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "San Cristóbal de La Laguna",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.32579,
+      28.50957
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-trancao-de-acentejo",
+    "nombre": "Bodega Trancao de Acentejo",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "La Victoria de Acentejo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.44719,
+      28.41886
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-vina-el-drago",
+    "nombre": "Viña El Drago",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "San Cristóbal de La Laguna",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.32579,
+      28.50957
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-victoria-de-acentejo-vina-estevez",
+    "nombre": "Viña Estévez",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "La Victoria de Acentejo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.44719,
+      28.41886
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-winery-burgmann-tenerife",
+    "nombre": "Winery Burgmann Tenerife",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tacoronte",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.burgmannwinery.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.40003,
+      28.48053
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-matanza-de-acentejo-vina-flores",
+    "nombre": "Viña Flores",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "La Matanza de Acentejo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.44228,
+      28.4417
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "santa-ursula-vina-orosia",
+    "nombre": "Viña Orosía",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Santa Úrsula",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.47527,
+      28.40643
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "santa-ursula-bodega-zacatin",
+    "nombre": "Bodega Zacatin",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Santa Úrsula",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegazacatin.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.47527,
+      28.40643
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-bodega-dominguez-cuarta-generacion",
+    "nombre": "Bodega Domínguez Cuarta Generación",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tacoronte",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegasdominguez.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Domínguez Cuarta Generación S.L.",
+    "coordenadas": [
+      -16.40003,
+      28.48053
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tacoronte-bodega-granilete",
+    "nombre": "Bodega Granilete",
+    "zonas": [
+      "tacoronte-acentejo"
+    ],
+    "municipio": "Tacoronte",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -16.40003,
+      28.48053
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fuencaliente-de-la-palma-bodegas-teneguia",
+    "nombre": "Bodegas Teneguía",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Fuencaliente de La Palma",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegasteneguia.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Llanovid Soc. Coop. Ltda.",
+    "visitas": true,
+    "coordenadas": [
+      -17.8473,
+      28.51016
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villa-de-mazo-s-a-t-bodegas-el-hoyo",
+    "nombre": "S.A.T. Bodegas El Hoyo",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Villa de Mazo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegaselhoyo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.7983,
+      28.57857
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "fuencaliente-de-la-palma-bodegas-carballo",
+    "nombre": "Bodegas Carballo",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Fuencaliente de La Palma",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.bodegascarballo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Carballo S.L.",
+    "visitas": true,
+    "coordenadas": [
+      -17.8473,
+      28.51016
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "brena-baja-vina-etna",
+    "nombre": "Viña Etna",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Breña Baja",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.vinoetna.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.7929,
+      28.62958
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "el-paso-bodega-tamanca",
+    "nombre": "Bodega Tamanca",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "El Paso",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodega Tamanca S.L.",
+    "visitas": true,
+    "coordenadas": [
+      -17.86843,
+      28.66616
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "garafia-vitega",
+    "nombre": "Vitega",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Garafía",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.vinosvitega.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.91236,
+      28.80222
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "tijarafe-bodega-castro-y-magan",
+    "nombre": "Bodega Castro y Magan",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Tijarafe",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.vinostendal.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodega Castro y Magan S.L.",
+    "visitas": true,
+    "coordenadas": [
+      -17.94626,
+      28.71116
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "puntagorda-bodega-cooperativa-agricola-virgen-del-pino",
+    "nombre": "Bodega Cooperativa Agrícola Virgen del Pino",
+    "zonas": [
+      "la-palma"
+    ],
+    "direccion": "C/ Camino La Cooperativa nº 6- El Pinar, 38789 Puntagorda",
+    "municipio": "Puntagorda",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.96767,
+      28.762
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villa-de-garafia-el-nispero",
+    "nombre": "El Níspero",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Villa de Garafía",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da marca comercial y localidad"
+      }
+    ],
+    "visitas": true
+  },
+  {
+    "id": "tijarafe-s-a-t-bodegas-noroeste-de-la-palma",
+    "nombre": "S.A.T. Bodegas Noroeste de la Palma",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Tijarafe",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.veganorte.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.94626,
+      28.71116
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villa-de-garafia-s-a-t-bodegas-perdomo",
+    "nombre": "S.A.T. Bodegas Perdomo",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Villa de Garafía",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección"
+      }
+    ]
+  },
+  {
+    "id": "garafia-tagalguen",
+    "nombre": "Tagalguén",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Garafía",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.lacasadelvolcan.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.91236,
+      28.80222
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "los-llanos-de-aridane-bodega-luis-brito-soc-coop-explotacion-comunitaria-de-la-tierra",
+    "nombre": "Bodega Luis Brito Soc. Coop. Explotación Comunitaria de la Tierra",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Los Llanos de Aridane",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da titular, marcas, dirección y visitas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.90236,
+      28.61722
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villa-de-mazo-mergus",
+    "nombre": "Mergus",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Villa de Mazo",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://www.vinosmergus.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.7983,
+      28.57857
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "puntagorda-candelario",
+    "nombre": "Candelario",
+    "zonas": [
+      "la-palma"
+    ],
+    "municipio": "Puntagorda",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "web": "https://ec.europa.eu/agriculture/rural-development-2014-2020_es",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma); da marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "visitas": true,
+    "coordenadas": [
+      -17.96767,
+      28.762
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

@@ -9294,8 +9294,18 @@
         "url": "https://www.riberadelduero.es/bodegas/convento-oreja",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -4.07904,
+      41.57993
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "mino-de-san-esteban-cuarto-lagar",
@@ -12949,8 +12959,18 @@
         "url": "https://www.riberadelduero.es/bodegas/uvaguilera-sl",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -3.76107,
+      41.71614
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "quintanilla-de-arriba-valdemonjas",
@@ -18033,8 +18053,18 @@
         "url": "https://www.crdobierzo.es/documentos/certificacion_clasificacion/files/LOC-04%20LISTADO%20DE%20OPERADORES%20CERTIFICADOS%2005_11_2026.pdf",
         "fecha": "2026-12-08",
         "que": "figura en el listado de operadores certificados del Consejo Regulador (actualizado el 05/11/2026)"
+      },
+      {
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -6.64064,
+      42.57581
+    ],
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "villafranca-del-bierzo-bodega-y-vinedos-hija-de-anibal",
