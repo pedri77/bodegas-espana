@@ -203,3 +203,48 @@ if __name__ == "__main__":
         vs = list({v["id"]: v for v in fn(carpeta)}.values())
         Path(f"data/vinos/{zona}.json").write_text(json.dumps(vs, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"{zona}.json: {len(vs)} vinos de {len({v['bodega'] for v in vs})} bodegas")
+
+
+# --- Marcas (sin tipo de vino) de Valle de la Orotava y Valle de Güímar: van a `marcas` de la bodega, no a vinos ------------
+def _corte(L, desde, hasta):
+    if desde not in L:
+        return []
+    i = L.index(desde)
+    j = next((k for k in range(i + 1, len(L)) if L[k] in hasta), min(len(L), i + 8))
+    return L[i + 1:j]
+
+
+def marcas(carpeta):
+    pags = json.loads((carpeta / "pags.json").read_text(encoding="utf-8"))
+    lista = cargar("canarias.json")
+    n = {"orotava": 0, "guimar": 0}
+    for corta, zona in (("orotava", "valle-de-la-orotava"), ("guimar", "valle-de-guimar")):
+        por_fuente = {f["url"]: b for b in lista if zona in b["zonas"] for f in b["fuentes"]}
+        for url, f in pags[corta]:
+            b = por_fuente.get(url)
+            if not b or not (carpeta / f).exists():
+                continue
+            L = lineas(carpeta / f)
+            if corta == "orotava":
+                bruto = " , ".join(_corte(L, "Marcas", ("Vinos", "Nuestros vinos", "Todas las Bodegas")))
+                d = _corte(L, "Dirección", ("Contacto", "Marcas"))
+                if d and not b.get("municipio"):
+                    m = re.split(r"[,.]", re.sub(r"\b38\d{3}\b", "", d[-1]).strip(" .,"))[-1].strip()
+                    if m and not re.search(r"\d", m) and len(m) < 30:
+                        b["municipio"] = m
+            else:
+                bruto = " , ".join(_corte(L, "VINOS", ("INFORMACIÓN DE CONTACTO", "SERVICIOS")))
+            ms = [c.capital(x.strip(" .")) if x.strip(" .").isupper() else x.strip(" .") for x in re.split(r"\s*,\s*", bruto)]
+            # la lista mezcla marcas con tipos («Blanco Seco»): los tipos sueltos no son marcas
+            tipo_suelto = r"(?i)^(tinto|blanco|rosado|seco|afrutado|barrica|crianza|dulce|tradicional|espumoso|joven|semiseco|albillo|y|de uva tinta|[\s\-])+$"
+            ms = [x for x in dict.fromkeys(ms) if 1 < len(x) < 40 and not re.search(r"@|\d{6}", x) and not re.match(tipo_suelto, x)]
+            if ms:
+                b["marcas"] = ms[:25]
+                anotar(b, url, "ficha de la bodega en el directorio del Consejo: marcas" + (" y localidad" if corta == "orotava" else ""))
+                n[corta] += 1
+    guardar("canarias.json", lista)
+    print("marcas:", n)
+
+
+if __name__ == "__main__":
+    marcas(Path(sys.argv[1]))

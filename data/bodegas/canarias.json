@@ -622,14 +622,14 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       },
       {
-        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
-        "fecha": "2026-12-09",
-        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
-      },
-      {
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "razon_social": "Laja Blanca S.L.",
@@ -659,14 +659,14 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       },
       {
-        "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
-        "fecha": "2026-12-09",
-        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
-      },
-      {
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "razon_social": "Altos de Trevejos S.L.",
@@ -722,14 +722,14 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       },
       {
-        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
-        "fecha": "2026-12-09",
-        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
-      },
-      {
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "razon_social": "Jottocar S.L.",
@@ -785,14 +785,14 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       },
       {
-        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
-        "fecha": "2026-12-09",
-        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
-      },
-      {
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "razon_social": "Mesur S.L.",
@@ -822,14 +822,14 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       },
       {
-        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
-        "fecha": "2026-12-09",
-        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
-      },
-      {
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "municipio": "Fasnia",
@@ -858,14 +858,14 @@
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       },
       {
-        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
-        "fecha": "2026-12-09",
-        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
-      },
-      {
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "municipio": "San Miguel de Abona",
@@ -928,7 +928,18 @@
         "url": "https://vinosvalleguimar.com/bodegas/bodega-la-vera/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-la-vera/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
+    ],
+    "marcas": [
+      "La Vera",
+      "Brujería",
+      "Aguaviva",
+      "Güeya"
     ]
   },
   {
@@ -946,7 +957,16 @@
         "url": "https://vinosvalleguimar.com/bodegas/bodega-el-silencio/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-el-silencio/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
+    ],
+    "marcas": [
+      "Sentir",
+      "Ajeitate"
     ]
   },
   {
@@ -964,7 +984,16 @@
         "url": "https://vinosvalleguimar.com/bodegas/bodegas-vina-gomez/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodegas-vina-gomez/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
+    ],
+    "marcas": [
+      "Viña Gómez",
+      "Nubes de Altura"
     ]
   },
   {
@@ -988,13 +1017,22 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-comarcal-valle-de-guimar/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.43229,
       28.35127
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "Brumas de Ayosa",
+      "Pico Cho Marcial"
+    ]
   },
   {
     "id": "arafo-bodega-hermanos-mesa",
@@ -1017,13 +1055,25 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-hermanos-mesa/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.43229,
       28.35127
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "Lo Cartas",
+      "Novelero",
+      "Novelera",
+      "Oracan",
+      "La Choza del Cabrero"
+    ]
   },
   {
     "id": "arafo-bodega-vina-herzas",
@@ -1046,13 +1096,21 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-vina-herzas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.43229,
       28.35127
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "Viña Herzas"
+    ]
   },
   {
     "id": "guimar-bodega-tempus",
@@ -1075,13 +1133,24 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-tempus/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.43272,
       28.29606
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "Moon",
+      "Luna de Yariza",
+      "Eclipse",
+      "Epsilón"
+    ]
   },
   {
     "id": "candelaria-bodega-calius",
@@ -1104,13 +1173,22 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodega-calius-candido-hernandez-pio/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.39171,
       28.38223
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "Calius",
+      "Flor de Bejeque"
+    ]
   },
   {
     "id": "candelaria-bodegas-el-rebusco",
@@ -1133,13 +1211,22 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodegas-el-rebusco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.39171,
       28.38223
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "La Tentación",
+      "Distinto"
+    ]
   },
   {
     "id": "guimar-bodegas-prodiflora",
@@ -1162,13 +1249,22 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosvalleguimar.com/bodegas/bodegas-prodiflora/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas"
       }
     ],
     "coordenadas": [
       -16.43272,
       28.29606
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "marcas": [
+      "Sensaciones",
+      "El Legado de Camacho"
+    ]
   },
   {
     "id": "valle-de-la-orotava-bodegas-arautava",
@@ -1191,8 +1287,19 @@
         "url": "https://www.canarywine.com/es/bodegas/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias); da nombre, localidad y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-juan-dios",
@@ -1209,8 +1316,30 @@
         "url": "https://dovalleorotava.com/bodega/bodega-juan-dios/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-juan-dios/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "Bencheque",
+      "Tinto-Tintilla",
+      "Despunte",
+      "Tismin"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-la-araucaria",
@@ -1227,8 +1356,28 @@
         "url": "https://dovalleorotava.com/bodega/bodega-araucaria/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-araucaria/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "marcas": [
+      "La Araucaria",
+      "Tinto Paraje la Perdoma"
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-la-haya",
@@ -1245,7 +1394,16 @@
         "url": "https://dovalleorotava.com/bodega/bodega-la-haya/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-la-haya/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
       }
+    ],
+    "municipio": "La Cruz Santa",
+    "marcas": [
+      "La Haya"
     ]
   },
   {
@@ -1263,8 +1421,27 @@
         "url": "https://dovalleorotava.com/bodega/bodega-la-suertita/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-la-suertita/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "La Suertita"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-murcal",
@@ -1281,8 +1458,28 @@
         "url": "https://dovalleorotava.com/bodega/bodega-murcal/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-murcal/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "marcas": [
+      "Stanis",
+      "Murcal"
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-300-lios-volcanic-grapes",
@@ -1299,8 +1496,27 @@
         "url": "https://dovalleorotava.com/bodega/bodega-300-lios-volcanic-grapes/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-300-lios-volcanic-grapes/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "300 Líos Volcanic Grapes"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-quinta-san-antonio",
@@ -1317,8 +1533,27 @@
         "url": "https://dovalleorotava.com/bodega/bodega-quinta-san-antonio/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-quinta-san-antonio/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "marcas": [
+      "Atlante"
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-secadero",
@@ -1335,8 +1570,27 @@
         "url": "https://dovalleorotava.com/bodega/bodega-secadero/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-secadero/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "Cuprum"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-suertes-del-marques",
@@ -1353,8 +1607,46 @@
         "url": "https://dovalleorotava.com/bodega/bodega-suertes-marques/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-suertes-marques/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "marcas": [
+      "Suertes del Marqués",
+      "Vidonia",
+      "Trenzado",
+      "Fortificado",
+      "Los Pasitos",
+      "Candio",
+      "Medianías",
+      "Ciruelo",
+      "Cruz Santa",
+      "El Chibirique",
+      "La Solana",
+      "Malvasía Rosada",
+      "Vidueño",
+      "La Floridita",
+      "Edición 1",
+      "Vidonia VP",
+      "Cool",
+      "Edición 2",
+      "Esquilón",
+      "7 Fuentes"
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-tafuriaste",
@@ -1371,8 +1663,31 @@
         "url": "https://dovalleorotava.com/bodega/bodega-tafuriaste/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-tafuriaste/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "marcas": [
+      "Tafuriaste",
+      "Tinto Barrica 6 meses",
+      "Engazo Familia Tafuriaste",
+      "Prunet",
+      "Tinto Esencia Territorio"
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-valleoro",
@@ -1389,8 +1704,29 @@
         "url": "https://dovalleorotava.com/bodega/bodega-valleoro/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-valleoro/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "La Orotava",
+    "marcas": [
+      "Gran Tehyda",
+      "Valleoro",
+      "Viñales"
+    ],
+    "coordenadas": [
+      -16.57641,
+      28.29922
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-volcan-de-caramujo",
@@ -1407,8 +1743,27 @@
         "url": "https://dovalleorotava.com/bodega/bodega-volcan-caramujo/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-volcan-caramujo/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "Volcán de Caramujo"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "valle-de-la-orotava-bodega-la-vinita",
@@ -1425,7 +1780,16 @@
         "url": "https://dovalleorotava.com/bodega/bodega-la-vinita/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-la-vinita/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
       }
+    ],
+    "marcas": [
+      "Chivita",
+      "Blanco seco y Blanco semidulce"
     ]
   },
   {
@@ -1443,8 +1807,27 @@
         "url": "https://dovalleorotava.com/bodega/bodega-illada/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-illada/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "El Reboso"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-perdoma-bodega-finca-maranuela",
@@ -1480,8 +1863,29 @@
         "url": "https://dovalleorotava.com/bodega/bodega-las-galanas/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://dovalleorotava.com/bodega/bodega-las-galanas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: marcas y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Los Realejos",
+    "marcas": [
+      "Enralado",
+      "Listán Negro",
+      "Listán Blanco"
+    ],
+    "coordenadas": [
+      -16.58473,
+      28.35461
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "la-orotava-bodegas-tajinaste",
@@ -2901,8 +3305,18 @@
         "url": "https://doelhierro.es/",
         "fecha": "2026-12-09",
         "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre, localidad y marcas"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "coordenadas": [
+      -17.94517,
+      27.78495
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "el-hierro-mirador-de-adra",
