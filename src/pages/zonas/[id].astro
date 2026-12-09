@@ -69,10 +69,38 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
     </section>
   )}
 
+  {(z.consejo_regulador || z.pliego_url || z.registro_ue) && (
+    <section class="bloque">
+      <h2>Datos oficiales</h2>
+      <dl class="oficial">
+        {z.consejo_regulador && <div>
+          <dt class="mono">{/consej|consell/i.test(z.consejo_regulador.nombre) ? 'Consejo Regulador' : 'Órgano de gestión'}</dt>
+          <dd><strong>{z.consejo_regulador.nombre}</strong>
+            {(z.consejo_regulador.direccion || z.consejo_regulador.municipio) && <span>{[z.consejo_regulador.direccion ?? z.consejo_regulador.municipio, [z.consejo_regulador.cp, z.consejo_regulador.provincia].filter(Boolean).join(' ')].filter(Boolean).join(' · ')}</span>}
+            {z.consejo_regulador.web && <a href={z.consejo_regulador.web} rel="noopener">{new URL(z.consejo_regulador.web).hostname.replace(/^www\./, '')}</a>}
+          </dd>
+        </div>}
+        {z.tipos_vino?.length > 0 && <div>
+          <dt class="mono">Tipos de vino amparados</dt>
+          <dd><ul class="chips">{z.tipos_vino.map((t) => <li class="chip"><IconoVino tipo={t} />{TIPOS[t]}</li>)}</ul>
+            {z.pliego_url && <span class="suave">Leídos automáticamente en el pliego; puede faltar alguno.</span>}</dd>
+        </div>}
+        {z.pliego_url && <div>
+          <dt class="mono">Pliego de condiciones</dt>
+          <dd><a href={z.pliego_url} rel="noopener">Texto en vigor (PDF del MAPA)</a></dd>
+        </div>}
+        {z.registro_ue && <div>
+          <dt class="mono">Registro en la UE</dt>
+          <dd>{new Date(z.registro_ue + 'T12:00:00Z').toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}{z.expediente_ue && ` · expediente ${z.expediente_ue}`}</dd>
+        </div>}
+      </dl>
+    </section>
+  )}
+
   <section class="bloque">
     <h2>Uvas</h2>
     {usos.length === 0 && <p class="aviso">Variedades por cargar.</p>}
-    {usos.length > 0 && !usos.some((v) => v.rol === 'principal') && <p class="suave">Lista de uvas autorizadas. Falta marcar cuáles son las principales.</p>}
+    {usos.length > 0 && !usos.some((v) => v.rol === 'principal') && <p class="suave">{z.distingue_principales === false ? 'El pliego de condiciones no distingue uvas principales: todas las autorizadas tienen el mismo rango.' : 'Lista de uvas autorizadas. Falta marcar cuáles son las principales.'}</p>}
     <div class="columnas">
       {[['tintas', tintas], ['blancas', blancas]].map(([rotulo, lista]) => lista.length > 0 && (
         <div>
