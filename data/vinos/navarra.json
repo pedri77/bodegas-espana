@@ -1,0 +1,6238 @@
+[
+  {
+    "id": "navarra-bodegas-principe-de-viana--1423-principe-de-viana",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "1423 Príncipe de Viana",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/1423-principe-de-viana/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--1891-chardonnay",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "1891 Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/1891-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--1891-crianza",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "1891 Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/1891-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--1891-roble",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "1891 Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/1891-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--1891-rosado",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "1891 Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/1891-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--3flores-blanco",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "3Flores Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/3flores-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--3flores-crianza",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "3Flores Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/3flores-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--3flores-rosado",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "3Flores Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/3flores-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--60-noches",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "60 Noches",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/60-noches/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--alma-de-finca-secadero",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Alma de Finca Secadero",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/alma-de-finca-secadero/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--alma-de-unx-blanco",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Alma de Unx blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/alma-de-unx-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--alma-de-unx-rosado",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Alma de unx rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/alma-de-unx-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--alma-de-unx-tinto",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Alma de unx Tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/alma-de-unx-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--altos-de-inurrieta-reserva",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Altos de Inurrieta reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/altos-de-inurrieta-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--baron-de-magana",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Barón de Magaña",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/baron-de-magana/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--belardi-blanco",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Belardi Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/belardi-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--belardi-crianza",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Belardi Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-roja"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/belardi-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--belardi-rosado",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Belardi Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-roja"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/belardi-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--belardi-tinto",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Belardi Tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "garnacha-roja"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/belardi-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-blanco-100-chardonnay",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Blanco - 100% Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-blanco-100-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-crianza-merlot-100-merlot",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Crianza Merlot - 100% Merlot",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-crianza-merlot-100-merlot/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-ensamblaje-80-tempranillo-20-graciano",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Ensamblaje (80% Tempranillo- 20% Graciano)",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-ensamblaje-80-tempranillo-20-graciano/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-roble-100-merlot",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Roble - 100% Merlot",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-roble-100-merlot/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-rosado-100-garnacha",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Rosado-100% Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-rosado-100-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-rose-100-garnacha",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Rose - 100% Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-rose-100-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-beramendi--beramendi-tinto-100-garnacha",
+    "bodega": "navarra-bodegas-beramendi",
+    "nombre": "Beramendi Tinto - 100% Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/beramendi-tinto-100-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--blanco-edicion-limitada-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Blanco Edición Limitada Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/blanco-edicion-limitada-ozalder-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--blanco-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Blanco Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/blanco-ozalder-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--blaneo-chardonnay",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Blaneo Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/blaneo-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--blaneo-garnacha",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Blaneo Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/blaneo-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--blaneo-syrah",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Blaneo Syrah",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/blaneo-syrah/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-eslava--bodega-eslava-rose",
+    "bodega": "navarra-bodega-eslava",
+    "nombre": "Bodega Eslava Rosé",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/bodega-eslava-rose/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--cabernet-sauvignon-superior",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Cabernet Sauvignon Superior",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/cabernet-sauvignon-superior/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--calchetas",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Calchetas",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/calchetas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--chardonnay-barrica",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Chardonnay Barrica",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/chardonnay-barrica/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--chardonnay-fermentado-en-barrica",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Chardonnay Fermentado en Barrica",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/chardonnay-fermentado-en-barrica/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--chardonnay-gran-reserva",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Chardonnay Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/chardonnay-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--chardonnay-joven",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Chardonnay Joven",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/chardonnay-joven/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--chardonnay-reserva",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Chardonnay Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/chardonnay-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--chardonnay",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--corazon-de-finca-montijo",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Corazón de Finca Montijo",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/corazon-de-finca-montijo/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--corazon-de-malon",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Corazón de Malón",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/corazon-de-malon/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--crianza-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Crianza Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/crianza-ozalder-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--crianza-pagos-de-araiz",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Crianza Pagos de Araiz",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/crianza-pagos-de-araiz/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--cuvee-especial",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Cuvée Especial",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/cuvee-especial/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--deyo-merlot-de-autor",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Deyo Merlot de Autor",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/deyo-merlot-de-autor/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--dominio-de-unx-chardonnay",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Dominio de unx chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/dominio-de-unx-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--dominio-de-unx-rosado",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Dominio de unx rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/dominio-de-unx-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--dona-isabella-blanco",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Doña Isabella Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/dona-isabella-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--dona-isabella-rose",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Doña Isabella Rosé",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/dona-isabella-rose/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--dona-isabella-tinto",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Doña Isabella Tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/dona-isabella-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--edicion-blanca",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Edición Blanca",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/edicion-blanca/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--edicion-rosa",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Edición Rosa",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/edicion-rosa/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--edicion-tinta",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Edición Tinta",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/edicion-tinta/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--el-cano-izquierdo",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "El Caño Izquierdo",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/el-cano-izquierdo/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marques-de-montecierzo--emergente-ecologico-blanco-barrica-chardonnay",
+    "bodega": "navarra-bodegas-marques-de-montecierzo",
+    "nombre": "Emergente Ecológico Blanco Barrica Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/emergente-ecologico-blanco-barrica-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marques-de-montecierzo--emergente-ecologico-blanco-chardonnay",
+    "bodega": "navarra-bodegas-marques-de-montecierzo",
+    "nombre": "Emergente Ecológico Blanco Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/emergente-ecologico-blanco-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marques-de-montecierzo--emergente-ecologico-blanco-moscatel",
+    "bodega": "navarra-bodegas-marques-de-montecierzo",
+    "nombre": "Emergente Ecológico Blanco Moscatel",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/emergente-ecologico-blanco-moscatel/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marques-de-montecierzo--emergente-ecologico-rosado-de-lagrima",
+    "bodega": "navarra-bodegas-marques-de-montecierzo",
+    "nombre": "Emergente Ecológico - Rosado de Lágrima",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/emergente-ecologico-rosado-de-lagrima/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--entrega-garnacha-roble",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Entrega Garnacha Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/entrega-garnacha-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--esencia-monjardin",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Esencia Monjardín",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/esencia-monjardin/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--espumoso-brut-nature-chardonnay",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Espumoso Brut Nature Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/espumoso-brut-nature-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--espumoso-brut-nature-gran-reserva",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Espumoso Brut Nature Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/espumoso-brut-nature-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--espumoso-brut-nature-rose-millesime",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Espumoso Brut Nature ROSE MILLESIME",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/espumoso-brut-nature-rose-millesime/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-15-de-abril",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia 15 de Abril",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-15-de-abril/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-1917-reserva",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia 1917 Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-1917-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-centenario-reserva",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia Centenario Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-centenario-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-edicion-limitada-crianza",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia Edición Limitada Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-edicion-limitada-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-garnacha-blanca",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia Garnacha Blanca",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-garnacha-blanca/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-legado-de-familia-crianza",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia Legado de Familia Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-legado-de-familia-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-olimpia--f-olimpia-primera-generacion-roble",
+    "bodega": "navarra-bodegas-olimpia",
+    "nombre": "F. Olimpia Primera Generación Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/f-olimpia-primera-generacion-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--faustino-rivero-ulecia-navarra-chardonnay",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Faustino Rivero Ulecia Navarra Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/faustino-rivero-ulecia-navarra-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--faustino-rivero-ulecia-navarra-crianza",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Faustino Rivero Ulecia Navarra Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/faustino-rivero-ulecia-navarra-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--faustino-rivero-ulecia-navarra-garnacha-rosado",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Faustino Rivero Ulecia Navarra Garnacha Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/faustino-rivero-ulecia-navarra-garnacha-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-dona-isabella--faustino-rivero-ulecia-navarra-garnacha",
+    "bodega": "navarra-dona-isabella",
+    "nombre": "Faustino Rivero Ulecia Navarra Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/faustino-rivero-ulecia-navarra-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-finca-albret--finca-el-alba",
+    "bodega": "navarra-finca-albret",
+    "nombre": "Finca El Alba",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-el-alba/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-finca-albret--finca-el-balcon",
+    "bodega": "navarra-finca-albret",
+    "nombre": "Finca El Balcón",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-el-balcon/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-finca-albret--finca-la-loma",
+    "bodega": "navarra-finca-albret",
+    "nombre": "Finca La Loma",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-la-loma/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--finca-la-pared-chardonnay-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Finca La Pared Chardonnay D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-la-pared-chardonnay-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--finca-la-pared-cuvee-especial-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Finca La Pared Cuveé Especial D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-la-pared-cuvee-especial-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--finca-la-pared-graciano-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Finca La Pared Graciano D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-la-pared-graciano-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--finca-la-pared-syrah-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Finca La Pared Syrah D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-la-pared-syrah-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-finca-albret--finca-lastra",
+    "bodega": "navarra-finca-albret",
+    "nombre": "Finca Lastra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/finca-lastra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--fortius-blanco-chardonnay",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Fortius Blanco Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fortius-blanco-chardonnay-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--fortius-crianza",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Fortius Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fortius-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--fortius-gran-reserva",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Fortius Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fortius-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--fortius-reserva",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Fortius Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fortius-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--fortius-roble",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Fortius Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fortius-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--fortius-rosado",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Fortius Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fortius-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--fuente-de-irache",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Fuente de Irache",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/fuente-de-irache/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--garnacha-la-cantera",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Garnacha la Cantera",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/garnacha-la-cantera/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--homenaje-blanco-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Homenaje Blanco D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/homenaje-blanco-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--homenaje-roble-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Homenaje Roble D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/homenaje-roble-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--homenaje-rosado-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Homenaje Rosado D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/homenaje-rosado-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--ilagares-blanco",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Ilagares Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ilagares-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--ilagares-garnacha",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Ilagares garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ilagares-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--ilagares-rosado",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Ilagares rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ilagares-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--ilagares-tinto",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Ilagares tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ilagares-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-coral-rosado",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Coral rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-coral-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-cuatrocientos-crianza",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Cuatrocientos crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-cuatrocientos-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-intacta-semidulce",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Intacta semidulce",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-intacta-semidulce/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-mediodia-rosado",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Mediodía rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-mediodia-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-mimao-garnacha-blanca",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Mimao Garnacha blanca",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-mimao-garnacha-blanca/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-mimao-garnacha-tinta",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Mimao Garnacha tinta",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-mimao-garnacha-tinta/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-norte-roble",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Norte Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-norte-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-orchidea-cuvee",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Orchidea Cuvée",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-orchidea-cuvee/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-orchidea-sauvignon-blanc",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Orchidea Sauvignon blanc",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-orchidea-sauvignon-blanc/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-puro-vicio-syrah",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Puro Vicio Syrah",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-puro-vicio-syrah/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--inurrieta-sur-roble",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Inurrieta Sur Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/inurrieta-sur-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--irache-chardonnay",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Irache Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/irache-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--irache-crianza",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Irache Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/irache-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--irache-reserva",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Irache Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/irache-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--irache-rosado",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Irache Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/irache-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--irache-tinto",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Irache Tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/irache-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--la-a",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "La A",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/la-a/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--la-calma-magica-blanco",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "La calma mágica blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/la-calma-magica-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--la-calma-magica-tinto",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "La calma mágica tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/la-calma-magica-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--la-matacalva",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "La Matacalva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/la-matacalva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--labrit-rosado",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Labrit Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/labrit-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--labrit-tinto",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Labrit Tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/labrit-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-inurrieta--laderas-de-inurrieta-graciano",
+    "bodega": "navarra-bodega-inurrieta",
+    "nombre": "Laderas de Inurrieta Graciano",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/laderas-de-inurrieta-graciano/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--magana-los-cascajos",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Magaña Los Cascajos",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/magana-los-cascajos/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-eslava--malagata",
+    "bodega": "navarra-bodega-eslava",
+    "nombre": "Malagata",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/malagata/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--malon-de-echaide-blanco",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Malón de Echaide Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/malon-de-echaide-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--malon-de-echaide-crianza",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Malón de Echaide Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/malon-de-echaide-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--malon-de-echaide-rosado",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Malón de Echaide Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/malon-de-echaide-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--malon-de-echaide-tempranillo",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Malón de Echaide Tempranillo",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/malon-de-echaide-tempranillo/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--marco-real-coleccion-privada-crianza-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Marco Real Colección Privada Crianza D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marco-real-coleccion-privada-crianza-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--marco-real-lazos-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Marco Real Lazos D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marco-real-lazos-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--marco-real-pequenas-producciones-blush-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Marco Real Pequeñas Producciones Blush D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marco-real-pequenas-producciones-blush-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--marco-real-pequenas-producciones-chardonnay-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Marco Real Pequeñas Producciones Chardonnay D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marco-real-pequenas-producciones-chardonnay-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--marco-real-pequenas-producciones-sauvignon-blanc-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Marco Real Pequeñas Producciones Sauvignon Blanc D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marco-real-pequenas-producciones-sauvignon-blanc-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marco-real--marco-real-pequenas-producciones-syrah-d-o-navarra",
+    "bodega": "navarra-bodegas-marco-real",
+    "nombre": "Marco Real Pequeñas Producciones Syrah D.O Navarra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marco-real-pequenas-producciones-syrah-d-o-navarra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-marques-de-montecierzo--marlauro-garnacha-25-barricas-ecologico",
+    "bodega": "navarra-bodegas-marques-de-montecierzo",
+    "nombre": "Marlauro Garnacha 25 Barricas - Ecológico",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marlauro-garnacha-25-barricas-ecologico/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-blanco",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-chardonnay",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-crianza",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-gran-reserva",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-reserva",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-roble",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-valcarlos--marques-de-valcarlos-rosado",
+    "bodega": "navarra-bodegas-valcarlos",
+    "nombre": "Marqués de Valcarlos Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/marques-de-valcarlos-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--mil-gracias",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Mil Gracias",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/mil-gracias/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--moscatel-vendimia-tardia",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Moscatel Vendimia Tardía",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/moscatel-vendimia-tardia/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--nature-crianza",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Nature Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-roja"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/nature-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--nature-rosado",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Nature Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-roja"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/nature-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-la-cruz-de-maneru--nature-tinto",
+    "bodega": "navarra-bodega-la-cruz-de-maneru",
+    "nombre": "Nature Tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-roja"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/nature-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--o-11-seleccion",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "O 11 Selección",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/o-11-seleccion/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-blanco-lias",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Blanco Lías",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-blanco-lias/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-crianza-origen",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Crianza Origen",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-crianza-origen/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-gran-reserva",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-moscatel-vendimia-tardia",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Moscatel Vendimia Tardía",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-moscatel-vendimia-tardia/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-reserva",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-rosado-de-lagrima",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Rosado de Lágrima",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-rosado-de-lagrima/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--ochoa-tinto-nude",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Ochoa Tinto Nude",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ochoa-tinto-nude/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--oxoa",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Oxoa",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/oxoa/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-otazu--ozu-by-otazu-chardonnay",
+    "bodega": "navarra-otazu",
+    "nombre": "Ozu by Otazu Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ozu-by-otazu-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-otazu--ozu-by-otazu-premium-cuvee",
+    "bodega": "navarra-otazu",
+    "nombre": "Ozu by Otazu Premium Cuvée",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ozu-by-otazu-premium-cuvee/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-otazu--ozu-by-otazu-reserva-clasico",
+    "bodega": "navarra-otazu",
+    "nombre": "Ozu by Otazu Reserva Clásico",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ozu-by-otazu-reserva-clasico/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-otazu--ozu-by-otazu-rosado-merlot",
+    "bodega": "navarra-otazu",
+    "nombre": "Ozu by Otazu Rosado Merlot",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ozu-by-otazu-rosado-merlot/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-otazu--ozu-by-otazu-rose-tempranillo",
+    "bodega": "navarra-otazu",
+    "nombre": "Ozu by Otazu Rosé Tempranillo",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/ozu-by-otazu-rose-tempranillo/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-100-cabernet-saugvinon-roble",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos 100% Cabernet Saugvinon Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-100-cabernet-saugvinon-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-100-garnacha-roble",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos 100% Garnacha Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-100-garnacha-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-100-merlot-roble",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos 100% Merlot Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-100-merlot-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-100-tempranillo-roble",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos 100% Tempranillo Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-100-tempranillo-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-chardonnay",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-crianza",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-reserva",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--pagos-de-obanos-rosado",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Pagos de Obanos Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pagos-de-obanos-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-de-sada--palacio-de-sada-blanco-garnachas",
+    "bodega": "navarra-bodega-de-sada",
+    "nombre": "Palacio de Sada Blanco Garnachas",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/palacio-de-sada-blanco-garnachas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-de-sada--palacio-de-sada-cuvee-especial",
+    "bodega": "navarra-bodega-de-sada",
+    "nombre": "Palacio de Sada Cuvée Especial",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/palacio-de-sada-cuvee-especial/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-de-sada--palacio-de-sada-garnacha",
+    "bodega": "navarra-bodega-de-sada",
+    "nombre": "Palacio de Sada Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/palacio-de-sada-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-de-sada--palacio-de-sada-rosado-garnacha",
+    "bodega": "navarra-bodega-de-sada",
+    "nombre": "Palacio de Sada Rosado Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/palacio-de-sada-rosado-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-eslava--paraje-de-guezari",
+    "bodega": "navarra-bodega-eslava",
+    "nombre": "Paraje de Guezari",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/paraje-de-guezari/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--pinot-noir",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Pinot Noir",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "pinot-noir"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/pinot-noir/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--plandenas-cuvee-seleccion",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Plandenas Cuvée Selección",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/plandenas-cuvee-seleccion/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--principe-de-viana-chardonnay",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Príncipe de Viana Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/principe-de-viana-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--principe-de-viana-crianza",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Príncipe de Viana Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/principe-de-viana-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--principe-de-viana-reserva",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Príncipe de Viana Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/principe-de-viana-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--principe-de-viana-rosado-cabernet-sauvignon",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Príncipe de Viana Rosado Cabernet Sauvignon",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/principe-de-viana-rosado-cabernet-sauvignon/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--principe-de-viana-rosado-garnacha",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Príncipe de Viana Rosado Garnacha",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/principe-de-viana-rosado-garnacha/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-principe-de-viana--principe-de-viana-vendimia-tardia",
+    "bodega": "navarra-bodegas-principe-de-viana",
+    "nombre": "Príncipe de Viana Vendimia Tardía",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/principe-de-viana-vendimia-tardia/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--roble-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Roble Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/roble-ozalder/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--roble-pagos-de-araiz",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Roble Pagos de Araiz",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/roble-pagos-de-araiz/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--rosado-del-alba",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Rosado del Alba",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/rosado-del-alba/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--rosado-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Rosado Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/rosado-ozalder-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--rosado-pagos-de-araiz",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Rosado Pagos de Araiz",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/rosado-pagos-de-araiz/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--rose-gran-cuvee-especial",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Rosé Gran Cuvée Especial",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/rose-gran-cuvee-especial/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-araiz--rose-pagos-de-araiz",
+    "bodega": "navarra-bodegas-pagos-de-araiz",
+    "nombre": "Rosé Pagos de Araiz",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/rose-pagos-de-araiz/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-1900",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate 1900",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-1900/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-blanco",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-crianza",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-expresion",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Expresion",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-expresion/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-moscatel",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Moscatel",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-moscatel/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-rosado-de-familia",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Rosado de Familia",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-rosado-de-familia/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-rose",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Rosé",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-rose/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-sauvignon-blanc-chardonnay",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Sauvignon Blanc & Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-sauvignon-blanc-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-corellanas--sarasate-tinto-joven",
+    "bodega": "navarra-bodegas-corellanas",
+    "nombre": "Sarasate Tinto Joven",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/sarasate-tinto-joven/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--seleccion-de-familia",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Selección de Familia",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/seleccion-de-familia/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--senor-de-cascante-crianza",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Señor de Cascante Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senor-de-cascante-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--senor-de-cascante-gran-reserva",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Señor de Cascante Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senor-de-cascante-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--senoria-de-unx-crianza",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Señoría de unx crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senoria-de-unx-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-chardonnay",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-crianza",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-gran-reserva",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-reserva-especial",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Reserva Especial",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-reserva-especial/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-reserva",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-rosado",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-rose",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Rosé",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-rose/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-vinedo-cinco",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Viñedo Cinco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-vinedo-cinco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-senorio-de-sarria--senorio-de-sarria-vinedo-uno",
+    "bodega": "navarra-senorio-de-sarria",
+    "nombre": "Señorío de Sarría Viñedo Uno",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-sarria-vinedo-uno/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-san-martin--senorio-de-unx-reserva",
+    "bodega": "navarra-bodegas-san-martin",
+    "nombre": "Señorío de unx reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/senorio-de-unx-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-pagos-de-obanos--septentrion",
+    "bodega": "navarra-bodegas-pagos-de-obanos",
+    "nombre": "Septentrion",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/septentrion/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--tempranillo-especial-superior",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Tempranillo Especial Superior",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tempranillo-especial-superior/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--tempranillo-los-altos",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Tempranillo «Los Altos»",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tempranillo-los-altos/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--tinto-crianza-seleccion",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Tinto Crianza Selección",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tinto-crianza-seleccion/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--tinto-edicion-limitada-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Tinto Edición Limitada Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tinto-edicion-limitada-ozalder-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--tinto-gran-reserva-superior",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Tinto Gran Reserva Superior",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "gran-reserva",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tinto-gran-reserva-superior/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-ozalder--tinto-ozalder",
+    "bodega": "navarra-bodega-ozalder",
+    "nombre": "Tinto Ozalder",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tinto-ozalder-2/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--tinto-roble",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Tinto Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/tinto-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--torcas",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Torcas",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/torcas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-unsi-wines--unsi-finca-el-boyeral",
+    "bodega": "navarra-unsi-wines",
+    "nombre": "Unsi Finca El Boyeral",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/unsi-finca-el-boyeral/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-unsi-wines--unsi-finca-lasierra",
+    "bodega": "navarra-unsi-wines",
+    "nombre": "Unsi Finca Lasierra",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/unsi-finca-lasierra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-unsi-wines--unsi-terrazas-blanco",
+    "bodega": "navarra-unsi-wines",
+    "nombre": "Unsi terrazas blanco",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/unsi-terrazas-blanco/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-unsi-wines--unsi-terrazas-tinto",
+    "bodega": "navarra-unsi-wines",
+    "nombre": "Unsi terrazas tinto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/unsi-terrazas-tinto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--vendimia-seleccionada",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Vendimia Seleccionada",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vendimia-seleccionada/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodega-pago-de-cirsus--vidure",
+    "bodega": "navarra-bodega-pago-de-cirsus",
+    "nombre": "Vidure",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vidure/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--vina-magana-gran-reserva",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Viña Magaña Gran Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-magana-gran-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--vina-magana-merlot",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Viña Magaña Merlot",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-magana-merlot/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-vina-magana--vina-magana-reserva",
+    "bodega": "navarra-bodegas-vina-magana",
+    "nombre": "Viña Magaña Reserva",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-magana-reserva/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--vina-parot-gran-cuvee",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Viña Parot Gran Cuvée",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-parot-gran-cuvee/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-blanco-chardonnay",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal Blanco Chardonnay",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-blanco-chardonnay/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-blanco-garnacha-blanca",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal Blanco Garnacha Blanca",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-blanco-garnacha-blanca/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-rosado",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal Rosado",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-rosado/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-bakan",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal tinto Bakan",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-bakan/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-corral-de-los-altos",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal tinto Corral de los Altos",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-corral-de-los-altos/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-crianza",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal tinto Crianza",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-crianza/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-cuatro-del-cuatro",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal Tinto Cuatro del Cuatro",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "graciano"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-cuatro-del-cuatro/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-golerga",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal tinto Golerga",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-golerga/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-malayeto",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal tinto Malayeto",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-malayeto/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-vina-zorzal-wines--vina-zorzal-tinto-senora-de-las-alturas",
+    "bodega": "navarra-vina-zorzal-wines",
+    "nombre": "Viña Zorzal tinto Señora de las Alturas",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vina-zorzal-tinto-senora-de-las-alturas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-malon-de-echaide--vinaria-tempranillo-roble",
+    "bodega": "navarra-bodegas-malon-de-echaide",
+    "nombre": "Vinaria Tempranillo Roble",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vinaria-tempranillo-roble/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-irache--vino-de-pago-d-o-prado-de-irache",
+    "bodega": "navarra-bodegas-irache",
+    "nombre": "Vino de Pago D.O. Prado de Irache",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/vino-de-pago-d-o-prado-de-irache/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-castillo-monjardin--viura-especial-superior",
+    "bodega": "navarra-bodegas-castillo-monjardin",
+    "nombre": "Viura Especial Superior",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/viura-especial-superior/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "navarra-bodegas-ochoa--zarpas",
+    "bodega": "navarra-bodegas-ochoa",
+    "nombre": "Zarpas",
+    "zona": "navarra",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://navarrawine.com/vinos/zarpas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  }
+]

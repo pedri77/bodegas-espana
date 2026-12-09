@@ -39,6 +39,7 @@ const lugar = [z.provincias?.length ? `Provincias: ${z.provincias.join(', ')}.` 
       <h1 class="h1-zona">{z.nombre.split(' / ')[0]}</h1>
       {z.nombre.includes(' / ') && <p class="suave">Nombre oficial: {z.nombre}</p>}
       <p class="suave">{FIGURAS[z.figura]} de {z.ccaa.join(', ')}. {lugar}</p>
+      {z.descripcion && <p class="descripcion-zona">{z.descripcion} {z.pliego_url && <a class="suave" href={z.pliego_url} rel="noopener">Fuente: pliego</a>}</p>}
       {!z.verificado && <p class="aviso">Ficha sin verificar: algún dato no tiene fuente todavía.</p>}
       <dl class="cifras">
         {inscritas != null && <div class="cifra"><dt>Bodegas inscritas</dt><dd>{numero(inscritas)}</dd></div>}

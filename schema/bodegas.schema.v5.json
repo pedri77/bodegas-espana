@@ -267,6 +267,11 @@
           "type": "string",
           "format": "date"
         },
+        "descripcion": {
+          "description": "Resumen propio de los factores naturales del pliego (situación, relieve, clima); sin valoraciones",
+          "type": "string",
+          "maxLength": 400
+        },
         "pliego_url": {
           "description": "Pliego de condiciones en vigor publicado por el MAPA",
           "type": "string",
