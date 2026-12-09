@@ -1508,6 +1508,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arlanza_2024_10_29.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arlanza_2024_10_29.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0613",
@@ -1528,7 +1533,8 @@
       "provincia": "Burgos"
     },
     "registro_ue": "2006-02-17",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arlanza_2024_10_29.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arlanza_2024_10_29.pdf",
+    "descripcion": "Viñedos entre 750 y 1.200 metros, aislados de la influencia del mar por las montañas. Inviernos largos y rigurosos, veranos relativamente suaves y pocas lluvias, con sequía marcada en verano."
   },
   {
     "id": "arribes",
@@ -1678,6 +1684,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arribes_2025_11_07.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arribes_2025_11_07.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0614",
@@ -1698,7 +1709,8 @@
     },
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arribes_2025_11_07.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/arribes_2025_11_07.pdf",
+    "descripcion": "Extremo occidental de la cuenca del Duero. Llueve más que en el resto de la región, entre 575 y 800 mm al año, y el relieve crea grandes diferencias de temperatura dentro de la comarca."
   },
   {
     "id": "ayles",
@@ -2287,6 +2299,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bierzo_2021_07_23.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bierzo_2021_07_23.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0615",
@@ -2307,7 +2324,8 @@
       "provincia": "León"
     },
     "registro_ue": "1992-06-20",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bierzo_2021_07_23.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bierzo_2021_07_23.pdf",
+    "descripcion": "Comarca rodeada por un cordón de montañas, con influencia atlántica: lluvias abundantes y temperatura media suave, pero con fuerte oscilación térmica. La viña ocupa laderas de suelos franco-arcillosos con pizarra y cuarcita, y llega a superar los 1.000 metros."
   },
   {
     "id": "binissalem",
@@ -3349,6 +3367,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/campo_de_borja_2024_12_13.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/campo_de_borja_2024_12_13.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0180",
@@ -3360,7 +3383,8 @@
       "direccion": "C/ Subida San Andrés 6 Ainzón",
       "cp": "50570",
       "provincia": "ZARAGOZA"
-    }
+    },
+    "descripcion": "Noroeste de la provincia de Zaragoza, a 60 km de la capital, en la transición entre el Sistema Ibérico y el valle del Ebro. Altiplanicies suaves de 350 a 700 metros, más accidentadas al oeste, junto al Moncayo."
   },
   {
     "id": "campo-de-calatrava",
@@ -4023,6 +4047,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/carinena_2025_10_07.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/carinena_2025_10_07.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0043",
@@ -4042,7 +4071,8 @@
       "provincia": "Zaragoza"
     },
     "registro_ue": "1989-10-07",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/carinena_2025_10_07.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/carinena_2025_10_07.pdf",
+    "descripcion": "Llanura cerrada al suroeste por las sierras ibéricas. En las estribaciones los suelos son pobres, con la roca muy cerca de la superficie; las colinas bajan después suavemente hasta el llano."
   },
   {
     "id": "casa-del-blanco",
@@ -5261,6 +5291,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cataluna_2024_03_25.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cataluna_2024_03_25.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1549",
@@ -5280,7 +5315,8 @@
       "direccion": "Edifici de la Estació Enològica. Paseo Sunyer 4-6, 1er. Reus",
       "cp": "43202",
       "provincia": "Tarragona"
-    }
+    },
+    "descripcion": "Clima mediterráneo con más de 2.500 horas de sol al año y una media de 14 a 15 °C. La lluvia va de 350 mm en las áreas más secas a más de 600 en las húmedas; la costa es suave y el interior, continental, con inviernos fríos y veranos muy calurosos."
   },
   {
     "id": "cava",
@@ -5460,6 +5496,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cebreros_2024_10_10.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cebreros_2024_10_10.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-02348",
@@ -5476,7 +5517,8 @@
       "web": "https://dopcebreros.com/"
     },
     "registro_ue": "2019-04-11",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cebreros_2024_10_10.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cebreros_2024_10_10.pdf",
+    "descripcion": "Sistema Central, entre las cuencas del Alberche y del Tiétar, afluentes del Tajo. El macizo oriental de Gredos es el eje que separa ambas."
   },
   {
     "id": "chozas-carrascal",
@@ -5706,6 +5748,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cigales_2022_03_25.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cigales_2022_03_25.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0622",
@@ -5726,7 +5773,8 @@
     },
     "registro_ue": "1992-06-20",
     "distingue_principales": false,
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cigales_2022_03_25.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/cigales_2022_03_25.pdf",
+    "descripcion": "Centro de la cuenca del Duero, con el Pisuerga como río principal. Suelos de arenas, calizas y gredas yesíferas sobre arcillas y margas."
   },
   {
     "id": "conca-de-barbera",
@@ -6056,6 +6104,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/condado_de_huelva_2026_07_31.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/condado_de_huelva_2026_07_31.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1485",
@@ -6075,7 +6128,8 @@
       "direccion": "Plaza Ildefonso Pinto s/n Bollullos Par del Condado",
       "cp": "21710",
       "provincia": "Huelva"
-    }
+    },
+    "descripcion": "Depresión del Guadalquivir, en el sureste de la provincia de Huelva, desde las estribaciones de la sierra de Aracena hasta la costa, junto a Doñana. Terrenos llanos o ligeramente ondulados."
   },
   {
     "id": "cordoba",
@@ -6475,6 +6529,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/costers_del_segre_2025_01_28.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/costers_del_segre_2025_01_28.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1523",
@@ -6494,7 +6553,8 @@
       "direccion": "Complex de la Caparrella 97. Lleida",
       "cp": "25192",
       "provincia": "Lleida"
-    }
+    },
+    "descripcion": "Extremo occidental de Cataluña, en Lleida: 71 municipios de la cuenca del Segre, entre los Pirineos al norte y la sierra de Prades y el Ebro al sur. Ocupa parte de la depresión central catalana y del Prepirineo, con unas 4.000 hectáreas."
   },
   {
     "id": "cumbres-del-guadalfeo",
@@ -7139,6 +7199,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_hierro_2011_01_01.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_hierro_2011_01_01.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1250",
@@ -7159,7 +7224,8 @@
       "direccion": "C/ El Hoyo, 1. Frontera (El Hierro). Frontera",
       "cp": "38911",
       "provincia": "Santa Cruz de Tenerife"
-    }
+    },
+    "descripcion": "La isla más suroccidental de Canarias y la menor de las siete mayores, con 278 km². Sus cumbres no pasan de 1.520 metros y quedan dentro de la franja del mar de nubes, que es lo que más hace variar el clima de una zona a otra."
   },
   {
     "id": "el-terrerazo",
@@ -8240,6 +8306,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/gran_canaria_2025_04_23.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/gran_canaria_2025_04_23.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0112",
@@ -8259,7 +8330,8 @@
       "direccion": "C/ Calvo Sotelo 26 Santa Brígida",
       "cp": "35300",
       "provincia": "Palmas, Las"
-    }
+    },
+    "descripcion": "La isla sube poco a poco desde la costa hasta los 1.950 metros del Pico de las Nieves. De la cumbre bajan barrancos hacia todas las vertientes, más pronunciados al oeste y al suroeste, y la variedad de microclimas es grande."
   },
   {
     "id": "granada",
@@ -10159,6 +10231,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/la_palma_2011_01_01.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/la_palma_2011_01_01.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0510",
@@ -10178,7 +10255,8 @@
       "direccion": "C/ Esteban Acosta Gómez, 7 Fuencaliente de la Palma",
       "cp": "38740",
       "provincia": "Santa Cruz de Tenerife"
-    }
+    },
+    "descripcion": "Isla del noroeste de Canarias, de 708 km²: la parte emergida de un edificio volcánico de composición sobre todo basáltica."
   },
   {
     "id": "laderas-del-genil",
@@ -11314,6 +11392,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/malaga_2019_01_01.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/malaga_2019_01_01.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1481",
@@ -11333,7 +11416,8 @@
       "direccion": "Plaza de los Viñeros, 1 Málaga",
       "cp": "29008",
       "provincia": "Málaga"
-    }
+    },
+    "descripcion": "Territorio montañoso, articulado por numerosas sierras. Las parcelas van del nivel del mar a los 1.000 metros, lo que da muchos microclimas. Clima mediterráneo de inviernos suaves, veranos secos y muchas horas de sol."
   },
   {
     "id": "mallorca",
@@ -11718,6 +11802,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/manchuela_2026_04_21.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/manchuela_2026_04_21.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0046",
@@ -11738,7 +11827,8 @@
       "direccion": "Avda. San Agustín, 9 Villamalea",
       "cp": "02270",
       "provincia": "Albacete"
-    }
+    },
+    "descripcion": "Entre los valles del Júcar y del Cabriel, sobre suelos arcillosos de base caliza. Viñedos de 600 a 1.100 metros en clima continental, con influencia de los vientos húmedos de Levante."
   },
   {
     "id": "manzanilla-sanlucar-de-barrameda",
@@ -11962,6 +12052,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/mentrida_2022_15_12.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/mentrida_2022_15_12.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0047",
@@ -11982,7 +12077,8 @@
       "direccion": "Avda. Cristo del Amparo 16, 1º Fuensalida",
       "cp": "45510",
       "provincia": "Toledo"
-    }
+    },
+    "descripcion": "Norte de Toledo, lindando con Ávila y Madrid, al pie de la parte oriental de Gredos. La cruza el curso bajo del Alberche, entre barrancos y pequeños valles de pendiente suave, sobre suelos muy arenosos."
   },
   {
     "id": "mondejar",
@@ -12217,6 +12313,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/monterrei_2025_09_12.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/monterrei_2025_09_12.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1114",
@@ -12237,7 +12338,8 @@
       "provincia": "Ourense"
     },
     "registro_ue": "1996-11-15",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/monterrei_2025_09_12.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/monterrei_2025_09_12.pdf",
+    "descripcion": "Valle del Támega, afluente del Duero. Conviven tres tipos de suelo: pizarrosos y esquistosos, graníticos y arenosos, y sedimentarios."
   },
   {
     "id": "montilla-moriles",
@@ -12342,6 +12444,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montilla_moriles_2020_12_03.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montilla_moriles_2020_12_03.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1479",
@@ -12361,7 +12468,8 @@
       "provincia": "Córdoba"
     },
     "registro_ue": "1986-06-13",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montilla_moriles_2020_12_03.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montilla_moriles_2020_12_03.pdf",
+    "descripcion": "Sur de la provincia de Córdoba, en la campiña del valle del Guadalquivir, entre 125 y 600 metros y con la Subbética al sureste. Terreno ondulado de pendientes suaves; veranos largos, cálidos y secos, e inviernos cortos y relativamente suaves."
   },
   {
     "id": "montsant",
@@ -12503,6 +12611,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montsant_2022_09_14.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montsant_2022_09_14.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1550",
@@ -12523,7 +12636,8 @@
     },
     "registro_ue": "2004-04-14",
     "distingue_principales": false,
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montsant_2022_09_14.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/montsant_2022_09_14.pdf",
+    "descripcion": "Semicírculo de montañas: las sierras de Montsant y La Llena al norte, Argentera, Colldejou y Llaberia al este, y La Figuera al oeste. Al sur se abre hacia el Ebro, adonde bajan los ríos Siurana y Montsant. Relieve abrupto y suelos muy variados."
   },
   {
     "id": "murcia",
@@ -14746,6 +14860,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribeiro_2025_12_04.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribeiro_2025_12_04.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A1123",
@@ -14766,7 +14885,8 @@
       "provincia": "Ourense"
     },
     "registro_ue": "1986-06-13",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribeiro_2025_12_04.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/ribeiro_2025_12_04.pdf",
+    "descripcion": "Relieve accidentado y suelos en su mayoría graníticos. El carácter ligeramente continental marca una diferencia notable entre el día y la noche. La vid ocupa las laderas mejor orientadas, muchas veces en bancales."
   },
   {
     "id": "ribera-del-andarax",
@@ -17325,6 +17445,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/somontano_2011_01_01.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/somontano_2011_01_01.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0534",
@@ -17344,7 +17469,8 @@
       "provincia": "Huesca"
     },
     "registro_ue": "1986-06-13",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/somontano_2011_01_01.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/somontano_2011_01_01.pdf",
+    "descripcion": "El río Alcanadre parte la comarca en dos: el Somontano de Huesca al oeste y el de Barbastro al este, este con más cerros y barrancos. Se distinguen tres franjas: las sierras, el somontano propiamente dicho y las llanuras."
   },
   {
     "id": "tacoronte-acentejo",
@@ -17557,6 +17683,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tacoronte-acentejo_2024_12_30.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tacoronte-acentejo_2024_12_30.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0115",
@@ -17576,7 +17707,8 @@
       "direccion": "Ctra. Gral del Norte, 97 Tacoronte",
       "cp": "38350",
       "provincia": "Santa Cruz de Tenerife"
-    }
+    },
+    "descripcion": "Franja de 23 km en la vertiente norte de Tenerife, sobre las laderas que bajan de la Cordillera Dorsal al Atlántico. Con 2.422 hectáreas, es la zona de viñedo más densa de Canarias."
   },
   {
     "id": "tarragona",
@@ -19035,6 +19167,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/utiel-requena_2023_05_09.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/utiel-requena_2023_05_09.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0874",
@@ -19054,7 +19191,8 @@
       "provincia": "Valencia/València"
     },
     "registro_ue": "1986-06-13",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/utiel-requena_2023_05_09.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/utiel-requena_2023_05_09.pdf",
+    "descripcion": "Meseta del tramo oriental de la Cordillera Ibérica, inclinada hacia el Mediterráneo, con 720 metros de altitud media y hasta unos 905 en lo más alto. La altitud da al clima rasgos continentales y fuertes oscilaciones térmicas."
   },
   {
     "id": "valdejalon",
@@ -19469,6 +19607,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valdepenas_2019_09_03.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valdepenas_2019_09_03.pdf",
+        "fecha": "2026-12-09",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
     ],
     "expediente_ue": "PDO-ES-A0051",
@@ -19485,7 +19628,8 @@
       "web": "https://dovaldepenas.es/"
     },
     "registro_ue": "1986-06-13",
-    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valdepenas_2019_09_03.pdf"
+    "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/valdepenas_2019_09_03.pdf",
+    "descripcion": "A 705 metros de altitud media, sobre tierras calizas, arenosas y arcillosas de color rojo amarillento. Clima continental y seco: más de 2.500 horas de sol, máximas por encima de 40 °C, mínimas de -10 °C y entre 200 y 400 litros de lluvia al año."
   },
   {
     "id": "valencia",
