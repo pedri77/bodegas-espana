@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "gran-canaria-bodega-bentayga--bentayga-tinto-joven",
+    "bodega": "gran-canaria-bodega-bentayga",
+    "nombre": "Bentayga tinto joven",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-bentayga--bentayga-tinto-barrica",
+    "bodega": "gran-canaria-bodega-bentayga",
+    "nombre": "Bentayga tinto barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-bentayga--bentayga-crianza-2012",
+    "bodega": "gran-canaria-bodega-bentayga",
+    "nombre": "Bentayga crianza 2012",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-finca-el-troncon--finca-el-troncon-tinto-joven",
+    "bodega": "gran-canaria-finca-el-troncon",
+    "nombre": "Finca El Troncón tinto joven",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-finca-el-troncon--finca-el-troncon-tinto-barrica",
+    "bodega": "gran-canaria-finca-el-troncon",
+    "nombre": "Finca El Troncón tinto barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-fronton-de-oro--malpais",
+    "bodega": "gran-canaria-bodega-fronton-de-oro",
+    "nombre": "Malpaís",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-fronton-de-oro--tintilla",
+    "bodega": "gran-canaria-bodega-fronton-de-oro",
+    "nombre": "Tintilla",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-fronton-de-oro--fronton-de-oro-tinto-tradicional",
+    "bodega": "gran-canaria-bodega-fronton-de-oro",
+    "nombre": "Frontón de Oro tinto tradicional",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-san-juan--tinto-mocanal",
+    "bodega": "gran-canaria-bodega-san-juan",
+    "nombre": "Tinto Mocanal",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-la-higuera-mayor--tinto-la-higuera-mayor",
+    "bodega": "gran-canaria-bodega-la-higuera-mayor",
+    "nombre": "Tinto La Higuera Mayor",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-la-higuera-mayor--tinto-la-higuera-mayor-vendimia",
+    "bodega": "gran-canaria-bodega-la-higuera-mayor",
+    "nombre": "Tinto La Higuera Mayor Vendimia",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--tinto-las-tirajanas",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Tinto Las Tirajanas",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--las-tirajanas-tinto-barrica",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Las Tirajanas tinto barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-lava--tinto-lava",
+    "bodega": "gran-canaria-bodega-lava",
+    "nombre": "Tinto Lava",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales--los-berrazales-tinto-roble",
+    "bodega": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Los Berrazales tinto roble",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales--los-berrazales-tinto",
+    "bodega": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Los Berrazales tinto",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-losoyos--losoyos-tinto-barrica",
+    "bodega": "gran-canaria-bodega-losoyos",
+    "nombre": "Losoyos tinto barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-losoyos--losoyos-tinto-joven",
+    "bodega": "gran-canaria-bodega-losoyos",
+    "nombre": "Losoyos tinto joven",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-mondalon--mondalon-tinto-tradicional",
+    "bodega": "gran-canaria-bodega-mondalon",
+    "nombre": "Mondalón tinto tradicional",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-mondalon--mondalon-tinto-barrica",
+    "bodega": "gran-canaria-bodega-mondalon",
+    "nombre": "Mondalón tinto barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-mondalon--tinto-monte-roca",
+    "bodega": "gran-canaria-bodega-mondalon",
+    "nombre": "Tinto Monte Roca",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-monte-bandama--tinto-monte-bandama",
+    "bodega": "gran-canaria-bodega-monte-bandama",
+    "nombre": "Tinto Monte Bandama",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-montealto--tinto-montealto",
+    "bodega": "gran-canaria-bodega-montealto",
+    "nombre": "Tinto Montealto",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-plaza-perdida--plaza-perdida-tinto-joven",
+    "bodega": "gran-canaria-bodega-plaza-perdida",
+    "nombre": "Plaza Perdida tinto joven",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-plaza-perdida--plaza-perdida-tinto-3-meses-barrica",
+    "bodega": "gran-canaria-bodega-plaza-perdida",
+    "nombre": "Plaza Perdida tinto 3 meses barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-municipal-senorio-de-aguimes--tinto-senorio-de-aguimes",
+    "bodega": "gran-canaria-bodega-municipal-senorio-de-aguimes",
+    "nombre": "Tinto Señorío de Agüimes",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-senorio-de-cabrera--senorio-de-cabrera-tinto-barrica",
+    "bodega": "gran-canaria-senorio-de-cabrera",
+    "nombre": "Señorío de Cabrera tinto barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-vega-de-galdar--el-convento-de-la-vega",
+    "bodega": "gran-canaria-bodega-vega-de-galdar",
+    "nombre": "El Convento de la Vega",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-vega-de-galdar--vina-amable",
+    "bodega": "gran-canaria-bodega-vega-de-galdar",
+    "nombre": "Viña Amable",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-vega-de-galdar--vega-de-galdar",
+    "bodega": "gran-canaria-bodega-vega-de-galdar",
+    "nombre": "Vega de Gáldar",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-ventura--tinto-eidan",
+    "bodega": "gran-canaria-bodega-ventura",
+    "nombre": "Tinto Eidan",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-viejo-anton--tinto-el-cerrillal",
+    "bodega": "gran-canaria-bodega-viejo-anton",
+    "nombre": "Tinto El Cerrillal",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-la-vica--desentidos",
+    "bodega": "gran-canaria-vina-la-vica",
+    "nombre": "Desentidos",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-la-vica--vina-la-vica-tinto-3-meses-barrica",
+    "bodega": "gran-canaria-vina-la-vica",
+    "nombre": "Viña La Vica tinto 3 meses barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-bentayga--agala-blanco-altitud-1318",
+    "bodega": "gran-canaria-bodega-bentayga",
+    "nombre": "Agala Blanco Altitud 1318",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-bentayga--agala-cosecha-nocturna-blanco-seco-afrutado",
+    "bodega": "gran-canaria-bodega-bentayga",
+    "nombre": "Agala Cosecha Nocturna (Blanco Seco Afrutado)",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-finca-el-troncon--blanco-finca-el-troncon",
+    "bodega": "gran-canaria-finca-el-troncon",
+    "nombre": "Blanco Finca El Troncón",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-fronton-de-oro--fronton-de-oro-blanco-semi-seco",
+    "bodega": "gran-canaria-bodega-fronton-de-oro",
+    "nombre": "Frontón de Oro blanco semi-seco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--las-tirajanas-blanco",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Las Tirajanas blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--las-tirajanas-malvasia",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Las Tirajanas malvasía",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--verijadiego-blanco",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Verijadiego Blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--las-tirajanas-fermentado-barrica",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Las Tirajanas fermentado barrica",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales--los-berrazales-blanco-seco-7-meses",
+    "bodega": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Los Berrazales blanco seco 7 meses",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales--los-berrazales-blanco-seco",
+    "bodega": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Los Berrazales blanco seco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales--los-berrazales-blanco-semi-seco",
+    "bodega": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Los Berrazales blanco semi-seco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-plaza-perdida--plaza-perdida-blanco",
+    "bodega": "gran-canaria-bodega-plaza-perdida",
+    "nombre": "Plaza Perdida blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-municipal-senorio-de-aguimes--municipal-senorio-de-aguimes-blanco",
+    "bodega": "gran-canaria-bodega-municipal-senorio-de-aguimes",
+    "nombre": "Municipal Señorío de Agüimes blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-senorio-de-cabrera--senorio-de-cabrera-blanco",
+    "bodega": "gran-canaria-senorio-de-cabrera",
+    "nombre": "Señorío de Cabrera blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-senorio-de-cabrera--senorio-de-cabrera-blanco-semi-seco",
+    "bodega": "gran-canaria-senorio-de-cabrera",
+    "nombre": "Señorío de Cabrera blanco semi-seco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-tunte--oro-blanco",
+    "bodega": "gran-canaria-bodega-tunte",
+    "nombre": "Oro Blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-vega-de-galdar--nubia",
+    "bodega": "gran-canaria-bodega-vega-de-galdar",
+    "nombre": "Nubia",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-ventura--blanco-eidan",
+    "bodega": "gran-canaria-bodega-ventura",
+    "nombre": "Blanco Eidan",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-la-vica--vina-la-vica-blanco-roble",
+    "bodega": "gran-canaria-vina-la-vica",
+    "nombre": "Viña La Vica blanco roble",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-la-vica--vina-la-vica-blanco-semi-seco",
+    "bodega": "gran-canaria-vina-la-vica",
+    "nombre": "Viña La Vica blanco semi-seco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-la-vica--vina-la-vica-blanco",
+    "bodega": "gran-canaria-vina-la-vica",
+    "nombre": "Viña La Vica Blanco",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-fronton-de-oro--fronton-de-oro-rosado",
+    "bodega": "gran-canaria-bodega-fronton-de-oro",
+    "nombre": "Frontón de Oro rosado",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--las-tirajanas-rosado",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Las Tirajanas rosado",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-cantera--vina-cantera-rosado",
+    "bodega": "gran-canaria-vina-cantera",
+    "nombre": "Viña Cantera rosado",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-bentayga--agala-dulcelena-blanco-dulce",
+    "bodega": "gran-canaria-bodega-bentayga",
+    "nombre": "Agala Dulcelena (Blanco Dulce)",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-finca-el-troncon--finca-el-troncon-vino-de-licor",
+    "bodega": "gran-canaria-finca-el-troncon",
+    "nombre": "Finca El Troncón vino de licor",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "generoso",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas--las-tirajanas-vino-dulce",
+    "bodega": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Las Tirajanas vino dulce",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador; el nombre une la bodega con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-lava--dulce-lava",
+    "bodega": "gran-canaria-bodega-lava",
+    "nombre": "Dulce Lava",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales--dulce-los-berrazales",
+    "bodega": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Dulce Los Berrazales",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-losoyos--dulce-don-vicente",
+    "bodega": "gran-canaria-bodega-losoyos",
+    "nombre": "Dulce Don Vicente",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-mondalon--dulce-mondalon",
+    "bodega": "gran-canaria-bodega-mondalon",
+    "nombre": "Dulce Mondalón",
+    "zona": "gran-canaria",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vino y bodega en la web del Consejo Regulador"
+      }
+    ]
+  }
+]

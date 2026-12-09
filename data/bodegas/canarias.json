@@ -2847,5 +2847,659 @@
       28.762
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "el-hierro-hm-las-vetas",
+    "nombre": "HM Las Vetas",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ]
+  },
+  {
+    "id": "el-hierro-elysar",
+    "nombre": "Elysar",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2012
+  },
+  {
+    "id": "valverde-el-tesoro",
+    "nombre": "El Tesoro",
+    "zonas": [
+      "el-hierro"
+    ],
+    "municipio": "Valverde",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre, localidad y marcas"
+      }
+    ]
+  },
+  {
+    "id": "el-hierro-mirador-de-adra",
+    "nombre": "Mirador de Adra",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2018
+  },
+  {
+    "id": "el-hierro-bimbache",
+    "nombre": "Bimbache",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2018
+  },
+  {
+    "id": "el-hierro-soterana",
+    "nombre": "Soterana",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2017
+  },
+  {
+    "id": "el-hierro-el-julan",
+    "nombre": "El Julan",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2017
+  },
+  {
+    "id": "el-hierro-quintero",
+    "nombre": "Quintero",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "marcas": [
+      "Simancas"
+    ],
+    "fundacion": 2002
+  },
+  {
+    "id": "la-frontera-vina-frontera",
+    "nombre": "Viña Frontera",
+    "zonas": [
+      "el-hierro"
+    ],
+    "municipio": "La Frontera",
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre, localidad y marcas"
+      }
+    ],
+    "razon_social": "S. Coop. del Campo Frontera",
+    "marcas": [
+      "Gran Salmor"
+    ],
+    "fundacion": 1986
+  },
+  {
+    "id": "el-hierro-padron",
+    "nombre": "Padrón",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2017
+  },
+  {
+    "id": "el-hierro-uwe-urbach",
+    "nombre": "Uwe Urbach",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "marcas": [
+      "Tegamón",
+      "Gota de vino"
+    ],
+    "fundacion": 1991
+  },
+  {
+    "id": "el-hierro-acenci",
+    "nombre": "Acenci",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2012
+  },
+  {
+    "id": "el-hierro-cornicales",
+    "nombre": "Cornicales",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ],
+    "fundacion": 2018
+  },
+  {
+    "id": "el-hierro-la-casa-del-aguardiente",
+    "nombre": "La Casa del Aguardiente",
+    "zonas": [
+      "el-hierro"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://doelhierro.es/",
+        "fecha": "2026-12-09",
+        "que": "bodegueros del Consejo Regulador, leídos con navegador (hierro_gran_canaria.py); da nombre y marcas"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-bentayga",
+    "nombre": "Bodega Bentayga",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-finca-el-troncon",
+    "nombre": "Finca El Troncón",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-fronton-de-oro",
+    "nombre": "Bodega Frontón de Oro",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-san-juan",
+    "nombre": "Bodega San Juan",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-la-higuera-mayor",
+    "nombre": "Bodega La Higuera Mayor",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-las-tirajanas",
+    "nombre": "Bodega Las Tirajanas",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-lava",
+    "nombre": "Bodega Lava",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-los-berrazales",
+    "nombre": "Bodega Los Berrazales",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-losoyos",
+    "nombre": "Bodega Losoyos",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-mondalon",
+    "nombre": "Bodega Mondalón",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-monte-bandama",
+    "nombre": "Bodega Monte Bandama",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-montealto",
+    "nombre": "Bodega Montealto",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-plaza-perdida",
+    "nombre": "Bodega Plaza Perdida",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-municipal-senorio-de-aguimes",
+    "nombre": "Bodega Municipal Señorío de Agüimes",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-senorio-de-cabrera",
+    "nombre": "Señorío de Cabrera",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-vega-de-galdar",
+    "nombre": "Bodega Vega de Gáldar",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-ventura",
+    "nombre": "Bodega Ventura",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-viejo-anton",
+    "nombre": "Bodega Viejo Antón",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-la-vica",
+    "nombre": "Viña La Vica",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-bodega-tunte",
+    "nombre": "Bodega Tunte",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "gran-canaria-vina-cantera",
+    "nombre": "Viña Cantera",
+    "zonas": [
+      "gran-canaria"
+    ],
+    "provincia": "Las Palmas",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
+        "fecha": "2026-12-09",
+        "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
   }
 ]
