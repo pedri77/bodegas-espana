@@ -546,8 +546,14 @@
         "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
-    ]
+    ],
+    "visitas": false
   },
   {
     "id": "abona-risco-de-las-vegas",
@@ -564,8 +570,14 @@
         "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
-    ]
+    ],
+    "visitas": false
   },
   {
     "id": "las-zocas-bodega-vento",
@@ -583,8 +595,15 @@
         "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre y la localidad"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
-    ]
+    ],
+    "fundacion": 2014,
+    "visitas": true
   },
   {
     "id": "abona-laja-blanca",
@@ -601,9 +620,27 @@
         "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Laja Blanca S.L."
+    "razon_social": "Laja Blanca S.L.",
+    "municipio": "Santa Cruz de Tenerife",
+    "fundacion": 2016,
+    "visitas": true,
+    "coordenadas": [
+      -16.22629,
+      28.51633
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abona-altos-de-trevejos",
@@ -620,9 +657,27 @@
         "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Altos de Trevejos S.L."
+    "razon_social": "Altos de Trevejos S.L.",
+    "municipio": "San Miguel de Abona",
+    "fundacion": 2012,
+    "visitas": true,
+    "coordenadas": [
+      -16.62214,
+      28.07016
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abona-lagar-de-chasna",
@@ -639,9 +694,16 @@
         "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
-    "razon_social": "Lagar de Chasna S.L."
+    "razon_social": "Lagar de Chasna S.L.",
+    "fundacion": 2010,
+    "visitas": true
   },
   {
     "id": "abona-jottocar",
@@ -658,9 +720,27 @@
         "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Jottocar S.L."
+    "razon_social": "Jottocar S.L.",
+    "municipio": "Granadilla de Abona",
+    "fundacion": 2006,
+    "visitas": true,
+    "coordenadas": [
+      -16.5644,
+      28.11297
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abona-eugenio-reveron-sierra",
@@ -677,9 +757,16 @@
         "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
-    "razon_social": "Eugenio Reverón Sierra S.L."
+    "razon_social": "Eugenio Reverón Sierra S.L.",
+    "fundacion": 2004,
+    "visitas": true
   },
   {
     "id": "abona-mesur",
@@ -696,9 +783,27 @@
         "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
     ],
-    "razon_social": "Mesur S.L."
+    "razon_social": "Mesur S.L.",
+    "municipio": "Granadilla de Abona",
+    "fundacion": 2000,
+    "visitas": true,
+    "coordenadas": [
+      -16.5644,
+      28.11297
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abona-vina-arese",
@@ -715,8 +820,26 @@
         "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Fasnia",
+    "fundacion": 1998,
+    "visitas": true,
+    "coordenadas": [
+      -16.46518,
+      28.24819
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "abona-sociedad-cooperativa-agricola-san-miguel",
@@ -733,8 +856,26 @@
         "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "San Miguel de Abona",
+    "fundacion": 1986,
+    "visitas": true,
+    "coordenadas": [
+      -16.62214,
+      28.07016
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "arico-sociedad-cooperativa-cumbres-de-abona",
@@ -757,13 +898,20 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "ficha de la bodega en el directorio del Consejo: localidad, año de fundación, visitas y vinos"
       }
     ],
     "coordenadas": [
       -16.5038,
       28.19239
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "fundacion": 1988,
+    "visitas": true
   },
   {
     "id": "valle-de-guimar-bodega-la-vera",

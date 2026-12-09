@@ -1,0 +1,2286 @@
+[
+  {
+    "id": "costers-del-segre-analec--la-creu-rosat",
+    "bodega": "costers-del-segre-analec",
+    "nombre": "La Creu Rosat",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/la-creu-rosat",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-antoni-giribet--ginjol",
+    "bodega": "costers-del-segre-antoni-giribet",
+    "nombre": "Gínjol",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/ginjol",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-antoni-giribet--mil-sons",
+    "bodega": "costers-del-segre-antoni-giribet",
+    "nombre": "Mil Sons",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/mil-sons",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-antoni-giribet--glops",
+    "bodega": "costers-del-segre-antoni-giribet",
+    "nombre": "Glops",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/glops",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-batlliu-de-sort--biu-blanc",
+    "bodega": "costers-del-segre-batlliu-de-sort",
+    "nombre": "Biu Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "riesling"
+      },
+      {
+        "variedad": "viognier"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/biu-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cal-cabo-celler--curvus",
+    "bodega": "costers-del-segre-cal-cabo-celler",
+    "nombre": "Curvus",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/curvus",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-carviresa--poca-pena",
+    "bodega": "costers-del-segre-carviresa",
+    "nombre": "Poca Pena",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "verdejo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/poca-pena",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-d-encus--taika",
+    "bodega": "costers-del-segre-castell-d-encus",
+    "nombre": "Taïka",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/taika",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-del-remei--gotim-blanc",
+    "bodega": "costers-del-segre-castell-del-remei",
+    "nombre": "Gotim Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/gotim-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-del-remei--1780",
+    "bodega": "costers-del-segre-castell-del-remei",
+    "nombre": "1780",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tintorera"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/1780",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-del-remei--gotim-bru",
+    "bodega": "costers-del-segre-castell-del-remei",
+    "nombre": "Gotim Bru",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tintorera"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/gotim-bru",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-del-remei--oda-blanc",
+    "bodega": "costers-del-segre-castell-del-remei",
+    "nombre": "Oda Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/oda-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-castell-del-remei--oda",
+    "bodega": "costers-del-segre-castell-del-remei",
+    "nombre": "Oda",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/oda",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-de-sanui--el-petit-de-sanui",
+    "bodega": "costers-del-segre-celler-de-sanui",
+    "nombre": "El Petit de Sanui",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/el-petit-de-sanui-0",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-de-sanui--clos-de-sanui",
+    "bodega": "costers-del-segre-celler-de-sanui",
+    "nombre": "Clos de Sanui",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tintorera"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-de-sanui",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-del-montsec--del-iris",
+    "bodega": "costers-del-segre-celler-del-montsec",
+    "nombre": "Del Iris",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/del-iris",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-del-montsec--montsec-astronomic",
+    "bodega": "costers-del-segre-celler-del-montsec",
+    "nombre": "Montsec Astronòmic",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-franc"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/montsec-astronomic",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-del-montsec--garbuix",
+    "bodega": "costers-del-segre-celler-del-montsec",
+    "nombre": "Garbuix",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-franc"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/garbuix",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-el-vinyer--turritela",
+    "bodega": "costers-del-segre-celler-el-vinyer",
+    "nombre": "Turritela",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/turritela",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-mas-ramoneda--senglar",
+    "bodega": "costers-del-segre-celler-mas-ramoneda",
+    "nombre": "Senglar",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/senglar",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-celler-petit-duran--clarors",
+    "bodega": "costers-del-segre-celler-petit-duran",
+    "nombre": "Clarors",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clarors",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--brut-de-verdu",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Brut de Verdú",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "gewurztraminer"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/brut-de-verdu",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--bru-de-verdu",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Brú de Verdú",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/bru-de-verdu",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--bru-de-verdu-14",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Brú de Verdú 14",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/bru-de-verdu-14",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--bru-de-verdu-blanc",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Brú de Verdú Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/bru-de-verdu-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--bru-de-verdu-rosat",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Brú de Verdú Rosat",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/bru-de-verdu-rosat",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--guillamina",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Guillamina",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      },
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "gewurztraminer"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/guillamina",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--lo-virol-negre-19",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Lo Virol Negre 19",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/lo-virol-negre-19",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cercavins--lo-virol-blanc-19",
+    "bodega": "costers-del-segre-cercavins",
+    "nombre": "Lo Virol Blanc 19",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      },
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "gewurztraminer"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/lo-virol-blanc-19",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-cervoles-celler--garnatxa-de-cervoles",
+    "bodega": "costers-del-segre-cervoles-celler",
+    "nombre": "Garnatxa de Cérvoles",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tintorera"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/garnatxa-de-cervoles",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--roc-nu",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Roc Nu",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tintorera"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/roc-nu",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-jan-blanc",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Jan Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-jan-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-jan-petit",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Jan Petit",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-jan-petit",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-alges",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Alges",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-alges",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-sisquella",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Sisquella",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-sisquella",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-roc-nu",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Roc Nu",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-roc-nu",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-roc-de-foc",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Roc de Foc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-roc-de-foc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-812",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons 812",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "marselan"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-812",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-pla-del-tet",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Pla del Tet",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-pla-del-tet",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-cingles",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons Cingles",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-cingles",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-clos-pons--clos-pons-la-llena",
+    "bodega": "costers-del-segre-clos-pons",
+    "nombre": "Clos Pons La Llena",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clos-pons-la-llena",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "cataluna-bodegas-costers-del-sio--finca-sios",
+    "bodega": "cataluna-bodegas-costers-del-sio",
+    "nombre": "Finca Siós",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tintorera"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/finca-sios",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--agaliu",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Agaliu",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/agaliu",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--blanc-de-sere",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Blanc de Seré",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/blanc-de-sere",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--eixaders",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Eixaders",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/eixaders",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--missenyora",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Missenyora",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/missenyora",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--naltres",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Naltres",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/naltres",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--vallisbona",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Vallisbona",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/vallisbona",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--l-olivera-reserva-superior",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "L'Olivera Reserva Superior",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/lolivera-reserva-superior",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--l-olivera-escumos-reserva",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "L'Olivera Escumós Reserva",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/lolivera-escumos-reserva",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-l-olivera-cooperativa--airos",
+    "bodega": "costers-del-segre-l-olivera-cooperativa",
+    "nombre": "Airós",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/airos",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-lagravera--onra-blanc",
+    "bodega": "costers-del-segre-lagravera",
+    "nombre": "Onra Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "agudelo"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/onra-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-blanch-i-jove--sao-abrivat",
+    "bodega": "costers-del-segre-mas-blanch-i-jove",
+    "nombre": "Saó Abrivat",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tintorera"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/sao-abrivat",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-d-en-roy--bregolat-negre",
+    "bodega": "costers-del-segre-mas-d-en-roy",
+    "nombre": "Bregolat Negre",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/bregolat-negre",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-d-en-roy--bregolat-blanc",
+    "bodega": "costers-del-segre-mas-d-en-roy",
+    "nombre": "Bregolat Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/bregolat-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-d-en-roy--xirivino-negre",
+    "bodega": "costers-del-segre-mas-d-en-roy",
+    "nombre": "Xirivino Negre",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/xirivino-negre",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-mas-d-en-roy--xirivino-blanc",
+    "bodega": "costers-del-segre-mas-d-en-roy",
+    "nombre": "Xirivino Blanc",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/xirivino-blanc",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-matallonga--escorca",
+    "bodega": "costers-del-segre-matallonga",
+    "nombre": "Escorça",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/escorca",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-monestir-del-tallat--monestir-del-tallat-reserva",
+    "bodega": "costers-del-segre-monestir-del-tallat",
+    "nombre": "Monestir del Tallat Reserva",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/monestir-del-tallat-reserva",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-purgatori--purgatori-2012",
+    "bodega": "costers-del-segre-purgatori",
+    "nombre": "Purgatori 2012",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/purgatori-2012",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-purgatori--purgatori-2014",
+    "bodega": "costers-del-segre-purgatori",
+    "nombre": "Purgatori 2014",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/purgatori-2014",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-purgatori--purgatori-2013",
+    "bodega": "costers-del-segre-purgatori",
+    "nombre": "Purgatori 2013",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/purgatori-2013",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--clamor",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Clamor",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/clamor-1",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--castell",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Castell",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/castell",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--el-silenci-del-moli",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "El Silenci del Molí",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/el-silenci-del-moli",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--pirinenca",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Pirinenca",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/pirinenca",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--saira",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Saira",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/saira",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--vol-d-anima",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Vol D'Ànima",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "pinot-noir"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/vol-danima-0",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--solana",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Solana",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/solana",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--raimat-100",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Raimat 100",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "xarello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/raimat-100",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--abadia",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Abadia",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/abadia",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--ventada",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Ventada",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/ventada",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--el-niu-de-la-cigonya",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "El Niu de la Cigonya",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "albarino"
+      },
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "xarello"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/el-niu-de-la-cigonya",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-raimat--rosada",
+    "bodega": "costers-del-segre-raimat",
+    "nombre": "Rosada",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/rosada-0",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-salvado-alexandre--perpetua",
+    "bodega": "costers-del-segre-salvado-alexandre",
+    "nombre": "Perpètua",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/perpetua",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-salvado-alexandre--eixida",
+    "bodega": "costers-del-segre-salvado-alexandre",
+    "nombre": "Eixida",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/eixida",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-salvado-alexandre--sebastia-alexandre",
+    "bodega": "costers-del-segre-salvado-alexandre",
+    "nombre": "Sebastià Alexandre",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/sebastia-alexandre",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-terrer-de-pallars--conca-de-tremp",
+    "bodega": "costers-del-segre-terrer-de-pallars",
+    "nombre": "Conca de Tremp",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/conca-de-tremp-0",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-terrer-de-pallars--conca-d-orcau",
+    "bodega": "costers-del-segre-terrer-de-pallars",
+    "nombre": "Conca D'Orcau",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/conca-dorcau",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-terrer-de-pallars--carramia",
+    "bodega": "costers-del-segre-terrer-de-pallars",
+    "nombre": "Carràmia",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "monastrell"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/carramia",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-terrer-de-pallars--el-presumit-del-pallars",
+    "bodega": "costers-del-segre-terrer-de-pallars",
+    "nombre": "El Presumit del Pallars",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/el-presumit-del-pallars",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-terrer-de-pallars--la-presumida-del-pallars",
+    "bodega": "costers-del-segre-terrer-de-pallars",
+    "nombre": "La Presumida del Pallars",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/la-presumida-del-pallars",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-tomas-cusine--vilosell",
+    "bodega": "costers-del-segre-tomas-cusine",
+    "nombre": "Vilosell",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/vilosell",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vall-de-baldomar--cristiari",
+    "bodega": "costers-del-segre-vall-de-baldomar",
+    "nombre": "Cristiari",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/cristiari",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vila-corona--llabustes-merlot",
+    "bodega": "costers-del-segre-vila-corona",
+    "nombre": "Llabustes Merlot",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/llabustes-merlot",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vinya-els-vilars--vilars",
+    "bodega": "costers-del-segre-vinya-els-vilars",
+    "nombre": "Vilars",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/vilars",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  },
+  {
+    "id": "costers-del-segre-vinya-l-hereu-de-sero--petit-grealo",
+    "bodega": "costers-del-segre-vinya-l-hereu-de-sero",
+    "nombre": "Petit Grealó",
+    "zona": "costers-del-segre",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.costersdelsegre.es/vins/petit-grealo",
+        "fecha": "2026-12-09",
+        "que": "ficha de vino del Consejo Regulador: tipo y variedades"
+      }
+    ]
+  }
+]

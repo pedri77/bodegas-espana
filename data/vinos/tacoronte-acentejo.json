@@ -1,0 +1,1842 @@
+[
+  {
+    "id": "tegueste-bodega-ambora--ambora-blanco",
+    "bodega": "tegueste-bodega-ambora",
+    "nombre": "Ambora blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-ambora--ambora-tinto",
+    "bodega": "tegueste-bodega-ambora",
+    "nombre": "Ambora tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-crater--crater-tinto-barrica",
+    "bodega": "el-sauzal-bodega-crater",
+    "nombre": "Cráter Tinto Barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-crater--crater-el-joven-tinto",
+    "bodega": "el-sauzal-bodega-crater",
+    "nombre": "Cráter El Joven Tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-crater--magma-tinto-barrica",
+    "bodega": "el-sauzal-bodega-crater",
+    "nombre": "Magma Tinto Barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-crater--blanco-de-crater",
+    "bodega": "el-sauzal-bodega-crater",
+    "nombre": "Blanco de Cráter",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-cuevas-de-lino--cuevas-de-lino-tinto",
+    "bodega": "tacoronte-acentejo-bodega-cuevas-de-lino",
+    "nombre": "Cuevas de Lino tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-cercado--el-cercado-tinto",
+    "bodega": "tacoronte-bodega-el-cercado",
+    "nombre": "El Cercado tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-cercado--el-cercado-blanco",
+    "bodega": "tacoronte-bodega-el-cercado",
+    "nombre": "El Cercado blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-mocanero--el-mocanero-tinto",
+    "bodega": "tacoronte-bodega-el-mocanero",
+    "nombre": "El Mocanero tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-mocanero--el-mocanero-tinto-maceracion-carbonica",
+    "bodega": "tacoronte-bodega-el-mocanero",
+    "nombre": "El Mocanero tinto maceración carbónica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-mocanero--el-mocanero-blanco-seco",
+    "bodega": "tacoronte-bodega-el-mocanero",
+    "nombre": "El Mocanero blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-el-mocanero--el-mocanero-blanco-afrutado",
+    "bodega": "tacoronte-bodega-el-mocanero",
+    "nombre": "El Mocanero blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--guayonge-tinto",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "Guayonge tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--guayonge-blanco",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "Guayonge blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--guayonge-rosado",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "Guayonge rosado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--40-dias-y-40-noches-tinto",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "40 Días y 40 Noches tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--40-dias-y-40-noches-blanco",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "40 Días y 40 Noches blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--hambre-de-tierras-tinto-barrica",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "Hambre de Tierras tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-guayonge--jable-tinto-barrica",
+    "bodega": "tacoronte-acentejo-bodega-guayonge",
+    "nombre": "Jable tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-hacienda-de-acentejo--hacienda-de-acentejo-tinto",
+    "bodega": "tacoronte-acentejo-hacienda-de-acentejo",
+    "nombre": "Hacienda de Acentejo tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-hacienda-de-acentejo--hacienda-de-acentejo-tinto-barrica",
+    "bodega": "tacoronte-acentejo-hacienda-de-acentejo",
+    "nombre": "Hacienda de Acentejo tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-hacienda-de-acentejo--hacienda-de-acentejo-blanco-seco",
+    "bodega": "tacoronte-acentejo-hacienda-de-acentejo",
+    "nombre": "Hacienda de Acentejo blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-hacienda-de-acentejo--hacienda-de-acentejo-blanco-afrutado",
+    "bodega": "tacoronte-acentejo-hacienda-de-acentejo",
+    "nombre": "Hacienda de Acentejo blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-hacienda-de-acentejo--hacienda-de-acentejo-rosado",
+    "bodega": "tacoronte-acentejo-hacienda-de-acentejo",
+    "nombre": "Hacienda de Acentejo rosado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto-afrutado",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto-maceracion-carbonica",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto maceración carbónica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto-crianza",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto crianza",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto-seleccion",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto selección",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto-barrica",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-blanco-seco",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-blanco-afrutado",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--rosado-afrutado",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Rosado Afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-tinto-dulce",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife tinto dulce",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-insulares-tenerife--insulares-tenerife-blanco-dulce",
+    "bodega": "tacoronte-acentejo-bodega-insulares-tenerife",
+    "nombre": "Insulares Tenerife blanco dulce",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-acentejo-bodega-la-baldesa--la-baldesa-listan-blanco-de-canarias",
+    "bodega": "tacoronte-acentejo-bodega-la-baldesa",
+    "nombre": "La Baldesa Listán Blanco de Canarias",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "el-rosario-bodega-la-hijuela--syrah-tinto-barrica",
+    "bodega": "el-rosario-bodega-la-hijuela",
+    "nombre": "Syrah Tinto Barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-la-isleta--la-isleta-tinto",
+    "bodega": "tegueste-bodega-la-isleta",
+    "nombre": "La Isleta tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-la-isleta--la-isleta-blanco",
+    "bodega": "tegueste-bodega-la-isleta",
+    "nombre": "La Isleta blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-linaje-del-pago--linaje-del-pago-tinto",
+    "bodega": "el-sauzal-bodega-linaje-del-pago",
+    "nombre": "Linaje del Pago tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-linaje-del-pago--linaje-del-pago-tinto-barrica",
+    "bodega": "el-sauzal-bodega-linaje-del-pago",
+    "nombre": "Linaje del Pago tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-linaje-del-pago--linaje-del-pago-rosado",
+    "bodega": "el-sauzal-bodega-linaje-del-pago",
+    "nombre": "Linaje del Pago rosado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "el-sauzal-bodega-linaje-del-pago--linaje-del-pago-rosado-afrutado",
+    "bodega": "el-sauzal-bodega-linaje-del-pago",
+    "nombre": "Linaje del Pago rosado afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-llano-el-pino--llano-el-pino-tinto",
+    "bodega": "tegueste-bodega-llano-el-pino",
+    "nombre": "Llano El Pino tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-llano-el-pino--llano-el-pino-blanco",
+    "bodega": "tegueste-bodega-llano-el-pino",
+    "nombre": "Llano El Pino blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-loher--loher-tinto",
+    "bodega": "la-victoria-de-acentejo-bodega-loher",
+    "nombre": "Loher tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-loher--loher-tinto-crianza",
+    "bodega": "la-victoria-de-acentejo-bodega-loher",
+    "nombre": "Loher tinto crianza",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-loher--loher-blanco-seco",
+    "bodega": "la-victoria-de-acentejo-bodega-loher",
+    "nombre": "Loher blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-loher--loher-blanco-afrutado",
+    "bodega": "la-victoria-de-acentejo-bodega-loher",
+    "nombre": "Loher blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-bodega-mallar-de-los-trazos--mallar-de-los-trazos-tinto",
+    "bodega": "san-cristobal-de-la-laguna-bodega-mallar-de-los-trazos",
+    "nombre": "Mallar de los Trazos tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-tinto",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-tinto-barrica",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-tinto-maceracion-carbonica",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba tinto maceración carbónica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-blanco-afrutado",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-blanco-barrica",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba blanco barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-blanco-seco",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--marba-rosado",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Marba rosado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--hugo-rosado-afrutado",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Hugo rosado afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tegueste-bodega-marba--capricho-syrah-tinto-barrica",
+    "bodega": "tegueste-bodega-marba",
+    "nombre": "Capricho syrah tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo--presas-ocampo-tinto",
+    "bodega": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Presas Ocampo tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo--presas-ocampo-tinto-barrica",
+    "bodega": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Presas Ocampo tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo--presas-ocampo-tinto-maceracion-carbonica",
+    "bodega": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Presas Ocampo tinto maceración carbónica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo--presas-ocampo-tinto-crianza",
+    "bodega": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Presas Ocampo tinto crianza",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo--presas-ocampo-blanco-seco",
+    "bodega": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Presas Ocampo blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-presas-ocampo--presas-ocampo-blanco-afrutado",
+    "bodega": "tacoronte-bodega-presas-ocampo",
+    "nombre": "Presas Ocampo blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-riaba--riaba-tinto",
+    "bodega": "la-victoria-de-acentejo-bodega-riaba",
+    "nombre": "Riaba tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-riaba--riaba-blanco",
+    "bodega": "la-victoria-de-acentejo-bodega-riaba",
+    "nombre": "Riaba blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-bodega-tierra-fundida--tierra-fundida-tinto-barrica",
+    "bodega": "san-cristobal-de-la-laguna-bodega-tierra-fundida",
+    "nombre": "Tierra Fundida tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-trancao-de-acentejo--trancao-de-acentejo-tinto",
+    "bodega": "la-victoria-de-acentejo-bodega-trancao-de-acentejo",
+    "nombre": "Trancao de Acentejo tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-trancao-de-acentejo--trancao-de-acentejo-tinto-barrica",
+    "bodega": "la-victoria-de-acentejo-bodega-trancao-de-acentejo",
+    "nombre": "Trancao de Acentejo tinto barrica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-trancao-de-acentejo--trancao-de-acentejo-tinto-maceracion-carbonica",
+    "bodega": "la-victoria-de-acentejo-bodega-trancao-de-acentejo",
+    "nombre": "Trancao de Acentejo tinto maceración carbónica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-trancao-de-acentejo--trancao-de-acentejo-blanco",
+    "bodega": "la-victoria-de-acentejo-bodega-trancao-de-acentejo",
+    "nombre": "Trancao de Acentejo blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-bodega-trancao-de-acentejo--trancao-de-acentejo-blanco-afrutado",
+    "bodega": "la-victoria-de-acentejo-bodega-trancao-de-acentejo",
+    "nombre": "Trancao de Acentejo blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-vina-el-drago--vina-el-drago-tinto",
+    "bodega": "san-cristobal-de-la-laguna-vina-el-drago",
+    "nombre": "Viña El Drago tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-vina-el-drago--vina-el-drago-blanco-seco",
+    "bodega": "san-cristobal-de-la-laguna-vina-el-drago",
+    "nombre": "Viña El Drago blanco seco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "san-cristobal-de-la-laguna-vina-el-drago--vina-el-drago-blanco-afrutado",
+    "bodega": "san-cristobal-de-la-laguna-vina-el-drago",
+    "nombre": "Viña El Drago blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-vina-estevez--vina-estevez-tinto",
+    "bodega": "la-victoria-de-acentejo-vina-estevez",
+    "nombre": "Viña Estévez tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-vina-estevez--vina-estevez-blanco",
+    "bodega": "la-victoria-de-acentejo-vina-estevez",
+    "nombre": "Viña Estévez blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-victoria-de-acentejo-vina-estevez--vina-estevez-blanco-afrutado",
+    "bodega": "la-victoria-de-acentejo-vina-estevez",
+    "nombre": "Viña Estévez blanco afrutado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-winery-burgmann-tenerife--winery-burgmann-tenerife-tinto",
+    "bodega": "tacoronte-winery-burgmann-tenerife",
+    "nombre": "Winery Burgmann Tenerife tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-winery-burgmann-tenerife--winery-burgmann-tenerife-blanco",
+    "bodega": "tacoronte-winery-burgmann-tenerife",
+    "nombre": "Winery Burgmann Tenerife blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-winery-burgmann-tenerife--winery-burgmann-tenerife-rosado",
+    "bodega": "tacoronte-winery-burgmann-tenerife",
+    "nombre": "Winery Burgmann Tenerife rosado",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-matanza-de-acentejo-vina-flores--vina-flores-tinto",
+    "bodega": "la-matanza-de-acentejo-vina-flores",
+    "nombre": "Viña Flores tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "la-matanza-de-acentejo-vina-flores--vina-flores-tinto-maceracion-carbonica",
+    "bodega": "la-matanza-de-acentejo-vina-flores",
+    "nombre": "Viña Flores tinto maceración carbónica",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "santa-ursula-vina-orosia--vina-orosia-tinto",
+    "bodega": "santa-ursula-vina-orosia",
+    "nombre": "Viña Orosía tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "santa-ursula-bodega-zacatin--zacatin-tinto",
+    "bodega": "santa-ursula-bodega-zacatin",
+    "nombre": "Zacatin tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "santa-ursula-bodega-zacatin--zacatin-blanco",
+    "bodega": "santa-ursula-bodega-zacatin",
+    "nombre": "Zacatin blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-dominguez-cuarta-generacion--dominguez-tinto",
+    "bodega": "tacoronte-bodega-dominguez-cuarta-generacion",
+    "nombre": "Domínguez Tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-dominguez-cuarta-generacion--dominguez-en-blanco",
+    "bodega": "tacoronte-bodega-dominguez-cuarta-generacion",
+    "nombre": "Dominguez En Blanco",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-dominguez-cuarta-generacion--dominguez-malvasia-dulce",
+    "bodega": "tacoronte-bodega-dominguez-cuarta-generacion",
+    "nombre": "Domínguez Malvasía Dulce",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "tacoronte-bodega-granilete--granilete-tinto",
+    "bodega": "tacoronte-bodega-granilete",
+    "nombre": "Granilete tinto",
+    "zona": "tacoronte-acentejo",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://tacovin.com/vinos/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "marcas de la bodega según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  }
+]
