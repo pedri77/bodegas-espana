@@ -135,18 +135,50 @@ DESCRIPCIONES = {
     "terras-do-navia": "Clima oceánico en transición al mediterráneo: verano seco, con 21 °C de media en julio y agosto y mucha diferencia entre el día y la noche, y 7,5 °C de media en enero.",
     "torreperogil": "Centro-sur de la provincia de Jaén, en el valle del Alto Guadalquivir. Clima mediterráneo continental, marcado por el valle, que está abierto al Atlántico y deja entrar vientos húmedos.",
     "valdejalon": "Clima mediterráneo continental y seco estepario en su mayor parte, de pocas lluvias, con transición al oceánico en la zona más próxima al Moncayo.",
+    "rioja": "Valle alto del Ebro, a ambas márgenes del río, entre La Rioja, Álava y Navarra: cien kilómetros de Haro a Alfaro y unos 40 de anchura máxima, con viñedos en terrazas escalonadas hasta unos 700 metros. Confluyen el clima atlántico y el mediterráneo, con temperaturas suaves y algo más de 400 l/m² de lluvia al año.",
+    "cava": "Suelos en su mayoría calcáreos, relativamente arcillosos y poco fértiles. Clima mediterráneo de transición entre la costa y el interior: veranos largos y muy soleados, unos 500 mm de lluvia al año, sobre todo en otoño y primavera, y en torno a 2.500 horas de sol.",
+    "penedes": "Tres unidades de relieve: el macizo del Garraf, la depresión prelitoral del Penedès y la cordillera Prelitoral, entre Montserrat y el Montmell. Clima mediterráneo.",
+    "ribera-del-guadiana": "Seis subzonas muy distintas: de la llanura de la Ribera Baja, a 289 metros de altitud media, al relieve montañoso de Cañamero, a 849. Tierra de Barros, en el centro y sureste de Badajoz, es la de mayor superficie de viñedo.",
+    "ribera-del-guadiana--tierra-de-barros": "Centro y sureste de la provincia de Badajoz; es la subzona con más viñedo. Relieve llano, a 524 metros de altitud media, con suelos arcillosos rojizos, los «barros», y zonas blanquecinas de caliza, los «caleños».",
+    "ribera-del-guadiana--matanegra": "Al sur de Tierra de Barros, en Badajoz, con suelos muy parecidos. Su mayor altitud media, 638 metros, marca el clima.",
+    "ribera-del-guadiana--ribera-alta": "Noreste de la provincia de Badajoz. Zona llana, a 427 metros de altitud media, con viñedos sobre sedimentos arenosos y, en parte, sobre terrenos arcillosos.",
+    "ribera-del-guadiana--ribera-baja": "Zona llana de la provincia de Badajoz y la de menor altitud de la denominación, 289 metros. Predomina un suelo calizo sobre arenas, pardo claro y bastante suelto.",
+    "ribera-del-guadiana--montanchez": "Provincia de Cáceres. Relieve ondulado, a 638 metros de altitud media, con suelos de textura franca derivados de granitos y de 500 a 800 mm de lluvia al año.",
+    "ribera-del-guadiana--canamero": "Noreste de la provincia de Cáceres. Relieve montañoso, a 849 metros de altitud media, con suelos pobres, arenosos y pizarrosos, y clima mediterráneo continental.",
+    "barbanza-e-iria": "Clima oceánico húmedo: 15 °C de media anual y de 1.800 a 2.200 mm de lluvia. Casi todo el viñedo está por debajo de 150 metros, en la costa norte de la ría de Arousa y el curso bajo del Ulla, en pendientes suaves orientadas al sur.",
+    "ribeiras-do-morrazo": "Clima oceánico húmedo. Casi todo el viñedo está por debajo de 150 metros, en la península del Morrazo y el fondo de las rías de Pontevedra y Vigo, en laderas suaves. Suelos sobre granito, algo ácidos y permeables, con arenales y dunas en O Hío.",
+    "valle-del-mino-ourense": "Valle del Miño en torno a Ourense, de clima de transición entre oceánico y mediterráneo. Es una de las zonas menos húmedas de Galicia: unas 2.000 horas de sol, no más de 950 mm de lluvia, 14 °C de media y veranos que pasan con facilidad de 30 °C.",
+    "costa-de-cantabria": "Temperaturas moderadas y sin grandes oscilaciones, por la influencia del mar.",
+    "desierto-de-almeria": "A unos 500 metros de altitud. Mucha insolación, poca humedad, lluvias escasas durante la maduración y diferencia marcada de temperatura entre el día y la noche.",
+    "sierras-de-las-estancias-y-los-filabres": "Muchas horas de sol, días calurosos y noches frescas, poca humedad y lluvias escasas durante la maduración.",
+    "el-vicario": "Terreno de suaves ondulaciones que bajan hacia el río. Suelos calizos, ligeros, poco profundos y bien drenados; el río y la cercanía del pantano suavizan el clima y limitan los extremos.",
+    "pago-florentino": "Viñedo en las faldas de la sierra de Malagón, orientadas al sur y protegidas de los vientos del norte, junto a las lagunas de Nava Grande y Nava Enmedio. Temperaturas menos extremas que las del entorno y vendimia unos quince días antes.",
+    "casa-del-blanco": "Finca de Manzanares, cerca del centro de la provincia de Ciudad Real, en una altiplanicie muy llana, con pendientes medias por debajo del 2 %. Clima mediterráneo semiárido y suelo franco-arenoso con materiales volcánicos.",
+    "chozas-carrascal": "Paraje en pendiente y entre lomas, con menos lluvia que las zonas vecinas de Utiel-Requena, viento fuerte y mucha insolación. Una capa de caliza queda a muy poca profundidad.",
+    "vallegarcia": "Finca a 835 metros de altitud. Sus suelos, ricos en sílice y hierro y pobres en calcio, son muy distintos de los calizos habituales en el viñedo de Castilla-La Mancha.",
+    "valle-del-cinca": "En el somontano, a medio camino entre el Pirineo aragonés y la depresión del Ebro, sobre las terrazas de la margen izquierda del Cinca. Zona llana con elevaciones ligeras, suelos franco-arcillosos y clima seco subhúmedo.",
+    "valles-de-sadacia": "Zona media y baja del valle del Ebro en La Rioja. Clima mediterráneo templado y seco, con cierta continentalidad, inviernos suaves y veranos largos: de 12 a 14 °C de media, de las más altas de La Rioja, y unos 390 mm de lluvia al año.",
+    "ycoden-daute-isora": "Punta noroccidental de Tenerife, en las laderas que bajan del Teide a la costa: un triángulo de 31 km de lado, casi la cuarta parte de la isla. Suelos volcánicos, de cenizas y rocas, en general ácidos.",
+}
+
+# Zonas cuyo pliego no está enlazado desde el MAPA: fuente usada para la descripción.
+OTRA_FUENTE = {
+    "rioja": "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf",
+    "cava": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdopcava_tcm30-564756.pdf",
 }
 
 fecha = sys.argv[sys.argv.index("--fecha") + 1] if "--fecha" in sys.argv else datetime.date.today().isoformat()
 ruta = Path("data/zonas.json")
 zonas = json.loads(ruta.read_text(encoding="utf-8"))
 n = 0
+por_id = {z["id"]: z for z in zonas}
 for z in zonas:
-    if z["id"] in DESCRIPCIONES and z.get("pliego_url"):
+    url = z.get("pliego_url") or OTRA_FUENTE.get(z["id"]) or por_id.get(z.get("zona_padre"), {}).get("pliego_url")
+    if z["id"] in DESCRIPCIONES and url:
         z["descripcion"] = DESCRIPCIONES[z["id"]]
         que = "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
-        if not any(f["url"] == z["pliego_url"] and f["que"] == que for f in z["fuentes"]):
-            z["fuentes"].append({"url": z["pliego_url"], "fecha": fecha, "que": que})
+        if not any(f["url"] == url and f["que"] == que for f in z["fuentes"]):
+            z["fuentes"].append({"url": url, "fecha": fecha, "que": que})
         n += 1
 ruta.write_text(json.dumps(zonas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"{n} zonas con descripción")
