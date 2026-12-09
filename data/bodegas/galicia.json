@@ -608,16 +608,16 @@
         "que": "registro de bodegas inscritas a 29 de octubre de 2026"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.52082,
-      41.86995
+      -7.50601,
+      41.87927
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "verin-bodega-ramon-bigotes",
@@ -733,16 +733,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.12336,
-      42.41192
+      -7.09449,
+      42.40109
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "a-rua-adega-alan",
@@ -765,16 +765,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.12336,
-      42.41192
+      -7.09728,
+      42.39599
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "vilamartin-de-valdeorras-adega-avelina",
@@ -797,16 +797,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.05402,
-      42.44755
+      -7.03791,
+      42.42292
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rubia-adega-cepado",
@@ -1020,16 +1020,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -6.8962,
-      42.4675
+      -6.94117,
+      42.45202
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "o-barco-de-valdeorras-bodega-avancia",
@@ -1143,16 +1143,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.05402,
-      42.44755
+      -7.02786,
+      42.4074
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "o-barco-de-valdeorras-bodegas-godeval",
@@ -1207,16 +1207,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.12336,
-      42.41192
+      -7.09728,
+      42.39599
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "a-rua-bodega-jose-luis-aristegui-anido",
@@ -1457,16 +1457,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.05402,
-      42.44755
+      -7.03791,
+      42.42292
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "a-rua-bodega-testeiro",
@@ -1488,16 +1488,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.12336,
-      42.41192
+      -7.09308,
+      42.40005
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "vilamartin-de-valdeorras-bodega-valdesil",
@@ -1551,16 +1551,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -6.98302,
-      42.41608
+      -6.97697,
+      42.43156
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "o-bolo-cia-vinos-telmo-rodriguez",
@@ -1614,16 +1614,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.05402,
-      42.44755
+      -7.03791,
+      42.42292
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "o-barco-de-valdeorras-hacienda-ucedinos",
@@ -1677,16 +1677,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.10016,
-      42.3674
+      -7.09845,
+      42.38233
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "larouco-pago-de-los-capellanes",
@@ -1739,16 +1739,16 @@
         "que": "listado de bodegas inscritas del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.16572,
-      42.35491
+      -7.13594,
+      42.34445
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "a-rua-vina-somoza-bodegas-y-vinedos",
@@ -3973,16 +3973,16 @@
         "que": "ficha de bodega del Consello Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.07917,
-      42.33986
+      -8.0853,
+      42.31835
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "beade-senorio-de-beade",
@@ -4607,16 +4607,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.22072,
-      42.79854
+      -8.30979,
+      42.78964
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "arbo-adegas-chan-de-vide",
@@ -5130,16 +5130,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.8009,
-      42.50475
+      -8.78609,
+      42.5085
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "ribadumia-bodegas-adonis",
@@ -5164,16 +5164,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.75854,
-      42.51273
+      -8.77528,
+      42.52167
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rias-baixas-bodegas-aguiuncho",
@@ -6127,16 +6127,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.61959,
-      42.43663
+      -8.63061,
+      42.42486
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanxenxo-bodegas-y-vinedos-deiva",
@@ -6909,16 +6909,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.75174,
-      42.59824
+      -8.7869,
+      42.58329
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "teo-gomez-y-rial",
@@ -7038,16 +7038,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.61959,
-      42.43663
+      -8.62153,
+      42.43017
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "caldas-de-reis-lagar-da-condesa",
@@ -7392,16 +7392,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.8009,
-      42.50475
+      -8.81371,
+      42.51397
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rias-baixas-notas-frutales-de-albarino",
@@ -7897,16 +7897,16 @@
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -8.78533,
-      42.44901
+      -8.79033,
+      42.46258
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rias-baixas-solagra",
@@ -9700,16 +9700,16 @@
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -7.3688,
-      42.56439
+      -7.38016,
+      42.46146
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "quiroga-atrium-vitis",

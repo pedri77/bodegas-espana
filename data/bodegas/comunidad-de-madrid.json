@@ -128,9 +128,9 @@
         "que": "vinos"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "experiencias": [
@@ -181,10 +181,10 @@
     ],
     "visitas": true,
     "coordenadas": [
-      -3.4448,
-      40.29135
+      -3.45649,
+      40.30279
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "belmonte-de-tajo-bodega-ecologica-andres-morate",
@@ -285,9 +285,9 @@
         "que": "experiencias"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "experiencias": [
@@ -338,10 +338,10 @@
     ],
     "visitas": true,
     "coordenadas": [
-      -3.45258,
-      40.0809
+      -3.39287,
+      40.10768
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "colmenar-de-oreja-bodegas-figueroa",
@@ -736,9 +736,9 @@
         "que": "experiencias"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "experiencias": [
@@ -800,10 +800,10 @@
     ],
     "visitas": true,
     "coordenadas": [
-      -3.47654,
-      40.16184
+      -3.48263,
+      40.19936
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "morata-de-tajuna-bodegas-licinia",
@@ -829,16 +829,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.44818,
-      40.22999
+      -3.43381,
+      40.22819
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "morata-de-tajuna-bodegas-muss",
@@ -863,16 +863,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.44818,
-      40.22999
+      -3.43248,
+      40.22955
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "nuevo-baztan-bodega-cuarto-lote",
@@ -1001,16 +1001,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.55839,
-      40.14725
+      -3.56905,
+      40.13693
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "valdelaguna-bodegas-pablo-morate",
@@ -1423,16 +1423,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.01291,
-      40.28878
+      -4.0104,
+      40.29167
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "navalcarnero-bodegas-munoz-martin",
@@ -1577,16 +1577,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.43317,
-      40.29904
+      -4.43955,
+      40.30045
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "cadalso-de-los-vidrios-comando-g",
@@ -1618,16 +1618,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.43317,
-      40.29904
+      -4.44424,
+      40.30122
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "cadalso-de-los-vidrios-4-monos-viticultores",
@@ -1659,16 +1659,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.43317,
-      40.29904
+      -4.4392,
+      40.30138
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "cenicientos-bodega-ecologica-luis-saavedra",
@@ -1957,16 +1957,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.36442,
-      40.36223
+      -4.39924,
+      40.3669
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "san-martin-de-valdeiglesias-las-moradas-de-san-martin",
@@ -2109,16 +2109,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.30573,
-      40.27439
+      -4.29607,
+      40.2734
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "el-molar-tinta-castiza",
@@ -2145,16 +2145,16 @@
         "que": "listado oficial de bodegas, memoria 2023 del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.57195,
-      40.70108
+      -3.56237,
+      40.74088
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "venturada-bodegas-vina-bardela",

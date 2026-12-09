@@ -18,16 +18,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.08448,
+      39.33827
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-bodega-dussart-pedron",
@@ -127,7 +127,8 @@
     "nombre": "Bodegas Hispano-Suizas",
     "razon_social": "Bodegas Hispano-Suizas, S.L",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "cava--altos-de-levante"
     ],
     "direccion": "Ctra. Nacional 322 Km 45, El Pontón, 46357 Requena",
     "municipio": "Requena",
@@ -146,13 +147,41 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ],
     "coordenadas": [
       -1.13753,
       39.43661
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "caudete-de-las-fuentes-iranzo-fields",
@@ -175,16 +204,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.29131,
-      39.54537
+      -1.27979,
+      39.55829
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-bodegas-ladron-de-lunas",
@@ -503,17 +532,17 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Bodega y Vinos Pasiego, S.L.",
     "coordenadas": [
-      -1.20946,
-      39.74601
+      -1.2289,
+      39.73439
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-bodegas-y-vinedos-haya",
@@ -566,16 +595,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.16784,
+      39.43092
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "utiel-bru-jl-vineyards-wines",
@@ -750,17 +779,17 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Coop. Agrícola de Utiel Coop. V.",
     "coordenadas": [
-      -1.22238,
-      39.61733
+      -1.21081,
+      39.57694
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "utiel-bodegas-covilor",
@@ -813,16 +842,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.37767,
-      39.63728
+      -1.39721,
+      39.64789
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-covinas-coop-v",
@@ -879,7 +908,8 @@
     "nombre": "Dominio de la Vega",
     "razon_social": "Dominio de la Vega, S.L",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "cava--altos-de-levante"
     ],
     "provincia": "Valencia",
     "ccaa": "Comunitat Valenciana",
@@ -891,7 +921,46 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-08",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
+    ],
+    "direccion": "CTRA. MADRID-VALENCIA, KM 270, 46390 Requena",
+    "municipio": "Requena",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ],
+    "coordenadas": [
+      -1.13753,
+      39.43661
     ]
   },
   {
@@ -940,16 +1009,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.10887,
+      39.49008
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "fuenterrobles-vinea-clausa",
@@ -1117,17 +1186,17 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Juan Pedrón, C.B.",
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.08434,
+      39.33794
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "venta-del-moro-latorre-agrovinicola",
@@ -1259,17 +1328,17 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Minaval, S.L.",
     "coordenadas": [
-      -1.29131,
-      39.54537
+      -1.27733,
+      39.55858
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "venta-del-moro-neleman-organic-wineyards",
@@ -1520,24 +1589,25 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "S.A.T. 7.237 Finca Caballero",
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.08931,
+      39.4766
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-torre-oria",
     "nombre": "Torre Oria",
     "razon_social": "Torre Oria, S.L",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "cava--altos-de-levante"
     ],
     "direccion": "Ctra. Pontón-Utiel Km 3, El Derramador, 46390 Requena",
     "municipio": "Requena",
@@ -1556,13 +1626,31 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ],
     "coordenadas": [
       -1.13753,
       39.43661
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "requena-turbula-vinea",
@@ -1584,16 +1672,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.09963,
+      39.49245
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "utiel-requena-costa-de-plata",
@@ -1646,16 +1734,16 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.10887,
+      39.49008
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-vinos-y-sabores-ecologicos",
@@ -1709,17 +1797,17 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Vitivinícola la Protectora Coop. V.",
     "coordenadas": [
-      -1.20946,
-      39.74601
+      -1.22511,
+      39.73228
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-bodegas-mitos",
@@ -1863,16 +1951,16 @@
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.22238,
-      39.61733
+      -1.2636,
+      39.66943
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "fuenterrobles-coop-a-v-apostol-santiago",
@@ -2041,16 +2129,16 @@
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.36848,
-      39.57866
+      -1.36297,
+      39.58637
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "requena-bodegas-finca-ardal",
@@ -2103,16 +2191,16 @@
         "que": "listado de bodegas inscritas, sin certificar en ningún alcance (18/07/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.37767,
-      39.63728
+      -1.40402,
+      39.64774
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "almedijar-alcovi",
