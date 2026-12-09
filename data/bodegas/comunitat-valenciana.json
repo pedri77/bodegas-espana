@@ -387,7 +387,8 @@
     "nombre": "Bodegas Vegalfaro",
     "razon_social": "Bodegas Vegalfaro, S.L.U.",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "los-balagueses"
     ],
     "direccion": "Ctra. Pontón-Utiel Km 3 Pol.48, Parc.81, 46340 Requena",
     "municipio": "Requena",
@@ -406,6 +407,16 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/los_balagueses_2024_10_29.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Requena"
+      },
+      {
+        "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/los-balagueses-vp",
+        "fecha": "2026-12-09",
+        "que": "ficha del pago en Foods and Wines from Spain (ICEX): remite a la web de Vegalfaro"
       }
     ],
     "coordenadas": [
@@ -3650,5 +3661,49 @@
       39.92853
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "utiel-bodega-mustiguillo",
+    "nombre": "Bodega Mustiguillo",
+    "zonas": [
+      "el-terrerazo"
+    ],
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_terrerazo_2011_01_01.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Utiel"
+      },
+      {
+        "url": "https://bodegamustiguillo.com/en/our-estates/finca-el-terrerazo/",
+        "fecha": "2026-12-09",
+        "que": "web de la bodega: El Terrerazo es su finca de vino de pago"
+      }
+    ],
+    "web": "https://bodegamustiguillo.com/"
+  },
+  {
+    "id": "utiel-vera-de-estenas",
+    "nombre": "Vera de Estenas",
+    "zonas": [
+      "vera-de-estenas"
+    ],
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vera_de_estenas_2019_11_11.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Utiel"
+      }
+    ]
   }
 ]
