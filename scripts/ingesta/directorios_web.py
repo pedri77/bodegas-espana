@@ -1,6 +1,7 @@
 """Bodegas de zonas que no tenían ninguna, desde el directorio de su Consejo Regulador.
 
-Uso: python3 -I scripts/ingesta/directorios_web.py <carpeta>
+Uso: python3 -I scripts/ingesta/directorios_web.py <carpeta>              (Abona, Alella, Alicante, Costers, Júcar, Güímar, Orotava)
+     python3 -I scripts/ingesta/directorios_web.py <carpeta> --canarias   (Islas Canarias, Tacoronte-Acentejo, La Palma)
   <carpeta>/pags.json        ← {zona_corta: [[url de la ficha de la bodega, fichero html descargado], …]}
   <carpeta>/b/*.html         ← ficha de cada bodega en la web del Consejo
   <carpeta>/l/alicante.txt   ← «Bodegas certificadas DO Alicante», PDF de octubre de 2026 (pdftotext -layout)
@@ -114,9 +115,129 @@ def alicante(F, carpeta):
     print(f"alicante: {cuenta['nueva']} nuevas, {cuenta['suma']} con ficha a las que se añade la zona, {cuenta['ya']} ya estaban; no cargadas {fuera}")
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--canarias" not in sys.argv:
     F = Fichas()
     carpeta = Path(sys.argv[1])
     de_webs(F, carpeta)
     alicante(F, carpeta)
+    F.guardar()
+
+
+# --- Canarias: Islas Canarias, Tacoronte-Acentejo y La Palma (una sola página por Consejo) -------------------------------
+# <carpeta>/l/islas-canarias.html ← https://www.canarywine.com/es/bodegas/ (solo seis bodegas llevan ficha con nombre; el resto son logotipos)
+# <carpeta>/l/tacoronte.html      ← http://tacovin.com/vinos/bodegas/
+# <carpeta>/l/la-palma.html       ← https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html (dice si la bodega recibe visitas)
+ISLAS = "Tenerife|Gran Canaria|La Palma|Lanzarote|El Hierro|La Gomera|Fuerteventura"
+PROV_ISLA = {"Tenerife": "Santa Cruz de Tenerife", "La Palma": "Santa Cruz de Tenerife", "El Hierro": "Santa Cruz de Tenerife",
+             "La Gomera": "Santa Cruz de Tenerife", "Gran Canaria": "Las Palmas", "Lanzarote": "Las Palmas", "Fuerteventura": "Las Palmas"}
+REDES = r"facebook|instagram|google|twitter|youtube|transparencia\.|@"
+
+
+def lineas_con_enlaces(ruta):
+    s = ruta.read_text(encoding="utf-8", errors="replace")
+    x = re.sub(r"<(script|style|nav|header|footer)[^>]*>.*?</\1>", "", s, flags=re.S)
+    x = re.sub(r'<a [^>]*href="([^"]+)"[^>]*>', r"\n[[\1]]\n", x)
+    return [l.strip() for l in html.unescape(re.sub(r"<[^>]+>", "\n", x)).split("\n") if l.strip()]
+
+
+def _poner(F, zona, nombre, municipio, url, que, razon=None, calle=None, cp=None, sitio=None, visitas=None):
+    b = c._ficha_simple(zona, nombre, municipio, "Santa Cruz de Tenerife", url, ccaa="Canarias", calle=calle, cp=cp,
+                        sitio=c.web(sitio) if sitio and not re.search(REDES, sitio) else None, que=que)
+    b["nombre"] = re.sub(r"\b(Viña|Bodegas?|Llano) (el|la|los|las) ", lambda m: f"{m.group(1)} {m.group(2).capitalize()} ", nombre)
+    b.pop("razon_social", None)
+    if razon and razon != nombre:
+        b["razon_social"] = razon
+    if b.get("municipio"):  # capital() baja el artículo de «La Palma» y «La Laguna»
+        b["municipio"] = re.sub(r" de la (Palma|Laguna)\b", r" de La \1", b["municipio"])
+    if visitas:
+        b["visitas"] = True
+    return F.poner("canarias.json", {k: v for k, v in b.items() if v is not None})
+
+
+def islas_canarias(F, carpeta):
+    url, zona = "https://www.canarywine.com/es/bodegas/", "islas-canarias"
+    marca = "directorio de bodegas del Consejo Regulador (directorios_web.py, islas_canarias)"
+    F.quitar(zona, marca)
+    L, cuenta, i = lineas_con_enlaces(carpeta / "l" / "islas-canarias.html"), {"nueva": 0, "suma": 0, "ya": 0}, 0
+    while i < len(L):
+        m = re.match(rf"^(.+?)\s*\(({ISLAS})\)$", L[i])
+        if m and i + 1 < len(L) and L[i + 1].isupper():
+            blo = []
+            j = i + 1
+            while j < len(L) and L[j] != "Visitar Web" and j < i + 12:
+                blo.append(L[j])
+                j += 1
+            sitio = next((x[2:-2].strip().replace("%20", "") for x in blo if x.startswith("[[http")), None)
+            loc = next((k for k in (re.match(rf"^(\d{{5}})?,?\s*(.+?)\s*\(({ISLAS})\)", x) for x in blo[1:]) if k), None)
+            # nombres comerciales de bodega: sin razón social ni forma jurídica en la fuente, así que solo localidad y web
+            cuenta[_poner(F, zona, m.group(1), loc.group(2) if loc else None, url, f"{marca}; da nombre, localidad y web", sitio=sitio)] += 1
+            i = j
+        i += 1
+    print(f"{zona}: {cuenta}")
+
+
+def tacoronte(F, carpeta):
+    url, zona = "http://tacovin.com/vinos/bodegas/", "tacoronte-acentejo"
+    marca = "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte)"
+    F.quitar(zona, marca)
+    L, cuenta, fuera = lineas_con_enlaces(carpeta / "l" / "tacoronte.html"), {"nueva": 0, "suma": 0, "ya": 0}, []
+    for i, l in enumerate(L):
+        if l != "MARCA":
+            continue
+        k, sitio = i - 1, None
+        if L[k].startswith("[[http"):
+            sitio, k = L[k][2:-2], k - 1
+        bruto = L[k]
+        nombre, razon = c.nombre_y_razon(c.capital(bruto))
+        if not razon and (c._nombre_completo(nombre) or bruto in ("CÁNDIDO HERNÁNDEZ PIO",)):  # titulares que son personas
+            fuera.append(bruto)
+            continue
+        d = next((x[10:].strip() for x in L[i:i + 14] if x.startswith("Dirección:")), "")
+        d = d.split("|")[0]
+        m = re.search(r"([^.,–\-\d]+?)\s*[.,–\-]?\s*38\d{3}\.?\s*$", d) or re.search(r"38\d{3},?\s*([^.,\d]+)\.?\s*$", d)
+        muni = m.group(1).strip() if m else None
+        muni = {"La Laguna": "San Cristóbal de La Laguna"}.get(muni, muni)
+        nombre = nombre if re.search(r"bodega|viña|winery|hacienda", nombre, flags=re.I) else f"Bodega {nombre}"
+        cuenta[_poner(F, zona, nombre, muni, url, f"{marca}; da nombre, localidad" + (" y web" if sitio else ""), razon=f"Bodegas {razon}" if razon and not re.search(r"bodega", razon, flags=re.I) else razon, sitio=sitio)] += 1
+    print(f"{zona}: {cuenta}; no cargadas {fuera}")
+
+
+def la_palma(F, carpeta):
+    url, zona = "https://www.vinoslapalma.com/bodegas/nuestras-bodegas.html", "la-palma"
+    marca = "directorio de bodegas del Consejo Regulador (directorios_web.py, la_palma)"
+    F.quitar(zona, marca)
+    L, cuenta, fuera = lineas_con_enlaces(carpeta / "l" / "la-palma.html"), {"nueva": 0, "suma": 0, "ya": 0}, []
+    idx = [i for i, l in enumerate(L) if l in ("Marca:", "Marcas:")]
+    for n, i in enumerate(idx):
+        k = i - 1
+        while L[k] == "TE LO LLEVAMOS A CASA" or L[k].startswith("[["):
+            k -= 1
+        titular = L[k]
+        blo = L[i + 1: idx[n + 1] - 1 if n + 1 < len(idx) else i + 40]
+        cpi = next((j for j, x in enumerate(blo) if re.search(r"\b38\d{3}\b", x)), None)
+        marcas = [x for x in blo[: (cpi - 1) if cpi else 3] if x.isupper() and x != "TE LO LLEVAMOS A CASA"]
+        sitio = next((x[2:-2] for x in blo if x.startswith("[[http") and not re.search(REDES, x)), None)
+        visitas = any(x.startswith("Visitas") for x in blo)
+        muni = re.sub(r"\b38\d{3}\b|Los Canarios", "", blo[cpi]).strip(" –-.") if cpi is not None else None
+        sociedad = bool(re.search(r"S\.?L\.?|S\.?A\.?T\.?|COOP", titular))
+        if sociedad:
+            nombre = c.capital(re.split(r"\s*/\s*| Y ", marcas[0])[0]) if marcas and "LLANOVID" in titular else c.nombre_y_razon(c.capital(titular))[0]
+            nombre = "Bodegas Teneguía" if "LLANOVID" in titular else nombre  # su web es bodegasteneguia.com
+            r = _poner(F, zona, nombre, muni, url, f"{marca}; da titular, marcas, dirección" + (" y visitas" if visitas else ""), razon=c.capital(titular),
+                       calle=blo[cpi - 1] if cpi else None, cp=re.search(r"38\d{3}", blo[cpi]).group(0) if cpi is not None else None, sitio=sitio, visitas=visitas)
+        elif marcas:  # titular persona con marca comercial: la marca, sin dirección
+            r = _poner(F, zona, c.capital(re.split(r"\s*/\s*", marcas[0])[0]), muni, url, f"{marca}; da marca comercial y localidad", sitio=sitio, visitas=visitas)
+        else:
+            fuera.append(titular)
+            continue
+        cuenta[r] += 1
+    print(f"{zona}: {cuenta}; no cargadas {fuera}")
+
+
+if __name__ == "__main__" and "--canarias" in sys.argv:
+    F = Fichas()
+    carpeta = Path(sys.argv[1])
+    islas_canarias(F, carpeta)
+    tacoronte(F, carpeta)
+    la_palma(F, carpeta)
     F.guardar()

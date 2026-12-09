@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "abona-bodega-contiempo--contiempo-blanco-seco-malvasia-edicion-especial",
+    "bodega": "abona-bodega-contiempo",
+    "nombre": "Contiempo Blanco seco Malvasia edición especial",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-bodega-contiempo--contiempo-blanco-seco-vidueno",
+    "bodega": "abona-bodega-contiempo",
+    "nombre": "Contiempo blanco seco vidueño",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-bodega-contiempo--contiempo-blanco-afrutado",
+    "bodega": "abona-bodega-contiempo",
+    "nombre": "Contiempo Blanco afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-bodega-contiempo--contiempo-malvasia-naturalmente-dulce",
+    "bodega": "abona-bodega-contiempo",
+    "nombre": "Contiempo Malvasia naturalmente dulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-contiempo/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--rosado-las-fincas",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "Rosado Las Fincas",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--listan-blanco-las-fincas",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "Listan blanco LAS FINCAS",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--albillo-criollo-vinedo-el-pinalete",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "Albillo criollo viñedo el Pinalete",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--listan-blanco-vinedo-lomo-de-las-animas",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "Listan blanco viñedo lomo de las animas",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--baboso-blanco-vinedo-tagorito",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "Baboso blanco viñedo Tagorito",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--the-golden-skins-vinas-centenarias",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "The Golden skins viñas centenarias",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-risco-de-las-vegas--castellana-negra-vinedo-los-cardones",
+    "bodega": "abona-risco-de-las-vegas",
+    "nombre": "Castellana negra viñedo los Cardones",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/risco-de-las-vegas/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-blanco-seco",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento blanco seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-origen-arcilla",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento origen arcilla",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-origen-piedra",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento origen piedra",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-blanco-ecologico",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento blanco ecológico",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-blanco-afrutado",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento Blanco afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-tinto-joven",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-tinto-vendimia-seleccionada",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento tinto vendimia seleccionada",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "las-zocas-bodega-vento--vento-rosado-seco",
+    "bodega": "las-zocas-bodega-vento",
+    "nombre": "Vento rosado seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/bodega-vento-jose-damian-diaz-gonzalez/",
+        "fecha": "2026-12-09",
+        "que": "vinos de la bodega según el directorio del Consejo Regulador"
+      }
+    ]
+  },
+  {
+    "id": "abona-laja-blanca--zahorra-blanca-blanco-seco",
+    "bodega": "abona-laja-blanca",
+    "nombre": "Zahorra blanca blanco seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-laja-blanca--mar-de-lava-tinto",
+    "bodega": "abona-laja-blanca",
+    "nombre": "Mar de Lava tinto",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-laja-blanca--arenas-negras-tinto",
+    "bodega": "abona-laja-blanca",
+    "nombre": "Arenas negras tinto",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/laja-blanca-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-altos-de-trevejos--altos-de-trevejos-blanco-varietal",
+    "bodega": "abona-altos-de-trevejos",
+    "nombre": "Altos de Trevejos blanco varietal",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-altos-de-trevejos--altos-de-trevejos-tinto-barrica-baboso-negro",
+    "bodega": "abona-altos-de-trevejos",
+    "nombre": "Altos de Trevejos tinto barrica Baboso Negro",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/altos-de-trevejos-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--lagar-de-chasna-blanco-joven-seco",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "Lagar de Chasna blanco joven seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--lagar-de-chasna-tinto-joven",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "Lagar de Chasna tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--ledesma-blanco-joven-seco",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "Ledesma blanco joven seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--ledesma-tinto-madera",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "Ledesma tinto madera",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--1242-altitud-blanco",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "1242 Altitud blanco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--1242-altitud-rosado",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "1242 Altitud rosado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-lagar-de-chasna--1242-altitud-tinto",
+    "bodega": "abona-lagar-de-chasna",
+    "nombre": "1242 Altitud tinto",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/lagar-de-chasna-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--mencey-chasna-blanco-joven-seco",
+    "bodega": "abona-jottocar",
+    "nombre": "Mencey Chasna blanco joven seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--mencey-chasna-blanco-afrutado",
+    "bodega": "abona-jottocar",
+    "nombre": "Mencey Chasna blanco afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--mencey-chasna-blanco-dulce",
+    "bodega": "abona-jottocar",
+    "nombre": "Mencey Chasna blanco dulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--mencey-chasna-rosado-afrutado",
+    "bodega": "abona-jottocar",
+    "nombre": "Mencey Chasna rosado afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--mencey-chasna-tinto-joven",
+    "bodega": "abona-jottocar",
+    "nombre": "Mencey Chasna tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--los-tableros-blanco-barrica",
+    "bodega": "abona-jottocar",
+    "nombre": "Los Tableros blanco barrica",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-jottocar--los-tableros-tinto-barrica",
+    "bodega": "abona-jottocar",
+    "nombre": "Los Tableros tinto barrica",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/jottocar-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-blanco-joven-seco-ecologico",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón blanco joven seco ecológico",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-blanco-afrutado",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón blanco afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-blanco-dulce",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón blanco dulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-rosado-afrutado-joven",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón rosado afrutado joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-tinto-joven-ecologico",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón tinto joven ecológico",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-tinto-cianza",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón tinto cianza",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--pagos-reveron-tinto-dulce",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Pagos Reverón tinto dulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--los-quemados-blanco-albillo-madera",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Los Quemados blanco Albillo madera",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--los-quemados-blanco-albillo-seco",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Los Quemados blanco Albillo seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-eugenio-reveron-sierra--los-quemados-tinto-seleccion",
+    "bodega": "abona-eugenio-reveron-sierra",
+    "nombre": "Los Quemados tinto selección",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/eugenio-reveron-sierra/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-blanco-joven-seco-ecologico",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos blanco joven seco ecológico",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-blanco-semiseco",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos blanco semiseco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-blanco-clasico",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos blanco clásico",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-blanco-dulce-malvasia-aromatica",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos blanco dulce Malvasía Aromática",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-rosado-joven",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos rosado joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-tinto-tierra-baboso-negro-listan-prieto",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos tinto tierra Baboso Negro/Listán Prieto",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-mesur--tierra-de-frontos-tinto-clasico-baboso-negro",
+    "bodega": "abona-mesur",
+    "nombre": "Tierra de Frontos tinto clásico Baboso Negro",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/mesur-s-l/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-vina-arese--arese-blanco-joven",
+    "bodega": "abona-vina-arese",
+    "nombre": "Arese blanco joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-vina-arese--arese-blanco-afrutado",
+    "bodega": "abona-vina-arese",
+    "nombre": "Arese blanco afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-vina-arese--arese-tinto-joven",
+    "bodega": "abona-vina-arese",
+    "nombre": "Arese tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-vina-arese--arese-tinto-4-meses-barrica",
+    "bodega": "abona-vina-arese",
+    "nombre": "Arese tinto 4 meses barrica",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/pedro-hernandez-tejera-vina-arese/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--chasnero-blanco-ecologico-de-negramoll",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Chasnero blanco ecológico de Negramoll",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--chasnero-blanco-ecologico-acacia",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Chasnero blanco ecológico acacia",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--chasnero-tinto-joven-ecologico",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Chasnero tinto joven ecológico",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--marques-de-fuente-blanco-seco-varietal",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Marqués de Fuente blanco seco varietal",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--marques-de-fuente-blanco-afrutado",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Marqués de Fuente blanco afrutado",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--marques-de-fuente-tinto-joven",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Marqués de Fuente tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--marques-de-fuente-tinto-crianza",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Marqués de Fuente tinto crianza",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--vina-tamaide-blanco-seco",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Viña Tamaide blanco seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "abona-sociedad-cooperativa-agricola-san-miguel--vina-tamaide-tinto-ecologicos",
+    "bodega": "abona-sociedad-cooperativa-agricola-san-miguel",
+    "nombre": "Viña Tamaide tinto ecológicos",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-agricola-san-miguel/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--cumbres-de-abona-blanco-joven-seco",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Cumbres de Abona blanco joven seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--cumbres-de-abona-rosado-joven",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Cumbres de Abona rosado joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--cumbres-de-abona-tinto-joven",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Cumbres de Abona tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-blanco-joven-semidulce",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna blanco joven semidulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-blanco-naturalmente-dulce",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna blanco naturalmente dulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-blanco-joven-semiseco",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna blanco joven semiseco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-blanco-joven-seco",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna blanco joven seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-tinto-joven",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna tinto joven",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-tinto-joven-4-meses-en-barrica",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna tinto joven 4 meses en barrica",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--flor-de-chasna-tinto-naturalmente-dulce",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Flor de Chasna tinto naturalmente dulce",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--testamento-malvasia-seco-fermentado-en-barrica",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Testamento malvasía seco fermentado en barrica",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--testamento-joven-malvasia-seco",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Testamento joven malvasía seco",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--testamento-joven-dulce-malvasia",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Testamento joven dulce malvasía",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  },
+  {
+    "id": "arico-sociedad-cooperativa-cumbres-de-abona--testamento-esencia-joven-dulce-malvasia",
+    "bodega": "arico-sociedad-cooperativa-cumbres-de-abona",
+    "nombre": "Testamento Esencia joven dulce malvasía",
+    "zona": "abona",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosdeabona.com/bodegas/sociedad-cooperativa-cumbres-de-abona/",
+        "fecha": "2026-12-09",
+        "que": "marca y tipo de vino según el directorio del Consejo Regulador; el nombre une la marca con el tipo"
+      }
+    ]
+  }
+]
