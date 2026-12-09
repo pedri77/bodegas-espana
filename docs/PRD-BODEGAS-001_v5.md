@@ -27,6 +27,10 @@
 | Una bodega inscrita en dos denominaciones tiene una sola ficha con varias zonas | La ingesta añade la zona a la ficha existente en vez de duplicarla |
 | Dirección y coordenadas también en bodegas que anuncian visitas en el directorio de su Consejo | Son establecimientos abiertos al público; el resto sigue la regla de sociedades y cooperativas |
 | El municipio de la bodega pasa a ser opcional | Solo se guarda si la fuente lo da sin ambigüedad; una parroquia no se convierte en municipio |
+| Datos de zona desde el MAPA | Uvas principales y secundarias, pliego en vigor, fecha de registro en la UE y órgano de gestión salen del documento de variedades y de la ficha de cada IG en mapa.gob.es. Donde el MAPA marca todas las uvas como principales no hay jerarquía y la ficha lo dice (`distingue_principales: false`) |
+| Tipos de vino leídos del pliego | Detección automática con patrones estrictos sobre el texto del pliego; la ficha avisa de que puede faltar alguno. No se copian las descripciones organolépticas |
+| Bodega de un vino de pago | Cada pago es una sola finca con su bodega (art. 24 de la Ley 24/2003): si no hay otra fuente que la nombre, la ficha lleva el nombre del pago y el municipio de la zona delimitada en el pliego |
+| Límites encontrados en las fuentes | Nominatim corta tras unos cientos de consultas (se geocodifica en tandas); La Gomera y vinomalaga.com excluyen robots; dotoro.com pide contraseña; eAmbrosia y la cartografía del MAPA no se pueden leer sin navegador o captcha. En todos los casos se respeta y se anota |
 | Coordenadas aproximadas por geocodificación | Las bodegas sin coordenadas de origen se sitúan con Nominatim (OpenStreetMap, ODbL): por su dirección publicada si Nominatim reconoce la vía, y si no por el centro de su localidad. La ficha lo dice y no publica `geo` cuando solo es la localidad |
 | Ficha de bodega sin huecos | Cuando faltan datos propios, la ficha muestra los de su denominación (rotulados como de la zona) y un bloque «Lo que aún no sabemos» con lo que falta y por qué |
 | Imagen para compartir por ficha | PNG de 1200×630 generado en el build con sharp, sin servicios externos; añade unos 3 minutos al build y 100 MB al sitio |
@@ -305,6 +309,7 @@ vino 1───n puntuacion      (guía, puntos, añada, fuente)
 | `provincia`, `ccaa` | texto | |
 | `coordenadas` | `[lon, lat]` | |
 | `coordenadas_precision` | `direccion` o `municipio` | Solo si las coordenadas son una geocodificación (Nominatim, OpenStreetMap) y no vienen de la bodega o de su Consejo |
+| `registro_ue`, `pliego_url`, `distingue_principales` (zona) | fecha, URL, booleano | Del MAPA; `consejo_regulador` admite además `direccion`, `cp` y `provincia` |
 | `web` | URL | |
 | `fundacion` | año | Opcional |
 | `visitas` | booleano o null | Enoturismo |
@@ -430,7 +435,7 @@ Límite a vigilar: GitHub Pages admite sitios de hasta 1 GB. Con unas 4.000 fich
 
 | Versión | Contenido | Criterio de salida |
 |---|---|---|
-| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 70 % (3.070 de 4.362) |
+| v1 | Zonas, subzonas, variedades, mapa, índice, bodegas en nivel básico | RC-01 a RC-07 cumplidos. Hoy: RC-01, RC-03, RC-04, RC-06 y RC-10 hechos; RC-02 y RC-05 parciales; RC-07 al 74 % (3.211 de 4.362) |
 | v2 | Catálogo de vinos por zona, premios, puntuaciones de Parker y Peñín, fichas completas | 30 % de bodegas con vinos |
 | v3 | Bodegas cerca de mí, rutas, versión en inglés | Por definir |
 

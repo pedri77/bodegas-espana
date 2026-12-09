@@ -1,7 +1,7 @@
 """Coordenadas aproximadas para las bodegas que no las tienen, con Nominatim (OpenStreetMap, ODbL).
 
 Uso:
-  python3 -I scripts/ingesta/geocodificar.py descargar <cache.json>   # consulta lo que falte (1 petición cada 1,1 s; se puede reanudar)
+  python3 -I scripts/ingesta/geocodificar.py descargar <cache.json>   [límite] [pausa]   # tanda de consultas (por defecto 250, una cada 3 s); se reanuda
   node scripts/centros-municipios.mjs <municipios.json>               # centro de cada término municipal (IGN, sin red)
   python3 -I scripts/ingesta/geocodificar.py aplicar <cache.json> <municipios.json>   # escribe coordenadas y precisión
 
@@ -60,7 +60,9 @@ def pedir(parametros):
     return {'lon': round(float(x['lon']), 5), 'lat': round(float(x['lat']), 5), 'categoria': x.get('category'), 'tipo': x.get('type'), 'nombre': x.get('display_name')}
 
 
-def descargar(ruta):
+def descargar(ruta, limite='250', pausa='3'):
+    """Tandas pequeñas y lentas: Nominatim corta el servicio si se le piden muchas seguidas. Primero las direcciones (los municipios ya salen del IGN)."""
+    limite, pausa = int(limite), float(pausa)
     try:
         cache = json.load(open(ruta, encoding='utf-8'))
     except FileNotFoundError:
@@ -68,25 +70,24 @@ def descargar(ruta):
     tareas = {}
     for _, lista in bodegas():
         for b in lista:
-            if b.get('coordenadas'):
+            if b.get('coordenadas') and b.get('coordenadas_precision') != 'municipio':
                 continue
             if b.get('municipio'):
                 tareas.setdefault(clave_municipio(b), {'q': ', '.join(x for x in [b['municipio'], b.get('provincia'), 'España'] if x), 'featureType': 'settlement'})
             if b.get('direccion') and b.get('municipio') and len(calle(b['direccion'], b['municipio'])) >= 5:
                 tareas.setdefault(clave_direccion(b), {'street': calle(b['direccion'], b['municipio']), 'city': b['municipio'], **({'county': b['provincia']} if b.get('provincia') else {}), 'country': 'España'})
-    faltan = [k for k in tareas if k not in cache]
+    faltan = sorted((k for k in tareas if k not in cache), key=lambda k: k[0] != 'd')[:limite]
     print(f'{len(tareas)} consultas, {len(faltan)} por hacer', flush=True)
     for i, k in enumerate(faltan, 1):
         try:
             cache[k] = pedir(tareas[k])
-        except Exception as e:  # se reintenta en la siguiente ejecución
-            print('fallo', k, e, flush=True)
-            time.sleep(5)
-            continue
+        except Exception as e:  # Nominatim ha dejado de responder: se para y se sigue otro día
+            print('fallo', k, e, '— se detiene la tanda', flush=True)
+            break
         if i % 25 == 0 or i == len(faltan):
             json.dump(cache, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False)
             print(f'{i}/{len(faltan)}', flush=True)
-        time.sleep(1.1)
+        time.sleep(pausa)
     json.dump(cache, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False)
 
 
@@ -113,8 +114,10 @@ def aplicar(ruta, ruta_municipios):
     for f, lista in bodegas():
         cambio = False
         for b in lista:
-            if b.get('coordenadas'):
+            # Las coordenadas de origen y las ya afinadas por dirección no se tocan; las de localidad pueden mejorar.
+            if b.get('coordenadas') and b.get('coordenadas_precision') != 'municipio':
                 continue
+            previa = b.get('coordenadas_precision')
             prov = ign['provincias'].get(norm(b.get('provincia') or ''))
             centro = ign['centros'].get(f"{norm(b['municipio'])}|{prov}") if b.get('municipio') and prov else None
             m = cache.get(clave_municipio(b)) if b.get('municipio') else None
@@ -135,6 +138,9 @@ def aplicar(ruta, ruta_municipios):
             else:
                 cuenta['sin resultado'] += 1
                 continue
+            if previa == 'municipio' and precision == 'municipio':
+                continue
+            b['fuentes'] = [f for f in b.get('fuentes', []) if not f['que'].startswith('coordenadas aproximadas')]
             b['coordenadas'] = punto
             b['coordenadas_precision'] = precision
             b.setdefault('fuentes', []).append({'url': url, 'fecha': HOY, 'que': 'coordenadas aproximadas: ' + que})

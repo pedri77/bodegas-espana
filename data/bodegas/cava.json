@@ -2975,7 +2975,8 @@
     "id": "requena-chozas-carrascal",
     "nombre": "Chozas Carrascal",
     "zonas": [
-      "cava--altos-de-levante"
+      "cava--altos-de-levante",
+      "chozas-carrascal"
     ],
     "direccion": "San Antonio de Requena, Valencia, 46390 Requena",
     "municipio": "Requena",
@@ -3016,6 +3017,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/chozas_carrascal_2020_05_11.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Requena"
       }
     ],
     "coordenadas": [
@@ -5482,7 +5488,8 @@
     "nombre": "Pago de Tharsys",
     "zonas": [
       "cava--altos-de-levante",
-      "utiel-requena"
+      "utiel-requena",
+      "tharsys"
     ],
     "direccion": "Carretera N-III km 274, 46340 Requena",
     "municipio": "Requena",
@@ -5528,6 +5535,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/tharsis_2025_10_02.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Requena"
       }
     ],
     "coordenadas": [
@@ -5990,7 +6002,8 @@
     "id": "alella-roura",
     "nombre": "Roura",
     "zonas": [
-      "cava--comtats-de-barcelona"
+      "cava--comtats-de-barcelona",
+      "alella"
     ],
     "municipio": "Alella",
     "provincia": "Barcelona",
@@ -6007,6 +6020,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://doalella.com/es/bodegas-roura/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
     ],
     "coordenadas": [

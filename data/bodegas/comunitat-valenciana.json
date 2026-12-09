@@ -224,7 +224,8 @@
     "razon_social": "Bodegas Murviedro, S.A.",
     "zonas": [
       "utiel-requena",
-      "valencia"
+      "valencia",
+      "alicante"
     ],
     "direccion": "Ampliación Polígono El Romeral s/n, 46340 Requena",
     "municipio": "Requena",
@@ -248,6 +249,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
       }
     ],
     "coordenadas": [
@@ -387,7 +393,8 @@
     "nombre": "Bodegas Vegalfaro",
     "razon_social": "Bodegas Vegalfaro, S.L.U.",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "los-balagueses"
     ],
     "direccion": "Ctra. Pontón-Utiel Km 3 Pol.48, Parc.81, 46340 Requena",
     "municipio": "Requena",
@@ -406,6 +413,16 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/los_balagueses_2024_10_29.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Requena"
+      },
+      {
+        "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/los-balagueses-vp",
+        "fecha": "2026-12-09",
+        "que": "ficha del pago en Foods and Wines from Spain (ICEX): remite a la web de Vegalfaro"
       }
     ],
     "coordenadas": [
@@ -882,7 +899,8 @@
     "nombre": "Ecovitis",
     "razon_social": "Ecovitis, S.L.",
     "zonas": [
-      "utiel-requena"
+      "utiel-requena",
+      "alicante"
     ],
     "provincia": "Valencia",
     "ccaa": "Comunitat Valenciana",
@@ -894,6 +912,11 @@
         "url": "https://utielrequena.org/wp-content/uploads/2026/11/47-LISTADO-BODEGAS-EMBOTELLADORAS-02-12-2026.pdf",
         "fecha": "2026-12-08",
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
+      },
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
       }
     ]
   },
@@ -1577,7 +1600,8 @@
     "nombre": "Costa de Plata",
     "zonas": [
       "utiel-requena",
-      "valencia"
+      "valencia",
+      "alicante"
     ],
     "provincia": "Valencia",
     "ccaa": "Comunitat Valenciana",
@@ -1594,6 +1618,11 @@
         "url": "https://vinovalencia.org/certificacion/dop-valencia/",
         "fecha": "2026-12-08",
         "que": "listado de bodegas certificadas y autorizadas del Consejo Regulador (valencia_granada.py), de 23.11.2026; da la localidad de la instalación; tiene más de una instalación y se toma la primera"
+      },
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
       }
     ],
     "razon_social": "Vicente Gandía Plá, S.A."
@@ -3208,7 +3237,8 @@
     "nombre": "Bodegas Antonio Llobell",
     "razon_social": "Bodegas Antonio Llobell, S.R.L.",
     "zonas": [
-      "valencia"
+      "valencia",
+      "alicante"
     ],
     "municipio": "Benissa",
     "provincia": "Alicante",
@@ -3225,6 +3255,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
       }
     ],
     "coordenadas": [
@@ -3268,7 +3303,8 @@
     "nombre": "Bodegas Volver",
     "razon_social": "Bodegas Volver, S.L.",
     "zonas": [
-      "valencia"
+      "valencia",
+      "alicante"
     ],
     "municipio": "Pinoso",
     "provincia": "Alicante",
@@ -3285,6 +3321,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
       }
     ],
     "coordenadas": [
@@ -3648,6 +3689,1273 @@
     "coordenadas": [
       -1.14771,
       39.92853
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "utiel-bodega-mustiguillo",
+    "nombre": "Bodega Mustiguillo",
+    "zonas": [
+      "el-terrerazo"
+    ],
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/el_terrerazo_2011_01_01.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Utiel"
+      },
+      {
+        "url": "https://bodegamustiguillo.com/en/our-estates/finca-el-terrerazo/",
+        "fecha": "2026-12-09",
+        "que": "web de la bodega: El Terrerazo es su finca de vino de pago"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "https://bodegamustiguillo.com/",
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "utiel-vera-de-estenas",
+    "nombre": "Vera de Estenas",
+    "zonas": [
+      "vera-de-estenas"
+    ],
+    "municipio": "Utiel",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vera_de_estenas_2019_11_11.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Utiel"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.22238,
+      39.61733
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "petrer-bocopa",
+    "nombre": "Bocopa",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Petrer",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bocopa Coop. Val.",
+    "coordenadas": [
+      -0.73179,
+      38.49177
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villena-bodega-las-virtudes",
+    "nombre": "Bodega las Virtudes",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Villena",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Coop. \"N. Sra. de las Virtudes\"",
+    "coordenadas": [
+      -0.91428,
+      38.6337
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "canada-coop-canada",
+    "nombre": "Coop. Cañada",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Cañada",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Coop. \"Ntra. Sra. del Carmen\"",
+    "coordenadas": [
+      -0.82281,
+      38.68576
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "teulada-bodega-teulada",
+    "nombre": "Bodega Teulada",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Teulada",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Coop. \"San Vicente Ferrer\"",
+    "coordenadas": [
+      0.11348,
+      38.71296
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "monovar-sta-catalina-del-manan",
+    "nombre": "Sta. Catalina del Mañan",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Monóvar",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Coop. \"Santa Catalina\"",
+    "coordenadas": [
+      -0.91223,
+      38.42889
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "sax-san-blas-sax",
+    "nombre": "San Blas Sax",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Sax",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Cooperativa \"San Blas\"",
+    "coordenadas": [
+      -0.81225,
+      38.54951
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "alguena-vinos-de-alguena",
+    "nombre": "Vinos de Algueña",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Algueña",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Cooperativa de Algueña",
+    "coordenadas": [
+      -1.00246,
+      38.34385
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "castalla-coop-castalla",
+    "nombre": "Coop. Castalla",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Castalla",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Cooperativa de Castalla",
+    "coordenadas": [
+      -0.67067,
+      38.56793
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "la-romana-coop-la-romana",
+    "nombre": "Coop. la Romana",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "La Romana",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bod. Cooperativa de la Romana",
+    "coordenadas": [
+      -0.90759,
+      38.35551
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "petrer-coop-petrer",
+    "nombre": "Coop. Petrer",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Petrer",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodega Coop. Agricola Petrer",
+    "coordenadas": [
+      -0.73179,
+      38.49177
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "xalo-bodegas-riko",
+    "nombre": "Bodegas Riko",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Xaló",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodega Mestre Devesa",
+    "coordenadas": [
+      -0.03037,
+      38.71555
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "gandia-finca-collado",
+    "nombre": "Finca Collado",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Gandia",
+    "provincia": "Valencia",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Agro-Castello, SL.",
+    "coordenadas": [
+      -0.21589,
+      38.9829
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "monovar-bodegas-alejandro",
+    "nombre": "Bodegas Alejandro",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Monóvar",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Alejandro SL",
+    "coordenadas": [
+      -0.91223,
+      38.42889
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "alfaz-del-pi-bodegas-mendoza",
+    "nombre": "Bodegas Mendoza",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Alfaz del Pi",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      }
+    ],
+    "razon_social": "Bodegas Enrique Mendoza SLU."
+  },
+  {
+    "id": "elche-faelo",
+    "nombre": "Faelo",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Elche",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Faelo",
+    "coordenadas": [
+      -0.66327,
+      38.24685
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "monovar-bodegas-monovar",
+    "nombre": "Bodegas Monóvar",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Monóvar",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.91223,
+      38.42889
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "salinas-sierra-de-cabreras",
+    "nombre": "Sierra de Cabreras",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Salinas",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Sierra de Cabreras SL.",
+    "coordenadas": [
+      -0.90959,
+      38.50845
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villena-sierra-salinas",
+    "nombre": "Sierra Salinas",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Villena",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Sierra Salinas, S.L.",
+    "coordenadas": [
+      -0.91428,
+      38.6337
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "benimantell-torre-enmedio",
+    "nombre": "Torre Enmedio",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Benimantell",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Torre Enmedio",
+    "coordenadas": [
+      -0.20261,
+      38.64477
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "salinas-rafa-canizares-viticultor",
+    "nombre": "Rafa Cañizares Viticultor",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Salinas",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas Triga, Coop.V.",
+    "coordenadas": [
+      -0.90959,
+      38.50845
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pinoso-el-seque",
+    "nombre": "El Sequé",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Pinoso",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Bodegas y Viñedos el Seque",
+    "coordenadas": [
+      -1.02913,
+      38.41283
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pinoso-brotons",
+    "nombre": "Brotons",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Pinoso",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Brotons, Vinos y Aceites SL.",
+    "coordenadas": [
+      -1.02913,
+      38.41283
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "novelda-heretat-de-cesilia",
+    "nombre": "Heretat de Cesilia",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Novelda",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Casa Sicilia SL.",
+    "coordenadas": [
+      -0.78636,
+      38.39508
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "canada-colec-toneles-centenarios",
+    "nombre": "Colec. Toneles Centenarios",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Cañada",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.82281,
+      38.68576
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "xalo-bodegas-xalo",
+    "nombre": "Bodegas Xaló",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Xalo",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Coop. Val. Virgen Pobre de Xaló",
+    "coordenadas": [
+      -0.03037,
+      38.71555
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "planes-cup-la-muntanya",
+    "nombre": "Cup la Muntanya",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Planes",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Cup la Muntanya SL",
+    "coordenadas": [
+      -0.33212,
+      38.79231
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "novelda-bodegas-vivanza",
+    "nombre": "Bodegas Vivanza",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Novelda",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Domus Agricola SL.",
+    "coordenadas": [
+      -0.78636,
+      38.39508
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "denia-celler-les-freses",
+    "nombre": "Celler Les Freses",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Denia",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Euromontgó SL",
+    "coordenadas": [
+      0.0774,
+      38.82417
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "sella-finca-seguro",
+    "nombre": "Finca Seguró",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Sella",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Finca Seguró Bodega S.L.",
+    "coordenadas": [
+      -0.27757,
+      38.61736
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "altea-celler-mar-de-vins",
+    "nombre": "Celler Mar de Vins",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Altea",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.04713,
+      38.62607
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "mutxamel-fund-ma-luisa-albert",
+    "nombre": "FUND. Mª LUISA ALBERT",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Mutxamel",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "FUNDACION Mª LUISA ALBERT LEACH",
+    "coordenadas": [
+      -0.47396,
+      38.43433
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villena-francisco-gomez",
+    "nombre": "Francisco Gómez",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Villena",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Hacienda la Serrata SL",
+    "coordenadas": [
+      -0.91428,
+      38.6337
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "benissa-joan-de-la-casa",
+    "nombre": "Joan de la Casa",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Benissa",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      0.03674,
+      38.69218
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pinoso-bodegas-pinoso",
+    "nombre": "Bodegas Pinoso",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Pinoso",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "La Bodega de Pinoso Coop. Val.",
+    "coordenadas": [
+      -1.02913,
+      38.41283
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "pego-aida-y-luis",
+    "nombre": "Aida y Luis",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Pego",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.10059,
+      38.8443
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "monovar-la-zafra",
+    "nombre": "La Zafra",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Monovar",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y localidad"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -0.91223,
+      38.42889
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "benimantell-masos",
+    "nombre": "Masos",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Benimantell",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Mas de Ondara de Benimantell, S.L.",
+    "coordenadas": [
+      -0.20261,
+      38.64477
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "crevillente-oriol-romeu",
+    "nombre": "Oriol Romeu",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Crevillente",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y localidad"
+      }
+    ]
+  },
+  {
+    "id": "lliber-pepe-mendoza",
+    "nombre": "Pepe Mendoza",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Lliber",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Pepe Mendoza Casa Agrícola, S.L.U.",
+    "coordenadas": [
+      0.00825,
+      38.73061
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "monovar-primitivo-quiles",
+    "nombre": "Primitivo Quiles",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Monóvar",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Primitivo Quiles SL.",
+    "coordenadas": [
+      -0.91223,
+      38.42889
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "villena-casa-balaguer",
+    "nombre": "Casa Balaguer",
+    "zonas": [
+      "alicante"
+    ],
+    "municipio": "Villena",
+    "provincia": "Alicante",
+    "ccaa": "Comunitat Valenciana",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf",
+        "fecha": "2026-12-09",
+        "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "razon_social": "Vinessens S.L.",
+    "coordenadas": [
+      -0.91428,
+      38.6337
     ],
     "coordenadas_precision": "municipio"
   }

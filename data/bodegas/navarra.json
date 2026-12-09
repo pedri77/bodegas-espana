@@ -98,7 +98,8 @@
     "id": "navarra-bodega-pago-de-cirsus",
     "nombre": "Bodega Pago de Cirsus",
     "zonas": [
-      "navarra"
+      "navarra",
+      "bolandin"
     ],
     "provincia": "Navarra",
     "ccaa": "Navarra",
@@ -110,8 +111,29 @@
         "url": "https://navarrawine.com/bodegas/bodega-pago-de-cirsus/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/bolandin_2025_05_11.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Ablitas"
+      },
+      {
+        "url": "https://boe.gob.es/boe/dias/2014/05/26/pdfs/BOE-A-2014-5518.pdf",
+        "fecha": "2026-12-09",
+        "que": "orden foral de reconocimiento del vino de pago, notificada a Bodegas Pago de Cirsus, S.L."
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Ablitas",
+    "coordenadas": [
+      -1.58763,
+      41.963
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarra-bodega-san-cristobal",
@@ -174,7 +196,8 @@
     "id": "navarra-bodegas-irache",
     "nombre": "Bodegas Irache",
     "zonas": [
-      "navarra"
+      "navarra",
+      "prado-de-irache"
     ],
     "provincia": "Navarra",
     "ccaa": "Navarra",
@@ -186,8 +209,24 @@
         "url": "https://navarrawine.com/bodegas/bodegas-irache/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/prado_de_irache_2025_11_06.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Ayegui"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
       }
-    ]
+    ],
+    "municipio": "Ayegui",
+    "coordenadas": [
+      -2.04792,
+      42.64818
+    ],
+    "coordenadas_precision": "municipio"
   },
   {
     "id": "navarra-bodegas-malon-de-echaide",
@@ -402,7 +441,8 @@
     "id": "navarra-otazu",
     "nombre": "Otazu",
     "zonas": [
-      "navarra"
+      "navarra",
+      "pago-de-otazu"
     ],
     "provincia": "Navarra",
     "ccaa": "Navarra",
@@ -414,8 +454,14 @@
         "url": "https://navarrawine.com/bodegas/otazu/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pago_de_otazu_2026_04_22.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Echauri"
       }
-    ]
+    ],
+    "municipio": "Echauri"
   },
   {
     "id": "navarra-unsi-wines",
@@ -545,5 +591,34 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ]
+  },
+  {
+    "id": "aberin-pago-de-arinzano",
+    "nombre": "Pago de Arínzano",
+    "zonas": [
+      "pago-de-arinzano"
+    ],
+    "municipio": "Aberin",
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/pago_de_arinzano_2026_02_05.pdf",
+        "fecha": "2026-12-09",
+        "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Aberin"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -1.98875,
+      42.61466
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

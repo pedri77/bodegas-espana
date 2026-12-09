@@ -245,12 +245,36 @@
             "web": {
               "type": "string",
               "format": "uri"
+            },
+            "direccion": {
+              "type": "string"
+            },
+            "cp": {
+              "type": "string",
+              "pattern": "^\\d{5}$"
+            },
+            "provincia": {
+              "type": "string"
             }
           },
           "additionalProperties": false
         },
         "expediente_ue": {
           "type": "string"
+        },
+        "registro_ue": {
+          "description": "Fecha de registro en la UE (MAPA)",
+          "type": "string",
+          "format": "date"
+        },
+        "pliego_url": {
+          "description": "Pliego de condiciones en vigor publicado por el MAPA",
+          "type": "string",
+          "format": "uri"
+        },
+        "distingue_principales": {
+          "description": "false si el pliego no establece jerarquía entre variedades",
+          "type": "boolean"
         },
         "verificado": true,
         "fuentes": true,

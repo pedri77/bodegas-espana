@@ -258,3 +258,9 @@ a.insignia:hover { color: var(--tinto); background: var(--superficie); }
 .denominacion-img img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--borde); }
 .pendientes .tarjeta { border-style: dashed; background: transparent; }
 .pendientes .tarjeta strong { font-size: 20px; }
+
+/* Datos oficiales de la zona */
+.oficial { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px 32px; margin: 0; }
+.oficial > div { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 1px solid var(--borde); min-width: 0; }
+.oficial dd { margin: 0; display: flex; flex-direction: column; gap: 6px; overflow-wrap: anywhere; }
+.oficial dd strong { font-size: 18px; }
