@@ -1,0 +1,582 @@
+[
+  {
+    "id": "pla-de-bages-collbaix-el-moli--singular-negre",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Singular negre",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--singular-blanc",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Singular blanc",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--collbaix-el-moli-rosat",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Collbaix El Molí rosat",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--collbaix-el-moli-negre-amfora",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Collbaix El Molí negre àmfora",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--collbaix-el-moli-blanc-amfora",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Collbaix El Molí blanc àmfora",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--collbaix-el-moli-blanc",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Collbaix El Molí blanc",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-abadal--abadal-rosat",
+    "bodega": "pla-de-bages-abadal",
+    "nombre": "Abadal rosat",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-abadal--abadal-blanc",
+    "bodega": "pla-de-bages-abadal",
+    "nombre": "Abadal blanc",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-abadal--abadal-picapoll",
+    "bodega": "pla-de-bages-abadal",
+    "nombre": "Abadal picapoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-abadal--abadal-mando",
+    "bodega": "pla-de-bages-abadal",
+    "nombre": "Abadal mandó",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-grau-i-grau--grau-i-grau-sumoll",
+    "bodega": "pla-de-bages-grau-i-grau",
+    "nombre": "Grau i Grau sumoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-grau-i-grau--centkat-picapoll",
+    "bodega": "pla-de-bages-grau-i-grau",
+    "nombre": "Centkat picapoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-grau-i-grau--centkat-negre",
+    "bodega": "pla-de-bages-grau-i-grau",
+    "nombre": "Centkat negre",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-fargas-fargas--fargas-fargas-blanc",
+    "bodega": "pla-de-bages-fargas-fargas",
+    "nombre": "Fargas Fargas blanc",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-sanmarti--1018-macabeu-picapoll",
+    "bodega": "pla-de-bages-sanmarti",
+    "nombre": "1018 Macabeu Picapoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-sanmarti--1018-negre",
+    "bodega": "pla-de-bages-sanmarti",
+    "nombre": "1018 Negre",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas--especial-picapoll",
+    "bodega": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Especial Picapoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas--bernat-oller-negre",
+    "bodega": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Bernat Oller Negre",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas--bernat-rosat",
+    "bodega": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Bernat Rosat",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas--bernat-blanc-de-picapolls",
+    "bodega": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Bernat Blanc de Picapolls",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas--petit-bernat-negre",
+    "bodega": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Petit Bernat Negre",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-heretat-oller-del-mas--petit-bernat-blanc",
+    "bodega": "pla-de-bages-heretat-oller-del-mas",
+    "nombre": "Petit Bernat Blanc",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-solergibert--sumoll-rosat",
+    "bodega": "pla-de-bages-solergibert",
+    "nombre": "Sumoll rosat",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-solergibert--solergibert-sumoll",
+    "bodega": "pla-de-bages-solergibert",
+    "nombre": "Solergibert sumoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-fargas-fargas--fargas-fargas-picapoll",
+    "bodega": "pla-de-bages-fargas-fargas",
+    "nombre": "Fargas Fargas picapoll",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--picapoll-raw",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Picapoll Raw",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-collbaix-el-moli--raw-mando",
+    "bodega": "pla-de-bages-collbaix-el-moli",
+    "nombre": "Raw Mandó",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-les-acacies--opositor-blanc",
+    "bodega": "pla-de-bages-les-acacies",
+    "nombre": "Opositor Blanc",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  },
+  {
+    "id": "pla-de-bages-les-acacies--opositor-negre",
+    "bodega": "pla-de-bages-les-acacies",
+    "nombre": "Opositor Negre",
+    "zona": "pla-de-bages",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://dopladebages.com/vins/",
+        "fecha": "2026-12-09",
+        "que": "buscador de vinos del Consejo Regulador: nombre y bodega; el tipo se deduce del nombre del vino"
+      }
+    ]
+  }
+]
