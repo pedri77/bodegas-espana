@@ -1030,16 +1030,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -0.17349,
-      42.02498
+      -0.18299,
+      42.01805
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "almonacid-de-la-sierra-bodega-familia-navascues",
@@ -1161,7 +1161,8 @@
     "id": "carinena-bodegas-san-valero",
     "nombre": "Bodegas San Valero",
     "zonas": [
-      "carinena"
+      "carinena",
+      "cava--valle-del-ebro"
     ],
     "municipio": "Cariñena",
     "provincia": "Zaragoza",
@@ -1178,13 +1179,43 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ],
     "coordenadas": [
       -1.20808,
       41.34928
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "direccion": "Carretera nacional 330 km 450, 50400 Cariñena",
+    "web": "https://www.sanvalero.com/",
+    "visitas": true,
+    "experiencias": [
+      {
+        "tipo": "visita",
+        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      },
+      {
+        "tipo": "tienda",
+        "detalle": "Tienda en línea",
+        "fuentes": [
+          {
+            "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
+            "fecha": "2026-12-08"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "almonacid-de-la-sierra-bodem-bodegas",

@@ -2,6 +2,7 @@
 
 Uso:
   python3 -I scripts/ingesta/geocodificar.py descargar <cache.json>   [límite] [pausa]   # tanda de consultas (por defecto 250, una cada 3 s); se reanuda
+  python3 -I scripts/ingesta/geocodificar.py descargar-cartociudad <cache.json> [límite] [pausa]   # lo que Nominatim no resolvió, con el geocodificador del IGN
   node scripts/centros-municipios.mjs <municipios.json>               # centro de cada término municipal (IGN, sin red)
   python3 -I scripts/ingesta/geocodificar.py aplicar <cache.json> <municipios.json>   # escribe coordenadas y precisión
 
@@ -91,6 +92,61 @@ def descargar(ruta, limite='250', pausa='3'):
     json.dump(cache, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False)
 
 
+def pedir_cartociudad(via, municipio, provincia):
+    """Geocodificador oficial del IGN/CNIG (CartoCiudad, CC BY 4.0 scne.es). Solo vale si reconoce el portal o la vía en ese mismo municipio."""
+    url = 'https://www.cartociudad.es/geocoder/api/geocoder/find?' + urllib.parse.urlencode({'q': ', '.join(x for x in [via, municipio, provincia] if x)})
+    r = subprocess.run(['curl', '-sS', '-m', '30', '-A', AGENTE, url], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr.strip())
+    if not r.stdout.strip():
+        return None
+    x = json.loads(r.stdout)
+    if not x or x.get('type') not in ('portal', 'callejero') or norm(x.get('muni') or '') != norm(municipio) or x.get('lat') is None:
+        return None
+    return {'lon': round(float(x['lng']), 5), 'lat': round(float(x['lat']), 5), 'categoria': x['type'], 'tipo': x.get('tip_via'), 'nombre': x.get('address'), 'proveedor': 'cartociudad'}
+
+
+def descargar_cartociudad(ruta, limite='2000', pausa='1'):
+    """Direcciones que Nominatim no resolvió o no llegó a responder. La caché es la misma."""
+    limite, pausa = int(limite), float(pausa)
+    cache = json.load(open(ruta, encoding='utf-8'))
+    tareas = {}
+    for _, lista in bodegas():
+        for b in lista:
+            if b.get('coordenadas') and b.get('coordenadas_precision') != 'municipio':
+                continue
+            if b.get('direccion') and b.get('municipio') and len(calle(b['direccion'], b['municipio'])) >= 5:
+                tareas.setdefault(clave_direccion(b), (calle(b['direccion'], b['municipio']), b['municipio'], b.get('provincia')))
+    hechas = cache.setdefault('_cartociudad', [])
+    faltan = [k for k in sorted(tareas) if k not in hechas and (not cache.get(k) or cache[k].get('categoria') in SOLO_LOCALIDAD)][:limite]
+    print(f'{len(tareas)} direcciones, {len(faltan)} por consultar', flush=True)
+    # El servicio tarda varios segundos por consulta: cuatro a la vez, sin más prisa.
+    from concurrent.futures import ThreadPoolExecutor
+
+    def una(k):
+        try:
+            return k, pedir_cartociudad(*tareas[k]), None
+        except Exception as e:
+            return k, None, e
+
+    n = fallos = 0
+    with ThreadPoolExecutor(4) as hilos:
+        for i, (k, x, error) in enumerate(hilos.map(una, faltan), 1):
+            if error:
+                fallos += 1
+                continue
+            hechas.append(k)
+            if x:
+                cache[k] = x
+                n += 1
+            elif k not in cache:
+                cache[k] = None
+            if i % 50 == 0 or i == len(faltan):
+                json.dump(cache, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False)
+                print(f'{i}/{len(faltan)} · {n} resueltas · {fallos} fallos', flush=True)
+    json.dump(cache, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False)
+
+
 def km(a, b):
     rad = math.pi / 180
     h = math.sin((b[1] - a[1]) * rad / 2) ** 2 + math.cos(a[1] * rad) * math.cos(b[1] * rad) * math.sin((b[0] - a[0]) * rad / 2) ** 2
@@ -127,8 +183,11 @@ def aplicar(ruta, ruta_municipios):
             # La calle solo vale si Nominatim reconoció algo más fino que la localidad y cae cerca de ella.
             fina = dentro(d) and d['categoria'] not in SOLO_LOCALIDAD and (ref is None or km((d['lon'], d['lat']), ref) <= 20)
             if fina:
-                punto, precision, que, clave = [d['lon'], d['lat']], 'direccion', 'geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)', 'direccion'
-                url = 'https://nominatim.openstreetmap.org/'
+                punto, precision, clave = [d['lon'], d['lat']], 'direccion', 'direccion'
+                if d.get('proveedor') == 'cartociudad':
+                    que, url = 'geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)', 'https://www.cartociudad.es/'
+                else:
+                    que, url = 'geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)', 'https://nominatim.openstreetmap.org/'
             elif centro:
                 punto, precision, que, clave = centro, 'municipio', 'centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)', 'municipio (IGN)'
                 url = 'https://github.com/martgnz/es-atlas'
@@ -153,4 +212,4 @@ def aplicar(ruta, ruta_municipios):
 
 
 if __name__ == '__main__':
-    {'descargar': descargar, 'aplicar': aplicar}[sys.argv[1]](*sys.argv[2:])
+    {'descargar': descargar, 'descargar-cartociudad': descargar_cartociudad, 'aplicar': aplicar}[sys.argv[1]](*sys.argv[2:])

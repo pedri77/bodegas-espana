@@ -5878,7 +5878,8 @@
     "id": "oyon-oion-bodegas-faustino",
     "nombre": "Bodegas Faustino",
     "zonas": [
-      "rioja--rioja-alavesa"
+      "rioja--rioja-alavesa",
+      "cava--valle-del-ebro"
     ],
     "direccion": "Carretera Logroño-pamplona (N-111), S/N, 01320 Oyón-Oion, Álava",
     "municipio": "Oyón - Oion",
@@ -5950,6 +5951,11 @@
         "url": "https://riojawine.com/es/bodegas-rioja/bodegas-faustino/",
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
+      },
+      {
+        "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
+        "fecha": "2026-12-08",
+        "que": "ficha de bodega del Consejo Regulador"
       }
     ]
   },

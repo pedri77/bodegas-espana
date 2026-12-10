@@ -1921,7 +1921,8 @@
     "id": "la-guancha-bodegas-vinatigo",
     "nombre": "Bodegas Viñátigo",
     "zonas": [
-      "islas-canarias"
+      "islas-canarias",
+      "ycoden-daute-isora"
     ],
     "municipio": "La Guancha",
     "provincia": "Santa Cruz de Tenerife",
@@ -1939,6 +1940,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://ycoden.com/nuestras-bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas adscritas, en la web del Consejo Regulador (consejos_pendientes.py); da solo el nombre"
       }
     ],
     "coordenadas": [
@@ -3913,6 +3919,78 @@
         "url": "https://vinosdegrancanaria.es/vinos-d-o-gran-canaria/",
         "fecha": "2026-12-09",
         "que": "vinos y bodegas en la web del Consejo Regulador (hierro_gran_canaria.py); da el nombre de la bodega junto a sus vinos"
+      }
+    ]
+  },
+  {
+    "id": "ycoden-daute-isora-canales-del-palmar",
+    "nombre": "Canales del Palmar",
+    "zonas": [
+      "ycoden-daute-isora"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ycoden.com/nuestras-bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas adscritas, en la web del Consejo Regulador (consejos_pendientes.py); da solo el nombre"
+      }
+    ]
+  },
+  {
+    "id": "ycoden-daute-isora-borja-perez",
+    "nombre": "Borja Pérez",
+    "zonas": [
+      "ycoden-daute-isora"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ycoden.com/nuestras-bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas adscritas, en la web del Consejo Regulador (consejos_pendientes.py); da solo el nombre"
+      }
+    ]
+  },
+  {
+    "id": "ycoden-daute-isora-bodegas-acevino",
+    "nombre": "Bodegas Aceviño",
+    "zonas": [
+      "ycoden-daute-isora"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ycoden.com/nuestras-bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas adscritas, en la web del Consejo Regulador (consejos_pendientes.py); da solo el nombre"
+      }
+    ]
+  },
+  {
+    "id": "ycoden-daute-isora-bodegas-estrada",
+    "nombre": "Bodegas Estrada",
+    "zonas": [
+      "ycoden-daute-isora"
+    ],
+    "provincia": "Santa Cruz de Tenerife",
+    "ccaa": "Canarias",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://ycoden.com/nuestras-bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas adscritas, en la web del Consejo Regulador (consejos_pendientes.py); da solo el nombre"
       }
     ]
   }

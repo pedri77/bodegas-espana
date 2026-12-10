@@ -332,16 +332,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.80585,
-      41.39731
+      1.8089,
+      41.4092
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "subirats-bertha",
@@ -460,60 +460,6 @@
     "coordenadas": [
       1.78657,
       41.43771
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "carinena-bodega-san-valero",
-    "nombre": "Bodega San Valero",
-    "zonas": [
-      "cava--valle-del-ebro"
-    ],
-    "direccion": "Carretera nacional 330 km 450, 50400 Cariñena",
-    "municipio": "Cariñena",
-    "provincia": "Zaragoza",
-    "ccaa": "Aragón",
-    "web": "https://www.sanvalero.com/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/bodega-san-valero/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      -1.20808,
-      41.34928
     ],
     "coordenadas_precision": "municipio"
   },
@@ -692,104 +638,6 @@
     "coordenadas_precision": "municipio"
   },
   {
-    "id": "oyon-bodegas-faustino",
-    "nombre": "Bodegas Faustino",
-    "razon_social": "Bodegas Faustino, SL",
-    "zonas": [
-      "cava--valle-del-ebro"
-    ],
-    "direccion": "Carretera de Logroño, s/n, 01320 Oyón",
-    "municipio": "Oyón",
-    "provincia": "Álava",
-    "ccaa": "País Vasco",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/bodegas-faustino-sl/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      }
-    ]
-  },
-  {
-    "id": "requena-bodegas-hispanosuizas",
-    "nombre": "Bodegas Hispanosuizas",
-    "razon_social": "Bodegas Hispanosuizas S.L.",
-    "zonas": [
-      "cava--altos-de-levante"
-    ],
-    "direccion": "CTRA. NACIONAL 322 KM 451,2, 46357 Requena",
-    "municipio": "Requena",
-    "provincia": "Valencia",
-    "ccaa": "Comunitat Valenciana",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/bodegas-hispanosuizas-sl/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      -1.13753,
-      39.43661
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
     "id": "ainzon-bodegas-langa",
     "nombre": "Bodegas Langa",
     "zonas": [
@@ -887,92 +735,6 @@
     "coordenadas_precision": "municipio"
   },
   {
-    "id": "vilafranca-del-penedes-bodegas-pinord",
-    "nombre": "Bodegas Pinord",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "CARRER DOCTOR PASTEUR 6, 08720 Vilafranca del Penedès",
-    "municipio": "Vilafranca del Penedès",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.pinord.com/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodegas-pinord/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/bodegas-pinord/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.70036,
-      41.34725
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "requena-bodegas-torre-oria",
-    "nombre": "Bodegas Torre Oria",
-    "zonas": [
-      "cava--altos-de-levante"
-    ],
-    "municipio": "Requena",
-    "provincia": "Valencia",
-    "ccaa": "Comunitat Valenciana",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/bodegas-torre-oria/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "visitas": true,
-    "coordenadas": [
-      -1.13753,
-      39.43661
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
     "id": "garriguella-bodegas-trobat",
     "nombre": "Bodegas Trobat",
     "razon_social": "Bodegas Trobat S.A",
@@ -1022,16 +784,16 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      3.06183,
-      42.34369
+      3.06547,
+      42.33994
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sant-esteve-sesrovires-bodegues-ca-n-estella",
@@ -1368,16 +1130,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.78657,
-      41.43771
+      1.77781,
+      41.42296
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sant-sadurni-d-anoia-canals-munne",
@@ -1526,89 +1288,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.80585,
-      41.39731
+      1.74442,
+      41.40173
     ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "subirats-casa-ravella",
-    "nombre": "Casa Ravella",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Casa Ravella, 08739 Subirats",
-    "municipio": "Subirats",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.casaravella.com/",
-    "visitas": false,
-    "experiencias": [
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/casa-ravella/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/casa-ravella/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.80585,
-      41.39731
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "sant-llorenc-d-hortons-castell-d-age",
-    "nombre": "Castell D'Age",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "municipio": "Sant Llorenç d’Hortons",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/castell-dage/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.83491,
-      41.47014
-    ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "vila-rodona-castell-d-or",
@@ -2062,50 +1751,6 @@
     "coordenadas_precision": "municipio"
   },
   {
-    "id": "la-granada-cava-miquel-pons",
-    "nombre": "Cava Miquel Pons",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Baix Llobregat, 5, 08792 La Granada",
-    "municipio": "La Granada",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.cavamiquelpons.com/",
-    "visitas": false,
-    "experiencias": [
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/cava-miquel-pons/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/cava-miquel-pons/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.71902,
-      41.37553
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
     "id": "olerdola-cava-torreblanca-grimau",
     "nombre": "Cava Torreblanca Grimau",
     "zonas": [
@@ -2134,104 +1779,6 @@
     "fuentes": [
       {
         "url": "https://www.cava.wine/es/bodegas/cava-torreblanca-grimau/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.72722,
-      41.31883
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "sant-sadurni-d-anoia-cava-varias",
-    "nombre": "Cava Varias",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Plaça Manuel Raventós, 8, 08770 Sant Sadurní d’Anoia",
-    "municipio": "Sant Sadurní d’Anoia",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.cavavarias.com/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/cava-varias/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/cava-varias/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/cava-varias/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.78657,
-      41.43771
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "olerdola-cavas-hill",
-    "nombre": "Cavas Hill",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Bonavista, 2, 08734 Olérdola",
-    "municipio": "Olérdola",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.cavashill.es/",
-    "visitas": false,
-    "experiencias": [
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/cavas-hill/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/cavas-hill/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador"
       },
@@ -2347,271 +1894,6 @@
     "coordenadas_precision": "municipio"
   },
   {
-    "id": "torrelavit-caves-naveran",
-    "nombre": "Caves Naveran",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "MASIA CAN PARELLADA, SANT MARTI SADEVESA, 08775 Torrelavit",
-    "municipio": "Torrelavit",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.naveran.com/",
-    "visitas": false,
-    "experiencias": [
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-naveran/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/caves-naveran/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.72351,
-      41.44153
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "vilobi-del-penedes-caves-planas-albareda",
-    "nombre": "Caves Planas Albareda",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "municipio": "Vilobí del Penedès",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.planasalbareda.com/",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/caves-planas-albareda/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.66805,
-      41.38468
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "sant-marti-sarroca-caves-romagosa-torne",
-    "nombre": "Caves Romagosa Torné",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Barri De La Serra De Baix 24, 08731 Sant Martí Sarroca",
-    "municipio": "Sant Martí Sarroca",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.romagosatorne.com/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/caves-romagosa-torne/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.61924,
-      41.37533
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "sant-sadurni-d-anoia-caves-soler-jove",
-    "nombre": "Caves Soler Jové",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "municipio": "Sant Sadurní d’Anoia",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.solerjove.com/",
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/caves-soler-jove/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.78657,
-      41.43771
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "sant-sadurni-d-anoia-caves-ventura-soler",
-    "nombre": "Caves Ventura Soler",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "CINTURÓ CIRCUMVAL·LACIÓ, KM 0,5, 08770 Sant Sadurní d’Anoia",
-    "municipio": "Sant Sadurní d’Anoia",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/caves-ventura-soler/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.78657,
-      41.43771
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "sant-sadurni-d-anoia-caves-vilarnau",
-    "nombre": "Caves Vilarnau",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "CTRA ESPIELLS KM 1,4, 08770 Sant Sadurní d’Anoia",
-    "municipio": "Sant Sadurní d’Anoia",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.vilarnau.es/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/caves-vilarnau/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.78657,
-      41.43771
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
     "id": "pira-celler-carles-andreu",
     "nombre": "Celler Carles Andreu",
     "zonas": [
@@ -2650,16 +1932,16 @@
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.19063,
-      41.42214
+      1.20415,
+      41.42367
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "artes-celler-cooperatiu-d-artes-artium",
@@ -2710,70 +1992,16 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.95957,
-      41.79634
+      1.95248,
+      41.79729
     ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "subirats-celler-eudald-massana",
-    "nombre": "Celler Eudald Massana",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Finca El Maset s/n, 08739 Subirats",
-    "municipio": "Subirats",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.massananoya.com/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/celler-eudald-massana/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.80585,
-      41.39731
-    ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sant-quinti-de-mediona-celler-jordi-lluch-vinya-escude",
@@ -3014,21 +2242,21 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      },
-      {
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/chozas_carrascal_2020_05_11.pdf",
         "fecha": "2026-12-09",
         "que": "vino de pago: bodega del propio pago (vinos_de_pago.py); pliego de condiciones: zona delimitada en Requena"
+      },
+      {
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -1.13753,
-      39.43661
+      -1.15332,
+      39.52024
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sant-sadurni-d-anoia-codorniu",
@@ -3264,16 +2492,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.55588,
-      41.30669
+      1.55916,
+      41.3008
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sant-marti-sarroca-domingo-jove-marti",
@@ -3301,59 +2529,6 @@
     "coordenadas": [
       1.61924,
       41.37533
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "requena-dominio-de-la-vega",
-    "nombre": "Dominio de la Vega",
-    "zonas": [
-      "cava--altos-de-levante"
-    ],
-    "direccion": "CTRA. MADRID-VALENCIA, KM 270, 46390 Requena",
-    "municipio": "Requena",
-    "provincia": "Valencia",
-    "ccaa": "Comunitat Valenciana",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/dominio-de-la-vega/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      -1.13753,
-      39.43661
     ],
     "coordenadas_precision": "municipio"
   },
@@ -3733,16 +2908,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      2.91066,
-      42.37035
+      2.92008,
+      42.375
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sant-sadurni-d-anoia-freixenet",
@@ -4833,50 +4008,6 @@
     "coordenadas_precision": "municipio"
   },
   {
-    "id": "la-granada-maset",
-    "nombre": "Maset",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Carretera C-15 Vilafranca a Igualada Km 19, 08792 La Granada",
-    "municipio": "La Granada",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.masetexport.com/",
-    "visitas": false,
-    "experiencias": [
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/maset/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/maset/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.71902,
-      41.37553
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
     "id": "castellvi-de-la-marca-masia-pere-rius",
     "nombre": "Masia Pere Rius",
     "zonas": [
@@ -5378,49 +4509,6 @@
     "coordenadas": [
       1.80585,
       41.39731
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
-    "id": "castellvi-de-la-marca-oriol-rossell",
-    "nombre": "Oriol Rossell",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Propietat Can Cassanyes, 08732 Castellvi de la Marca",
-    "municipio": "Castellvi de la Marca",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/oriol-rossell/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/oriol-rossell/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.60171,
-      41.33381
     ],
     "coordenadas_precision": "municipio"
   },
@@ -6034,60 +5122,6 @@
     "coordenadas_precision": "municipio"
   },
   {
-    "id": "sant-marti-sarroca-rovellats-cava",
-    "nombre": "Rovellats Cava",
-    "zonas": [
-      "cava--comtats-de-barcelona"
-    ],
-    "direccion": "Barri la Bleda, 08731 Sant Martí Sarroca",
-    "municipio": "Sant Martí Sarroca",
-    "provincia": "Barcelona",
-    "ccaa": "Cataluña",
-    "web": "https://www.rovellats.com/",
-    "visitas": true,
-    "experiencias": [
-      {
-        "tipo": "visita",
-        "detalle": "Enoturismo, según la ficha del Consejo Regulador",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      },
-      {
-        "tipo": "tienda",
-        "detalle": "Tienda en línea",
-        "fuentes": [
-          {
-            "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
-            "fecha": "2026-12-08"
-          }
-        ]
-      }
-    ],
-    "detalle": "basico",
-    "verificado": true,
-    "fuentes": [
-      {
-        "url": "https://www.cava.wine/es/bodegas/rovellats-cava/",
-        "fecha": "2026-12-08",
-        "que": "ficha de bodega del Consejo Regulador"
-      },
-      {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
-      }
-    ],
-    "coordenadas": [
-      1.61924,
-      41.37533
-    ],
-    "coordenadas_precision": "municipio"
-  },
-  {
     "id": "torrelavit-segura-viudas",
     "nombre": "Segura Viudas",
     "zonas": [
@@ -6276,16 +5310,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.70036,
-      41.34725
+      1.70432,
+      41.34267
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "font-rubi-u-mes-u",
@@ -6604,16 +5638,16 @@
         "que": "directorio de bodegas del Consejo Regulador, leído con navegador (listas.py); da la localidad, que puede ser un núcleo y no el municipio"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      1.27175,
-      41.45295
+      1.24771,
+      41.4464
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "montferri-vives-ambros",

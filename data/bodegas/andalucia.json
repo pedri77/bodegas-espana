@@ -765,18 +765,18 @@
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Bodegas El Gato S.L.",
     "direccion": "Avda. de San Fernando, 40, 11520 Rota",
     "coordenadas": [
-      -6.35541,
-      36.66837
+      -6.36092,
+      36.62214
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sanlucar-de-barrameda-bodegas-elias-gonzalez-guzman",
@@ -1646,18 +1646,18 @@
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "Cooperativa del Campo Vitivinícola Sanluqueña, S.C.A.",
     "direccion": "Carretera Sanlúcar-Jerez, km. 1,3, 11540 Sanlúcar de Barrameda",
     "coordenadas": [
-      -6.30936,
-      36.80549
+      -6.377,
+      36.76875
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-de-la-frontera-destiladores-y-bodegueros",
@@ -1774,18 +1774,18 @@
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "razon_social": "S.C.A. Nuestra Señora de las Angustias",
     "direccion": "Ctra. N-IV km 638, 11407 Jerez de la Frontera",
     "coordenadas": [
-      -5.96687,
-      36.68233
+      -6.11997,
+      36.67356
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "jerez-xeres-sherry-sdad-coop-and-union-de-viticultores-chiclaneros",

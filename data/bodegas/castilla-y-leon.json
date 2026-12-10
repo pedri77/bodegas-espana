@@ -4072,16 +4072,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.87229,
-      41.63453
+      -3.86651,
+      41.62719
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "roa-bodegas-hercal",
@@ -5980,16 +5980,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://nominatim.openstreetmap.org/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (Nominatim, © colaboradores de OpenStreetMap)"
       }
     ],
     "coordenadas": [
-      -3.99528,
-      41.73676
+      -3.95727,
+      41.74693
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "sotillo-de-la-ribera-bodegas-s-arroyo",
@@ -6080,16 +6080,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.87399,
-      41.74262
+      -3.87391,
+      41.74463
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "nava-de-roa-bodegas-senorio-de-nava",
@@ -6326,16 +6326,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.71445,
-      41.77393
+      -4.70825,
+      41.71884
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "penafiel-bodegas-tierras-de-penafiel",
@@ -8611,16 +8611,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.12213,
-      41.59729
+      -4.11968,
+      41.59141
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "penaranda-de-duero-bosque-de-mata-asnos",
@@ -8965,16 +8965,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.81782,
-      41.59848
+      -3.82431,
+      41.5936
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "quintana-del-pidio-cillar-de-silos",
@@ -9977,16 +9977,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.34912,
-      41.60109
+      -4.36353,
+      41.62695
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "aranda-de-duero-dominio-de-salvatierra",
@@ -10263,16 +10263,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.6861,
-      41.69016
+      -3.72244,
+      41.66486
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "quintanilla-de-onesimo-entrecanales-domecq-e-hijos",
@@ -10983,16 +10983,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.965,
-      41.61575
+      -3.96502,
+      41.61483
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "gumiel-de-mercado-la-noguera-viticultura",
@@ -11079,16 +11079,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.20777,
-      41.66216
+      -4.15452,
+      41.64228
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "padilla-de-duero-lagar-de-proventus",
@@ -11334,16 +11334,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.21983,
-      41.53581
+      -3.22391,
+      41.57562
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "quintanilla-de-arriba-lynus-vinedos-y-bodegas",
@@ -12007,16 +12007,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.92998,
-      41.78192
+      -3.93282,
+      41.78311
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "tortoles-de-esgueva-pagos-de-vallejo",
@@ -12043,16 +12043,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -4.02196,
-      41.82808
+      -4.02321,
+      41.81749
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "olmedillo-de-roa-pagos-del-rey",
@@ -13053,16 +13053,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.92434,
-      41.74999
+      -3.93513,
+      41.75531
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "quintanilla-de-onesimo-vegaclara",
@@ -13273,16 +13273,16 @@
         "que": "ficha de bodega del Consejo Regulador"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -3.6861,
-      41.69016
+      -3.70696,
+      41.66878
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "gumiel-de-izan-vina-gumiel",
@@ -14096,9 +14096,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -14107,10 +14107,10 @@
     ],
     "direccion": "C/ Nueva, 10, 47491 La Seca",
     "coordenadas": [
-      -4.91352,
-      41.43827
+      -4.90752,
+      41.41358
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "la-seca-bodega-cuatro-rayas",
@@ -14761,9 +14761,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -14774,10 +14774,10 @@
     ],
     "direccion": "Ctra. Rueda- La Seca, km. 1,2, 47490 Rueda",
     "coordenadas": [
-      -4.99406,
-      41.40954
+      -4.95674,
+      41.41344
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rueda-bodega-hermanos-del-villar",
@@ -14934,9 +14934,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -14946,10 +14946,10 @@
     ],
     "direccion": "C/ Santísimo Cristo, 28, 47490 Rueda",
     "coordenadas": [
-      -4.99406,
-      41.40954
+      -4.95965,
+      41.41144
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rueda-bodegas-garcigrande",
@@ -15469,9 +15469,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -15480,10 +15480,10 @@
     ],
     "direccion": "C/ Miguel Hernández, 31, 47490 Rueda",
     "coordenadas": [
-      -4.99406,
-      41.40954
+      -4.959,
+      41.40841
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "rueda-finca-montepedroso",
@@ -16042,9 +16042,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -16053,10 +16053,10 @@
     ],
     "direccion": "Ctra. Valladolid, km 26, 3, 47231 Serrada",
     "coordenadas": [
-      -4.84903,
-      41.46177
+      -4.8621,
+      41.45972
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "serrada-diez-siglos-de-verdejo",
@@ -17465,9 +17465,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -17476,10 +17476,10 @@
     ],
     "direccion": "C/ Boyón, 17, 47220 Pozaldez",
     "coordenadas": [
-      -4.83226,
-      41.37484
+      -4.84176,
+      41.37132
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "pozaldez-bodegas-y-vinedos-angel-lorenzo-cachazo",
@@ -17561,9 +17561,9 @@
         "que": "ficha de bodega del Consejo Regulador: marcas y dirección"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "marcas": [
@@ -17572,10 +17572,10 @@
     ],
     "direccion": "C/ Real, 34, 47419 Puras",
     "coordenadas": [
-      -4.65826,
-      41.18385
+      -4.65155,
+      41.18375
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "santiuste-de-san-juan-bautista-avelino-vegas",
@@ -19171,16 +19171,16 @@
         "que": "figura en el listado de operadores certificados del Consejo Regulador (actualizado el 05/11/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -6.45898,
-      42.52658
+      -6.48068,
+      42.52247
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "villadecanes-juan-jose-martinez-yebra",
@@ -19610,16 +19610,16 @@
         "que": "figura en el listado de operadores certificados del Consejo Regulador (actualizado el 05/11/2026)"
       },
       {
-        "url": "https://github.com/martgnz/es-atlas",
-        "fecha": "2026-12-08",
-        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+        "url": "https://www.cartociudad.es/",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: geocodificación de la dirección publicada (CartoCiudad, CC BY 4.0 scne.es)"
       }
     ],
     "coordenadas": [
-      -6.68348,
-      42.65294
+      -6.68438,
+      42.64091
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "direccion"
   },
   {
     "id": "vinales-bembibre-bodegas-vinas-de-vinales",

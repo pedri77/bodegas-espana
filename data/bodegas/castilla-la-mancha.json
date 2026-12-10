@@ -8972,5 +8972,258 @@
       39.30343
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "almansa-bodegas-piqueras",
+    "nombre": "Bodegas Piqueras",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://bodegaspiqueras.com"
+  },
+  {
+    "id": "almansa-bodega-santa-cruz-de-alpera",
+    "nombre": "Bodega Santa Cruz de Alpera",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://bodegasantacruz.com"
+  },
+  {
+    "id": "almansa-bodegas-cano",
+    "nombre": "Bodegas Cano",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://www.bodegascano.com"
+  },
+  {
+    "id": "almansa-bodegas-el-tanino",
+    "nombre": "Bodegas El Tanino",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://bodegaseltanino.com"
+  },
+  {
+    "id": "almansa-bodegas-atalaya",
+    "nombre": "Bodegas Atalaya",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://bodegasatalaya.es"
+  },
+  {
+    "id": "almansa-finca-fella",
+    "nombre": "Finca Fella",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://www.fantiniwines.com/en/wines/finca-fella/"
+  },
+  {
+    "id": "almansa-bodegas-matamangos",
+    "nombre": "Bodegas Matamangos",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://www.matamangos.com/es/"
+  },
+  {
+    "id": "almansa-pepe-rodriguez-de-vera",
+    "nombre": "Pepe Rodríguez de Vera",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://rodriguezdevera.com"
+  },
+  {
+    "id": "almansa-el-carrascal",
+    "nombre": "El Carrascal",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://www.vinoselcarrascal.com/"
+  },
+  {
+    "id": "almansa-hacienda-el-espino",
+    "nombre": "Hacienda El Espino",
+    "zonas": [
+      "almansa"
+    ],
+    "provincia": "Albacete",
+    "ccaa": "Castilla-La Mancha",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://denominacion-origen-almansa.com/bodegas/",
+        "fecha": "2026-12-09",
+        "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
+      }
+    ],
+    "web": "https://haciendaelespino.com"
+  },
+  {
+    "id": "mondejar-sociedad-cooperativa-santa-maria-magdalena",
+    "nombre": "Sociedad Cooperativa Santa Maria Magdalena",
+    "zonas": [
+      "mondejar"
+    ],
+    "direccion": "Avda. Constitución, 39, 19110 Mondéjar",
+    "municipio": "Mondéjar",
+    "provincia": "Guadalajara",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://cooperativasantamariamagdalena.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://domondejar.es/productores",
+        "fecha": "2026-12-09",
+        "que": "productores de la DO, en la web del Consejo Regulador (consejos_pendientes.py); da dirección y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.11919,
+      40.31873
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "mondejar-bodegas-mariscal",
+    "nombre": "Bodegas Mariscal",
+    "razon_social": "Bodegas Mariscal S.L.",
+    "zonas": [
+      "mondejar"
+    ],
+    "direccion": "Avda. Constitución, 37, 19110 Mondéjar",
+    "municipio": "Mondéjar",
+    "provincia": "Guadalajara",
+    "ccaa": "Castilla-La Mancha",
+    "web": "https://mariscal.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://domondejar.es/productores",
+        "fecha": "2026-12-09",
+        "que": "productores de la DO, en la web del Consejo Regulador (consejos_pendientes.py); da dirección y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "coordenadas": [
+      -3.11919,
+      40.31873
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]

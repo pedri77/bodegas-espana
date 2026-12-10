@@ -552,5 +552,275 @@
       39.91399
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "binissalem-bodega-biniagual",
+    "nombre": "Bodega Biniagual",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "https://finca-biniagual.com/",
+    "coordenadas": [
+      2.85855,
+      39.68441
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "binissalem-bodegues-jose-l-ferrer",
+    "nombre": "Bodegues José L. Ferrer",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "http://www.vinosferrer.com",
+    "coordenadas": [
+      2.85855,
+      39.68441
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "binissalem-vins-nadal",
+    "nombre": "Vins Nadal",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "http://www.vinsnadal.es",
+    "coordenadas": [
+      2.85855,
+      39.68441
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "binissalem-ca-n-verdura-viticultors",
+    "nombre": "Ca'n Verdura Viticultors",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "http://www.vinscanverdura.com",
+    "coordenadas": [
+      2.85855,
+      39.68441
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "binissalem-ca-n-fumat",
+    "nombre": "Ca'n Fumat",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "https://canfumat.com/",
+    "coordenadas": [
+      2.85855,
+      39.68441
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "santa-maria-del-cami-celler-jaume-de-puntiro",
+    "nombre": "Celler Jaume de Puntiró",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "http://www.vinsjaumedepuntiro.com",
+    "coordenadas": [
+      2.7708,
+      39.66411
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "santa-maria-del-cami-celler-sebastia-pastor",
+    "nombre": "Celler Sebastià Pastor",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "http://www.sebastiapastor.com",
+    "coordenadas": [
+      2.7708,
+      39.66411
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "sencelles-celler-can-ramis",
+    "nombre": "Celler Can Ramis",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "https://canramis.com",
+    "coordenadas": [
+      2.8974,
+      39.64029
+    ],
+    "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "santa-eugenia-vinya-taujana",
+    "nombre": "Vinya Taujana",
+    "zonas": [
+      "binissalem"
+    ],
+    "municipio": "Santa Eugènia",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://binissalemdo.com/es/bodegas-do-binissalem/",
+        "fecha": "2026-12-09",
+        "que": "directorio de bodegas del Consejo Regulador (binissalem_almansa.py); da municipio y web"
+      },
+      {
+        "url": "https://github.com/martgnz/es-atlas",
+        "fecha": "2026-12-09",
+        "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      }
+    ],
+    "web": "http://www.vinyataujana.es",
+    "coordenadas": [
+      2.83237,
+      39.61822
+    ],
+    "coordenadas_precision": "municipio"
   }
 ]
