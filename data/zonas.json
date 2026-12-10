@@ -217,13 +217,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/3_riberas_2026_03_11.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0128",
     "registro_ue": "2009-08-01",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/3_riberas_2026_03_11.pdf",
-    "descripcion": "Zona donde confluyen tres climas: continental, mediterráneo y atlántico. El resultado es un clima mediterráneo-continental, con fuertes oscilaciones entre inviernos fríos y veranos calurosos."
+    "descripcion": "Zona donde confluyen tres climas: continental, mediterráneo y atlántico. El resultado es un clima mediterráneo-continental, con fuertes oscilaciones entre inviernos fríos y veranos calurosos.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 7,
+      "bodegas_inscritas": 7,
+      "hectareas": 1208.17,
+      "viticultores": 15
+    }
   },
   {
     "id": "abadia-retuerta",
@@ -1317,13 +1330,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/altiplano_de_sierra_nevada_2014_06_27.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1402",
     "registro_ue": "2009-08-01",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/altiplano_de_sierra_nevada_2014_06_27.pdf",
-    "descripcion": "La mayor parte del viñedo está en torno a los 1.000 metros, lo que da una maduración más lenta y uniforme, parecida a la de regiones situadas más al norte."
+    "descripcion": "La mayor parte del viñedo está en torno a los 1.000 metros, lo que da una maduración más lenta y uniforme, parecida a la de regiones situadas más al norte.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 5,
+      "bodegas_inscritas": 5,
+      "hectareas": 48.64,
+      "viticultores": 5
+    }
   },
   {
     "id": "arabako-txakolina",
@@ -2030,13 +2056,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/bajo_aragon_2017_03_25.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1362",
     "registro_ue": "1999-02-19",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/bajo_aragon_2017_03_25.pdf",
-    "descripcion": "Clima con veranos muy calurosos y un fenómeno propio, la inversión térmica: en invierno el aire frío se asienta en las zonas bajas y forma nieblas largas y frías mientras las altas quedan despejadas."
+    "descripcion": "Clima con veranos muy calurosos y un fenómeno propio, la inversión térmica: en invierno el aire frío se asienta en las zonas bajas y forma nieblas largas y frías mientras las altas quedan despejadas.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 5,
+      "bodegas_inscritas": 5,
+      "hectareas": 288.67,
+      "viticultores": 18
+    }
   },
   {
     "id": "barbanza-e-iria",
@@ -2165,13 +2204,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/barbanza_e_iria_2024_09_30.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1255",
     "registro_ue": "2008-03-12",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/barbanza_e_iria_2024_09_30.pdf",
-    "descripcion": "Clima oceánico húmedo: 15 °C de media anual y de 1.800 a 2.200 mm de lluvia. Casi todo el viñedo está por debajo de 150 metros, en la costa norte de la ría de Arousa y el curso bajo del Ulla, en pendientes suaves orientadas al sur."
+    "descripcion": "Clima oceánico húmedo: 15 °C de media anual y de 1.800 a 2.200 mm de lluvia. Casi todo el viñedo está por debajo de 150 metros, en la costa norte de la ría de Arousa y el curso bajo del Ulla, en pendientes suaves orientadas al sur.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 4,
+      "bodegas_inscritas": 4,
+      "hectareas": 8.01,
+      "viticultores": 7
+    }
   },
   {
     "id": "betanzos",
@@ -2265,12 +2317,25 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/betanzos_2018_12_21.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1257",
     "registro_ue": "2004-04-16",
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/betanzos_2018_12_21.pdf",
-    "descripcion": "Clima de influencia atlántica, con temperaturas moderadas: cerca de 14 °C de media anual y máximas medias por debajo de 25 °C durante la maduración."
+    "descripcion": "Clima de influencia atlántica, con temperaturas moderadas: cerca de 14 °C de media anual y máximas medias por debajo de 25 °C durante la maduración.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 6,
+      "bodegas_inscritas": 6,
+      "hectareas": 5.42,
+      "viticultores": 8
+    }
   },
   {
     "id": "bierzo",
@@ -3092,13 +3157,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cadiz_2014_12_17.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1405",
     "registro_ue": "1999-02-19",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cadiz_2014_12_17.pdf",
-    "descripcion": "Clima cálido, con riesgo mínimo de heladas y más de 300 días de sol al año. El mar regula las temperaturas, que son más extremas en las viñas del interior."
+    "descripcion": "Clima cálido, con riesgo mínimo de heladas y más de 300 días de sol al año. El mar regula las temperaturas, que son más extremas en las viñas del interior.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 2,
+      "bodegas_embotelladoras": 14,
+      "bodegas_inscritas": 16,
+      "hectareas": 495.12,
+      "viticultores": 25
+    }
   },
   {
     "id": "calatayud",
@@ -4550,13 +4628,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castello_2018_10_18.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1173",
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castello_2018_10_18.pdf",
-    "descripcion": "Interior montañoso y una estrecha llanura costera, con 300 metros de altitud media. Llueven unos 540 l/m² al año, sobre todo en octubre y mayo, y el régimen térmico es suave."
+    "descripcion": "Interior montañoso y una estrecha llanura costera, con 300 metros de altitud media. Llueven unos 540 l/m² al año, sobre todo en octubre y mayo, y el régimen térmico es suave.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 13,
+      "bodegas_inscritas": 13,
+      "hectareas": 168.0,
+      "viticultores": 57
+    }
   },
   {
     "id": "castilla",
@@ -4892,6 +4983,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castilla_2021_11_09.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones en vigor; tipos de vino detectados automáticamente en su texto (puede faltar alguno)"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0059",
@@ -4903,6 +4999,14 @@
       "direccion": "Ctra. Toledo - Albacete, s/n. Tomelloso",
       "cp": "13700",
       "provincia": "Ciudad Real"
+    },
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 49,
+      "bodegas_embotelladoras": 173,
+      "bodegas_inscritas": 222,
+      "hectareas": 146415.24,
+      "viticultores": 11011
     }
   },
   {
@@ -5195,12 +5299,25 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castillayleon_2020_11_23.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0948",
     "registro_ue": "2004-04-16",
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/castillayleon_2020_11_23.pdf",
-    "descripcion": "Más del 98 % del territorio está por encima de 600 metros y lo protegen los sistemas montañosos que lo rodean. Clima intermedio entre continental y mediterráneo, con extremos de -10 y 37 °C."
+    "descripcion": "Más del 98 % del territorio está por encima de 600 metros y lo protegen los sistemas montañosos que lo rodean. Clima intermedio entre continental y mediterráneo, con extremos de -10 y 37 °C.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 30,
+      "bodegas_embotelladoras": 124,
+      "bodegas_inscritas": 154,
+      "hectareas": 8390.61,
+      "viticultores": 905
+    }
   },
   {
     "id": "cataluna",
@@ -6371,13 +6488,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cordoba_2014_06_27.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1406",
     "registro_ue": "2006-01-26",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cordoba_2014_06_27.pdf",
-    "descripcion": "Clima mediterráneo semicontinental seco: pocas lluvias, mucha insolación y veranos muy cálidos, que casi siempre pasan de 35 °C y a menudo de 40. Las mayores alturas están en la Subbética, al sur."
+    "descripcion": "Clima mediterráneo semicontinental seco: pocas lluvias, mucha insolación y veranos muy cálidos, que casi siempre pasan de 35 °C y a menudo de 40. Las mayores alturas están en la Subbética, al sur.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 1,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 3,
+      "hectareas": 68.68,
+      "viticultores": 21
+    }
   },
   {
     "id": "costa-de-cantabria",
@@ -6461,12 +6591,25 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/costa_de_cantabria_2014_06_30.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0129",
     "registro_ue": "2006-01-26",
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/costa_de_cantabria_2014_06_30.pdf",
-    "descripcion": "Temperaturas moderadas y sin grandes oscilaciones, por la influencia del mar."
+    "descripcion": "Temperaturas moderadas y sin grandes oscilaciones, por la influencia del mar.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 12,
+      "bodegas_inscritas": 12,
+      "hectareas": 58.0,
+      "viticultores": 22
+    }
   },
   {
     "id": "costers-del-segre",
@@ -6869,13 +7012,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cumbres_del_guadalfeo_2014_06_07.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1407",
     "registro_ue": "2009-08-01",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/cumbres_del_guadalfeo_2014_06_07.pdf",
-    "descripcion": "La mayor parte del viñedo está por encima de 1.000 metros. Las temperaturas medias bajas dan una maduración lenta y uniforme."
+    "descripcion": "La mayor parte del viñedo está por encima de 1.000 metros. Las temperaturas medias bajas dan una maduración lenta y uniforme.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 1,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 3,
+      "hectareas": 41.7,
+      "viticultores": 9
+    }
   },
   {
     "id": "dehesa-del-carrizal",
@@ -8060,13 +8216,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/extremadura_2023_02_02.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1300",
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/extremadura_2023_02_02.pdf",
-    "descripcion": "La mayor parte de la región recibe menos de 600 mm de lluvia al año, y el centro de Badajoz no llega a 400, con mucha irregularidad de un año a otro. Llueve sobre todo en primavera y otoño; el verano trae tres o cuatro meses de aridez."
+    "descripcion": "La mayor parte de la región recibe menos de 600 mm de lluvia al año, y el centro de Badajoz no llega a 400, con mucha irregularidad de un año a otro. Llueve sobre todo en primavera y otoño; el verano trae tres o cuatro meses de aridez.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 12,
+      "bodegas_embotelladoras": 68,
+      "bodegas_inscritas": 80,
+      "hectareas": 12441.41,
+      "viticultores": 1523
+    }
   },
   {
     "id": "finca-elez",
@@ -8275,6 +8444,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/formentera_2024_05_08.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0875",
@@ -8287,7 +8461,15 @@
       "cp": "07006",
       "provincia": "Illes Balears"
     },
-    "descripcion": "Viñas a menos de 2 km del mar y a 15 metros de altitud media, con mucha humedad nocturna y salitre. Isla ventosa, sin cursos de agua permanentes y con solo 318 a 409 mm de lluvia al año."
+    "descripcion": "Viñas a menos de 2 km del mar y a 15 metros de altitud media, con mucha humedad nocturna y salitre. Isla ventosa, sin cursos de agua permanentes y con solo 318 a 409 mm de lluvia al año.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 2,
+      "hectareas": 16.08,
+      "viticultores": 2
+    }
   },
   {
     "id": "getariako-txakolina",
@@ -8980,6 +9162,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ibiza_2014_06_25.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0110",
@@ -8992,7 +9179,15 @@
       "cp": "07006",
       "provincia": "Illes Balears"
     },
-    "descripcion": "Lluvias escasas, unos 400 mm al año, concentradas en otoño. La sequía de verano es muy acusada y empieza ya a finales de marzo o principios de abril."
+    "descripcion": "Lluvias escasas, unos 400 mm al año, concentradas en otoño. La sequía de verano es muy acusada y empieza ya a finales de marzo o principios de abril.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 5,
+      "bodegas_inscritas": 5,
+      "hectareas": 58.92,
+      "viticultores": 34
+    }
   },
   {
     "id": "illes-balears",
@@ -9137,6 +9332,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/illes_balears_2014_06_25.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0947",
@@ -9149,7 +9349,15 @@
       "cp": "07006",
       "provincia": "Illes Balears"
     },
-    "descripcion": "Clima templado, de poca variación térmica. Los veranos, cuando madura la uva, son de lluvia escasa, temperaturas altas y mucha insolación."
+    "descripcion": "Clima templado, de poca variación térmica. Los veranos, cuando madura la uva, son de lluvia escasa, temperaturas altas y mucha insolación.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 7,
+      "bodegas_inscritas": 7,
+      "hectareas": 130.99,
+      "viticultores": 50
+    }
   },
   {
     "id": "isla-de-menorca",
@@ -9269,6 +9477,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/illa_de_menorca_2025_03_10.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0870",
@@ -9281,7 +9494,15 @@
       "cp": "07006",
       "provincia": "Illes Balears"
     },
-    "descripcion": "Isla de relieve bajo: su techo es el Monte Toro, de 357 metros. Clima mediterráneo suave, con 16 a 17 °C de media, de 450 a 650 mm de lluvia según la zona y el viento del norte, la tramontana, como rasgo del paisaje."
+    "descripcion": "Isla de relieve bajo: su techo es el Monte Toro, de 357 metros. Clima mediterráneo suave, con 16 a 17 °C de media, de 450 a 650 mm de lluvia según la zona y el viento del norte, la tramontana, como rasgo del paisaje.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 11,
+      "bodegas_inscritas": 11,
+      "hectareas": 97.46,
+      "viticultores": 23
+    }
   },
   {
     "id": "islas-canarias",
@@ -10727,13 +10948,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/laderas_del_genil_2014_05_14.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1409",
     "registro_ue": "2009-08-01",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/laderas_del_genil_2014_05_14.pdf",
-    "descripcion": "Corredor que comunica la depresión de Granada con el Mediterráneo, cerrado al suroeste por las sierras de Tejeda, Almijara y Alhama. Los viñedos bajan de 1.000 metros hasta casi el nivel del mar, con noches frías por la cercanía de la alta montaña."
+    "descripcion": "Corredor que comunica la depresión de Granada con el Mediterráneo, cerrado al suroeste por las sierras de Tejeda, Almijara y Alhama. Los viñedos bajan de 1.000 metros hasta casi el nivel del mar, con noches frías por la cercanía de la alta montaña.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 2,
+      "hectareas": 33.0,
+      "viticultores": 2
+    }
   },
   {
     "id": "lanzarote",
@@ -11056,13 +11290,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/laujar_alpujarra_2014_27_06.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1410",
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/laujar_alpujarra_2014_27_06.pdf",
-    "descripcion": "Entre Sierra Nevada y la sierra de Gádor, de 700 a 1.000 metros de altitud, con clima frío."
+    "descripcion": "Entre Sierra Nevada y la sierra de Gádor, de 700 a 1.000 metros de altitud, con clima frío.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 1,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 3,
+      "hectareas": 72.38,
+      "viticultores": 4
+    }
   },
   {
     "id": "lebrija",
@@ -11408,13 +11655,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/liebana_2014_06_30.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0130",
     "registro_ue": "2006-01-26",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/liebana_2014_06_30.pdf",
-    "descripcion": "Comarca rodeada por cadenas como los Picos de Europa, que frenan los frentes atlánticos. Llueve menos que en el resto de la cornisa cantábrica y el verano es seco: una entrada de clima mediterráneo en territorio atlántico."
+    "descripcion": "Comarca rodeada por cadenas como los Picos de Europa, que frenan los frentes atlánticos. Llueve menos que en el resto de la cornisa cantábrica y el verano es seco: una entrada de clima mediterráneo en territorio atlántico.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 2,
+      "bodegas_embotelladoras": 3,
+      "bodegas_inscritas": 5,
+      "hectareas": 15.0,
+      "viticultores": 26
+    }
   },
   {
     "id": "los-balagueses",
@@ -11947,6 +12207,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/mallorca_2026_01_15.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0960",
@@ -11957,7 +12222,15 @@
       "nombre": "Consejo Regulador de la IGP Vi de la Terra Mallorca",
       "direccion": "Carrer Marquès de la Fontsanta, 9"
     },
-    "descripcion": "Clima mediterráneo, de poca variación térmica por la influencia del mar, con 17 °C de media anual. Veranos de lluvia escasa y mucha insolación."
+    "descripcion": "Clima mediterráneo, de poca variación térmica por la influencia del mar, con 17 °C de media anual. Veranos de lluvia escasa y mucha insolación.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 84,
+      "bodegas_inscritas": 84,
+      "hectareas": 2764.55,
+      "viticultores": 320
+    }
   },
   {
     "id": "manchuela",
@@ -13176,12 +13449,25 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/murcia_2014_10_06.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0608",
     "registro_ue": "2009-08-01",
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/murcia_2014_10_06.pdf",
-    "descripcion": "Viñedos entre 300 y 900 metros. Suelos muy variados, en general calizos, profundos y pobres en materia orgánica, con buena capacidad para retener agua."
+    "descripcion": "Viñedos entre 300 y 900 metros. Suelos muy variados, en general calizos, profundos y pobres en materia orgánica, con buena capacidad para retener agua.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 6,
+      "bodegas_inscritas": 6,
+      "hectareas": 466.34,
+      "viticultores": 26
+    }
   },
   {
     "id": "navarra",
@@ -15122,13 +15408,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribeiras_do_morrazo_2025_09_16.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-02238",
     "registro_ue": "2018-01-10",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribeiras_do_morrazo_2025_09_16.pdf",
-    "descripcion": "Clima oceánico húmedo. Casi todo el viñedo está por debajo de 150 metros, en la península del Morrazo y el fondo de las rías de Pontevedra y Vigo, en laderas suaves. Suelos sobre granito, algo ácidos y permeables, con arenales y dunas en O Hío."
+    "descripcion": "Clima oceánico húmedo. Casi todo el viñedo está por debajo de 150 metros, en la península del Morrazo y el fondo de las rías de Pontevedra y Vigo, en laderas suaves. Suelos sobre granito, algo ácidos y permeables, con arenales y dunas en O Hío.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 6,
+      "bodegas_inscritas": 6,
+      "hectareas": 11.85,
+      "viticultores": 19
+    }
   },
   {
     "id": "ribeiro",
@@ -15425,13 +15724,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_del_andarax_2014_04_04.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1414",
     "registro_ue": "2004-06-29",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_del_andarax_2014_04_04.pdf",
-    "descripcion": "Clima mediterráneo continental: mucha diferencia entre el día y la noche, más de 3.000 horas de sol y unos 500 mm de lluvia al año. Los vientos frescos del Mediterráneo moderan la temperatura durante la maduración."
+    "descripcion": "Clima mediterráneo continental: mucha diferencia entre el día y la noche, más de 3.000 horas de sol y unos 500 mm de lluvia al año. Los vientos frescos del Mediterráneo moderan la temperatura durante la maduración.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 3.0,
+      "viticultores": 1
+    }
   },
   {
     "id": "ribera-del-duero",
@@ -15659,13 +15971,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_gallego_cinco_villas_2014_06_30.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0245",
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/ribera_gallego_cinco_villas_2014_06_30.pdf",
-    "descripcion": "Clima mediterráneo continental en su mayor parte, con transición al oceánico en el norte, por la influencia de los Pirineos, y áreas esteparias secas cerca de Zaragoza."
+    "descripcion": "Clima mediterráneo continental en su mayor parte, con transición al oceánico en el norte, por la influencia de los Pirineos, y áreas esteparias secas cerca de Zaragoza.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 3,
+      "bodegas_inscritas": 3,
+      "hectareas": 59.09,
+      "viticultores": 21
+    }
   },
   {
     "id": "ribera-del-guadiana",
@@ -16505,11 +16830,24 @@
         "url": "https://www.mapa.gob.es/es/dam/jcr%3A87989633-9fd8-4418-af74-fe6a232e1e67/vitisxccaa.pdf",
         "fecha": "2026-12-09",
         "que": "el MAPA marca todas las variedades como principales: el pliego no establece jerarquía"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0083",
     "registro_ue": "2004-04-16",
-    "distingue_principales": false
+    "distingue_principales": false,
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 43.0,
+      "viticultores": 1
+    }
   },
   {
     "id": "rio-negro",
@@ -17125,6 +17463,11 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/serra_de_tramuntana_costa_nord_2014_06_25.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0103",
@@ -17137,7 +17480,15 @@
       "cp": "07006",
       "provincia": "Illes Balears"
     },
-    "descripcion": "Clima mediterráneo, con verano seco y 16,6 °C de media anual. En las zonas altas de la sierra llueven hasta 1.500 mm al año, concentrados en pocos días de otoño."
+    "descripcion": "Clima mediterráneo, con verano seco y 16,6 °C de media anual. En las zonas altas de la sierra llueven hasta 1.500 mm al año, concentrados en pocos días de otoño.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 2,
+      "hectareas": 1.6,
+      "viticultores": 1
+    }
   },
   {
     "id": "sierra-de-salamanca",
@@ -17372,13 +17723,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_norte_de_sevilla_2014_27_06.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1415",
     "registro_ue": "2006-01-26",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_norte_de_sevilla_2014_27_06.pdf",
-    "descripcion": "Por encima de 450 metros, sobre suelo pobre, pedregoso y a menudo pizarroso. Llueven de 600 a 1.000 mm, nada en agosto y septiembre, y en verano hay unos 18 °C de diferencia entre el día y la noche."
+    "descripcion": "Por encima de 450 metros, sobre suelo pobre, pedregoso y a menudo pizarroso. Llueven de 600 a 1.000 mm, nada en agosto y septiembre, y en verano hay unos 18 °C de diferencia entre el día y la noche.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 7.0,
+      "viticultores": 1
+    }
   },
   {
     "id": "sierra-sur-de-jaen",
@@ -17477,13 +17841,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_sur_de_jaen_2014_27_06.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1416",
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierra_sur_de_jaen_2014_27_06.pdf",
-    "descripcion": "Suroeste de la provincia de Jaén, en la cordillera Subbética, entre 700 y 1.850 metros, con pendientes del 7 % a más del 30 %. Alcalá la Real es la cabecera de la comarca."
+    "descripcion": "Suroeste de la provincia de Jaén, en la cordillera Subbética, entre 700 y 1.850 metros, con pendientes del 7 % a más del 30 %. Alcalá la Real es la cabecera de la comarca.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 2,
+      "hectareas": 20.88,
+      "viticultores": 10
+    }
   },
   {
     "id": "sierras-de-las-estancias-y-los-filabres",
@@ -17593,13 +17970,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierras_estancias_filabres_2014_27_06.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1417",
     "registro_ue": "2009-08-01",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/sierras_estancias_filabres_2014_27_06.pdf",
-    "descripcion": "Muchas horas de sol, días calurosos y noches frescas, poca humedad y lluvias escasas durante la maduración."
+    "descripcion": "Muchas horas de sol, días calurosos y noches frescas, poca humedad y lluvias escasas durante la maduración.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 2.5,
+      "viticultores": 0
+    }
   },
   {
     "id": "sierras-de-malaga",
@@ -18771,13 +19161,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/terras-do-navia_2023_02_15.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-02787",
     "registro_ue": "2023-03-15",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/terras-do-navia_2023_02_15.pdf",
-    "descripcion": "Clima oceánico en transición al mediterráneo: verano seco, con 21 °C de media en julio y agosto y mucha diferencia entre el día y la noche, y 7,5 °C de media en enero."
+    "descripcion": "Clima oceánico en transición al mediterráneo: verano seco, con 21 °C de media en julio y agosto y mucha diferencia entre el día y la noche, y 7,5 °C de media en enero.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 3,
+      "bodegas_inscritas": 3,
+      "hectareas": 4.14,
+      "viticultores": 4
+    }
   },
   {
     "id": "tharsys",
@@ -19199,13 +19602,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/torreperogil_2014_27_06.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1418",
     "registro_ue": "2009-08-08",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/torreperogil_2014_27_06.pdf",
-    "descripcion": "Centro-sur de la provincia de Jaén, en el valle del Alto Guadalquivir. Clima mediterráneo continental, marcado por el valle, que está abierto al Atlántico y deja entrar vientos húmedos."
+    "descripcion": "Centro-sur de la provincia de Jaén, en el valle del Alto Guadalquivir. Clima mediterráneo continental, marcado por el valle, que está abierto al Atlántico y deja entrar vientos húmedos.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 39.0,
+      "viticultores": 44
+    }
   },
   {
     "id": "ucles",
@@ -19911,13 +20327,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valdejalon_2014_06_30.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0246",
     "registro_ue": "1999-02-19",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valdejalon_2014_06_30.pdf",
-    "descripcion": "Clima mediterráneo continental y seco estepario en su mayor parte, de pocas lluvias, con transición al oceánico en la zona más próxima al Moncayo."
+    "descripcion": "Clima mediterráneo continental y seco estepario en su mayor parte, de pocas lluvias, con transición al oceánico en la zona más próxima al Moncayo.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 39.0,
+      "viticultores": 1
+    }
   },
   {
     "id": "valdeorras",
@@ -21131,13 +21560,26 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valle_del_cinca_2017_04_04.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0181",
     "registro_ue": "2004-04-16",
     "distingue_principales": false,
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valle_del_cinca_2017_04_04.pdf",
-    "descripcion": "En el somontano, a medio camino entre el Pirineo aragonés y la depresión del Ebro, sobre las terrazas de la margen izquierda del Cinca. Zona llana con elevaciones ligeras, suelos franco-arcillosos y clima seco subhúmedo."
+    "descripcion": "En el somontano, a medio camino entre el Pirineo aragonés y la depresión del Ebro, sobre las terrazas de la margen izquierda del Cinca. Zona llana con elevaciones ligeras, suelos franco-arcillosos y clima seco subhúmedo.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 1,
+      "hectareas": 14.23,
+      "viticultores": 1
+    }
   },
   {
     "id": "valle-del-mino-ourense",
@@ -21256,12 +21698,25 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valle_del_mino_ourense_2014_06_26.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A1259",
     "registro_ue": "1999-02-19",
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valle_del_mino_ourense_2014_06_26.pdf",
-    "descripcion": "Valle del Miño en torno a Ourense, de clima de transición entre oceánico y mediterráneo. Es una de las zonas menos húmedas de Galicia: unas 2.000 horas de sol, no más de 950 mm de lluvia, 14 °C de media y veranos que pasan con facilidad de 30 °C."
+    "descripcion": "Valle del Miño en torno a Ourense, de clima de transición entre oceánico y mediterráneo. Es una de las zonas menos húmedas de Galicia: unas 2.000 horas de sol, no más de 950 mm de lluvia, 14 °C de media y veranos que pasan con facilidad de 30 °C.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 0,
+      "bodegas_embotelladoras": 2,
+      "bodegas_inscritas": 2,
+      "hectareas": 11.0,
+      "viticultores": 2
+    }
   },
   {
     "id": "vallegarcia",
@@ -21617,12 +22072,25 @@
         "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valles_de_sadacia_2014_06_27.pdf",
         "fecha": "2026-12-09",
         "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/estadisticas",
+        "fecha": "2026-12-10",
+        "que": "bodegas, superficie y viticultores, campaña 2024/2025 (estadísticas de vinos con IGP del MAPA)"
       }
     ],
     "expediente_ue": "PGI-ES-A0511",
     "registro_ue": "2004-06-29",
     "pliego_url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/igps/valles_de_sadacia_2014_06_27.pdf",
-    "descripcion": "Zona media y baja del valle del Ebro en La Rioja. Clima mediterráneo templado y seco, con cierta continentalidad, inviernos suaves y veranos largos: de 12 a 14 °C de media, de las más altas de La Rioja, y unos 390 mm de lluvia al año."
+    "descripcion": "Zona media y baja del valle del Ebro en La Rioja. Clima mediterráneo templado y seco, con cierta continentalidad, inviernos suaves y veranos largos: de 12 a 14 °C de media, de las más altas de La Rioja, y unos 390 mm de lluvia al año.",
+    "cifras": {
+      "campana": "2024/2025",
+      "bodegas_no_embotelladoras": 5,
+      "bodegas_embotelladoras": 1,
+      "bodegas_inscritas": 6,
+      "hectareas": 93.72,
+      "viticultores": 0
+    }
   },
   {
     "id": "valtiendas",

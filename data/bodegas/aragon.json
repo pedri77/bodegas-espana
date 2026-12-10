@@ -2405,5 +2405,396 @@
       41.34928
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "alcorisa-dominio-del-maestrazgo",
+    "nombre": "Dominio del Maestrazgo",
+    "razon_social": "Dominio del Maestrazgo, SA",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Pgno. El Royal, B12, 44550 Alcorisa",
+    "municipio": "Alcorisa",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "http://www.dominiomaestrazgo.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "arens-de-lledo-amprius-lagar",
+    "nombre": "Amprius Lagar",
+    "razon_social": "Amprius Lagar, SL",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Cooperativa, 9, 44626 Arens de Lledó",
+    "municipio": "Arens de Lledó",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "http://ampriuslagar.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "cretas-bodega-mas-de-torubio-scp",
+    "nombre": "Bodega Mas de Torubio",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "municipio": "Cretas",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "https://masdetorubio.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ],
+    "direccion": "Plaza del Carmen, 4, 44623 Cretas",
+    "razon_social": "Bodega Mas de Torubio, SCP"
+  },
+  {
+    "id": "cretas-venta-d-aubert",
+    "nombre": "Venta d'Aubert",
+    "razon_social": "Venta d'Aubert, SL",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Ctra. Valderrobres-Arnés, km 28, 44623 Cretas",
+    "municipio": "Cretas",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "https://www.ventadaubert.com/es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "lecera-bodega-cooperativa-ntra-sra-del-olivar-scl",
+    "nombre": "Bodega Cooperativa Ntra. Sra. del Olivar",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Avda. Ntra. Sra. del Olivar, 31, 50131 Lécera",
+    "municipio": "Lécera",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "http://bodegacooperativadelecera.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ],
+    "razon_social": "Bodega Cooperativa Ntra. Sra. del Olivar, SCL"
+  },
+  {
+    "id": "las-planas-bodega-borraz-del-maestrazgo",
+    "nombre": "Bodega Borraz del Maestrazgo",
+    "razon_social": "Bodega Borraz del Maestrazgo SL",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Extramuros, 1, 44560 Las Planas",
+    "municipio": "Las Planas",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "http://bodegasborraz.com",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "lecera-bodegas-y-vinos-de-lecera",
+    "nombre": "Bodegas y Vinos de Lécera",
+    "razon_social": "Bodegas y Vinos de Lécera, SL",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Ctra. Zaragoza-Montalbán, s/n, 50131 Lécera",
+    "municipio": "Lécera",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "http://www.bodegastempore.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "lledo-bodegas-crial-lledo",
+    "nombre": "Bodegas Crial Lledó",
+    "razon_social": "Bodegas Crial Lledó, SL",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Arrabal de la Fuente, 23, 44624 Lledó",
+    "municipio": "Lledó",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "https://bodegascrial.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "maella-sociedad-cooperativa-agricola-san-lorenzo",
+    "nombre": "Sociedad Cooperativa Agrícola San Lorenzo",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Avda. Aragón, 110, 50710 Maella",
+    "municipio": "Maella",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "http://www.magalia.org/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "mas-de-las-matas-tierramaestrazgo",
+    "nombre": "Tierramaestrazgo",
+    "razon_social": "Tierramaestrazgo, SL",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Ctra. de Aguaviva, 33, 44564 Mas de las Matas",
+    "municipio": "Mas de las Matas",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "web": "http://tierramaestrazgo.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "valderrobres-cooperativa-sindical-del-campo",
+    "nombre": "Cooperativa Sindical del Campo",
+    "zonas": [
+      "bajo-aragon"
+    ],
+    "direccion": "Pol. Industrial Torre Sancho 42, par. 24, 44580 Valderrobres",
+    "municipio": "Valderrobres",
+    "provincia": "Teruel",
+    "ccaa": "Aragón",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "almudevar-cooperativa-agricola-virgen-de-la-corona",
+    "nombre": "Cooperativa Agrícola Virgen de la Corona",
+    "zonas": [
+      "ribera-del-gallego-cinco-villas"
+    ],
+    "direccion": "Avda. Cooperativista Santiago Máximo Samper, s/n, 22270 Almudévar",
+    "municipio": "Almudévar",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "http://www.covico.es/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "ayerbe-edra-bodegas-y-vinedos",
+    "nombre": "Edra Bodegas y Viñedos",
+    "razon_social": "Edra Bodegas y Viñedos, SL",
+    "zonas": [
+      "ribera-del-gallego-cinco-villas"
+    ],
+    "direccion": "Ctra. A-132, km 26, 22800 Ayerbe",
+    "municipio": "Ayerbe",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "http://www.bodega-edra.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "ejea-de-los-caballeros-bodegas-ejeanas",
+    "nombre": "Bodegas Ejeanas",
+    "razon_social": "Bodegas Ejeanas, SL",
+    "zonas": [
+      "ribera-del-gallego-cinco-villas"
+    ],
+    "direccion": "Avda. Cosculluela, 23, bajo, 50600 Ejea de los Caballeros",
+    "municipio": "Ejea de los Caballeros",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "http://www.bodegasejeanas.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "santa-eulalia-de-gallego-bodegas-pegalaz",
+    "nombre": "Bodegas Pegalaz",
+    "razon_social": "Bodegas Pegalaz, SL",
+    "zonas": [
+      "ribera-del-gallego-cinco-villas"
+    ],
+    "direccion": "Ctra. A-1202, km 7, 22806 Santa Eulalia de Gállego",
+    "municipio": "Santa Eulalia de Gállego",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "http://bodegaspegalaz.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "daroca-sdad-coop-agraria-santo-tomas-de-aquino",
+    "nombre": "Sociedad Cooperativa Agraria Santo Tomás de Aquino",
+    "zonas": [
+      "ribera-del-jiloca"
+    ],
+    "municipio": "Daroca",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "http://www.marquesdedaroca.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ],
+    "direccion": "Av. Madrid, 39, 50360 Daroca"
+  },
+  {
+    "id": "epila-epilense-de-vinos-y-vinedos",
+    "nombre": "Epilense de Vinos y Viñedos",
+    "razon_social": "Epilense de Vinos y Viñedos, SL",
+    "zonas": [
+      "valdejalon"
+    ],
+    "direccion": "San Agustín, 7, 50290 Épila",
+    "municipio": "Épila",
+    "provincia": "Zaragoza",
+    "ccaa": "Aragón",
+    "web": "https://www.vinoslopez.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "belver-de-cinca-valonga",
+    "nombre": "Valonga",
+    "razon_social": "Valonga, SA",
+    "zonas": [
+      "valle-del-cinca"
+    ],
+    "direccion": "Monte Valonga, s/n, 22533 Belver de Cinca",
+    "municipio": "Belver de Cinca",
+    "provincia": "Huesca",
+    "ccaa": "Aragón",
+    "web": "https://www.valonga.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.aragon.es/documents/d/guest/directorio_bodegas_igp_2024_2025",
+        "fecha": "2026-12-10",
+        "que": "directorio de bodegas con certificado del Gobierno de Aragón, campaña 2024/2025 (aragon_vt.py); da razón social, domicilio y web"
+      }
+    ]
   }
 ]
