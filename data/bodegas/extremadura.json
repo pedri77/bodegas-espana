@@ -27,7 +27,8 @@
       -5.38799,
       39.36971
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.bodegascanalva.com/es"
   },
   {
     "id": "corte-de-peleas-bodegas-la-corte",
@@ -57,7 +58,8 @@
       -6.65299,
       38.7299
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.bodegaslacorte.com/"
   },
   {
     "id": "aceuchal-bodegas-la-soledad",
@@ -87,7 +89,8 @@
       -6.49198,
       38.64527
     ],
-    "coordenadas_precision": "direccion"
+    "coordenadas_precision": "direccion",
+    "web": "https://www.bodegalasoledad.com/es"
   },
   {
     "id": "fuente-del-maestre-bodegas-lopez-morenas",
@@ -118,7 +121,8 @@
       -6.44581,
       38.52745
     ],
-    "coordenadas_precision": "direccion"
+    "coordenadas_precision": "direccion",
+    "web": "https://bodegaslopezmorenas.com/"
   },
   {
     "id": "almendralejo-bodegas-oran",
@@ -154,7 +158,8 @@
       -6.40923,
       38.70874
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://bodegasoran.com/"
   },
   {
     "id": "alange-bodegas-palacio-quemado",
@@ -246,7 +251,8 @@
       -6.41313,
       38.97482
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.bodegaspozanco.es/"
   },
   {
     "id": "almendralejo-bodegas-romale",
@@ -282,7 +288,8 @@
       -6.40923,
       38.70874
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://romale.es/"
   },
   {
     "id": "canamero-bodegas-ruiz-torres",
@@ -312,7 +319,8 @@
       -5.38799,
       39.36971
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://ruiztorres.com/es"
   },
   {
     "id": "santa-marta-de-los-barros-bodegas-santa-marta",
@@ -331,7 +339,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega certificada del Consejo Regulador"
       }
-    ]
+    ],
+    "web": "https://cooperativasantamarta.com/"
   },
   {
     "id": "puebla-de-sancho-perez-bodegas-toribio",
@@ -361,7 +370,8 @@
       -6.36484,
       38.39445
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://bodegastoribio.com/"
   },
   {
     "id": "almendralejo-bodegas-vinarroba",
@@ -420,7 +430,8 @@
       -6.33813,
       38.58637
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://bodegascave.com/"
   },
   {
     "id": "oliva-de-merida-pago-los-balancines",
@@ -450,7 +461,8 @@
       -6.03921,
       38.73105
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://pagolosbalancines.com/"
   },
   {
     "id": "villalba-de-los-barros-soc-coop-montevirgen",
@@ -480,7 +492,8 @@
       -6.50631,
       38.61228
     ],
-    "coordenadas_precision": "direccion"
+    "coordenadas_precision": "direccion",
+    "web": "https://montevirgen.com/"
   },
   {
     "id": "ribera-del-fresno-sociedad-cooperativa-de-olivareros-y-viticultores",
@@ -510,7 +523,8 @@
       -6.23684,
       38.54941
     ],
-    "coordenadas_precision": "direccion"
+    "coordenadas_precision": "direccion",
+    "web": "https://olivareros.com/"
   },
   {
     "id": "almendralejo-sociedad-cooperativa-vinaoliva",
@@ -540,7 +554,8 @@
       -6.40923,
       38.70874
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://vinaoliva.com/"
   },
   {
     "id": "la-albuera-valdeorite-bodegas",
@@ -570,7 +585,8 @@
       -6.79871,
       38.71131
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://bodegavaldeorite.com/"
   },
   {
     "id": "villafranca-de-los-barros-valdequemao-vides-vinos",
@@ -600,7 +616,8 @@
       -6.35262,
       38.56006
     ],
-    "coordenadas_precision": "direccion"
+    "coordenadas_precision": "direccion",
+    "web": "https://valdequemao.com/"
   },
   {
     "id": "almendralejo-viticultores-de-barros",
@@ -630,6 +647,7 @@
       -6.40923,
       38.70874
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.viticultoresdebarros.es/"
   }
 ]

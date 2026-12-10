@@ -1299,7 +1299,8 @@
       -16.57641,
       28.29922
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://bodegasarautava.com/"
   },
   {
     "id": "valle-de-la-orotava-bodega-juan-dios",
@@ -2213,7 +2214,8 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py, tacoronte); da nombre, localidad y web"
       }
-    ]
+    ],
+    "municipio": "La Victoria de Acentejo"
   },
   {
     "id": "tacoronte-acentejo-bodega-insulares-tenerife",

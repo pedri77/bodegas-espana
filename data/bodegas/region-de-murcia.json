@@ -78,7 +78,8 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ],
-    "razon_social": "Bodega Monastrell SL"
+    "razon_social": "Bodega Monastrell SL",
+    "municipio": "Bullas"
   },
   {
     "id": "mula-bodega-paraisos-perdidos",

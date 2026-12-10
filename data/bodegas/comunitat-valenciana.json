@@ -1307,7 +1307,8 @@
         "que": "listado de bodegas embotelladoras certificadas del Consejo Regulador (02/12/2026)"
       }
     ],
-    "razon_social": "Mediterranea Arimar de Fomento, S.L."
+    "razon_social": "Mediterranea Arimar de Fomento, S.L.",
+    "municipio": "Requena"
   },
   {
     "id": "caudete-de-las-fuentes-finca-casa-donana",
@@ -1713,7 +1714,8 @@
         "que": "listado de bodegas certificadas del Consejo Regulador, octubre de 2026 (directorios_web.py); da titular, marca comercial y dirección"
       }
     ],
-    "razon_social": "Vicente Gandía Plá, S.A."
+    "razon_social": "Vicente Gandía Plá, S.A.",
+    "municipio": "Chiva"
   },
   {
     "id": "requena-vinicola-requenense-coop-v",

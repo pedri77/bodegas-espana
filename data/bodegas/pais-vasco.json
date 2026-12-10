@@ -1995,7 +1995,8 @@
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
       }
     ],
-    "razon_social": "Artomaña Txakolina S.L."
+    "razon_social": "Artomaña Txakolina S.L.",
+    "municipio": "Amurrio"
   },
   {
     "id": "okondo-astobiza",

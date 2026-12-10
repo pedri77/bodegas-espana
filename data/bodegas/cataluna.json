@@ -646,7 +646,8 @@
     "coordenadas": [
       1.83491,
       41.47014
-    ]
+    ],
+    "web": "https://castelldage.com/"
   },
   {
     "id": "sant-pere-de-riudebitlles-castellroig",
@@ -2215,7 +2216,8 @@
     "coordenadas": [
       1.60171,
       41.33381
-    ]
+    ],
+    "web": "https://oriolrossell.com/"
   },
   {
     "id": "torrelavit-pardas",
@@ -2938,7 +2940,8 @@
           }
         ]
       }
-    ]
+    ],
+    "web": "https://venturasoler.com/"
   },
   {
     "id": "sant-sadurni-d-anoia-vilarnau",
@@ -14258,7 +14261,9 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
-    ]
+    ],
+    "web": "https://www.bouquetdalella.com/es",
+    "municipio": "Alella"
   },
   {
     "id": "alella-art-laieta",
@@ -14294,7 +14299,9 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
-    ]
+    ],
+    "web": "https://vinosdealella.com/",
+    "municipio": "Tiana"
   },
   {
     "id": "alella-can-matons",
@@ -14330,7 +14337,8 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
-    ]
+    ],
+    "web": "https://cellermarfil.com/es"
   },
   {
     "id": "alella-can-roda",
@@ -14384,7 +14392,9 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
-    ]
+    ],
+    "web": "https://testuan.com/es",
+    "municipio": "Cabrils"
   },
   {
     "id": "alella-senorio-del-libano",
@@ -14402,7 +14412,8 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
-    ]
+    ],
+    "web": "https://www.senoriodelibano.com/"
   },
   {
     "id": "alella-masia-coll-de-canyet",
@@ -14420,7 +14431,8 @@
         "fecha": "2026-12-09",
         "que": "directorio de bodegas del Consejo Regulador (directorios_web.py); da el nombre"
       }
-    ]
+    ],
+    "web": "https://www.viorigens.cat/"
   },
   {
     "id": "costers-del-segre-analec",

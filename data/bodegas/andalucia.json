@@ -1804,7 +1804,8 @@
         "fecha": "2026-12-08",
         "que": "listado de bodegas inscritas del Consejo Regulador, común a Jerez y a Manzanilla-Sanlúcar; no dice en cuál de las dos elabora cada una"
       }
-    ]
+    ],
+    "municipio": "Chiclana de la Frontera"
   },
   {
     "id": "jerez-de-la-frontera-vinariam",
@@ -4850,6 +4851,7 @@
         "fecha": "2026-12-10",
         "que": "la bodega declara en su web que elabora bajo esta indicación (andalucia_vt.py)"
       }
-    ]
+    ],
+    "web": "http://www.mendezmoya.com/"
   }
 ]

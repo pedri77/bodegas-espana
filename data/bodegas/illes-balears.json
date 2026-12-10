@@ -134,7 +134,8 @@
       3.08551,
       39.75756
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "http://www.butxet.com/"
   },
   {
     "id": "petra-c-an-coleto",
@@ -993,7 +994,8 @@
         "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
       }
     ],
-    "web": "http://www.annegra.com"
+    "web": "http://www.annegra.com",
+    "municipio": "Felanitx"
   },
   {
     "id": "alaior-torralbenc",
@@ -2442,7 +2444,8 @@
         "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
       }
     ],
-    "web": "http://www.bodegasacabana.com"
+    "web": "http://www.bodegasacabana.com",
+    "municipio": "Binissalem"
   },
   {
     "id": "andratx-bodega-terra-ion",

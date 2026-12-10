@@ -36,7 +36,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Eslava"
   },
   {
     "id": "navarra-bodega-inurrieta",
@@ -160,7 +161,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Cirauqui"
   },
   {
     "id": "navarra-bodegas-castillo-monjardin",
@@ -179,7 +181,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Villamayor de Monjardín"
   },
   {
     "id": "navarra-bodegas-corellanas",
@@ -254,7 +257,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Cascante"
   },
   {
     "id": "navarra-bodegas-marco-real",
@@ -396,7 +400,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Los Arcos"
   },
   {
     "id": "navarra-bodegas-vina-magana",

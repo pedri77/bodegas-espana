@@ -3150,7 +3150,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
       }
-    ]
+    ],
+    "municipio": "Lapuebla de Labarca"
   },
   {
     "id": "murillo-de-rio-leza-bodegas-paco-garcia",
@@ -14942,7 +14943,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
       }
-    ]
+    ],
+    "municipio": "Laguardia"
   },
   {
     "id": "cordovin-bodegas-abel-estebas",
@@ -15351,7 +15353,8 @@
       -1.83024,
       42.1631
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "http://www.alvaropalacios.com/"
   },
   {
     "id": "navarrete-premium-fincas-singulares",
@@ -15811,7 +15814,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alta"
       }
-    ]
+    ],
+    "municipio": "Fuenmayor"
   },
   {
     "id": "logrono-bodegas-cerrolaza",
@@ -18714,7 +18718,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
       }
-    ]
+    ],
+    "municipio": "Lanciego"
   },
   {
     "id": "san-asensio-corres-garcia-francisco",
@@ -19249,7 +19254,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
       }
-    ]
+    ],
+    "municipio": "Villabuena de Álava"
   },
   {
     "id": "san-vicente-de-la-sonsierra-ruiz-monge-teodoro",
@@ -20036,7 +20042,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
       }
-    ]
+    ],
+    "municipio": "Bastida"
   },
   {
     "id": "briones-castillo-perez-s-c-hermanos",
@@ -21963,7 +21970,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Alavesa"
       }
-    ]
+    ],
+    "web": "http://www.xn--viaargomaniz-bhb.com/"
   },
   {
     "id": "cenicero-bodegas-saenz-de-santamaria",
@@ -22042,7 +22050,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
       }
-    ]
+    ],
+    "municipio": "San Adrián"
   },
   {
     "id": "tirgo-castresana-s-l-bodegas",
@@ -22562,7 +22571,8 @@
         "fecha": "2026-12-08",
         "que": "ficha del directorio de bodegas del Consejo Regulador; zona Rioja Oriental"
       }
-    ]
+    ],
+    "municipio": "Alfaro"
   },
   {
     "id": "logrono-vinas-de-cihuri",

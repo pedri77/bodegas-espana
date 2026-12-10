@@ -470,7 +470,8 @@
       -2.19421,
       39.33234
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.bodegasillana.com/"
   },
   {
     "id": "los-hinojosos-coop-del-campo-san-fernando-sdad-coop",
@@ -921,7 +922,8 @@
       -2.6377,
       39.45821
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://aperitif.qodeinteractive.com/"
   },
   {
     "id": "pozoamargo-elimanu4",
@@ -6735,7 +6737,8 @@
       -3.14592,
       38.75592
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.cooperativadealcubillas.com/"
   },
   {
     "id": "valdepenas-bodega-los-llanos",
@@ -6764,7 +6767,8 @@
       -3.40291,
       38.78716
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.garciacarrion.com/"
   },
   {
     "id": "valdepenas-bodegas-juan-antonio-megia-e-hijos",
@@ -6793,7 +6797,8 @@
       -3.40291,
       38.78716
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.corcovoshop.com/"
   },
   {
     "id": "valdepenas-felix-solis-avantis",
@@ -6822,7 +6827,8 @@
       -3.40291,
       38.78716
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.pagosdelrey.com/"
   },
   {
     "id": "valdepenas-bodega-galan",
@@ -8797,7 +8803,8 @@
       -2.26173,
       39.2947
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.vegamoragona.com/"
   },
   {
     "id": "pozoamargo-casa-gualda",
@@ -8855,7 +8862,8 @@
       -2.19421,
       39.33234
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.bodegalascalzadas.com/"
   },
   {
     "id": "casas-de-benitez-bodega-san-gines",
@@ -8884,7 +8892,8 @@
       -2.11301,
       39.30343
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://bodegasangines.es/"
   },
   {
     "id": "casas-de-fernando-alonso-bodegas-purisima-concepcion",
@@ -8942,7 +8951,8 @@
       -2.16807,
       39.40284
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.cooperativasisante.com/"
   },
   {
     "id": "casas-de-benitez-vinedos-y-bodega-de-la-ribera",
@@ -8990,7 +9000,8 @@
         "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
       }
     ],
-    "web": "https://bodegaspiqueras.com"
+    "web": "https://bodegaspiqueras.com",
+    "municipio": "Almansa"
   },
   {
     "id": "almansa-bodega-santa-cruz-de-alpera",
@@ -9028,7 +9039,8 @@
         "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
       }
     ],
-    "web": "https://www.bodegascano.com"
+    "web": "https://www.bodegascano.com",
+    "municipio": "Higueruela"
   },
   {
     "id": "almansa-bodegas-el-tanino",
@@ -9161,7 +9173,8 @@
         "que": "bodegas agrupadas en la DO, en la web del Consejo Regulador (binissalem_almansa.py); da nombre y web, no el municipio"
       }
     ],
-    "web": "https://haciendaelespino.com"
+    "web": "https://haciendaelespino.com",
+    "municipio": "Almansa"
   },
   {
     "id": "mondejar-sociedad-cooperativa-santa-maria-magdalena",

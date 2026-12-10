@@ -3424,7 +3424,8 @@
       -8.13799,
       42.28945
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://www.granxadouteiro.com/"
   },
   {
     "id": "leiro-heredeiros-de-avelino-lorenzo",
@@ -4579,7 +4580,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Cambados"
   },
   {
     "id": "vila-de-cruces-adegas-castrobrey",
@@ -5730,7 +5732,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Ribadumia"
   },
   {
     "id": "pontevedra-bodegas-larchago",
@@ -5892,7 +5895,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
       }
-    ]
+    ],
+    "municipio": "Padrón"
   },
   {
     "id": "rias-baixas-bodegas-pazo-cilleiro",
@@ -6327,7 +6331,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Barro"
   },
   {
     "id": "rias-baixas-cambados-urban-winery",
@@ -6350,7 +6355,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Cambados"
   },
   {
     "id": "arbo-carballal-de-sande",
@@ -6877,7 +6883,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Ribadumia"
   },
   {
     "id": "vilagarcia-de-arousa-frore-de-carme",
@@ -7194,7 +7201,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Cambados"
   },
   {
     "id": "o-rosal-lagar-de-fornelos",
@@ -7258,7 +7266,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Val do Salnés"
       }
-    ]
+    ],
+    "municipio": "Vilagarcía de Arousa"
   },
   {
     "id": "rias-baixas-mar-de-envero",
@@ -7284,7 +7293,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Ribeira do Ulla"
       }
-    ]
+    ],
+    "municipio": "Teo"
   },
   {
     "id": "meis-mar-de-frades",
@@ -7870,7 +7880,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consello Regulador; subzona Condado do Tea"
       }
-    ]
+    ],
+    "municipio": "Salvaterra de Miño"
   },
   {
     "id": "meano-serylau",
@@ -8346,7 +8357,8 @@
       -8.64717,
       42.5229
     ],
-    "coordenadas_precision": "municipio"
+    "coordenadas_precision": "municipio",
+    "web": "https://xn--viacaeira-m6a.es/"
   },
   {
     "id": "rias-baixas-vina-cartin",
@@ -10091,7 +10103,8 @@
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
-    ]
+    ],
+    "web": "http://www.xn--saias-qta.com/"
   },
   {
     "id": "o-savinao-adegas-moure",
@@ -10207,7 +10220,8 @@
         "fecha": "2026-12-08",
         "que": "listado descargable del Consello Regulador: marcas, web y coordenadas"
       }
-    ]
+    ],
+    "municipio": "Pantón"
   },
   {
     "id": "panton-casa-moreiras",
