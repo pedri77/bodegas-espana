@@ -3,7 +3,8 @@
     "id": "felanitx-armero-i-adrover-vinicultors",
     "nombre": "Armero i Adrover Vinicultors",
     "zonas": [
-      "pla-i-llevant"
+      "pla-i-llevant",
+      "mallorca"
     ],
     "municipio": "Felanitx",
     "provincia": "Illes Balears",
@@ -21,6 +22,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/376/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "coordenadas": [
@@ -63,7 +69,8 @@
     "id": "llucmajor-bodegas-vi-rei",
     "nombre": "Bodegas Vi Rei",
     "zonas": [
-      "pla-i-llevant"
+      "pla-i-llevant",
+      "mallorca"
     ],
     "municipio": "Llucmajor",
     "provincia": "Illes Balears",
@@ -81,6 +88,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1496100/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "coordenadas": [
@@ -93,7 +105,8 @@
     "id": "muro-butxet-viticultors",
     "nombre": "Butxet viticultors",
     "zonas": [
-      "pla-i-llevant"
+      "pla-i-llevant",
+      "mallorca"
     ],
     "municipio": "Muro",
     "provincia": "Illes Balears",
@@ -110,6 +123,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27644/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "coordenadas": [
@@ -152,7 +170,8 @@
     "id": "algaida-can-majoral",
     "nombre": "Can Majoral",
     "zonas": [
-      "pla-i-llevant"
+      "pla-i-llevant",
+      "mallorca"
     ],
     "municipio": "Algaida",
     "provincia": "Illes Balears",
@@ -170,6 +189,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27716/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "coordenadas": [
@@ -469,7 +493,8 @@
     "id": "ciutadella-de-menorca-sa-marjaleta",
     "nombre": "Sa Marjaleta",
     "zonas": [
-      "isla-de-menorca"
+      "isla-de-menorca",
+      "illes-balears"
     ],
     "municipio": "Ciutadella de Menorca",
     "provincia": "Illes Balears",
@@ -486,6 +511,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28559/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "coordenadas": [
@@ -557,7 +587,8 @@
     "id": "binissalem-bodega-biniagual",
     "nombre": "Bodega Biniagual",
     "zonas": [
-      "binissalem"
+      "binissalem",
+      "mallorca"
     ],
     "municipio": "Binissalem",
     "provincia": "Illes Balears",
@@ -574,6 +605,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27718/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "web": "https://finca-biniagual.com/",
@@ -617,7 +653,8 @@
     "id": "binissalem-vins-nadal",
     "nombre": "Vins Nadal",
     "zonas": [
-      "binissalem"
+      "binissalem",
+      "mallorca"
     ],
     "municipio": "Binissalem",
     "provincia": "Illes Balears",
@@ -634,6 +671,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/360/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "web": "http://www.vinsnadal.es",
@@ -647,7 +689,8 @@
     "id": "binissalem-ca-n-verdura-viticultors",
     "nombre": "Ca'n Verdura Viticultors",
     "zonas": [
-      "binissalem"
+      "binissalem",
+      "mallorca"
     ],
     "municipio": "Binissalem",
     "provincia": "Illes Balears",
@@ -664,6 +707,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1489352/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
       }
     ],
     "web": "http://www.vinscanverdura.com",
@@ -707,7 +755,8 @@
     "id": "santa-maria-del-cami-celler-jaume-de-puntiro",
     "nombre": "Celler Jaume de Puntiró",
     "zonas": [
-      "binissalem"
+      "binissalem",
+      "mallorca"
     ],
     "municipio": "Santa Maria del Camí",
     "provincia": "Illes Balears",
@@ -724,6 +773,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/495/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "web": "http://www.vinsjaumedepuntiro.com",
@@ -737,7 +791,8 @@
     "id": "santa-maria-del-cami-celler-sebastia-pastor",
     "nombre": "Celler Sebastià Pastor",
     "zonas": [
-      "binissalem"
+      "binissalem",
+      "mallorca"
     ],
     "municipio": "Santa Maria del Camí",
     "provincia": "Illes Balears",
@@ -754,6 +809,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27941/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "web": "http://www.sebastiapastor.com",
@@ -797,7 +857,8 @@
     "id": "santa-eugenia-vinya-taujana",
     "nombre": "Vinya Taujana",
     "zonas": [
-      "binissalem"
+      "binissalem",
+      "mallorca"
     ],
     "municipio": "Santa Eugènia",
     "provincia": "Illes Balears",
@@ -814,6 +875,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-09",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/497/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
       }
     ],
     "web": "http://www.vinyataujana.es",
@@ -822,5 +888,1908 @@
       39.61822
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "binissalem-bodegas-jose-luis-ferrer",
+    "nombre": "Bodegas José Luis Ferrer",
+    "zonas": [
+      "mallorca",
+      "binissalem"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/363/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/363/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "C/ Conquistador, 103, 07350 Binissalem",
+    "web": "http://www.vinosferrer.com"
+  },
+  {
+    "id": "sencelles-vinyes-i-vins-ca-sa-padrina",
+    "nombre": "Vinyes i Vins Ca sa Padrina",
+    "zonas": [
+      "binissalem",
+      "mallorca"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/496/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/496/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí dels Horts s/n, 07140 Sencelles",
+    "web": "http://www.vinscasapadrina.com"
+  },
+  {
+    "id": "sencelles-bodega-santa-catarina",
+    "nombre": "Bodega Santa Catarina",
+    "zonas": [
+      "mallorca",
+      "binissalem"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/543/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/543/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Carretera Inca-Sencelles, km 3, 07140 Sencelles",
+    "web": "http://www.bodegasantacatarina.com"
+  },
+  {
+    "id": "illes-balears-anima-negra",
+    "nombre": "Ànima Negra",
+    "zonas": [
+      "illes-balears",
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/544/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/544/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.annegra.com"
+  },
+  {
+    "id": "alaior-torralbenc",
+    "nombre": "Torralbenc",
+    "zonas": [
+      "isla-de-menorca",
+      "illes-balears"
+    ],
+    "municipio": "Alaior",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502510/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502510/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra. Maó - Cala'n Porter, km. 10, 07730 Alaior",
+    "web": "http://www.bodegastorralbenc.com"
+  },
+  {
+    "id": "alaior-fontenille-menorca",
+    "nombre": "Fontenille Menorca",
+    "zonas": [
+      "illes-balears",
+      "isla-de-menorca"
+    ],
+    "municipio": "Alaior",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530551/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      },
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530551/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí de Llucalari, 07730 Alaior",
+    "web": "https://www.torre-vella.fontenille-collection.com/"
+  },
+  {
+    "id": "santa-maria-del-cami-bodegues-macia-batle",
+    "nombre": "Bodegues Macià Batle",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/364/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí de Coanegra, s/n, 07320 Santa Maria del Camí",
+    "web": "http://www.maciabatle.com"
+  },
+  {
+    "id": "sant-mateu-d-albarca-ca-n-maymo",
+    "nombre": "Ca'n Maymó",
+    "zonas": [
+      "ibiza"
+    ],
+    "municipio": "Sant Mateu d'Albarca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/374/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí des Turs, s/n, 07816 Sant Mateu d'Albarca",
+    "web": "http://www.bodegascanmaymo.com"
+  },
+  {
+    "id": "manacor-pere-seda",
+    "nombre": "Pere Seda",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Manacor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/377/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "C/ Cid Campeador, 22, 07500 Manacor",
+    "web": "http://www.pereseda.com"
+  },
+  {
+    "id": "porreres-mesquida-mora",
+    "nombre": "Mesquida Mora",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Porreres",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/382/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí de sa Serra, cantonada Pas des Frare s/n Bústia Rural 5, 07260 Porreres",
+    "web": "http://www.mesquidamora.com"
+  },
+  {
+    "id": "petra-vinyes-i-bodegues-miquel-oliver",
+    "nombre": "Vinyes i Bodegues Miquel Oliver",
+    "zonas": [
+      "pla-i-llevant"
+    ],
+    "municipio": "Petra",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/384/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra. Petra - Sta. Margalida km 1,8, 07520 Petra",
+    "web": "http://www.miqueloliver.com"
+  },
+  {
+    "id": "sant-antoni-de-portmany-can-rich-de-buscastell",
+    "nombre": "Can Rich de Buscastell",
+    "zonas": [
+      "ibiza"
+    ],
+    "municipio": "Sant Antoni de Portmany",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/426/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí de Sa Vorera s/n, 07820 Sant Antoni de Portmany",
+    "web": "http://www.bodegascanrich.com"
+  },
+  {
+    "id": "ferreries-hort-de-sant-patrici",
+    "nombre": "Hort de Sant Patrici",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Ferreries",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/451/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.santpatrici.es"
+  },
+  {
+    "id": "consell-ribas",
+    "nombre": "Ribas",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Consell",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/494/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí de Muntanya n. 2, 07330 Consell",
+    "web": "http://www.bodegaribas.com"
+  },
+  {
+    "id": "biniali-binigrau",
+    "nombre": "Binigrau",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Biniali",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/498/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "C. Fiol, 33, 07143 Biniali",
+    "web": "http://www.binigrau.es"
+  },
+  {
+    "id": "esporles-es-verger",
+    "nombre": "Es Verger",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Esporles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/538/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "S'Hort d'es Verger. Apartat 56, 07190 Esporles",
+    "web": "http://www.esverger.com"
+  },
+  {
+    "id": "alaro-bodegas-castell-miquel",
+    "nombre": "Bodegas Castell Miquel",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Alaró",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/541/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra.Alaró-LLoseta, Km.8,7, 07340 Alaró",
+    "web": "http://www.castellmiquel.com"
+  },
+  {
+    "id": "pollenca-bodegas-ca-n-vidalet",
+    "nombre": "Bodegas Ca'n Vidalet",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Pollença",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/542/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra. Alcúdia-Pollença MA-2201 km 4,85, 07460 Pollença",
+    "web": "http://www.canvidalet.com"
+  },
+  {
+    "id": "santa-maria-del-cami-bodega-ramanya",
+    "nombre": "Bodega Ramanyà",
+    "zonas": [
+      "illes-balears"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/569/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí des Coscois, 16, 07320 Santa Maria del Camí",
+    "web": "http://www.bodegaramanya.com"
+  },
+  {
+    "id": "manacor-son-sureda-ric",
+    "nombre": "Son Sureda Ric",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Manacor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/620/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Crta. MA-3322 Manacor-Colònia de Sant Pere, km 6,1, 07500 Manacor",
+    "web": "http://www.sonsuredaric.com"
+  },
+  {
+    "id": "formentera-terramoll",
+    "nombre": "Terramoll",
+    "zonas": [
+      "formentera"
+    ],
+    "municipio": "Formentera",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/630/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra.de la Mola, km. 15,2- El Pilar, 07872 Formentera",
+    "web": "http://www.terramoll.es"
+  },
+  {
+    "id": "puigpunyent-bodegas-son-puig",
+    "nombre": "Bodegas Son Puig",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Puigpunyent",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/4783/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.vinsdesonpuig.com"
+  },
+  {
+    "id": "sencelles-celler-son-prim",
+    "nombre": "Celler Son Prim",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/4788/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Crtra. Inca - Sencelles Km. 4,9, 07140 Sencelles",
+    "web": "http://www.sonprim.com"
+  },
+  {
+    "id": "porreres-bodega-can-feliu",
+    "nombre": "Bodega Can Feliu",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Porreres",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/4791/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Finca Son Dagueta-Camí de Sa Serra, km 1,2, 07260 Porreres",
+    "web": "http://www.canfeliu.es"
+  },
+  {
+    "id": "banyalbufar-bodega-ca-n-pico",
+    "nombre": "Bodega Ca'n Picó",
+    "zonas": [
+      "serra-de-tramuntana-costa-nord"
+    ],
+    "municipio": "Banyalbufar",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/5199/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodegacanpico.com"
+  },
+  {
+    "id": "santa-margalida-vins-galmes-i-ribot",
+    "nombre": "Vins Galmes i Ribot",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Margalida",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27603/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Santa Margalida-Petra, 07450 Santa Margalida",
+    "web": "http://www.galmesiribot.com"
+  },
+  {
+    "id": "algaida-oliver-moragues",
+    "nombre": "Oliver Moragues",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Algaida",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27658/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Cami de Castellitx s/n, 07210 Algaida",
+    "web": "http://www.olivermoragues.com"
+  },
+  {
+    "id": "escorca-vinyes-mortitx",
+    "nombre": "Vinyes Mortitx",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Escorca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27682/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.vinyesmortitx.com"
+  },
+  {
+    "id": "sant-francesc-cap-de-barbaria",
+    "nombre": "Cap de Barbaria",
+    "zonas": [
+      "formentera"
+    ],
+    "municipio": "Sant Francesc",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27712/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "porto-cristo-ses-talaioles",
+    "nombre": "Ses Talaioles",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Porto Cristo",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27923/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sestalaioles.com"
+  },
+  {
+    "id": "son-macia-son-vell",
+    "nombre": "Son Vell",
+    "zonas": [
+      "illes-balears"
+    ],
+    "municipio": "Son Macià",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/27933/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "felanitx-4-kilos",
+    "nombre": "4 kilos",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Felanitx",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28150/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.4kilos.com"
+  },
+  {
+    "id": "felanitx-vidauba",
+    "nombre": "Vidauba",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Felanitx",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28178/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "5ª Volta Ctra.Felanitx - Santany, km. 0,5, 07200 Felanitx",
+    "web": "http://www.vidauba.com"
+  },
+  {
+    "id": "binissalem-celler-tianna-negre",
+    "nombre": "Celler Tianna Negre",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28253/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí des Mitjans, 07350 Binissalem",
+    "web": "http://www.tiannanegre.com"
+  },
+  {
+    "id": "pollenca-bodegas-xaloc",
+    "nombre": "Bodegas Xaloc",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Pollença",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28327/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodegasxaloc.com"
+  },
+  {
+    "id": "llubi-bodega-son-ramon",
+    "nombre": "Bodega Son Ramon",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Llubí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28452/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sonramon.com"
+  },
+  {
+    "id": "santa-maria-del-cami-bodegas-angel",
+    "nombre": "Bodegas Angel",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28453/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodegasangel.com"
+  },
+  {
+    "id": "sencelles-bodega-son-campaner",
+    "nombre": "Bodega Son Campaner",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28567/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.soncampaner.es"
+  },
+  {
+    "id": "ciutadella-de-menorca-vinyes-binitord-de-menorca",
+    "nombre": "Vinyes Binitord de Menorca",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Ciutadella de Menorca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28609/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.binitord.com"
+  },
+  {
+    "id": "santa-eularia-des-riu-ibizkus",
+    "nombre": "Ibizkus",
+    "zonas": [
+      "ibiza"
+    ],
+    "municipio": "Santa Eulària des Riu",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/28656/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra. Ibiza - Santa Eulália, km. 9,5, 07849 Santa Eulària des Riu",
+    "web": "http://www.ibizkus.com"
+  },
+  {
+    "id": "manacor-mandia-vell",
+    "nombre": "Mandia Vell",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Manacor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1488900/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.mandia-vell.com"
+  },
+  {
+    "id": "petra-bodega-galmes-i-ferrer",
+    "nombre": "Bodega Galmes i Ferrer",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Petra",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1488902/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.galmesferrer.com"
+  },
+  {
+    "id": "sant-climent-celler-solano-de-menorca",
+    "nombre": "Celler Solano de Menorca",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Sant Climent",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1488903/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.saforana.com/"
+  },
+  {
+    "id": "palma-gallinas-focas",
+    "nombre": "Gallinas & Focas",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Palma",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1490801/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.gallinasyfocas.com"
+  },
+  {
+    "id": "sencelles-ava-vins",
+    "nombre": "Ava Vins",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1490802/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.ava-vins.com"
+  },
+  {
+    "id": "colonia-de-sant-pere-bodega-conde-de-suyrot",
+    "nombre": "Bodega Conde de Suyrot",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Colonia de Sant Pere",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1490803/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.condedesuyrot.com/"
+  },
+  {
+    "id": "alcudia-pecat-celler-canyelles-i-batle",
+    "nombre": "Pecat, Celler Canyelles i Batle",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Alcúdia",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1490804/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sonsimovell.com/"
+  },
+  {
+    "id": "mallorca-can-xanet",
+    "nombre": "Can Xanet",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1490805/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.canxanet.com"
+  },
+  {
+    "id": "santa-maria-del-cami-7103-petit-celler",
+    "nombre": "7103 Petit Celler",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1490806/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.7103-petitceller.com"
+  },
+  {
+    "id": "calonge-son-alegre-celler",
+    "nombre": "Son Alegre Celler",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Calonge",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1497852/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.vinyasonalegre.com"
+  },
+  {
+    "id": "puigpunyent-bodega-son-vich-de-superna",
+    "nombre": "Bodega Son Vich de Superna",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Puigpunyent",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1497853/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Ctra. Esporles - Puigpunyent, km. 8, 07194 Puigpunyent",
+    "web": "http://www.sonvichdesuperna.es"
+  },
+  {
+    "id": "establiments-bodega-son-mayol",
+    "nombre": "Bodega Son Mayol",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Establiments",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502250/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodegasonmayol.es"
+  },
+  {
+    "id": "sencelles-bodega-65",
+    "nombre": "Bodega 65",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Sencelles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502251/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodega65.com"
+  },
+  {
+    "id": "mallorca-bodega-resident-wein",
+    "nombre": "Bodega Resident Wein",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502252/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.resident-wine.com"
+  },
+  {
+    "id": "santa-eugenia-bodega-son-juliana",
+    "nombre": "Bodega Son Juliana",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Eugènia",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502253/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sonjuliana.es"
+  },
+  {
+    "id": "binissalem-vins-ripoll",
+    "nombre": "Vins Ripoll",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Binissalem",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502254/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.vinsripoll.com"
+  },
+  {
+    "id": "alaro-bodega-oloron",
+    "nombre": "Bodega Oloron",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Alaró",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502500/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodegaoloron.com"
+  },
+  {
+    "id": "mao-sa-bodega-de-son-cremat",
+    "nombre": "Sa Bodega de Son Cremat",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Maó",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1502509/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "sant-josep-de-sa-talaia-xumeu-vinya",
+    "nombre": "Xumeu Vinya",
+    "zonas": [
+      "ibiza"
+    ],
+    "municipio": "Sant Josep de sa Talaia",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1503250/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.xumeuvinya.com"
+  },
+  {
+    "id": "montuiri-bodega-blanca-terra",
+    "nombre": "Bodega Blanca Terra",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Montuïri",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1512651/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.blancaterra.com"
+  },
+  {
+    "id": "consell-karretania",
+    "nombre": "Karretania",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Consell",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1512652/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.karretania.com"
+  },
+  {
+    "id": "santa-maria-del-cami-microceller-son-crespi",
+    "nombre": "Microceller Son Crespí",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Maria del Camí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1512653/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.microcellersoncrespi.com"
+  },
+  {
+    "id": "pollenca-finca-can-axartell",
+    "nombre": "Finca Can Axartell",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Pollença",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1514006/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.canaxartell.com"
+  },
+  {
+    "id": "santa-margarita-bodega-caseta-vella",
+    "nombre": "Bodega Caseta Vella",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Margarita",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518100/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.casetavella.com"
+  },
+  {
+    "id": "santa-eugenia-bodegues-vidal-serra",
+    "nombre": "Bodegues Vidal Serra",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Santa Eugenia",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518102/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodeguesvidalserra.com"
+  },
+  {
+    "id": "arta-celler-na-franca",
+    "nombre": "Celler na Franca",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Artà",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518103/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.nafranca.com"
+  },
+  {
+    "id": "campos-bodega-es-gallicant",
+    "nombre": "Bodega es Gallicant",
+    "zonas": [
+      "illes-balears"
+    ],
+    "municipio": "Campos",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518600/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Polígono 15, Parcela 409, 07630 Campos",
+    "web": "http://www.bodegaesgallicant.com"
+  },
+  {
+    "id": "campos-dalt-turo",
+    "nombre": "Dalt Turó",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Campos",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518605/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.daltturo.com"
+  },
+  {
+    "id": "llubi-moli-d-en-blanc-vinyes-i-cellers",
+    "nombre": "Molí d'en Blanc Vinyes i Cellers",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Llubí",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518606/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.molidenblanc.com"
+  },
+  {
+    "id": "biniali-bodega-binivista",
+    "nombre": "Bodega Binivista",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Biniali",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518607/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.binivista.com"
+  },
+  {
+    "id": "esporles-ses-rotes",
+    "nombre": "Ses Rotes",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Esporles",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1518608/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sesrotes.com"
+  },
+  {
+    "id": "sant-mateu-d-albarca-ojo-de-ibiza",
+    "nombre": "Ojo de Ibiza",
+    "zonas": [
+      "ibiza"
+    ],
+    "municipio": "Sant Mateu d'Albarca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1526201/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Plano de Sant Mateu s/n, 07816 Sant Mateu d'Albarca",
+    "web": "http://www.ojoibiza.com"
+  },
+  {
+    "id": "mallorca-weinwert-vino-de-la-isla",
+    "nombre": "Weinwert - Vino de la Isla",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527101/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.isla.wine"
+  },
+  {
+    "id": "mallorca-finca-binibona-parc-natural",
+    "nombre": "Finca Binibona Parc Natural",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527102/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "mallorca-sa-cabana",
+    "nombre": "Sa Cabana",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527103/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodegasacabana.com"
+  },
+  {
+    "id": "andratx-bodega-terra-ion",
+    "nombre": "Bodega Terra Ión",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Andratx",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527104/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.terra-ion.com"
+  },
+  {
+    "id": "mallorca-verdegrau",
+    "nombre": "Verdegrau",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527105/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.songrau.com"
+  },
+  {
+    "id": "mallorca-bodega-nave-rover",
+    "nombre": "Bodega Nave Rover",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527106/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.naverover.com"
+  },
+  {
+    "id": "mallorca-finca-de-los-dos-caballeros",
+    "nombre": "Finca de Los Dos Caballeros",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527107/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.losdoscaballeros.com"
+  },
+  {
+    "id": "mancor-de-la-vall-vinum-pronobis-petit-celler",
+    "nombre": "Vinum Pronobis Petit Celler",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Mancor de la Vall",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527108/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.vinumpronobis.com"
+  },
+  {
+    "id": "mallorca-boc-de-l-arxiduc",
+    "nombre": "Boc de L'Arxiduc",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1527109/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bocdelarxiduc.com"
+  },
+  {
+    "id": "ciutadella-de-menorca-bodega-torralba-menorca",
+    "nombre": "Bodega Torralba Menorca",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Ciutadella de Menorca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1528750/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones, y anuncia visitas"
+      }
+    ],
+    "direccion": "Camí de Macarella, km.12, 07750 Ciutadella de Menorca",
+    "web": "http://www.bodegatorralba.es"
+  },
+  {
+    "id": "ciutadella-de-menorca-finca-al-parico",
+    "nombre": "Finca Al Parico",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "municipio": "Ciutadella de Menorca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1528753/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.alparico.es"
+  },
+  {
+    "id": "inca-bodega-son-ljs",
+    "nombre": "Bodega Son Ljs",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Inca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1528803/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sonljs.com"
+  },
+  {
+    "id": "mallorca-finca-s-olivaret-vins-i-vinyes",
+    "nombre": "Finca S'Olivaret Vins i Vinyes",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1528804/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.vins-solivaret.com"
+  },
+  {
+    "id": "alaro-son-antem-alaro",
+    "nombre": "Son Antem Alaró",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Alaró",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1528805/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sonantemalaro.es"
+  },
+  {
+    "id": "inca-bodega-nacra",
+    "nombre": "Bodega Nacra",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Inca",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1528806/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.bodeganacra.com"
+  },
+  {
+    "id": "sa-pobla-petit-celler-ca-s-cotxoroi",
+    "nombre": "Petit Celler Ca's Cotxoroi",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Sa Pobla",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530552/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "isla-de-menorca-sa-caterina",
+    "nombre": "Sa Caterina",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530553/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "mallorca-can-piza-boutique-winnery",
+    "nombre": "Can Pizà Boutique Winnery",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530554/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.canpiza.com"
+  },
+  {
+    "id": "manacor-son-tortova",
+    "nombre": "Son Tortova",
+    "zonas": [
+      "mallorca"
+    ],
+    "municipio": "Manacor",
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530555/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ],
+    "web": "http://www.sontortova.com"
+  },
+  {
+    "id": "mallorca-micro-celler-soca-rel",
+    "nombre": "Micro Celler Soca-Rel",
+    "zonas": [
+      "mallorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1530556/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
+  },
+  {
+    "id": "isla-de-menorca-finca-son-frau",
+    "nombre": "Finca Son Frau",
+    "zonas": [
+      "isla-de-menorca"
+    ],
+    "provincia": "Illes Balears",
+    "ccaa": "Illes Balears",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.illesbalearsqualitat.es/iquafront/empresa/1531501/28080",
+        "fecha": "2026-12-10",
+        "que": "directorio oficial de empresas del Govern de les Illes Balears (baleares_iqua.py); da municipio, web y denominaciones"
+      }
+    ]
   }
 ]
