@@ -1,0 +1,5490 @@
+[
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--nakens-parellada",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "Nakens Parellada",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--home-peix-parellada",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "Home Peix parellada",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--la-cisqueta-blanc",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "La Cisqueta blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--quatre-vint-blanc-vi-brisat",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "Quatre Vint blanc (vi brisat)",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--la-cisqueta-negre",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "La Cisqueta negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--la-muntera",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "La Muntera",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-agricola-de-corbera-d-ebre--poble-vell",
+    "bodega": "terra-alta-agricola-de-corbera-d-ebre",
+    "nombre": "Poble Vell",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "dulce",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors--almodi-petit-blanc",
+    "bodega": "terra-alta-altavins-viticultors",
+    "nombre": "Almodí Petit blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors--ilercavonia",
+    "bodega": "terra-alta-altavins-viticultors",
+    "nombre": "Ilercavònia",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors--almodi-negre",
+    "bodega": "terra-alta-altavins-viticultors",
+    "nombre": "Almodí negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors--almodi-petit-negre",
+    "bodega": "terra-alta-altavins-viticultors",
+    "nombre": "Almodí Petit negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors--domus-pensi",
+    "bodega": "terra-alta-altavins-viticultors",
+    "nombre": "Domus Pensi",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-altavins-viticultors--tempus",
+    "bodega": "terra-alta-altavins-viticultors",
+    "nombre": "Tempus",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bernavi--bernavi-garnatxa-blanca",
+    "bodega": "terra-alta-bernavi",
+    "nombre": "Bernaví Garnatxa blanca",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bernavi--bernavi-ca-vernet",
+    "bodega": "terra-alta-bernavi",
+    "nombre": "Bernaví Ca'Vernet",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "cabernet-franc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bernavi--bernavi-tres-de-tres",
+    "bodega": "terra-alta-bernavi",
+    "nombre": "Bernaví Tres de Tres",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano--lo-noi-del-saxo-blanc",
+    "bodega": "terra-alta-bielsa-ruano",
+    "nombre": "Lo Noi del Saxo blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano--music-de-carrer-blanc",
+    "bodega": "terra-alta-bielsa-ruano",
+    "nombre": "Músic de Carrer blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano--solista-garnatxa-blanca",
+    "bodega": "terra-alta-bielsa-ruano",
+    "nombre": "Solista Garnatxa blanca",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano--lo-noi-del-saxo-negre",
+    "bodega": "terra-alta-bielsa-ruano",
+    "nombre": "Lo Noi del Saxo negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano--music-de-carrer-negre",
+    "bodega": "terra-alta-bielsa-ruano",
+    "nombre": "Músic de Carrer negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bielsa-ruano--solista-morenillo",
+    "bodega": "terra-alta-bielsa-ruano",
+    "nombre": "Solista Morenillo",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "morenillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-caterra--hereus-blanc",
+    "bodega": "terra-alta-caterra",
+    "nombre": "Hereus blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-caterra--cuabarrada-rosat",
+    "bodega": "terra-alta-caterra",
+    "nombre": "Cuabarrada rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-caterra--hereus-negre",
+    "bodega": "terra-alta-caterra",
+    "nombre": "Hereus negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-alimara--el-senyal-blanc",
+    "bodega": "terra-alta-celler-alimara",
+    "nombre": "El Senyal blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-alimara--llumi-blanc",
+    "bodega": "terra-alta-celler-alimara",
+    "nombre": "Llumí blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-alimara--el-senyal-negre",
+    "bodega": "terra-alta-celler-alimara",
+    "nombre": "El Senyal negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "garnacha-peluda"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrelats--adn-blanc",
+    "bodega": "terra-alta-celler-arrelats",
+    "nombre": "ADN blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrelats--propositum",
+    "bodega": "terra-alta-celler-arrelats",
+    "nombre": "Propositum",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrelats--adn-rosat",
+    "bodega": "terra-alta-celler-arrelats",
+    "nombre": "ADN rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrelats--adn-negre",
+    "bodega": "terra-alta-celler-arrelats",
+    "nombre": "ADN negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrelats--propositum-negre",
+    "bodega": "terra-alta-celler-arrelats",
+    "nombre": "Propositum negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrufi--llicso-crianca-blanc",
+    "bodega": "terra-alta-celler-arrufi",
+    "nombre": "Llicsó criança blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrufi--panical-blanc",
+    "bodega": "terra-alta-celler-arrufi",
+    "nombre": "Panical blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrufi--corritjola-rosat",
+    "bodega": "terra-alta-celler-arrufi",
+    "nombre": "Corritjola rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrufi--panicort-crianca-negre",
+    "bodega": "terra-alta-celler-arrufi",
+    "nombre": "Panicort criança negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-arrufi--trepadella-negre",
+    "bodega": "terra-alta-celler-arrufi",
+    "nombre": "Trepadella negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-blanc",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-el-quinta",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés El Quintà",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-abrisa-t-vi-brisat",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés Abrisa't (vi brisat)",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-rosat",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-coma-d-en-pou",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés Coma d'en Pou",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-el-templari",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés El Templari",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "morenillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-barbara-fores--barbara-fores-negre",
+    "bodega": "terra-alta-celler-barbara-fores",
+    "nombre": "Bàrbara Forés negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--primicia-blanc-madurat-barrica",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "Primícia blanc madurat barrica",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--vallmajor-blanc",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "Vallmajor blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--la-borruda-rosat",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "La Borruda rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--l-aube",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "L'Aube",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--primicia-negre-crianca",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "Primícia negre criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--vallmajor-negre",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "Vallmajor negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-batea--e-q-u-i-n-o-x-m-i-s-t-e-l-a",
+    "bodega": "terra-alta-celler-batea",
+    "nombre": "E q u i n o x m i s t e l a",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-blanc",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "viognier"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-experientia-blanc",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom Experientia blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "viognier"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-viognier",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom Viognier",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "viognier"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-garnatxa-blanca",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom Garnatxa blanca",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-rosat",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-negre",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-experientia-negre",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom Experientia negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-coma-d-en-bonet--prohom-negre-de-la-coma",
+    "bodega": "terra-alta-celler-coma-d-en-bonet",
+    "nombre": "Prohom negre de La Coma",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--gandesola-blanc",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Gandesola blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "moscatel-de-grano-menudo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--puresa-garnatxa-blanca",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Puresa Garnatxa blanca",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--somdinou-blanc-crianca",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Somdinou blanc criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--somdinou-blanc-jove",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Somdinou blanc jove",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--puresa-morenillo",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Puresa Morenillo",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "morenillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--gandesola-negre",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Gandesola negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--somdinou-negre-crianca",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Somdinou negre criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--somdinou-negre-jove",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Somdinou negre jove",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--mistela-somdinou-blanca",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Mistela Somdinou blanca",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-cooperatiu-gandesa--vi-ranci-somdinou",
+    "bodega": "terra-alta-celler-cooperatiu-gandesa",
+    "nombre": "Vi Ranci Somdinou",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--jordi-miro-blanc",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Jordi Miró blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--naturalment-blanc-andrea",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Naturalment blanc Andrea",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--jordi-miro-serie-6",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Jordi Miró Serie 6",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "parellada"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--serendipity",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Serendipity",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--ennak-negre",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Ennak negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--jordi-miro-negre",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Jordi Miró Negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--jordi-miro-serie-16",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Jordi Miró Serie 16",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-jordi-miro--serendipity-double-mass",
+    "bodega": "terra-alta-celler-jordi-miro",
+    "nombre": "Serendipity Double Mass",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--ma-iaia-cinta-origen",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Ma Iaia Cinta Origen",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--vinyes-del-grau-macabeu",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Vinyes del Grau macabeu",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--vinyes-del-grau-rosat",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Vinyes del Grau rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--lo-syrah-del-grau",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Lo Syrah del Grau",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--mon-iaio-sisco-homenatge",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Mon Iaio Sisco Homenatge",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--vinyes-del-grau-negre",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Vinyes del Grau negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-josep-vicens--ca-tibaria-mistela",
+    "bodega": "terra-alta-celler-josep-vicens",
+    "nombre": "Ca Tibaria mistela",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol--casa-mariol-chardonnay",
+    "bodega": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol Chardonnay",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol--casa-mariol-garnatxa-blanca-jove",
+    "bodega": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol Garnatxa blanca jove",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol--casa-mariol-garnatxa-blanca-seleccio",
+    "bodega": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol Garnatxa blanca selecció",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol--casa-mariol-cabernet-sauvignon",
+    "bodega": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol Cabernet Sauvignon",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol--casa-mariol-merlot",
+    "bodega": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol Merlot",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-casa-mariol--casa-mariol-syrah",
+    "bodega": "terra-alta-casa-mariol",
+    "nombre": "Casa Mariol Syrah",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "reserva",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-modernista--gamberro-blanc",
+    "bodega": "terra-alta-celler-modernista",
+    "nombre": "Gamberro blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-modernista--torreo-de-l-lndia-blanc",
+    "bodega": "terra-alta-celler-modernista",
+    "nombre": "Torreó de l'lndià blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-modernista--gamberro-negre",
+    "bodega": "terra-alta-celler-modernista",
+    "nombre": "Gamberro negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-modernista--gamberrillo-dolc",
+    "bodega": "terra-alta-celler-modernista",
+    "nombre": "Gamberrillo dolç",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--anima-de-l-avi-arrufi",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "Ànima de l'Avi Arrufí",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--l-avi-arrufi-blanc",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "L'Avi Arrufí blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--portal-blanc",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "Portal blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "viognier"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--portal-rosat",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "Portal rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--l-avi-arrufi-negre-crianca",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "L'Avi Arrufí negre criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--portal-negre",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "Portal negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--sa-natura",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "Sa Natura",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-pinol--josefina-pinol-mistela",
+    "bodega": "terra-alta-celler-pinol",
+    "nombre": "Josefina Piñol mistela",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-serra-de-cavalls--serra-de-cavalls-blanc",
+    "bodega": "terra-alta-celler-serra-de-cavalls",
+    "nombre": "Serra de Cavalls blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-serra-de-cavalls--serra-de-cavalls-negre",
+    "bodega": "terra-alta-celler-serra-de-cavalls",
+    "nombre": "Serra de Cavalls negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-serra-de-cavalls--serra-de-cavalls-negre-crianca",
+    "bodega": "terra-alta-celler-serra-de-cavalls",
+    "nombre": "Serra de Cavalls negre criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--apart",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Apart",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--merian-blanc",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Merian blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--sisquera-seleccio-blanc",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Sisquera Selecció blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--merian-rosat",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Merian rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--merian-negre",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Merian negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--punt-i",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Punt I…",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--seguit-negre",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Seguit negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-cellers-tarrone--torremadrina-seleccio",
+    "bodega": "terra-alta-cellers-tarrone",
+    "nombre": "Torremadrina Selecció",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla--rialla-blanc",
+    "bodega": "terra-alta-celler-rialla",
+    "nombre": "Rialla blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla--ninot-de-bellotes-vi-brisat",
+    "bodega": "terra-alta-celler-rialla",
+    "nombre": "Ninot de Bellotes (vi brisat)",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla--rialla-rosat",
+    "bodega": "terra-alta-celler-rialla",
+    "nombre": "Rialla rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla--rialla-negre",
+    "bodega": "terra-alta-celler-rialla",
+    "nombre": "Rialla negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla--rialla-garnatxa-tintorera",
+    "bodega": "terra-alta-celler-rialla",
+    "nombre": "Rialla Garnatxa Tintorera",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tintorera"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-rialla--ninot-de-bellotes",
+    "bodega": "terra-alta-celler-rialla",
+    "nombre": "Ninot de Bellotes",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tintorera"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-cellers-unio--clos-del-pinell-blanc",
+    "bodega": "els-guiamets-cellers-unio",
+    "nombre": "Clos del Pinell blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-cellers-unio--vents-de-vilalba",
+    "bodega": "els-guiamets-cellers-unio",
+    "nombre": "Vents de Vilalba",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "els-guiamets-cellers-unio--clos-del-pinell-negre",
+    "bodega": "els-guiamets-cellers-unio",
+    "nombre": "Clos del Pinell negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua--illusio-blanc",
+    "bodega": "terra-alta-celler-xavier-clua",
+    "nombre": "Il·lusió blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua--mas-d-en-pol-blanc",
+    "bodega": "terra-alta-celler-xavier-clua",
+    "nombre": "Mas d'en Pol blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua--illusio",
+    "bodega": "terra-alta-celler-xavier-clua",
+    "nombre": "Il·lusió",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua--mas-d-en-pol-negre",
+    "bodega": "terra-alta-celler-xavier-clua",
+    "nombre": "Mas d'en Pol negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua--mas-d-en-pol-negre-barrica",
+    "bodega": "terra-alta-celler-xavier-clua",
+    "nombre": "Mas d'en Pol negre barrica",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-xavier-clua--millennium-negre-crianca",
+    "bodega": "terra-alta-celler-xavier-clua",
+    "nombre": "Mil·lennium negre criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "sauvignon-blanc"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "merlot"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-covilalba--suprem-blanc",
+    "bodega": "terra-alta-covilalba",
+    "nombre": "Suprem blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria--edetaria-blanc",
+    "bodega": "terra-alta-edetaria",
+    "nombre": "Edetària blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria--via-edetana-blanc",
+    "bodega": "terra-alta-edetaria",
+    "nombre": "Via Edetana blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria--via-terra-blanc",
+    "bodega": "terra-alta-edetaria",
+    "nombre": "Via Terra blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria--via-terra-rosat",
+    "bodega": "terra-alta-edetaria",
+    "nombre": "Via Terra rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria--edetaria-negre-vi-de-finca",
+    "bodega": "terra-alta-edetaria",
+    "nombre": "Edetària negre (vi de finca)",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-edetaria--via-edetana-negre",
+    "bodega": "terra-alta-edetaria",
+    "nombre": "Via Edetana negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-essencia-de-lluna--essencia-de-lluna-blanc",
+    "bodega": "terra-alta-essencia-de-lluna",
+    "nombre": "Essència de Lluna blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-essencia-de-lluna--essencia-de-lluna-cupatge",
+    "bodega": "terra-alta-essencia-de-lluna",
+    "nombre": "Essència de Lluna cupatge",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-essencia-de-lluna--essencia-de-lluna-rosat",
+    "bodega": "terra-alta-essencia-de-lluna",
+    "nombre": "Essència de Lluna rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-essencia-de-lluna--essencia-de-negre",
+    "bodega": "terra-alta-essencia-de-lluna",
+    "nombre": "Essència de negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "falset-estones-vins--estones-px",
+    "bodega": "falset-estones-vins",
+    "nombre": "Estones PX",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "pedro-ximenez"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "falset-estones-vins--petites-estones-blanc",
+    "bodega": "falset-estones-vins",
+    "nombre": "Petites Estones blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "falset-estones-vins--vine-estones-de-mishima",
+    "bodega": "falset-estones-vins",
+    "nombre": "Vine Estones de Mishima",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-frisach--l-abrunet-blanc",
+    "bodega": "terra-alta-frisach",
+    "nombre": "L'Abrunet blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-frisach--l-abrunet-negre",
+    "bodega": "terra-alta-frisach",
+    "nombre": "L'Abrunet negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--herencia-altes-la-serra-blanc-vi-de-finca",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Herència Altés La Serra blanc (vi de finca)",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--herencia-altes-benufet",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Herència Altés Benufet",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--herencia-altes-la-tarentina",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Herència Altés La Tarentina",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--herencia-altes-l-estel",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Herència Altés L'Estel",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--herencia-altes-cupatge",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Herència Altés Cupatge",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--herencia-altes-la-pilosa",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Herència Altés La Pilosa",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-herencia-altes--lo-grau-de-l-inquisidor",
+    "bodega": "terra-alta-celler-herencia-altes",
+    "nombre": "Lo Grau de l'Inquisidor",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-la-botera--mudefer-crianca",
+    "bodega": "terra-alta-celler-la-botera",
+    "nombre": "Mudéfer criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-la-botera--vila-closa-blanc",
+    "bodega": "terra-alta-celler-la-botera",
+    "nombre": "Vila Closa blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-la-botera--vila-closa-chardonnay",
+    "bodega": "terra-alta-celler-la-botera",
+    "nombre": "Vila Closa Chardonnay",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-la-botera--vila-closa-rosat",
+    "bodega": "terra-alta-celler-la-botera",
+    "nombre": "Vila Closa rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-celler-la-botera--vila-closa-negre",
+    "bodega": "terra-alta-celler-la-botera",
+    "nombre": "Vila Closa negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-la-bruixa-del-mudefers--2052-blanc",
+    "bodega": "terra-alta-la-bruixa-del-mudefers",
+    "nombre": "2052 blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-la-bruixa-del-mudefers--terra-crua",
+    "bodega": "terra-alta-la-bruixa-del-mudefers",
+    "nombre": "Terra Crua",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-la-bruixa-del-mudefers--entrada-de-l-spill",
+    "bodega": "terra-alta-la-bruixa-del-mudefers",
+    "nombre": "Entrada de l'Spill",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-lafou-celler--lafou-els-amelers",
+    "bodega": "terra-alta-lafou-celler",
+    "nombre": "LaFou Els Amelers",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-lafou-celler--lafou-de-rams-vi-brisat",
+    "bodega": "terra-alta-lafou-celler",
+    "nombre": "LaFou de Rams (vi brisat)",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-lafou-celler--lafou-de-batea",
+    "bodega": "terra-alta-lafou-celler",
+    "nombre": "LaFou de Batea",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "garnacha-peluda"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-lafou-celler--lafou-el-sender",
+    "bodega": "terra-alta-lafou-celler",
+    "nombre": "LaFou El Sender",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "morenillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--els-costums-blanc",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Els Costums blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--los-ceps-via-verda-blanc",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Los Ceps Via Verda blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--mas-de-sotorres-blanc",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Mas de Sotorres blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "viognier"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--lola-bel-rosat",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Lola Bel rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--els-costums-negre",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Els Costums negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--los-ceps-via-verda-negre",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Los Ceps Via Verda negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--mon-pare-negre",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Mon Pare negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--diferents-escumos",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Diferents escumós",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "generoso",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      },
+      {
+        "variedad": "parellada"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--senyoria-blanc",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Senyoria blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "generoso",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-les-vinyes-del-convent--senyoria-rosat",
+    "bodega": "terra-alta-les-vinyes-del-convent",
+    "nombre": "Senyoria rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "generoso",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-pedro-masana--masana-blanc",
+    "bodega": "terra-alta-bodegas-pedro-masana",
+    "nombre": "Masana blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "macabeo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-pedro-masana--puigventos-blanc",
+    "bodega": "terra-alta-bodegas-pedro-masana",
+    "nombre": "Puigventós blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-pedro-masana--masana-negre",
+    "bodega": "terra-alta-bodegas-pedro-masana",
+    "nombre": "Masana negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "tempranillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-pedro-masana--puigventos-negre",
+    "bodega": "terra-alta-bodegas-pedro-masana",
+    "nombre": "Puigventós negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-ramon-andreu--onze-ramon-andreu",
+    "bodega": "terra-alta-ramon-andreu",
+    "nombre": "Onze Ramon Andreu",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-ramon-andreu--brisat-ramon-andreu",
+    "bodega": "terra-alta-ramon-andreu",
+    "nombre": "Brisat Ramon Andreu",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-ramon-andreu--disset-ramon-andreu",
+    "bodega": "terra-alta-ramon-andreu",
+    "nombre": "Disset Ramon Andreu",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-rosendo-esteve--dos-germans-blanc",
+    "bodega": "terra-alta-rosendo-esteve",
+    "nombre": "Dos Germans blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-rosendo-esteve--dos-germans-cupatge",
+    "bodega": "terra-alta-rosendo-esteve",
+    "nombre": "Dos Germans cupatge",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "chardonnay"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-rosendo-esteve--dos-germans-rosat",
+    "bodega": "terra-alta-rosendo-esteve",
+    "nombre": "Dos Germans rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-rosendo-esteve--dos-germans-negre",
+    "bodega": "terra-alta-rosendo-esteve",
+    "nombre": "Dos Germans negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--clot-d-encis-blanc",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Clot d'Encís blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--laqvarta-blanc",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Laqvarta blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--llagrimes-de-tardor-blanc-fb",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Llàgrimes de Tardor blanc fb",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--roc-blanc-de-negre",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Roc blanc de negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--llagrimes-de-tardor-rosat",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Llàgrimes de Tardor rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      },
+      {
+        "variedad": "garnacha-peluda"
+      },
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--clot-d-encis-negre",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Clot d'Encís negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--laqvarta-negre",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Laqvarta negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-peluda"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--llagrimes-de-tardor-negre-crianca",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Llàgrimes de Tardor negre criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-sant-josep-vins--llagrimes-de-tardor-mistela-negra",
+    "bodega": "terra-alta-sant-josep-vins",
+    "nombre": "Llàgrimes de Tardor mistela negra",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "espumoso",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-serra-barcelo--aucala-blanc",
+    "bodega": "terra-alta-serra-barcelo",
+    "nombre": "Aucalà blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-serra-barcelo--aucala-negre",
+    "bodega": "terra-alta-serra-barcelo",
+    "nombre": "Aucalà negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-torres--rebels-de-batea-blanc",
+    "bodega": "terra-alta-bodegas-torres",
+    "nombre": "Rebels de Batea blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-bodegas-torres--rebels-de-batea-negre",
+    "bodega": "terra-alta-bodegas-torres",
+    "nombre": "Rebels de Batea negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-algars--trufes-blanc",
+    "bodega": "terra-alta-vins-algars",
+    "nombre": "Trufes blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-algars--flor-de-trufes",
+    "bodega": "terra-alta-vins-algars",
+    "nombre": "Flor de Trufes",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "otra",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-algars--vins-algars-rosat",
+    "bodega": "terra-alta-vins-algars",
+    "nombre": "Vins Algars rosat",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "rosado",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-algars--trufes-negre",
+    "bodega": "terra-alta-vins-algars",
+    "nombre": "Trufes negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-andreu-roca--annosa-blanc",
+    "bodega": "terra-alta-vins-andreu-roca",
+    "nombre": "Annosa blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-de-mesies--mesies-blanc",
+    "bodega": "terra-alta-vins-de-mesies",
+    "nombre": "Mesies blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-de-mesies--mesies-garnatxa-blanca",
+    "bodega": "terra-alta-vins-de-mesies",
+    "nombre": "Mesies Garnatxa blanca",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-de-mesies--mesies-garnatxa-negra",
+    "bodega": "terra-alta-vins-de-mesies",
+    "nombre": "Mesies Garnatxa negra",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-de-mesies--mesies-crianca",
+    "bodega": "terra-alta-vins-de-mesies",
+    "nombre": "Mesies Criança",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-de-mesies--mesies-seleccio",
+    "bodega": "terra-alta-vins-de-mesies",
+    "nombre": "Mesies Selecció",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-del-tros--vins-del-tros-cent-x-cent",
+    "bodega": "terra-alta-vins-del-tros",
+    "nombre": "Vins del Tros Cent x Cent",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-del-tros--vins-del-tros-lo-morenillo",
+    "bodega": "terra-alta-vins-del-tros",
+    "nombre": "Vins del Tros Lo Morenillo",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "morenillo"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-del-tros--vins-del-tros-senora-carmen",
+    "bodega": "terra-alta-vins-del-tros",
+    "nombre": "Vins del Tros Señora Carmen",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-vins-del-tros--vins-del-tros-tremenda",
+    "bodega": "terra-alta-vins-del-tros",
+    "nombre": "Vins del Tros Tremenda",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "crianza",
+    "variedades": [
+      {
+        "variedad": "mazuela"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-viticultors-bateans--manyol-blanc",
+    "bodega": "terra-alta-viticultors-bateans",
+    "nombre": "Manyol blanc",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "blanco",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-blanca"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-viticultors-bateans--manyol-eco-negre",
+    "bodega": "terra-alta-viticultors-bateans",
+    "nombre": "Manyol eco negre",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "sin-mencion",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "cabernet-sauvignon"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  },
+  {
+    "id": "terra-alta-viticultors-bateans--manyol-seleccio",
+    "bodega": "terra-alta-viticultors-bateans",
+    "nombre": "Manyol selecció",
+    "zona": "terra-alta",
+    "figura": "DO",
+    "tipo": "tinto",
+    "crianza": "roble",
+    "variedades": [
+      {
+        "variedad": "garnacha-tinta"
+      },
+      {
+        "variedad": "syrah"
+      }
+    ],
+    "premios": [],
+    "puntuaciones": [],
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.doterraalta.com/wp-content/uploads/2026/10/DOTA-Cataleg-Vins-Setembre-2026.pdf",
+        "fecha": "2026-12-10",
+        "que": "catálogo de vinos del Consejo Regulador (PDF): marca, tipo, mención y variedades"
+      }
+    ]
+  }
+]
