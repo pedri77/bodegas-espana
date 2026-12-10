@@ -16,7 +16,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Sada"
   },
   {
     "id": "navarra-bodega-eslava",
@@ -41,7 +42,8 @@
     "id": "navarra-bodega-inurrieta",
     "nombre": "Bodega Inurrieta",
     "zonas": [
-      "navarra"
+      "navarra",
+      "3-riberas"
     ],
     "provincia": "Navarra",
     "ccaa": "Navarra",
@@ -53,8 +55,14 @@
         "url": "https://navarrawine.com/bodegas/bodega-inurrieta/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      },
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
       }
-    ]
+    ],
+    "municipio": "Falces"
   },
   {
     "id": "navarra-bodega-la-cruz-de-maneru",
@@ -190,7 +198,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Corella"
   },
   {
     "id": "navarra-bodegas-irache",
@@ -283,7 +292,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Cáseda"
   },
   {
     "id": "navarra-bodegas-pagos-de-araiz",
@@ -321,13 +331,15 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Obanos"
   },
   {
     "id": "navarra-bodegas-piedemonte",
     "nombre": "Bodegas Piedemonte",
     "zonas": [
-      "navarra"
+      "navarra",
+      "3-riberas"
     ],
     "provincia": "Navarra",
     "ccaa": "Navarra",
@@ -339,8 +351,14 @@
         "url": "https://navarrawine.com/bodegas/bodegas-piedemonte/",
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
+      },
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
       }
-    ]
+    ],
+    "municipio": "Olite"
   },
   {
     "id": "navarra-bodegas-san-martin",
@@ -416,7 +434,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Corella"
   },
   {
     "id": "navarra-finca-albret",
@@ -480,7 +499,8 @@
         "fecha": "2026-12-08",
         "que": "ficha de bodega del Consejo Regulador; la ficha no indica el municipio"
       }
-    ]
+    ],
+    "municipio": "Olite"
   },
   {
     "id": "navarra-vina-zorzal-wines",
@@ -578,7 +598,8 @@
     "id": "navarra-bodegas-principe-de-viana",
     "nombre": "Bodegas Príncipe de Viana",
     "zonas": [
-      "navarra"
+      "navarra",
+      "3-riberas"
     ],
     "provincia": "Navarra",
     "ccaa": "Navarra",
@@ -589,8 +610,14 @@
         "url": "https://navarrawine.com/bodegas-navarra/",
         "fecha": "2026-12-08",
         "que": "listado oficial de la zona; CSV de candidatos contrastado con la fuente (listas.py)"
+      },
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
       }
-    ]
+    ],
+    "municipio": "Murchante"
   },
   {
     "id": "aberin-pago-de-arinzano",
@@ -620,5 +647,86 @@
       42.61466
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "campanas-bodegas-manzanos",
+    "nombre": "Bodegas Manzanos",
+    "zonas": [
+      "3-riberas"
+    ],
+    "municipio": "Campanas",
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://bodegasmanzanos.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "cintruenigo-bodega-cirbonera",
+    "nombre": "Bodega Cirbonera",
+    "razon_social": "Bodega Cirbonera, S. Coop.",
+    "zonas": [
+      "3-riberas"
+    ],
+    "direccion": "C/ Ribera, s/n, 31592 Cintruénigo",
+    "municipio": "Cintruénigo",
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "https://dominiolasierpe.com/",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "monteagudo-bodega-itxas-harri",
+    "nombre": "Bodega Itxas Harri",
+    "zonas": [
+      "3-riberas"
+    ],
+    "municipio": "Monteagudo",
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
+      }
+    ]
+  },
+  {
+    "id": "cintruenigo-bodegas-gran-feudo",
+    "nombre": "Bodegas Gran Feudo",
+    "zonas": [
+      "3-riberas"
+    ],
+    "municipio": "Cintruénigo",
+    "provincia": "Navarra",
+    "ccaa": "Navarra",
+    "web": "http://www.granfeudo.es",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "http://www.3riberas.com/es/nuestras-bodegas.html",
+        "fecha": "2026-12-10",
+        "que": "bodegas de la asociación de la IGP 3 Riberas, en su web (tres_riberas.py); da domicilio y web"
+      }
+    ]
   }
 ]

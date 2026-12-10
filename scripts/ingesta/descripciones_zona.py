@@ -159,6 +159,13 @@ DESCRIPCIONES = {
     "valle-del-cinca": "En el somontano, a medio camino entre el Pirineo aragonés y la depresión del Ebro, sobre las terrazas de la margen izquierda del Cinca. Zona llana con elevaciones ligeras, suelos franco-arcillosos y clima seco subhúmedo.",
     "valles-de-sadacia": "Zona media y baja del valle del Ebro en La Rioja. Clima mediterráneo templado y seco, con cierta continentalidad, inviernos suaves y veranos largos: de 12 a 14 °C de media, de las más altas de La Rioja, y unos 390 mm de lluvia al año.",
     "ycoden-daute-isora": "Punta noroccidental de Tenerife, en las laderas que bajan del Teide a la costa: un triángulo de 31 km de lado, casi la cuarta parte de la isla. Suelos volcánicos, de cenizas y rocas, en general ácidos.",
+    "rioja--rioja-alavesa": "Predominan la influencia del clima atlántico y los suelos arcillo-calcáreos, en terrazas y parcelas pequeñas.",
+    "rioja--rioja-alta": "Clima de predominio atlántico. Sus suelos se reparten entre arcillo-calcáreos, arcillo-ferrosos y aluviales.",
+    "rioja--rioja-oriental": "Clima más seco y cálido que en el resto de la denominación, por la influencia mediterránea. Predominan los suelos aluviales y arcillo-ferrosos.",
+    "vinos-de-madrid--arganda": "Entre el Jarama y el Tajo. Suelos sedimentarios, con mucha caliza y áreas de margas yesíferas: los más fuertes de la denominación. El viñedo ocupa vegas, terrazas y laderas labradas por los ríos, y páramos.",
+    "vinos-de-madrid--navalcarnero": "Entre el Alberche y el Guadarrama. Suelos sedimentarios de origen silíceo, franco-arenosos, ácidos o casi neutros. El viñedo está en campiñas y vegas.",
+    "vinos-de-madrid--san-martin-de-valdeiglesias": "Entre el Sistema Central y el Alberche. Suelos graníticos, franco-arenosos y sin caliza. El viñedo se asienta en laderas y piedemontes del extremo oriental de Gredos y en las llanuras del Alberche.",
+    "vinos-de-madrid--el-molar": "Entre el Sistema Central y el Jarama. Suelos muy variados, sobre granitos, pizarras, calizas y arcosas, con viñedo en campiñas y en zonas aluviales del Jarama.",
 }
 
 # Zonas cuyo pliego no está enlazado desde el MAPA: fuente usada para la descripción.
@@ -173,7 +180,7 @@ zonas = json.loads(ruta.read_text(encoding="utf-8"))
 n = 0
 por_id = {z["id"]: z for z in zonas}
 for z in zonas:
-    url = z.get("pliego_url") or OTRA_FUENTE.get(z["id"]) or por_id.get(z.get("zona_padre"), {}).get("pliego_url")
+    url = z.get("pliego_url") or OTRA_FUENTE.get(z["id"]) or por_id.get(z.get("zona_padre"), {}).get("pliego_url") or OTRA_FUENTE.get(z.get("zona_padre"))
     if z["id"] in DESCRIPCIONES and url:
         z["descripcion"] = DESCRIPCIONES[z["id"]]
         que = "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
