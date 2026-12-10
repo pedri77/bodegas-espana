@@ -14027,7 +14027,8 @@
     "id": "curiel-de-duero-yllera-bodegas-vinedos",
     "nombre": "Yllera Bodegas & Viñedos",
     "zonas": [
-      "ribera-del-duero"
+      "ribera-del-duero",
+      "castilla-y-leon"
     ],
     "municipio": "Curiel de Duero",
     "provincia": "Valladolid",
@@ -14051,6 +14052,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.grupoyllera.com/",
+        "fecha": "2026-12-10",
+        "que": "la bodega nombra el Vino de la Tierra de Castilla y León entre sus vinos, en su propia web (castilla_y_leon_vt.py)"
       }
     ],
     "coordenadas": [
@@ -16648,7 +16654,8 @@
     "id": "la-seca-bodegas-jose-pariente",
     "nombre": "Bodegas José Pariente",
     "zonas": [
-      "rueda"
+      "rueda",
+      "castilla-y-leon"
     ],
     "municipio": "La Seca",
     "provincia": "Valladolid",
@@ -16695,6 +16702,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.josepariente.com/",
+        "fecha": "2026-12-10",
+        "que": "la bodega nombra el Vino de la Tierra de Castilla y León entre sus vinos, en su propia web (castilla_y_leon_vt.py)"
       }
     ],
     "marcas": [
@@ -25934,7 +25946,8 @@
     "id": "villabanez-bodegas-vizar",
     "nombre": "Bodegas Vizar",
     "zonas": [
-      "dehesa-penalba"
+      "dehesa-penalba",
+      "castilla-y-leon"
     ],
     "municipio": "Villabáñez",
     "provincia": "Valladolid",
@@ -25952,6 +25965,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.bodegasvizar.es/nuestros-vinos/",
+        "fecha": "2026-12-10",
+        "que": "la bodega nombra el Vino de la Tierra de Castilla y León entre sus vinos, en su propia web (castilla_y_leon_vt.py)"
       }
     ],
     "razon_social": "Peñalba La Verde, S.L.",
