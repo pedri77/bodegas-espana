@@ -4443,7 +4443,8 @@
     "id": "murtas-finca-cuatro-vientos",
     "nombre": "Finca Cuatro Vientos",
     "zonas": [
-      "granada"
+      "granada",
+      "cumbres-del-guadalfeo"
     ],
     "municipio": "Murtas",
     "provincia": "Granada",
@@ -4461,6 +4462,11 @@
         "url": "https://github.com/martgnz/es-atlas",
         "fecha": "2026-12-08",
         "que": "coordenadas aproximadas: centro del término municipal, no la bodega (geometría del IGN, vía es-atlas)"
+      },
+      {
+        "url": "https://www.bodegacuatrovientos.es/4v-cumbres-guadalfeo",
+        "fecha": "2026-12-10",
+        "que": "la bodega declara en su web que elabora bajo esta indicación (andalucia_vt.py)"
       }
     ],
     "coordenadas": [
@@ -4768,5 +4774,82 @@
       37.41574
     ],
     "coordenadas_precision": "municipio"
+  },
+  {
+    "id": "cadiz-miguel-domecq",
+    "nombre": "Miguel Domecq",
+    "zonas": [
+      "cadiz"
+    ],
+    "provincia": "Cádiz",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://migueldomecq.com/bodega/elaboracion/",
+        "fecha": "2026-12-10",
+        "que": "la bodega declara en su web que elabora bajo esta indicación (andalucia_vt.py)"
+      }
+    ],
+    "web": "https://migueldomecq.com/"
+  },
+  {
+    "id": "torreperogil-cooperativa-la-misericordia",
+    "nombre": "Cooperativa La Misericordia",
+    "zonas": [
+      "torreperogil"
+    ],
+    "municipio": "Torreperogil",
+    "provincia": "Jaén",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://cooperativalamisericordia.es/vinos-igp-de-torreperogil/",
+        "fecha": "2026-12-10",
+        "que": "la bodega declara en su web que elabora bajo esta indicación (andalucia_vt.py)"
+      }
+    ],
+    "web": "https://cooperativalamisericordia.es/"
+  },
+  {
+    "id": "villaviciosa-de-cordoba-bodegas-del-nevalo",
+    "nombre": "Bodegas del Névalo",
+    "zonas": [
+      "villaviciosa-de-cordoba"
+    ],
+    "provincia": "Córdoba",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://olivareradelguadiato.com/vino/",
+        "fecha": "2026-12-10",
+        "que": "la bodega declara en su web que elabora bajo esta indicación (andalucia_vt.py)"
+      }
+    ],
+    "web": "https://olivareradelguadiato.com/"
+  },
+  {
+    "id": "dolar-bodega-mendez-moya",
+    "nombre": "Bodega Méndez Moya",
+    "zonas": [
+      "altiplano-de-sierra-nevada"
+    ],
+    "municipio": "Dólar",
+    "provincia": "Granada",
+    "ccaa": "Andalucía",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://www.empresariosguadix.com/socios/bodega-mendez-moya/",
+        "fecha": "2026-12-10",
+        "que": "la bodega declara en su web que elabora bajo esta indicación (andalucia_vt.py)"
+      }
+    ]
   }
 ]

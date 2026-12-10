@@ -1,0 +1,212 @@
+[
+  {
+    "id": "arnuero-bodegas-y-vinedos-de-isla",
+    "nombre": "Bodegas y Viñedos de Isla",
+    "razon_social": "Bodegas y Viñedos de Isla S.C.",
+    "zonas": [
+      "costa-de-cantabria"
+    ],
+    "direccion": "Barrio El Hoyo, 7, 39195 Arnuero",
+    "municipio": "Arnuero",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "cieza-bodega-y-majuelos-del-cieza",
+    "nombre": "Bodega y Majuelos del Cieza",
+    "razon_social": "Bodega y Majuelos del Cieza, S.L.",
+    "zonas": [
+      "costa-de-cantabria"
+    ],
+    "direccion": "Barrio El Rivero, 199, 39407 Cieza",
+    "municipio": "Cieza",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "voto-pago-casa-del-blanco",
+    "nombre": "Pago Casa del Blanco",
+    "razon_social": "Pago Casa del Blanco SL",
+    "zonas": [
+      "costa-de-cantabria"
+    ],
+    "direccion": "Barrio de la Llamosa, s/n, 39761 Voto",
+    "municipio": "Voto",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "arnuero-bodegas-vidular",
+    "nombre": "Bodegas Vidular",
+    "razon_social": "Bodegas Vidular S.C.",
+    "zonas": [
+      "costa-de-cantabria"
+    ],
+    "direccion": "Barrio Llama, 1, 39193 Arnuero",
+    "municipio": "Arnuero",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "ruiloba-bodega-el-miradorio-de-ruiloba",
+    "nombre": "Bodega el Miradorio de Ruiloba",
+    "razon_social": "Bodega el Miradorio de Ruiloba, S.L.",
+    "zonas": [
+      "costa-de-cantabria"
+    ],
+    "direccion": "Calle Liandres al Castillo, s/n, 39527 Ruiloba",
+    "municipio": "Ruiloba",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "corvera-de-toranzo-bodega-sel-d-aiz",
+    "nombre": "Bodega Sel D'Aiz",
+    "razon_social": "Bodega Sel D'Aiz, S.L.",
+    "zonas": [
+      "costa-de-cantabria"
+    ],
+    "direccion": "Barrio Cotorral, s/n, 39699 Corvera de Toranzo",
+    "municipio": "Corvera de Toranzo",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "potes-bodega-orujo-de-potes",
+    "nombre": "Bodega Orujo de Potes",
+    "razon_social": "Bodega Orujo de Potes, S.L.",
+    "zonas": [
+      "liebana"
+    ],
+    "direccion": "Calle Capitán Palacios, 12, 39570 Potes",
+    "municipio": "Potes",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "cabezon-de-liebana-destileria-y-bodega-cayo",
+    "nombre": "Destileria y Bodega Cayo",
+    "razon_social": "Destileria y Bodega Cayo S.L.",
+    "zonas": [
+      "liebana"
+    ],
+    "direccion": "Calle Mesasinpan, s/n, 39574 Cabezón de Liébana",
+    "municipio": "Cabezón de Liébana",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "cabezon-de-liebana-compania-lebaniega-de-vinos-y-licores",
+    "nombre": "Compañia Lebaniega de Vinos y Licores",
+    "razon_social": "Compañia Lebaniega de Vinos y Licores S.L.",
+    "zonas": [
+      "liebana"
+    ],
+    "direccion": "Barrio Cabariezo, s/n, 39571 Cabezón de Liébana",
+    "municipio": "Cabezón de Liébana",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  },
+  {
+    "id": "santander-bodega-orujo-de-liebana",
+    "nombre": "Bodega Orujo de Liebana",
+    "razon_social": "Bodega Orujo de Liebana, S.A",
+    "zonas": [
+      "liebana"
+    ],
+    "direccion": "Calle Concha Espina, 8, 39012 Santander",
+    "municipio": "Santander",
+    "provincia": "Cantabria",
+    "ccaa": "Cantabria",
+    "detalle": "basico",
+    "verificado": true,
+    "fuentes": [
+      {
+        "url": "https://aplicacionesweb.cantabria.es/odeca/ext/operadores/home",
+        "fecha": "2026-12-10",
+        "que": "registro público de operadores de ODECA, Gobierno de Cantabria (consejos_pendientes.py); da razón social y domicilio"
+      }
+    ]
+  }
+]
