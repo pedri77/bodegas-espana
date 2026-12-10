@@ -22590,8 +22590,14 @@
       {
         "url": "https://www.comunidad.madrid/node/74052",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vinos_de_madrid_2024_10_25.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Entre el Jarama y el Tajo. Suelos sedimentarios, con mucha caliza y áreas de margas yesíferas: los más fuertes de la denominación. El viñedo ocupa vegas, terrazas y laderas labradas por los ríos, y páramos."
   },
   {
     "id": "vinos-de-madrid--el-molar",
@@ -22631,8 +22637,14 @@
       {
         "url": "https://www.comunidad.madrid/node/74052",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vinos_de_madrid_2024_10_25.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Entre el Sistema Central y el Jarama. Suelos muy variados, sobre granitos, pizarras, calizas y arcosas, con viñedo en campiñas y en zonas aluviales del Jarama."
   },
   {
     "id": "vinos-de-madrid--navalcarnero",
@@ -22672,8 +22684,14 @@
       {
         "url": "https://www.comunidad.madrid/node/74052",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vinos_de_madrid_2024_10_25.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Entre el Alberche y el Guadarrama. Suelos sedimentarios de origen silíceo, franco-arenosos, ácidos o casi neutros. El viñedo está en campiñas y vegas."
   },
   {
     "id": "vinos-de-madrid--san-martin-de-valdeiglesias",
@@ -22713,8 +22731,14 @@
       {
         "url": "https://www.comunidad.madrid/node/74052",
         "fecha": "2026-12-08"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/alimentacion/temas/calidad-agroalimentaria/2017-calidad-diferenciada/nuevo_denominaciones/pliegos-de-condiciones/pliego-condiciones-vinos/dops/vinos_de_madrid_2024_10_25.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Entre el Sistema Central y el Alberche. Suelos graníticos, franco-arenosos y sin caliza. El viñedo se asienta en laderas y piedemontes del extremo oriental de Gredos y en las llanuras del Alberche."
   },
   {
     "id": "ycoden-daute-isora",
@@ -23241,8 +23265,14 @@
         "url": "https://riojawine.com/es/bodegas-rioja/",
         "fecha": "2026-12-08",
         "que": "zona de producción en el directorio de bodegas del Consejo Regulador"
+      },
+      {
+        "url": "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Clima de predominio atlántico. Sus suelos se reparten entre arcillo-calcáreos, arcillo-ferrosos y aluviales."
   },
   {
     "id": "rioja--rioja-alavesa",
@@ -23269,8 +23299,14 @@
         "url": "https://riojawine.com/es/bodegas-rioja/",
         "fecha": "2026-12-08",
         "que": "zona de producción en el directorio de bodegas del Consejo Regulador"
+      },
+      {
+        "url": "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Predominan la influencia del clima atlántico y los suelos arcillo-calcáreos, en terrazas y parcelas pequeñas."
   },
   {
     "id": "rioja--rioja-oriental",
@@ -23299,8 +23335,14 @@
         "url": "https://riojawine.com/es/bodegas-rioja/",
         "fecha": "2026-12-08",
         "que": "zona de producción en el directorio de bodegas del Consejo Regulador"
+      },
+      {
+        "url": "https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf",
+        "fecha": "2026-12-10",
+        "que": "pliego de condiciones: factores naturales, resumidos con palabras propias en la descripción"
       }
-    ]
+    ],
+    "descripcion": "Clima más seco y cálido que en el resto de la denominación, por la influencia mediterránea. Predominan los suelos aluviales y arcillo-ferrosos."
   },
   {
     "id": "cava--comtats-de-barcelona",
